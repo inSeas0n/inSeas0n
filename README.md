@@ -12,8 +12,8 @@
 
 ### Selected Work
 
-- **[Cone-RaBitQ](https://github.com/inSeas0n/Cone-RaBitQ)** *(Under Peer Review — PVLDB Vol. 20; artifact releasing upon submission)*
-  Cone-axis $\alpha^*$ orthogonal projection and exact-tail Spherical–Wilson error bounds for 1-bit, progressive `1+1`, and $B$-bit Extended RaBitQ across Cosine, Inner Product, and unnormalized $L_2$. Includes header-only C++20 AVX-512 kernels, 12 Lean 4.36.0 kernel proofs, native `RaBitQ-Library` and Meta `Faiss` adapters, and reproducible 4-regime benchmarks.
+- **[Cone-RaBitQ](https://github.com/inSeas0n/Cone-RaBitQ)** *(Open-source release scheduled December 20, 2026)*
+  Cone-axis $\alpha^*$ orthogonal projection and exact-tail Spherical–Wilson error bounds for 1-bit, progressive `1+1`, and $B$-bit Extended RaBitQ across Cosine, Inner Product, and unnormalized $L_2$. Includes header-only C++20 AVX-512 kernels, 12 Lean 4.36.0 kernel proofs, native `RaBitQ-Library` and Meta `Faiss` adapters, 4-regime benchmarks, and a standalone Technical Report.
 
 ### Core Stack
 
