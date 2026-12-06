@@ -2,7 +2,7 @@
 
 **Independent Researcher & Systems Engineer** — High-performance vector search, quantization theory, SIMD systems engineering, and formal verification of numerical algorithms.
 
-**[jordanendres.com](https://jordanendres.com)** · **[Interactive Cone-RaBitQ Showcase](https://jordanendres.com/cone-rabitq)** · **[LinkedIn](https://www.linkedin.com/in/jordanendres/)** · **[jdendres93@gmail.com](mailto:jdendres93@gmail.com)**
+**[jordanendres.com](https://jordanendres.com)** · **[Interactive Cone-RaBitQ Showcase](https://jordanendres.com/cone-rabitq)** · **[jdendres93@gmail.com](mailto:jdendres93@gmail.com)**
 
 ---
 
