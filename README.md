@@ -2,7 +2,7 @@
 
 **Independent Researcher & Systems Engineer** — Discrete geometry & packing records (Grassmannian packings, spherical codes, lattice quantizers), bare-metal SIMD vector search & quantization, and machine-checked formal verification & synthesis in Lean 4 / Z3.
 
-**[jordanendres.com](https://jordanendres.com)** · **[Certified Records & Verifier](https://jordanendres.com/records)** · **[SIMD, Cone-RaBitQ & Synthesis](https://jordanendres.com/systems)** · **[Lab Notes & Honest Kills](https://jordanendres.com/notes)** · **[jdendres93@gmail.com](mailto:jdendres93@gmail.com)**
+**[jordanendres.com](https://jordanendres.com)** · **[Certified Records & Verifier](https://jordanendres.com/records)** · **[SIMD, Cone-RaBitQ & Synthesis](https://jordanendres.com/systems)** · **[Lab Notes & Honest Kills](https://jordanendres.com/notes)** · **[ORCID 0009-0007-1081-324X](https://orcid.org/0009-0007-1081-324X)** · **[jdendres93@gmail.com](mailto:jdendres93@gmail.com)**
 
 ---
 
