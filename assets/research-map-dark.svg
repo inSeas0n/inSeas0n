@@ -51,7 +51,7 @@
     <rect x="12" y="116" width="332" height="28" rx="8" fill="#141619" stroke="#2C313C" stroke-width="0.9"/>
     <circle cx="24" cy="130" r="3.4" fill="#1CD173"/>
     <text x="35" y="134" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#F0F2F5">lattice-quantizer-records</text>
-    <text x="336" y="134" text-anchor="end" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8F97A6">v1.0.1 · Λ<tspan baseline-shift="sub" font-size="72%">17</tspan>*(s*)..Λ<tspan baseline-shift="sub" font-size="72%">23</tspan>*</text>
+    <text x="336" y="134" text-anchor="end" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8F97A6">v1.0.1 · Λ<tspan baseline-shift="sub" font-size="72%">17</tspan>*..Λ<tspan baseline-shift="sub" font-size="72%">23</tspan>*</text>
   </g>
   <g>
     <line x1="390" y1="154.0" x2="414" y2="154.0" stroke="#3B4252" stroke-width="2.2" stroke-linecap="round"/>
