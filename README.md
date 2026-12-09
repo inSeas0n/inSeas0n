@@ -40,17 +40,17 @@ Archival public-domain (**CC0-1.0**) dataset and **MIT**-licensed exact verifier
 | **`15`** | **1** | `N = 48` | **`+0.000645`** | `(15, 1, 48)`: `0.939711 → 0.940356` (beats Cohn 2025) |
 | **`16`** | **1** | `N = 48` | **`+0.000019`** | `(16, 1, 48)`: `0.946189 → 0.946208` |
 
-#### 2. [Improved Spherical Codes](https://github.com/inSeas0n/spherical-codes-records) (`v1.0.0` · Dec 9, 2026)
-[![Verify Spherical Codes & Lean 4.36.0 Proofs](https://github.com/inSeas0n/spherical-codes-records/actions/workflows/verify.yml/badge.svg)](https://github.com/inSeas0n/spherical-codes-records/actions/workflows/verify.yml) [![Data License: CC0-1.0](https://img.shields.io/badge/Data%20%26%20Proofs-CC0--1.0-lightgrey.svg)](https://github.com/inSeas0n/spherical-codes-records/blob/main/LICENSE-DATA-CC0)
+#### 2. [Improved Spherical Codes](https://github.com/inSeas0n/spherical-codes-records) (`v1.0.1` · Dec 9, 2026)
+[![v1.0.1 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25025972.svg)](https://doi.org/10.5281/zenodo.25025972) [![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25025971.svg)](https://doi.org/10.5281/zenodo.25025971) [![Verify Spherical Codes & Lean 4.36.0 Proofs](https://github.com/inSeas0n/spherical-codes-records/actions/workflows/verify.yml/badge.svg)](https://github.com/inSeas0n/spherical-codes-records/actions/workflows/verify.yml) [![Data License: CC0-1.0](https://img.shields.io/badge/Data%20%26%20Proofs-CC0--1.0-lightgrey.svg)](https://github.com/inSeas0n/spherical-codes-records/blob/main/LICENSE-DATA-CC0)
 
-**[Spherical Codes Showcase](https://jordanendres.com/records#spherical-codes)** · **[v1.0.0 Release (`CC0-1.0` / `MIT`)](https://github.com/inSeas0n/spherical-codes-records/releases/tag/v1.0.0)** · **Target Table:** [spherical-codes.org](https://spherical-codes.org/)
+**[Spherical Codes Showcase](https://jordanendres.com/records#spherical-codes)** · **[v1.0.1 Release (`CC0-1.0` / `MIT`)](https://github.com/inSeas0n/spherical-codes-records/releases/tag/v1.0.1)** · **Target Table:** [spherical-codes.org](https://spherical-codes.org/)
 
 **81 KKT-optimal (`kkt_res <= 7.66e-8`), strictly non-redundant spherical codes** across **9 dimensions** (`D = 8, 12, 16, 17, 18, 21, 24, 25, 31`) strictly improving the maximal pairwise inner product (`ceil12`) over the pinned December 9, 2026 `spherical-codes.org` table, plus **63 additional non-redundant tier-2 archival codes** (`144` total). Backed by a zero-dependency exact rational Python verifier (`SHA256SUMS.txt`, 319 files) and **162 standalone `Init`-only Pure-`Nat` Lean 4.36.0 kernel proofs** (81 positive witness certificates + 81 companion 1-ULP tight negative soundness gates).
 
-#### 3. [Lattice Quantizer Records (`n = 17..23`)](https://github.com/inSeas0n/lattice-quantizer-records) (`v1.0.0` · Dec 9, 2026)
-[![Verify Lattice Quantizer Records](https://github.com/inSeas0n/lattice-quantizer-records/actions/workflows/verify.yml/badge.svg)](https://github.com/inSeas0n/lattice-quantizer-records/actions/workflows/verify.yml) [![Data License: CC0-1.0](https://img.shields.io/badge/Matrices-CC0--1.0-lightgrey.svg)](https://github.com/inSeas0n/lattice-quantizer-records/blob/main/LICENSE-DATA-CC0)
+#### 3. [Lattice Quantizer Records (`n = 17..23`)](https://github.com/inSeas0n/lattice-quantizer-records) (`v1.0.1` · Dec 9, 2026)
+[![v1.0.1 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25025976.svg)](https://doi.org/10.5281/zenodo.25025976) [![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25025975.svg)](https://doi.org/10.5281/zenodo.25025975) [![Verify Lattice Quantizer Records](https://github.com/inSeas0n/lattice-quantizer-records/actions/workflows/verify.yml/badge.svg)](https://github.com/inSeas0n/lattice-quantizer-records/actions/workflows/verify.yml) [![Data License: CC0-1.0](https://img.shields.io/badge/Matrices-CC0--1.0-lightgrey.svg)](https://github.com/inSeas0n/lattice-quantizer-records/blob/main/LICENSE-DATA-CC0)
 
-**[Lattice Quantizers Showcase](https://jordanendres.com/records#lattice-quantizers)** · **[v1.0.0 Release (`CC0-1.0` / `MIT`)](https://github.com/inSeas0n/lattice-quantizer-records/releases/tag/v1.0.0)**
+**[Lattice Quantizers Showcase](https://jordanendres.com/records#lattice-quantizers)** · **[v1.0.1 Release (`CC0-1.0` / `MIT`)](https://github.com/inSeas0n/lattice-quantizer-records/releases/tag/v1.0.1)**
 
 Seven improved lattice vector quantizers across dimensions `n = 17..23` — **Parametric `Λ₁₇*(s* = 1.067834931)`** (`G = 0.06811925 ± 2.98e-6 (2σ)`, `+8.38σ` over rigid `Λ₁₇*`) and the exact algebraic dual Leech cross-sections **Rigid `Λ₁₈*` through `Λ₂₃*`** (`Λ₂₃*`: `0.06622678 ± 4.33e-6 (2σ)`, `+13.00σ` over primal `Λ₂₃`) — strictly beating both 2022–2023 published tables (Lyu–Ling / Agrell–Allen) and 2025 gradient-fusion baselines (Zhang et al., `arXiv:2502.06887`) in 7/7 dimensions using `8.39M–33.55M` exact FP64 Schnorr–Euchner CVP samples, with exact SPLAG Table 6.1 Gram determinant & Smith Normal Form verification, bit-exact paired CPU/GPU parity, and `CC0-1.0` matrices (`.npy`, `.csv`, `.txt`).
 
@@ -61,20 +61,20 @@ Seven improved lattice vector quantizers across dimensions `n = 17..23` — **Pa
 
 Header-only **C++20** (`AVX-512` / `AVX2`) vector quantization library with `0.0f` 3-way parity (`C++20` / `Python nanobind` / `JS WASM SIMD128`), native `RaBitQ-Library` and Meta `Faiss` adapters (`5.06×–5.43×` fewer reranks on GIST-1M at higher R@10), sub-1-bit **`SphereScan-16D-NR16-0.5b`** (exact Kerdock $K(4)$ / Nordstrom–Robinson $N_{16}$ 8-coset zero-multiply FWHT16 cutting OpenAI-1536d IVF-64 RAM `1.92×` while raising QPS `+37.2%` to `7,382 QPS` at `97.96%` R@10 and `16,987 QPS` on HNSW `NbrBlk`), zero-padding Kronecker–Hadamard rotators (`H12`, `C10`, `H20`), and **46 standalone `Init`/`Std`-only Lean 4.36.0 kernel theorems** (+ 2 failing negative soundness gates) and factored Z3 `QF_NRA` certificates.
 
-#### 5. [lattice-simd](https://github.com/inSeas0n/lattice-simd) (`v1.0.0` · Dec 9, 2026)
-[![Verify lattice-simd](https://github.com/inSeas0n/lattice-simd/actions/workflows/verify.yml/badge.svg)](https://github.com/inSeas0n/lattice-simd/actions/workflows/verify.yml) [![License: MIT OR Apache-2.0](https://img.shields.io/badge/Code-MIT%20OR%20Apache--2.0-blue.svg)](https://github.com/inSeas0n/lattice-simd/blob/main/LICENSE-MIT)
+#### 5. [lattice-simd](https://github.com/inSeas0n/lattice-simd) (`v1.0.1` · Dec 9, 2026)
+[![v1.0.1 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25025978.svg)](https://doi.org/10.5281/zenodo.25025978) [![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25025977.svg)](https://doi.org/10.5281/zenodo.25025977) [![Verify lattice-simd](https://github.com/inSeas0n/lattice-simd/actions/workflows/verify.yml/badge.svg)](https://github.com/inSeas0n/lattice-simd/actions/workflows/verify.yml) [![License: MIT OR Apache-2.0](https://img.shields.io/badge/Code-MIT%20OR%20Apache--2.0-blue.svg)](https://github.com/inSeas0n/lattice-simd/blob/main/LICENSE-MIT)
 
-**[Systems & Pareto Hub](https://jordanendres.com/systems#lattice-simd)** · **[Honest LLM PTQ Kill Audit](https://jordanendres.com/notes#lattice-llm)** · **[v1.0.0 Release](https://github.com/inSeas0n/lattice-simd/releases/tag/v1.0.0)**
+**[Systems & Pareto Hub](https://jordanendres.com/systems#lattice-simd)** · **[Honest LLM PTQ Kill Audit](https://jordanendres.com/notes#lattice-llm)** · **[v1.0.1 Release](https://github.com/inSeas0n/lattice-simd/releases/tag/v1.0.1)**
 
 Bare-metal lattice quantization & silicon algebra on **Zen 5 AVX-512+GFNI+VBMI** and **NVIDIA `sm_89` CUDA**, backed by **56 standalone `Init`-only Lean 4.36.0 theorems**, **4 failing negative soundness gates**, **Z3 `unsat` SMT circuit equivalence proofs**, and an arXiv-ready LaTeX manuscript:
 - **Exact-Integer `NV`/`HNV` (`E₈`, `BW₁₆`, `Λ₂₄`)**: Unified norm-2 similarity $S_d$ and saturating `uint16` tropical MOG Hexacode CVP within `0.84–1.14 dB` of Shannon.
 - **Alien-Silicon `GFNI`/`lop3`/`vpternlogd` Superoptimization**: Z3-verified circuits (`30.2×` Golay BDD with `0` mismatches over $2^{24}$ words, `23.7×` Leech packing), **`GFNI-2xGolay 1.00b` 7-for-7 Pareto dominance** over `E8Q-FS`, and **`14.03 Bv/s`** `sm_89` CUDA FastScan (`33.5×` vs FP16).
 - **Stage 4 `SphereLUT` & Honest Stage 2 PTQ Audit**: `0 ULP` AVX-512 parity, `17.83 eq-TFLOPS` L3-resident 1B 0.5-bit scan, `21.9×` 152K-vocab `lm_head` pruner — paired transparently with the full 91-run Stage 2 PTQ falsification scorecard (`GO=0, PIVOT=9, KILL=82`).
 
-#### 6. [MathAbstract](https://github.com/inSeas0n/MathAbstract) (`v1.0.0` · Dec 9, 2026)
-[![MathAbstract CI](https://github.com/inSeas0n/MathAbstract/actions/workflows/verify.yml/badge.svg)](https://github.com/inSeas0n/MathAbstract/actions/workflows/verify.yml) [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](https://github.com/inSeas0n/MathAbstract/blob/main/LICENSE)
+#### 6. [MathAbstract](https://github.com/inSeas0n/MathAbstract) (`v1.0.1` · Dec 9, 2026)
+[![v1.0.1 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25025982.svg)](https://doi.org/10.5281/zenodo.25025982) [![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25025981.svg)](https://doi.org/10.5281/zenodo.25025981) [![MathAbstract CI](https://github.com/inSeas0n/MathAbstract/actions/workflows/verify.yml/badge.svg)](https://github.com/inSeas0n/MathAbstract/actions/workflows/verify.yml) [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](https://github.com/inSeas0n/MathAbstract/blob/main/LICENSE)
 
-**[Formal Synthesis Hub](https://jordanendres.com/systems#math-abstract)** · **[Phase-1 HARD_KILL Note](https://jordanendres.com/notes#mathabstract-phase1)** · **[v1.0.0 Release (`Apache-2.0` / `CC0-1.0`)](https://github.com/inSeas0n/MathAbstract/releases/tag/v1.0.0)**
+**[Formal Synthesis Hub](https://jordanendres.com/systems#math-abstract)** · **[Phase-1 HARD_KILL Note](https://jordanendres.com/notes#mathabstract-phase1)** · **[v1.0.1 Release (`Apache-2.0` / `CC0-1.0`)](https://github.com/inSeas0n/MathAbstract/releases/tag/v1.0.1)**
 
 Autonomous Dual-Track Mathematical Abstraction Invention Engine for **Lean 4.36.0** & **Mathlib4** combining a Rust Dependent-Telescope Slotted E-Graph Anti-Unification (`DTS-EGAU`) engine, Formal Concept Analysis (Duquenne–Guigues basis), and HiGHS MILP selection. Autonomously discovered `SetLike.DirectedSupClosed` unifying **14 Mathlib4 `v4.36.0` subobject families** (65 verified 1-line replacements + **45 missing Mathlib4 theorems** + a Mathlib4 PR-ready minimal module `mathlib4_pr/DirectedSupClosed.lean` passing `#norm_imports` and 15/15 Batteries linters), paired with an honest Phase-1 `HARD_KILL` on `Mathlib.Order.Heyting.Hom`.
 
@@ -82,10 +82,10 @@ Autonomous Dual-Track Mathematical Abstraction Invention Engine for **Lean 4.36.
 
 ### Open-Source Tools
 
-#### 7. [Engram](https://github.com/inSeas0n/Engram) (`v1.0.0` · Dec 9, 2026)
-[![Engram CI](https://github.com/inSeas0n/Engram/actions/workflows/ci.yml/badge.svg)](https://github.com/inSeas0n/Engram/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/inSeas0n/Engram/blob/main/LICENSE)
+#### 7. [Engram](https://github.com/inSeas0n/Engram) (`v1.0.1` · Dec 9, 2026)
+[![v1.0.1 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25025933.svg)](https://doi.org/10.5281/zenodo.25025933) [![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25025932.svg)](https://doi.org/10.5281/zenodo.25025932) [![Engram CI](https://github.com/inSeas0n/Engram/actions/workflows/ci.yml/badge.svg)](https://github.com/inSeas0n/Engram/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/inSeas0n/Engram/blob/main/LICENSE)
 
-**[Tools Showcase](https://jordanendres.com/systems#tools)** · **[v1.0.0 Release (`MIT`)](https://github.com/inSeas0n/Engram/releases/tag/v1.0.0)**
+**[Tools Showcase](https://jordanendres.com/systems#tools)** · **[v1.0.1 Release (`MIT`)](https://github.com/inSeas0n/Engram/releases/tag/v1.0.1)**
 
 Standalone local-first working-memory Markdown rail & quiet margin-whispers companion built with **Tauri v2 (Rust + WebView2)**, **TipTap Live Markdown**, **SQLite WAL + FTS5**, and a native Rust **MCP stdio server** with strict opt-in `Live` privacy gating (Wall-5 fail-closed matrix) and non-destructive margin proposals.
 
