@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-labelledby="prof-map-dark-t prof-map-dark-d">
+  <title id="prof-map-dark-t">Research Architecture Map</title>
+  <desc id="prof-map-dark-d">Three-pillar portfolio map linking Discrete Geometry &amp; Packings, Bare-Metal SIMD/CUDA Vector Search, and Formal Synthesis &amp; Local Tools.</desc>
+  <defs>
+    <linearGradient id="prof-map-dark-crown" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4C96FF"/>
+      <stop offset="20%" stop-color="#A8A7FF"/>
+      <stop offset="44%" stop-color="#FF62A1"/>
+      <stop offset="58%" stop-color="#FF595E"/>
+      <stop offset="76%" stop-color="#FFD22E"/>
+      <stop offset="90%" stop-color="#1CD173"/>
+      <stop offset="100%" stop-color="#79C7FF"/>
+    </linearGradient>
+    <clipPath id="prof-map-dark-card-clip">
+      <rect x="8" y="8" width="1184" height="244" rx="18"/>
+    </clipPath>
+    <radialGradient id="prof-map-dark-glow" cx="50%" cy="0%" r="72%">
+      <stop offset="0%" stop-color="#8D8BFF" stop-opacity="0.16"/>
+      <stop offset="65%" stop-color="#8D8BFF" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#8D8BFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="8" y="8" width="1184" height="244" rx="18" fill="#141619" stroke="#2C313C" stroke-width="1.2"/>
+  <g clip-path="url(#prof-map-dark-card-clip)">
+    <rect x="8" y="8" width="1184" height="244" fill="url(#prof-map-dark-glow)"/>
+    <rect x="8" y="8" width="1184" height="4" fill="url(#prof-map-dark-crown)"/>
+  </g>
+  <g transform="translate(38.0,38.0)">
+    <path d="M 0 -6.5 A 6.5 6.5 0 0 1 6.5 0" fill="none" stroke="#4285F4" stroke-width="2.7"/>
+    <path d="M 6.5 0 A 6.5 6.5 0 0 1 0 6.5" fill="none" stroke="#EA4335" stroke-width="2.7"/>
+    <path d="M 0 6.5 A 6.5 6.5 0 0 1 -6.5 0" fill="none" stroke="#FBBC04" stroke-width="2.7"/>
+    <path d="M -6.5 0 A 6.5 6.5 0 0 1 0 -6.5" fill="none" stroke="#34A853" stroke-width="2.7"/>
+    <circle cx="0" cy="0" r="3.0" fill="#141619"/>
+  </g>
+  <text x="54" y="42.5" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.0" fill="#BCB9FF">RESEARCH ARCHITECTURE MAP</text>
+  <text x="275" y="42.5" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#C7CDD6">From Exact Discrete Geometry to Bare-Metal Silicon &amp; Machine-Checked Synthesis</text>
+  <text x="1172" y="42.5" text-anchor="end" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#8F97A6">7 Public Repositories · 7 Zenodo DOIs</text>
+  <g transform="translate(28,74)">
+    <rect x="0" y="0" width="356" height="160" rx="14" fill="#1A1C20" stroke="#245E46" stroke-width="1.2"/>
+    <rect x="14" y="13" width="66" height="20" rx="10" fill="#112920" stroke="#245E46" stroke-width="0.9"/>
+    <text x="47" y="26.5" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="700" fill="#6FE8B0">PILLAR I</text>
+    <text x="90" y="27.5" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F0F2F5">Discrete Geometry &amp; Packings</text>
+    <rect x="12" y="48" width="332" height="28" rx="8" fill="#141619" stroke="#2C313C" stroke-width="0.9"/>
+    <circle cx="24" cy="62" r="3.4" fill="#1CD173"/>
+    <text x="35" y="66" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#F0F2F5">grassmannian-records</text>
+    <text x="336" y="66" text-anchor="end" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8F97A6">v3.0.0 · 144 rec · 272 Lean</text>
+    <rect x="12" y="82" width="332" height="28" rx="8" fill="#141619" stroke="#2C313C" stroke-width="0.9"/>
+    <circle cx="24" cy="96" r="3.4" fill="#1CD173"/>
+    <text x="35" y="100" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#F0F2F5">spherical-codes-records</text>
+    <text x="336" y="100" text-anchor="end" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8F97A6">v1.0.1 · 81 KKT · 162 Lean</text>
+    <rect x="12" y="116" width="332" height="28" rx="8" fill="#141619" stroke="#2C313C" stroke-width="0.9"/>
+    <circle cx="24" cy="130" r="3.4" fill="#1CD173"/>
+    <text x="35" y="134" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#F0F2F5">lattice-quantizer-records</text>
+    <text x="336" y="134" text-anchor="end" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8F97A6">v1.0.1 · Λ<tspan baseline-shift="sub" font-size="72%">17</tspan>*(s*)..Λ<tspan baseline-shift="sub" font-size="72%">23</tspan>*</text>
+  </g>
+  <g>
+    <line x1="390" y1="154.0" x2="414" y2="154.0" stroke="#3B4252" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M 408.0 149.0 L 415.0 154.0 L 408.0 159.0" fill="none" stroke="#4C96FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(422,74)">
+    <rect x="0" y="0" width="356" height="160" rx="14" fill="#1A1C20" stroke="#2E4E80" stroke-width="1.2"/>
+    <rect x="14" y="13" width="66" height="20" rx="10" fill="#17243B" stroke="#2E4E80" stroke-width="0.9"/>
+    <text x="47" y="26.5" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="700" fill="#8EBCFF">PILLAR II</text>
+    <text x="90" y="27.5" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F0F2F5">Bare-Metal SIMD &amp; CUDA Search</text>
+    <rect x="12" y="48" width="332" height="28" rx="8" fill="#141619" stroke="#2C313C" stroke-width="0.9"/>
+    <circle cx="24" cy="62" r="3.4" fill="#4C96FF"/>
+    <text x="35" y="66" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#F0F2F5">Cone-RaBitQ</text>
+    <text x="336" y="66" text-anchor="end" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8F97A6">v2.0.0 · α* + SphereScan</text>
+    <rect x="12" y="82" width="332" height="28" rx="8" fill="#141619" stroke="#2C313C" stroke-width="0.9"/>
+    <circle cx="24" cy="96" r="3.4" fill="#4C96FF"/>
+    <text x="35" y="100" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#F0F2F5">lattice-simd</text>
+    <text x="336" y="100" text-anchor="end" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8F97A6">v1.0.1 · GFNI / lop3 sm_89</text>
+    <rect x="12" y="116" width="332" height="28" rx="8" fill="#141619" stroke="#2C313C" stroke-width="0.9"/>
+    <circle cx="24" cy="130" r="3.4" fill="#4C96FF"/>
+    <text x="35" y="134" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#F0F2F5">3-Way Bit-Exact Parity</text>
+    <text x="336" y="134" text-anchor="end" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8F97A6">C++20 / Python / WASM</text>
+  </g>
+  <g>
+    <line x1="784" y1="154.0" x2="808" y2="154.0" stroke="#3B4252" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M 802.0 149.0 L 809.0 154.0 L 802.0 159.0" fill="none" stroke="#4C96FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(816,74)">
+    <rect x="0" y="0" width="356" height="160" rx="14" fill="#1A1C20" stroke="#424087" stroke-width="1.2"/>
+    <rect x="14" y="13" width="66" height="20" rx="10" fill="#1E1E3B" stroke="#424087" stroke-width="0.9"/>
+    <text x="47" y="26.5" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="700" fill="#BCB9FF">PILLAR III</text>
+    <text x="90" y="27.5" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F0F2F5">Formal Synthesis &amp; Local Tools</text>
+    <rect x="12" y="48" width="332" height="28" rx="8" fill="#141619" stroke="#2C313C" stroke-width="0.9"/>
+    <circle cx="24" cy="62" r="3.4" fill="#8D8BFF"/>
+    <text x="35" y="66" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#F0F2F5">MathAbstract</text>
+    <text x="336" y="66" text-anchor="end" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8F97A6">v1.0.1 · 14 Mathlib4 families</text>
+    <rect x="12" y="82" width="332" height="28" rx="8" fill="#141619" stroke="#2C313C" stroke-width="0.9"/>
+    <circle cx="24" cy="96" r="3.4" fill="#8D8BFF"/>
+    <text x="35" y="100" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#F0F2F5">Engram</text>
+    <text x="336" y="100" text-anchor="end" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8F97A6">v1.0.1 · Tauri v2 + MCP Rail</text>
+    <rect x="12" y="116" width="332" height="28" rx="8" fill="#141619" stroke="#2C313C" stroke-width="0.9"/>
+    <circle cx="24" cy="130" r="3.4" fill="#8D8BFF"/>
+    <text x="35" y="134" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#F0F2F5">Epistemic Rigor</text>
+    <text x="336" y="134" text-anchor="end" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8F97A6">1-ULP Neg Gates + Kills</text>
+  </g>
+</svg>
