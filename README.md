@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img alt="Jordan D. Endres — Independent Researcher: 225 Exact + 7 Lattice Records, 434 Packing/Code Lean Proofs, 102 SIMD Lean Theorems + Z3, 45 New Mathlib4 Theorems, 7 Zenodo DOIs, 0 sorryAx" src="assets/hero-light.svg" width="100%">
+    <img alt="Jordan D. Endres — Independent Researcher: 244 Exact Records + 86 S3-S5 Coverings + 17 Quantizer SOTA, 456 Packing/Code + 168-Job Covering + 102 SIMD + 489 Mathlib4 Lean 4 Proofs, 9 Permanent Zenodo DOIs, 0 sorryAx" src="assets/hero-light.svg" width="100%">
   </picture>
 </p>
 
@@ -15,33 +15,35 @@
   <a href="mailto:jdendres93@gmail.com"><img src="https://img.shields.io/badge/Email-jdendres93%40gmail.com-5c6370?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-**Independent Researcher & Systems Engineer** (`Madison, WI`) — Discrete geometry & packing records (Grassmannian packings, spherical codes, lattice quantizers), bare-metal SIMD/CUDA vector search & quantization, machine-checked formal verification & concept synthesis in Lean 4 / Z3, and local-first developer tooling.
+**Independent Researcher & Systems Engineer** (`Madison, WI`) — Discrete geometry packing & covering records (Grassmannian packings, spherical codes, lattice & spherical coverings, lattice & periodic quantizers), bare-metal SIMD/CUDA vector search & quantization, machine-checked formal verification & concept synthesis in Lean 4 / Z3, and local-first developer tooling.
 
 ---
 
-### At-a-Glance Research & Software Portfolio
+### At-a-Glance Research & Software Portfolio (9/9 Archived on Zenodo)
 
 | Repository | Release | Zenodo Version DOI | CI Status | Licenses | Interactive Showcase |
 | :--- | :---: | :---: | :---: | :--- | :--- |
 | [**`grassmannian-records`**](https://github.com/inSeas0n/grassmannian-records) | [![Release](https://img.shields.io/github/v/release/inSeas0n/grassmannian-records?style=flat-square&color=01ad57&label=)](https://github.com/inSeas0n/grassmannian-records/releases/tag/v3.0.0) | [`10.5281/zenodo.25024246`](https://doi.org/10.5281/zenodo.25024246) | [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/grassmannian-records/verify.yml?branch=main&style=flat-square&label=verify)](https://github.com/inSeas0n/grassmannian-records/actions/workflows/verify.yml) | `CC0-1.0` / `MIT` | [Grassmannian Showcase](https://jordanendres.com/grassmannian-records) |
-| [**`spherical-codes-records`**](https://github.com/inSeas0n/spherical-codes-records) | [![Release](https://img.shields.io/github/v/release/inSeas0n/spherical-codes-records?style=flat-square&color=01ad57&label=)](https://github.com/inSeas0n/spherical-codes-records/releases/tag/v1.0.1) | [`10.5281/zenodo.25025972`](https://doi.org/10.5281/zenodo.25025972) | [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/spherical-codes-records/verify.yml?branch=main&style=flat-square&label=verify)](https://github.com/inSeas0n/spherical-codes-records/actions/workflows/verify.yml) | `CC0-1.0` / `MIT` | [Spherical Codes Hub](https://jordanendres.com/records#spherical-codes) |
-| [**`lattice-quantizer-records`**](https://github.com/inSeas0n/lattice-quantizer-records) | [![Release](https://img.shields.io/github/v/release/inSeas0n/lattice-quantizer-records?style=flat-square&color=e5a000&label=)](https://github.com/inSeas0n/lattice-quantizer-records/releases/tag/v1.0.1) | [`10.5281/zenodo.25025976`](https://doi.org/10.5281/zenodo.25025976) | [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/lattice-quantizer-records/verify.yml?branch=main&style=flat-square&label=verify)](https://github.com/inSeas0n/lattice-quantizer-records/actions/workflows/verify.yml) | `CC0-1.0` / `MIT` | [Lattice Quantizers Hub](https://jordanendres.com/records#lattice-quantizers) |
+| [**`spherical-codes-records`**](https://github.com/inSeas0n/spherical-codes-records) | [![Release](https://img.shields.io/github/v/release/inSeas0n/spherical-codes-records?style=flat-square&color=01ad57&label=)](https://github.com/inSeas0n/spherical-codes-records/releases/tag/v1.1.0) | [`10.5281/zenodo.25107970`](https://doi.org/10.5281/zenodo.25107970) | [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/spherical-codes-records/verify.yml?branch=main&style=flat-square&label=verify)](https://github.com/inSeas0n/spherical-codes-records/actions/workflows/verify.yml) | `CC0-1.0` / `MIT` | [Spherical Codes Hub](https://jordanendres.com/records#spherical-codes) |
+| [**`lattice-covering-records`**](https://github.com/inSeas0n/lattice-covering-records) | [![Release](https://img.shields.io/github/v/release/inSeas0n/lattice-covering-records?style=flat-square&color=01ad57&label=)](https://github.com/inSeas0n/lattice-covering-records/releases/tag/v1.0.0) | [`10.5281/zenodo.25109001`](https://doi.org/10.5281/zenodo.25109001) | [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/lattice-covering-records/ci.yml?branch=main&style=flat-square&label=ci)](https://github.com/inSeas0n/lattice-covering-records/actions/workflows/ci.yml) | `CC0-1.0` / `MIT` / `CC-BY-4.0` | [Lattice Coverings Hub](https://jordanendres.com/records#lattice-coverings) |
+| [**`high-d-spherical-coverings`**](https://github.com/inSeas0n/high-d-spherical-coverings) | [![Release](https://img.shields.io/github/v/release/inSeas0n/high-d-spherical-coverings?style=flat-square&color=01ad57&label=)](https://github.com/inSeas0n/high-d-spherical-coverings/releases/tag/v1.0.0) | [`10.5281/zenodo.25108994`](https://doi.org/10.5281/zenodo.25108994) | [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/high-d-spherical-coverings/ci.yml?branch=main&style=flat-square&label=ci)](https://github.com/inSeas0n/high-d-spherical-coverings/actions/workflows/ci.yml) | `CC0-1.0` / `MIT` | [Spherical Coverings Hub](https://jordanendres.com/records#spherical-coverings) |
+| [**`lattice-quantizer-records`**](https://github.com/inSeas0n/lattice-quantizer-records) | [![Release](https://img.shields.io/github/v/release/inSeas0n/lattice-quantizer-records?style=flat-square&color=e5a000&label=)](https://github.com/inSeas0n/lattice-quantizer-records/releases/tag/v1.2.1) | [`10.5281/zenodo.25100226`](https://doi.org/10.5281/zenodo.25100226) | [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/lattice-quantizer-records/verify.yml?branch=main&style=flat-square&label=verify)](https://github.com/inSeas0n/lattice-quantizer-records/actions/workflows/verify.yml) | `CC0-1.0` / `MIT` / `Apache-2.0` / `CC-BY-4.0` | [Lattice Quantizers Hub](https://jordanendres.com/records#lattice-quantizers) |
 | [**`Cone-RaBitQ`**](https://github.com/inSeas0n/Cone-RaBitQ) | [![Release](https://img.shields.io/github/v/release/inSeas0n/Cone-RaBitQ?style=flat-square&color=3085ff&label=)](https://github.com/inSeas0n/Cone-RaBitQ/releases/tag/v2.0.0) | [`10.5281/zenodo.25025078`](https://doi.org/10.5281/zenodo.25025078) | [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/Cone-RaBitQ/ci.yml?branch=main&style=flat-square&label=ci)](https://github.com/inSeas0n/Cone-RaBitQ/actions/workflows/ci.yml) | `MIT` / `CC0` / `CC-BY-4.0` | [Theorem Explorer](https://jordanendres.com/cone-rabitq) |
 | [**`lattice-simd`**](https://github.com/inSeas0n/lattice-simd) | [![Release](https://img.shields.io/github/v/release/inSeas0n/lattice-simd?style=flat-square&color=3085ff&label=)](https://github.com/inSeas0n/lattice-simd/releases/tag/v1.0.1) | [`10.5281/zenodo.25025978`](https://doi.org/10.5281/zenodo.25025978) | [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/lattice-simd/verify.yml?branch=main&style=flat-square&label=verify)](https://github.com/inSeas0n/lattice-simd/actions/workflows/verify.yml) | `MIT OR Apache-2.0` / `CC0` / `CC-BY-4.0` | [Pareto & Silicon Hub](https://jordanendres.com/systems#lattice-simd) |
-| [**`MathAbstract`**](https://github.com/inSeas0n/MathAbstract) | [![Release](https://img.shields.io/github/v/release/inSeas0n/MathAbstract?style=flat-square&color=7472fe&label=)](https://github.com/inSeas0n/MathAbstract/releases/tag/v1.0.1) | [`10.5281/zenodo.25025982`](https://doi.org/10.5281/zenodo.25025982) | [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/MathAbstract/verify.yml?branch=main&style=flat-square&label=verify)](https://github.com/inSeas0n/MathAbstract/actions/workflows/verify.yml) | `Apache-2.0` / `CC0-1.0` | [Formal Synthesis Hub](https://jordanendres.com/systems#math-abstract) |
+| [**`MathAbstract`**](https://github.com/inSeas0n/MathAbstract) | [![Release](https://img.shields.io/github/v/release/inSeas0n/MathAbstract?style=flat-square&color=7472fe&label=)](https://github.com/inSeas0n/MathAbstract/releases/tag/v2.0.0) | [`10.5281/zenodo.25062816`](https://doi.org/10.5281/zenodo.25062816) | [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/MathAbstract/verify.yml?branch=main&style=flat-square&label=verify)](https://github.com/inSeas0n/MathAbstract/actions/workflows/verify.yml) | `Apache-2.0` / `CC0-1.0` | [Formal Synthesis Hub](https://jordanendres.com/systems#math-abstract) |
 | [**`Engram`**](https://github.com/inSeas0n/Engram) | [![Release](https://img.shields.io/github/v/release/inSeas0n/Engram?style=flat-square&color=3085ff&label=)](https://github.com/inSeas0n/Engram/releases/tag/v1.0.1) | [`10.5281/zenodo.25025933`](https://doi.org/10.5281/zenodo.25025933) | [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/Engram/ci.yml?branch=main&style=flat-square&label=ci)](https://github.com/inSeas0n/Engram/actions/workflows/ci.yml) | `MIT` | [Local-First Tools](https://jordanendres.com/systems#tools) |
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/research-map-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/research-map-light.svg">
-    <img alt="Research Architecture Map connecting Discrete Geometry & Packings, Bare-Metal SIMD & CUDA Search, and Formal Synthesis & Local Tools" src="assets/research-map-light.svg" width="100%">
+    <img alt="Research Architecture Map connecting 9 repositories across Discrete Geometry Packings & Coverings, Bare-Metal SIMD & CUDA Search, and Formal Synthesis & Local Tools" src="assets/research-map-light.svg" width="100%">
   </picture>
 </p>
 
 ---
 
-### Pillar I — Discrete Geometry & Certified Packings
+### Pillar I — Discrete Geometry, Certified Packings & Coverings
 
 #### 1. [Real Grassmannian Line & Subspace Packing Records](https://github.com/inSeas0n/grassmannian-records) (`v3.0.0` · Dec 9, 2026)
 [![v3.0.0 DOI](https://img.shields.io/badge/v3.0.0_DOI-10.5281%2Fzenodo.25024246-01ad57?style=flat-square)](https://doi.org/10.5281/zenodo.25024246)
@@ -71,27 +73,43 @@ Archival public-domain (**CC0-1.0**) dataset and **MIT**-licensed exact verifier
 
 </details>
 
-#### 2. [Improved Spherical Codes](https://github.com/inSeas0n/spherical-codes-records) (`v1.0.1` · Dec 9, 2026)
-[![v1.0.1 DOI](https://img.shields.io/badge/v1.0.1_DOI-10.5281%2Fzenodo.25025972-01ad57?style=flat-square)](https://doi.org/10.5281/zenodo.25025972)
+#### 2. [Improved Spherical Codes](https://github.com/inSeas0n/spherical-codes-records) (`v1.1.0` · Dec 11, 2026)
+[![v1.1.0 DOI](https://img.shields.io/badge/v1.1.0_DOI-10.5281%2Fzenodo.25107970-01ad57?style=flat-square)](https://doi.org/10.5281/zenodo.25107970)
 [![Concept DOI](https://img.shields.io/badge/Concept_DOI-10.5281%2Fzenodo.25025971-5c6370?style=flat-square)](https://doi.org/10.5281/zenodo.25025971)
 [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/spherical-codes-records/verify.yml?branch=main&style=flat-square&label=Verify)](https://github.com/inSeas0n/spherical-codes-records/actions/workflows/verify.yml)
 [![Showcase](https://img.shields.io/badge/Showcase-Spherical_Codes-7472fe?style=flat-square)](https://jordanendres.com/records#spherical-codes)
 
-**81 KKT-optimal (`kkt_res <= 7.66e-8`), strictly non-redundant spherical codes** across **9 dimensions** (`D = 8, 12, 16, 17, 18, 21, 24, 25, 31`) strictly improving the maximal pairwise inner product (`ceil12`) over the pinned December 9, 2026 [`spherical-codes.org`](https://spherical-codes.org/) table, plus **63 additional non-redundant tier-2 archival codes** (`144` total). Backed by a zero-dependency exact rational Python verifier (`SHA256SUMS.txt` full-repo archival checksums) and **162 standalone `Init`-only Pure-`Nat` Lean 4.36.0 kernel proofs** (81 positive witness certificates + 81 companion 1-ULP tight negative soundness gates).
+**92 KKT-optimal (`kkt_res <= 7.66e-8`; all 11 new `v1.1.0` live Dec 11 cliff beats `kkt_res <= 6.80e-13`, 11/11 accepted live), strictly non-redundant spherical codes** across **13 dimensions** (`D = 8, 10, 12, 13, 16, 17, 18, 20, 21, 24, 25, 26, 31`) strictly improving the maximal pairwise inner product (`ceil12`) over pinned [`spherical-codes.org`](https://spherical-codes.org/) baselines, plus **63 additional non-redundant tier-2 archival codes** (`155` total). Backed by a zero-dependency exact rational Python verifier (`SHA256SUMS.txt` full-repo archival checksums) and **184 standalone `Init`-only Pure-`Nat` Lean 4.36.0 kernel proofs** (92 positive witness certificates + 92 companion 1-ULP tight negative soundness gates).
 
-#### 3. [Lattice Quantizer Records (`n = 17..23`)](https://github.com/inSeas0n/lattice-quantizer-records) (`v1.0.1` · Dec 9, 2026)
-[![v1.0.1 DOI](https://img.shields.io/badge/v1.0.1_DOI-10.5281%2Fzenodo.25025976-e5a000?style=flat-square)](https://doi.org/10.5281/zenodo.25025976)
+#### 3. [High-Dimensional Lattice Covering & Packing-Covering Records](https://github.com/inSeas0n/lattice-covering-records) (`v1.0.0` · Dec 12, 2026)
+[![v1.0.0 DOI](https://img.shields.io/badge/v1.0.0_DOI-10.5281%2Fzenodo.25109001-01ad57?style=flat-square)](https://doi.org/10.5281/zenodo.25109001)
+[![Concept DOI](https://img.shields.io/badge/Concept_DOI-10.5281%2Fzenodo.25109000-5c6370?style=flat-square)](https://doi.org/10.5281/zenodo.25109000)
+[![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/lattice-covering-records/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/inSeas0n/lattice-covering-records/actions/workflows/ci.yml)
+[![Showcase](https://img.shields.io/badge/Showcase-Lattice_Coverings-7472fe?style=flat-square)](https://jordanendres.com/records#lattice-coverings)
+
+**Eight machine-checked open world records** for lattice covering thickness ($`\Theta_{13} \le 7.742992`$, $`\Theta_{15} \le 10.873691`$, $`\Theta_{21} \le 27.222903`$) and packing-covering constant ($`\gamma_{13} \le 1.630951`$, $`\gamma_{15} \le 1.752142`$, $`\gamma_{18} \le 1.848243`$, $`\gamma_{19} \le 1.923539`$, $`\gamma_{21} \le 1.994994`$) plus an independent $`L_{12,5}(79/100)`$ control across `12,979` exact rational McCormick / FBBT / Neumaier–Shcherbina branch-and-bound leaves. Certified with **zero floating-point arithmetic** across three layers: a bare-stdlib exact rational Python verifier, **168-job pure-`Init` Lean 4.36.0 kernel certificates** (+ 4 failing negative controls), and **47 Lean 4.36.0 + Mathlib4 theorems** closing both `EuclideanSpace.volume_ball` and the exact subgroup index $`[L_{n,m} : \mathbb{Z}^n] = m`$ (`0 sorry`, `[propext, Classical.choice, Quot.sound]` only), accompanied by an arXiv-ready `CC-BY-4.0` preprint (`paper/main.tex`).
+
+#### 4. [Higher-Dimensional Spherical Coverings (`S³`, `S⁴`, `S⁵`)](https://github.com/inSeas0n/high-d-spherical-coverings) (`v1.0.0` · Dec 11, 2026)
+[![v1.0.0 DOI](https://img.shields.io/badge/v1.0.0_DOI-10.5281%2Fzenodo.25108994-01ad57?style=flat-square)](https://doi.org/10.5281/zenodo.25108994)
+[![Concept DOI](https://img.shields.io/badge/Concept_DOI-10.5281%2Fzenodo.25108993-5c6370?style=flat-square)](https://doi.org/10.5281/zenodo.25108993)
+[![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/high-d-spherical-coverings/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/inSeas0n/high-d-spherical-coverings/actions/workflows/ci.yml)
+[![Showcase](https://img.shields.io/badge/Showcase-Spherical_Coverings-7472fe?style=flat-square)](https://jordanendres.com/records#spherical-coverings)
+
+**86 exact 0-drift Degree-1 Ray-Shooting certified higher-dimensional spherical coverings** spanning **12,385 oriented simplices** across $S^3$ (`39` coverings, `4,053` simplices), $S^4$ (`28` coverings, `4,272` simplices), and $S^5$ (`19` coverings, `4,060` simplices). Verified by a standalone bare-stdlib Python 3 exact rational Bareiss / polar-polytope checker (`verify_coverings.py`, `CC0-1.0` coordinates/certificates, `MIT` code) with **14 built-in negative tamper controls** ruling out 2-sheet and 4-sheet branched covers.
+
+#### 5. [Lattice & Periodic Vector Quantizers (`n = 7, 9..23`)](https://github.com/inSeas0n/lattice-quantizer-records) (`v1.2.1` · Dec 11, 2026)
+[![v1.2.1 DOI](https://img.shields.io/badge/v1.2.1_DOI-10.5281%2Fzenodo.25100226-e5a000?style=flat-square)](https://doi.org/10.5281/zenodo.25100226)
 [![Concept DOI](https://img.shields.io/badge/Concept_DOI-10.5281%2Fzenodo.25025975-5c6370?style=flat-square)](https://doi.org/10.5281/zenodo.25025975)
 [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/lattice-quantizer-records/verify.yml?branch=main&style=flat-square&label=Verify)](https://github.com/inSeas0n/lattice-quantizer-records/actions/workflows/verify.yml)
 [![Showcase](https://img.shields.io/badge/Showcase-Lattice_Quantizers-7472fe?style=flat-square)](https://jordanendres.com/records#lattice-quantizers)
 
-Seven improved lattice vector quantizers across dimensions `n = 17..23` (**Numerical Frontier — FP64 Monte Carlo CVP**): **Parametric `Λ₁₇*(s* = 1.067834931)`** (`G = 0.06811925 ± 2.98e-6 (2σ)`, `+8.38σ` over rigid `Λ₁₇*`) and the exact algebraic dual Leech cross-sections **Rigid `Λ₁₈*` through `Λ₂₃*`** (`Λ₂₃*`: `0.06622678 ± 4.33e-6 (2σ)`, `+13.00σ` over primal `Λ₂₃`) — strictly beating both 2022–2023 published tables (Lyu–Ling / Agrell–Allen) and 2025 gradient-fusion baselines (Zhang et al., `arXiv:2502.06887`) in 7/7 dimensions using `8.39M–33.55M` exact FP64 Schnorr–Euchner CVP samples, exact SPLAG Table 6.1 Gram determinant verification, bit-exact paired CPU/GPU parity, and `CC0-1.0` matrices (`.npy`, `.csv`, `.txt`).
+Three-pillar release maintaining strict epistemic separation between **zero-Monte-Carlo formal proofs** and **FP64 Monte Carlo Numerical Frontier** records: (1) `n = 17..23` single-lattice frontier (Steiner `S(5,8,24)` parametric $`\Lambda_{17}^{\ast}..\Lambda_{19}^{\ast}`$ with 268.4M `n = 17` certification matching Erik Agrell at `z = -0.88`, plus rigid duals $`\Lambda_{20}^{\ast}..\Lambda_{23}^{\ast}`$ beating 2022–2025 SOTA across 7/7 dimensions); (2) Zero-MC Lean 4.36.0 + 400-bit/160-bit Arb Multi-Shell Deeb strict local-optimality proofs for $`\Lambda_{22}`$ (`>= +3.14%`), $`\Lambda_{23}^{\ast}`$ (`>= +1.54%`), and $`\Lambda_{22}^{\ast}`$ (`>= +0.73%`); and (3) **10 SOTA-beating periodic non-lattice quantizers** (`n = 7, 9..17`), crowned by a zero-MC computer-assisted proof (400-bit Arb + exhaustive `__int128` over `17,179,869,184` boxes + Lean 4.36.0) certifying $`G(\mathrm{NR}_{16}) \le 0.068106535 < 0.068124209 \le G(BW_{16})`$ and a **100% pure-Lean 4.36.0 + Mathlib closed-form proof** (`19` Mathlib + `22` `Init` theorems) certifying $`G(D_7^+) < G(E_7^{\ast})`$, with an arXiv-ready `CC-BY-4.0` preprint.
 
 ---
 
 ### Pillar II — Bare-Metal SIMD/CUDA Vector Search & Lattice Quantization
 
-#### 4. [Cone-RaBitQ & SphereScan](https://github.com/inSeas0n/Cone-RaBitQ) (`v2.0.0` · Dec 9, 2026)
+#### 6. [Cone-RaBitQ & SphereScan](https://github.com/inSeas0n/Cone-RaBitQ) (`v2.0.0` · Dec 9, 2026)
 [![v2.0.0 DOI](https://img.shields.io/badge/v2.0.0_DOI-10.5281%2Fzenodo.25025078-3085ff?style=flat-square)](https://doi.org/10.5281/zenodo.25025078)
 [![Concept DOI](https://img.shields.io/badge/Concept_DOI-10.5281%2Fzenodo.24975817-5c6370?style=flat-square)](https://doi.org/10.5281/zenodo.24975817)
 [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/Cone-RaBitQ/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/inSeas0n/Cone-RaBitQ/actions/workflows/ci.yml)
@@ -99,7 +117,7 @@ Seven improved lattice vector quantizers across dimensions `n = 17..23` (**Numer
 
 Header-only **C++20** (`AVX-512` / `AVX2`) vector quantization library with `0.0f` 3-way parity (`C++20` / `Python nanobind` / `JS WASM SIMD128`), native `RaBitQ-Library` and Meta `Faiss` adapters (`5.06×–5.43×` fewer reranks on GIST-1M at higher R@10), sub-1-bit **`SphereScan-16D-NR16-0.5b`** (exact Kerdock $K(4)$ / Nordstrom–Robinson $N_{16}$ 8-coset zero-multiply FWHT16 cutting OpenAI-1536d IVF-64 RAM `1.92×` while raising QPS `+37.2%` to `7,382 QPS` at `97.96%` R@10 and `16,987 QPS` on HNSW `NbrBlk`), zero-padding Kronecker–Hadamard rotators (`H12`, `C10`, `H20`), and **46 standalone `Init`/`Std`-only Lean 4.36.0 kernel theorems** (+ 2 failing negative soundness gates) and factored Z3 `QF_NRA` certificates.
 
-#### 5. [lattice-simd](https://github.com/inSeas0n/lattice-simd) (`v1.0.1` · Dec 9, 2026)
+#### 7. [lattice-simd](https://github.com/inSeas0n/lattice-simd) (`v1.0.1` · Dec 9, 2026)
 [![v1.0.1 DOI](https://img.shields.io/badge/v1.0.1_DOI-10.5281%2Fzenodo.25025978-3085ff?style=flat-square)](https://doi.org/10.5281/zenodo.25025978)
 [![Concept DOI](https://img.shields.io/badge/Concept_DOI-10.5281%2Fzenodo.25025977-5c6370?style=flat-square)](https://doi.org/10.5281/zenodo.25025977)
 [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/lattice-simd/verify.yml?branch=main&style=flat-square&label=Verify)](https://github.com/inSeas0n/lattice-simd/actions/workflows/verify.yml)
@@ -115,16 +133,16 @@ Bare-metal lattice quantization & silicon algebra on **Zen 5 AVX-512+GFNI+VBMI**
 
 ### Pillar III — Formal Synthesis & Open-Source Tooling
 
-#### 6. [MathAbstract](https://github.com/inSeas0n/MathAbstract) (`v1.0.1` · Dec 9, 2026)
-[![v1.0.1 DOI](https://img.shields.io/badge/v1.0.1_DOI-10.5281%2Fzenodo.25025982-7472fe?style=flat-square)](https://doi.org/10.5281/zenodo.25025982)
+#### 8. [MathAbstract](https://github.com/inSeas0n/MathAbstract) (`v2.0.0` · Dec 10, 2026)
+[![v2.0.0 DOI](https://img.shields.io/badge/v2.0.0_DOI-10.5281%2Fzenodo.25062816-7472fe?style=flat-square)](https://doi.org/10.5281/zenodo.25062816)
 [![Concept DOI](https://img.shields.io/badge/Concept_DOI-10.5281%2Fzenodo.25025981-5c6370?style=flat-square)](https://doi.org/10.5281/zenodo.25025981)
 [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/MathAbstract/verify.yml?branch=main&style=flat-square&label=Verify)](https://github.com/inSeas0n/MathAbstract/actions/workflows/verify.yml)
 [![Showcase](https://img.shields.io/badge/Synthesis_Hub-MathAbstract-7472fe?style=flat-square)](https://jordanendres.com/systems#math-abstract)
 [![Phase 1](https://img.shields.io/badge/Phase_1_Audit-HARD__KILL-fc413f?style=flat-square)](https://jordanendres.com/notes#mathabstract-phase1)
 
-Autonomous Dual-Track Mathematical Abstraction Invention Engine for **Lean 4.36.0** & **Mathlib4** combining a Rust Dependent-Telescope Slotted E-Graph Anti-Unification (`DTS-EGAU`) engine, Formal Concept Analysis (Duquenne–Guigues basis), and HiGHS MILP selection. Autonomously discovered `SetLike.DirectedSupClosed` unifying **14 Mathlib4 `v4.36.0` subobject families** (65 verified 1-line replacements + **45 missing Mathlib4 theorems** + a Mathlib4 PR-ready minimal module `mathlib4_pr/DirectedSupClosed.lean` passing `#norm_imports` and 15/15 Batteries linters), paired with an honest Phase-1 `HARD_KILL` on `Mathlib.Order.Heyting.Hom`.
+Autonomous Dual-Track Mathematical Abstraction Invention Engine for **Lean 4.36.0** & **Mathlib4** combining a Rust Dependent-Telescope Slotted E-Graph Anti-Unification (`DTS-EGAU`) engine, Formal Concept Analysis (Duquenne–Guigues basis), and HiGHS MILP selection over 13,242 live Mathlib4 declarations. Produced an 11-module Mathlib4 PR-ready `SetLike.DirectedSupClosed` stack unifying **34 Mathlib4 subobject families** across 9 domains with **30 brand-new `IsCompactlyGenerated` instances** (`3 → 33`, `323` theorems, `+0` transitive imports, `v4.37` packager) plus 3 kernel-verified `SetLikeNext` modules (`InfClosed`, `MapComap`, GI-free Birkhoff–Frink, Universal Noetherian/ACC; `100` theorems — **423 total Lean 4.36.0 theorems**, `0 sorry`, `0` Batteries `#lint`), paired with an honest Phase-1 `HARD_KILL` on `Mathlib.Order.Heyting.Hom`.
 
-#### 7. [Engram](https://github.com/inSeas0n/Engram) (`v1.0.1` · Dec 9, 2026)
+#### 9. [Engram](https://github.com/inSeas0n/Engram) (`v1.0.1` · Dec 9, 2026)
 [![v1.0.1 DOI](https://img.shields.io/badge/v1.0.1_DOI-10.5281%2Fzenodo.25025933-3085ff?style=flat-square)](https://doi.org/10.5281/zenodo.25025933)
 [![Concept DOI](https://img.shields.io/badge/Concept_DOI-10.5281%2Fzenodo.25025932-5c6370?style=flat-square)](https://doi.org/10.5281/zenodo.25025932)
 [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/Engram/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/inSeas0n/Engram/actions/workflows/ci.yml)

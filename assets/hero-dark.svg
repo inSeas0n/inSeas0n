@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-labelledby="prof-hero-dark-t prof-hero-dark-d">
   <title id="prof-hero-dark-t">Jordan D. Endres (@inSeas0n) Research Profile</title>
-  <desc id="prof-hero-dark-d">Profile hero summarizing 225 exact packing records, 7 lattice quantizer records, 536 Lean 4 proofs, 45 new Mathlib4 theorems, and 7 Zenodo DOIs.</desc>
+  <desc id="prof-hero-dark-d">Profile hero summarizing 244 exact packing and covering records, 86 S3-S5 spherical coverings, 456 packing/code + 168-job covering + 102 SIMD + 489 Mathlib4 Lean 4 proofs, and 9 permanent Zenodo DOIs.</desc>
   <defs>
     <linearGradient id="prof-hero-dark-crown" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#4C96FF"/>
@@ -199,21 +199,21 @@
   </g>
   <text x="247" y="48.5" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.1" fill="#8EBCFF">INDEPENDENT RESEARCHER · MADISON, WI · @inSeas0n</text>
   <text x="220" y="87" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-0.6" fill="#F0F2F5">Jordan D. Endres</text>
-  <text x="220" y="112" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" fill="#C7CDD6">Discrete Geometry Packings · Bare-Metal SIMD/CUDA Vector Quantization · Machine-Checked Lean 4 / Z3 Synthesis</text>
+  <text x="220" y="112" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" fill="#C7CDD6">Discrete Geometry Packings &amp; Coverings · Bare-Metal SIMD/CUDA Quantization · Machine-Checked Lean 4 / Z3 Synthesis</text>
   <g transform="translate(220.0,128.0)">
     <rect x="0" y="0" width="304.0" height="56.0" rx="12" fill="#1A1C20" stroke="#2C313C" stroke-width="1"/>
     <rect x="0" y="0" width="4" height="56.0" rx="2" fill="#1CD173" opacity="0.9"/>
     <circle cx="17" cy="19" r="4" fill="#1CD173"/>
-    <text x="28" y="23.5" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.6" font-weight="700" fill="#F0F2F5">225 Exact + 7 Lattice Records</text>
-    <text x="14" y="42" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" fill="#6FE8B0">Gr(n,m) · S<tspan baseline-shift="super" font-size="72%">D-1</tspan> · Λ<tspan baseline-shift="sub" font-size="72%">17</tspan>*..Λ<tspan baseline-shift="sub" font-size="72%">23</tspan>*</text>
+    <text x="28" y="23.5" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.6" font-weight="700" fill="#F0F2F5">244 Exact Rec. + 86 Coverings</text>
+    <text x="14" y="42" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.0" fill="#6FE8B0">Gr(n,m) · S<tspan baseline-shift="super" font-size="72%">D-1</tspan> · Θ/γ · S<tspan baseline-shift="super" font-size="72%">3..5</tspan></text>
     <rect x="0" y="0" width="304.0" height="56.0" rx="12" fill="none" stroke="#245E46" stroke-width="0.6" opacity="0.55"/>
   </g>
   <g transform="translate(538.0,128.0)">
     <rect x="0" y="0" width="304.0" height="56.0" rx="12" fill="#1A1C20" stroke="#2C313C" stroke-width="1"/>
     <rect x="0" y="0" width="4" height="56.0" rx="2" fill="#1CD173" opacity="0.9"/>
     <circle cx="17" cy="19" r="4" fill="#1CD173"/>
-    <text x="28" y="23.5" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.6" font-weight="700" fill="#F0F2F5">434 Packing/Code Lean Proofs</text>
-    <text x="14" y="42" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" fill="#6FE8B0">Init-only · 0 sorryAx</text>
+    <text x="28" y="23.5" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.6" font-weight="700" fill="#F0F2F5">456 Pack/Code + 168-Job Cov.</text>
+    <text x="14" y="42" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.0" fill="#6FE8B0">Init-only Lean 4.36 · 0 sorryAx</text>
     <rect x="0" y="0" width="304.0" height="56.0" rx="12" fill="none" stroke="#245E46" stroke-width="0.6" opacity="0.55"/>
   </g>
   <g transform="translate(856.0,128.0)">
@@ -221,23 +221,23 @@
     <rect x="0" y="0" width="4" height="56.0" rx="2" fill="#4C96FF" opacity="0.9"/>
     <circle cx="17" cy="19" r="4" fill="#4C96FF"/>
     <text x="28" y="23.5" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.6" font-weight="700" fill="#F0F2F5">102 SIMD Lean Theorems + Z3</text>
-    <text x="14" y="42" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" fill="#8EBCFF">Cone-RaBitQ (46) + lattice-simd (56)</text>
+    <text x="14" y="42" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.0" fill="#8EBCFF">Cone-RaBitQ (46) + lattice-simd (56)</text>
     <rect x="0" y="0" width="304.0" height="56.0" rx="12" fill="none" stroke="#2E4E80" stroke-width="0.6" opacity="0.55"/>
   </g>
   <g transform="translate(220.0,196.0)">
     <rect x="0" y="0" width="304.0" height="56.0" rx="12" fill="#1A1C20" stroke="#2C313C" stroke-width="1"/>
     <rect x="0" y="0" width="4" height="56.0" rx="2" fill="#8D8BFF" opacity="0.9"/>
     <circle cx="17" cy="19" r="4" fill="#8D8BFF"/>
-    <text x="28" y="23.5" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F0F2F5">45 New Mathlib4 Theorems</text>
-    <text x="14" y="42" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" fill="#BCB9FF">SetLike.DirectedSupClosed · 14 fam</text>
+    <text x="28" y="23.5" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.0" font-weight="700" fill="#F0F2F5">489 Mathlib4 Theorems</text>
+    <text x="14" y="42" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" fill="#BCB9FF">MathAbstract 423 · Cov. 47 · D<tspan baseline-shift="sub" font-size="72%">7</tspan><tspan baseline-shift="super" font-size="72%">+</tspan> 19</text>
     <rect x="0" y="0" width="304.0" height="56.0" rx="12" fill="none" stroke="#424087" stroke-width="0.6" opacity="0.55"/>
   </g>
   <g transform="translate(538.0,196.0)">
     <rect x="0" y="0" width="304.0" height="56.0" rx="12" fill="#1A1C20" stroke="#2C313C" stroke-width="1"/>
     <rect x="0" y="0" width="4" height="56.0" rx="2" fill="#FFD22E" opacity="0.9"/>
     <circle cx="17" cy="19" r="4" fill="#FFD22E"/>
-    <text x="28" y="23.5" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F0F2F5">7 Permanent Zenodo DOIs</text>
-    <text x="14" y="42" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" fill="#FFE074">CC0-1.0 / MIT / Apache-2.0</text>
+    <text x="28" y="23.5" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.0" font-weight="700" fill="#F0F2F5">9 Permanent Zenodo DOIs</text>
+    <text x="14" y="42" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" fill="#FFE074">CC0-1.0 / MIT / Apache-2.0 / CC-BY</text>
     <rect x="0" y="0" width="304.0" height="56.0" rx="12" fill="none" stroke="#6B561B" stroke-width="0.6" opacity="0.55"/>
   </g>
   <g transform="translate(856.0,196.0)">
@@ -245,7 +245,7 @@
     <rect x="0" y="0" width="4" height="56.0" rx="2" fill="#1CD173" opacity="0.9"/>
     <circle cx="17" cy="19" r="4" fill="#1CD173"/>
     <text x="28" y="23.5" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.6" font-weight="700" fill="#F0F2F5">0 sorryAx · 0 native_decide</text>
-    <text x="14" y="42" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" fill="#6FE8B0">Paired 1-ULP Negative Gates</text>
+    <text x="14" y="42" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.0" fill="#6FE8B0">Paired 1-ULP &amp; Tamper Gates</text>
     <rect x="0" y="0" width="304.0" height="56.0" rx="12" fill="none" stroke="#245E46" stroke-width="0.6" opacity="0.55"/>
   </g>
 </svg>
