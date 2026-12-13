@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 326" width="1200" height="326" role="img" aria-labelledby="prof-map-light-t prof-map-light-d">
   <title id="prof-map-light-t">Research Architecture Map</title>
-  <desc id="prof-map-light-d">Three-pillar portfolio map linking 10 public repositories across Discrete Geometry Packings &amp; Coverings, Bare-Metal SIMD/CUDA Vector Search, and Formal Synthesis &amp; Local Tools.</desc>
+  <desc id="prof-map-light-d">Three-pillar portfolio map linking 11 public repositories across Discrete Geometry Packings &amp; Coverings, Bare-Metal SIMD/CUDA &amp; LLM Runtime, and Formal Synthesis &amp; Local Tools.</desc>
   <defs>
     <linearGradient id="prof-map-light-crown" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#3085FF"/>
@@ -34,7 +34,7 @@
   </g>
   <text x="54" y="42.5" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.0" fill="#4D48D6">RESEARCH ARCHITECTURE MAP</text>
   <text x="275" y="42.5" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#3B4048">From Exact Discrete Geometry to Bare-Metal Silicon &amp; Machine-Checked Synthesis</text>
-  <text x="1172" y="42.5" text-anchor="end" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#5C6370">10 Public Repositories · 10 Zenodo DOIs</text>
+  <text x="1172" y="42.5" text-anchor="end" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#5C6370">11 Public Repositories · 11 Zenodo DOIs</text>
   <g transform="translate(28,74)">
     <rect x="0" y="0" width="356" height="226" rx="14" fill="#F3F5F8" stroke="#9CE3C8" stroke-width="1.2"/>
     <rect x="14" y="13" width="66" height="20" rx="10" fill="#E8F8F2" stroke="#9CE3C8" stroke-width="0.9"/>
@@ -69,7 +69,7 @@
     <rect x="0" y="0" width="356" height="226" rx="14" fill="#F3F5F8" stroke="#B8D4FF" stroke-width="1.2"/>
     <rect x="14" y="13" width="66" height="20" rx="10" fill="#EDF4FF" stroke="#B8D4FF" stroke-width="0.9"/>
     <text x="47" y="26.5" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="700" fill="#1557C9">PILLAR II</text>
-    <text x="90" y="27.5" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.2" font-weight="700" fill="#181A1D">Bare-Metal SIMD &amp; CUDA Search</text>
+    <text x="90" y="27.5" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.2" font-weight="700" fill="#181A1D">Bare-Metal SIMD, CUDA &amp; LLM</text>
     <rect x="12" y="46" width="332" height="46" rx="10" fill="#FFFFFF" stroke="#E3E7EE" stroke-width="0.9"/>
     <circle cx="24" cy="69" r="3.4" fill="#3085FF"/>
     <text x="35" y="65" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#181A1D">Cone-RaBitQ</text>
@@ -82,9 +82,9 @@
     <text x="35" y="138" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" fill="#5C6370">NV/HNV E<tspan baseline-shift="sub" font-size="72%">8</tspan>·BW<tspan baseline-shift="sub" font-size="72%">16</tspan>·Λ<tspan baseline-shift="sub" font-size="72%">24</tspan> · GFNI/lop3 · 14.03 Bv/s</text>
     <rect x="12" y="158" width="332" height="52" rx="10" fill="#FFFFFF" stroke="#E3E7EE" stroke-width="0.9"/>
     <circle cx="24" cy="184" r="3.4" fill="#3085FF"/>
-    <text x="35" y="179" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#181A1D">3-Way Bit-Exact Parity</text>
-    <text x="336" y="179" text-anchor="end" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" fill="#1557C9">0.0f / 0 ULP</text>
-    <text x="35" y="197" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" fill="#5C6370">C++20 AVX-512 · Python nanobind · WASM SIMD128</text>
+    <text x="35" y="179" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#181A1D">SphereLUT</text>
+    <text x="336" y="179" text-anchor="end" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" fill="#1557C9">v1.0.0 · 11 Lean + QAT</text>
+    <text x="35" y="197" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" fill="#5C6370">0-mul K(4) LLM · 304.9 tok/s · 16/16 exact parity</text>
   </g>
   <g>
     <line x1="784" y1="187.0" x2="808" y2="187.0" stroke="#CFD6E1" stroke-width="2.2" stroke-linecap="round"/>
