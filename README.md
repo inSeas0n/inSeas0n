@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img alt="Jordan D. Endres — Independent Researcher: 244 Exact Records + 86 S3-S5 Coverings + 17 Quantizer SOTA, 456 Packing/Code + 168-Job Covering + 102 SIMD + 489 Mathlib4 Lean 4 Proofs, 9 Permanent Zenodo DOIs, 0 sorryAx" src="assets/hero-light.svg" width="100%">
+    <img alt="Jordan D. Endres — Independent Researcher: 244 Exact Records + 86 S3-S5 Coverings + 17 Quantizer SOTA, 456 Packing/Code + 168-Job Covering + 113 Systems + 489 Mathlib4 Lean 4 Proofs, 10 Permanent Zenodo DOIs, 0 sorryAx" src="assets/hero-light.svg" width="100%">
   </picture>
 </p>
 
@@ -19,7 +19,7 @@
 
 ---
 
-### At-a-Glance Research & Software Portfolio (9/9 Archived on Zenodo)
+### At-a-Glance Research & Software Portfolio (10/10 Archived on Zenodo)
 
 | Repository | Release | Zenodo Version DOI | CI Status | Licenses | Interactive Showcase |
 | :--- | :---: | :---: | :---: | :--- | :--- |
@@ -31,13 +31,14 @@
 | [**`Cone-RaBitQ`**](https://github.com/inSeas0n/Cone-RaBitQ) | [![Release](https://img.shields.io/github/v/release/inSeas0n/Cone-RaBitQ?style=flat-square&color=3085ff&label=)](https://github.com/inSeas0n/Cone-RaBitQ/releases/tag/v2.0.0) | [`10.5281/zenodo.25025078`](https://doi.org/10.5281/zenodo.25025078) | [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/Cone-RaBitQ/ci.yml?branch=main&style=flat-square&label=ci)](https://github.com/inSeas0n/Cone-RaBitQ/actions/workflows/ci.yml) | `MIT` / `CC0` / `CC-BY-4.0` | [Theorem Explorer](https://jordanendres.com/cone-rabitq) |
 | [**`lattice-simd`**](https://github.com/inSeas0n/lattice-simd) | [![Release](https://img.shields.io/github/v/release/inSeas0n/lattice-simd?style=flat-square&color=3085ff&label=)](https://github.com/inSeas0n/lattice-simd/releases/tag/v1.0.1) | [`10.5281/zenodo.25025978`](https://doi.org/10.5281/zenodo.25025978) | [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/lattice-simd/verify.yml?branch=main&style=flat-square&label=verify)](https://github.com/inSeas0n/lattice-simd/actions/workflows/verify.yml) | `MIT OR Apache-2.0` / `CC0` / `CC-BY-4.0` | [Pareto & Silicon Hub](https://jordanendres.com/systems#lattice-simd) |
 | [**`MathAbstract`**](https://github.com/inSeas0n/MathAbstract) | [![Release](https://img.shields.io/github/v/release/inSeas0n/MathAbstract?style=flat-square&color=7472fe&label=)](https://github.com/inSeas0n/MathAbstract/releases/tag/v2.0.0) | [`10.5281/zenodo.25062816`](https://doi.org/10.5281/zenodo.25062816) | [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/MathAbstract/verify.yml?branch=main&style=flat-square&label=verify)](https://github.com/inSeas0n/MathAbstract/actions/workflows/verify.yml) | `Apache-2.0` / `CC0-1.0` | [Formal Synthesis Hub](https://jordanendres.com/systems#math-abstract) |
+| [**`dred-egglog`**](https://github.com/inSeas0n/dred-egglog) | [![Release](https://img.shields.io/github/v/release/inSeas0n/dred-egglog?style=flat-square&color=01ad57&label=)](https://github.com/inSeas0n/dred-egglog/releases/tag/v1.0.0) | [`10.5281/zenodo.25168015`](https://doi.org/10.5281/zenodo.25168015) | [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/dred-egglog/ci.yml?branch=main&style=flat-square&label=ci)](https://github.com/inSeas0n/dred-egglog/actions/workflows/ci.yml) | `MIT` / `CC-BY-4.0` | [DRed-CC v2 Hub](https://jordanendres.com/systems#dred-egglog) |
 | [**`Engram`**](https://github.com/inSeas0n/Engram) | [![Release](https://img.shields.io/github/v/release/inSeas0n/Engram?style=flat-square&color=3085ff&label=)](https://github.com/inSeas0n/Engram/releases/tag/v1.0.1) | [`10.5281/zenodo.25025933`](https://doi.org/10.5281/zenodo.25025933) | [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/Engram/ci.yml?branch=main&style=flat-square&label=ci)](https://github.com/inSeas0n/Engram/actions/workflows/ci.yml) | `MIT` | [Local-First Tools](https://jordanendres.com/systems#tools) |
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/research-map-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/research-map-light.svg">
-    <img alt="Research Architecture Map connecting 9 repositories across Discrete Geometry Packings & Coverings, Bare-Metal SIMD & CUDA Search, and Formal Synthesis & Local Tools" src="assets/research-map-light.svg" width="100%">
+    <img alt="Research Architecture Map connecting 10 repositories across Discrete Geometry Packings & Coverings, Bare-Metal SIMD & CUDA Search, and Formal Synthesis & Local Tools" src="assets/research-map-light.svg" width="100%">
   </picture>
 </p>
 
@@ -142,7 +143,15 @@ Bare-metal lattice quantization & silicon algebra on **Zen 5 AVX-512+GFNI+VBMI**
 
 Autonomous Dual-Track Mathematical Abstraction Invention Engine for **Lean 4.36.0** & **Mathlib4** combining a Rust Dependent-Telescope Slotted E-Graph Anti-Unification (`DTS-EGAU`) engine, Formal Concept Analysis (Duquenne–Guigues basis), and HiGHS MILP selection over 13,242 live Mathlib4 declarations. Produced an 11-module Mathlib4 PR-ready `SetLike.DirectedSupClosed` stack unifying **34 Mathlib4 subobject families** across 9 domains with **30 brand-new `IsCompactlyGenerated` instances** (`3 → 33`, `323` theorems, `+0` transitive imports, `v4.37` packager) plus 3 kernel-verified `SetLikeNext` modules (`InfClosed`, `MapComap`, GI-free Birkhoff–Frink, Universal Noetherian/ACC; `100` theorems — **423 total Lean 4.36.0 theorems**, `0 sorry`, `0` Batteries `#lint`), paired with an honest Phase-1 `HARD_KILL` on `Mathlib.Order.Heyting.Hom`.
 
-#### 9. [Engram](https://github.com/inSeas0n/Engram) (`v1.0.1` · Dec 9, 2026)
+#### 9. [DRed-CC v2: Proof-Carrying Decremental Egglog (`dred-egglog`)](https://github.com/inSeas0n/dred-egglog) (`v1.0.0` · Dec 11, 2026)
+[![v1.0.0 DOI](https://img.shields.io/badge/v1.0.0_DOI-10.5281%2Fzenodo.25168015-01ad57?style=flat-square)](https://doi.org/10.5281/zenodo.25168015)
+[![Concept DOI](https://img.shields.io/badge/Concept_DOI-10.5281%2Fzenodo.25168014-5c6370?style=flat-square)](https://doi.org/10.5281/zenodo.25168014)
+[![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/dred-egglog/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/inSeas0n/dred-egglog/actions/workflows/ci.yml)
+[![Showcase](https://img.shields.io/badge/Systems_Hub-DRed--CC_v2-7472fe?style=flat-square)](https://jordanendres.com/systems#dred-egglog)
+
+Zero-dependency Go implementation of **Proof-Carrying Decremental Egglog (DRed-CC v2)** combining adaptive two-tier Minimum-Rank Spanning Forest (`Rank-MSF`) dynamic connectivity (Tier-S array forest + Tier-L Sleator–Tarjan Link-Cut Trees and Treap Euler-Tour Trees), rank-stratified well-founded Delete-and-Rederive over congruence closure and bounded lattices, zero-ghost decremental proof DAG extraction (`ExplainDAG`), and standalone pure `Init`-only Lean 4.36.0 certificate emission (`EmitLeanProof`). Backed by **11 pure `Init`-only Lean 4.36.0 kernel theorems** (T1–T4, literally **zero axioms**), **3 failing negative `.lean` controls**, a **Z3 5.4.1 suite** (5 `UNSAT` theorems including Skolem `termRank` T5 + 5 explicit `SAT` counterexamples), an arXiv-ready `CC-BY-4.0` manuscript, and measured Go 1.27.4 speedups up to **5,250.7×** on 1-file leaf edits (`3.64 us` vs `19,112.7 us`) and **1,827.8×** on giant-class leaf peels (`|C| = 1,000`).
+
+#### 10. [Engram](https://github.com/inSeas0n/Engram) (`v1.0.1` · Dec 9, 2026)
 [![v1.0.1 DOI](https://img.shields.io/badge/v1.0.1_DOI-10.5281%2Fzenodo.25025933-3085ff?style=flat-square)](https://doi.org/10.5281/zenodo.25025933)
 [![Concept DOI](https://img.shields.io/badge/Concept_DOI-10.5281%2Fzenodo.25025932-5c6370?style=flat-square)](https://doi.org/10.5281/zenodo.25025932)
 [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/Engram/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/inSeas0n/Engram/actions/workflows/ci.yml)
@@ -160,6 +169,7 @@ Standalone local-first working-memory Markdown rail & quiet margin-whispers comp
   <img src="https://img.shields.io/badge/AVX--512_%2F_GFNI_%2F_AVX2-1a73e8?style=flat-square" alt="AVX-512 GFNI AVX2">
   <img src="https://img.shields.io/badge/CUDA_sm__89-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="CUDA sm_89">
   <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust">
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go">
   <img src="https://img.shields.io/badge/Python_nanobind-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python nanobind">
   <img src="https://img.shields.io/badge/WASM_SIMD128-654FF0?style=flat-square&logo=webassembly&logoColor=white" alt="WASM SIMD128">
 </p>

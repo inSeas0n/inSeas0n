@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 326" width="1200" height="326" role="img" aria-labelledby="prof-map-light-t prof-map-light-d">
   <title id="prof-map-light-t">Research Architecture Map</title>
-  <desc id="prof-map-light-d">Three-pillar portfolio map linking 9 public repositories across Discrete Geometry Packings &amp; Coverings, Bare-Metal SIMD/CUDA Vector Search, and Formal Synthesis &amp; Local Tools.</desc>
+  <desc id="prof-map-light-d">Three-pillar portfolio map linking 10 public repositories across Discrete Geometry Packings &amp; Coverings, Bare-Metal SIMD/CUDA Vector Search, and Formal Synthesis &amp; Local Tools.</desc>
   <defs>
     <linearGradient id="prof-map-light-crown" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#3085FF"/>
@@ -34,7 +34,7 @@
   </g>
   <text x="54" y="42.5" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.0" fill="#4D48D6">RESEARCH ARCHITECTURE MAP</text>
   <text x="275" y="42.5" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#3B4048">From Exact Discrete Geometry to Bare-Metal Silicon &amp; Machine-Checked Synthesis</text>
-  <text x="1172" y="42.5" text-anchor="end" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#5C6370">9 Public Repositories · 9 Zenodo DOIs</text>
+  <text x="1172" y="42.5" text-anchor="end" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#5C6370">10 Public Repositories · 10 Zenodo DOIs</text>
   <g transform="translate(28,74)">
     <rect x="0" y="0" width="356" height="226" rx="14" fill="#F3F5F8" stroke="#9CE3C8" stroke-width="1.2"/>
     <rect x="14" y="13" width="66" height="20" rx="10" fill="#E8F8F2" stroke="#9CE3C8" stroke-width="0.9"/>
@@ -102,13 +102,13 @@
     <text x="35" y="82" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" fill="#5C6370">DirectedSupClosed (34 fam) · +30 CG · SetLikeNext</text>
     <rect x="12" y="102" width="332" height="46" rx="10" fill="#FFFFFF" stroke="#E3E7EE" stroke-width="0.9"/>
     <circle cx="24" cy="125" r="3.4" fill="#7472FE"/>
-    <text x="35" y="121" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#181A1D">Engram</text>
-    <text x="336" y="121" text-anchor="end" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" fill="#4D48D6">v1.0.1 · MIT</text>
-    <text x="35" y="138" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" fill="#5C6370">Tauri v2 · TipTap Live MD · SQLite FTS5 · Rust MCP</text>
+    <text x="35" y="121" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#181A1D">dred-egglog</text>
+    <text x="336" y="121" text-anchor="end" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" fill="#4D48D6">v1.0.0 · 11 Lean + Z3</text>
+    <text x="35" y="138" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" fill="#5C6370">Rank-MSF LCT/ETT · ExplainDAG · 0-axiom Lean · Go</text>
     <rect x="12" y="158" width="332" height="52" rx="10" fill="#FFFFFF" stroke="#E3E7EE" stroke-width="0.9"/>
     <circle cx="24" cy="184" r="3.4" fill="#7472FE"/>
-    <text x="35" y="179" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#181A1D">Epistemic Rigor</text>
-    <text x="336" y="179" text-anchor="end" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" fill="#4D48D6">Zero Conflation</text>
-    <text x="35" y="197" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" fill="#5C6370">1-ULP Neg Gates · Tamper Controls · Honest Kills</text>
+    <text x="35" y="179" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#181A1D">Engram</text>
+    <text x="336" y="179" text-anchor="end" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" fill="#4D48D6">v1.0.1 · MIT</text>
+    <text x="35" y="197" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" fill="#5C6370">Tauri v2 · TipTap Live MD · SQLite FTS5 · Rust MCP</text>
   </g>
 </svg>
