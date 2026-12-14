@@ -47,7 +47,7 @@
     <rect x="12" y="80" width="332" height="28" rx="8" fill="#141619" stroke="#2C313C" stroke-width="0.9"/>
     <circle cx="24" cy="94" r="3.4" fill="#1CD173"/>
     <text x="35" y="98" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.6" font-weight="700" fill="#F0F2F5">spherical-codes-records</text>
-    <text x="336" y="98" text-anchor="end" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" fill="#8F97A6">v1.1.0 · 92 KKT · 184 Lean</text>
+    <text x="336" y="98" text-anchor="end" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" fill="#8F97A6">v1.2.0 · 105 KKT · 210 Lean</text>
     <rect x="12" y="114" width="332" height="28" rx="8" fill="#141619" stroke="#2C313C" stroke-width="0.9"/>
     <circle cx="24" cy="128" r="3.4" fill="#1CD173"/>
     <text x="35" y="132" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.6" font-weight="700" fill="#F0F2F5">lattice-covering-records</text>
