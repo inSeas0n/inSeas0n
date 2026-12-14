@@ -224,3 +224,5 @@ Standalone local-first working-memory Markdown rail & quiet margin-whispers comp
 ---
 
 *Research tooling and formalization scripts are developed with AI assistance (**Gemini 4 Neon xHigh**); all mathematical results, Lean 4 / Z3 proofs, and empirical benchmarks are independently machine-verified and human-reviewed.*
+
+*Affiliation Disclaimer: All repositories, datasets, software, and publications under `@inSeas0n` / `jordanendres.com` are independent research by Jordan D. Endres and are not affiliated with, endorsed by, sponsored by, or officially connected to Google LLC, Google DeepMind, or Alphabet Inc. Any references to Gemini or Google products denote third-party tools used or evaluated; all trademarks belong to their respective owners.*
