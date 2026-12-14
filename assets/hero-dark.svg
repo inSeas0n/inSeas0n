@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-labelledby="prof-hero-dark-t prof-hero-dark-d">
   <title id="prof-hero-dark-t">Jordan D. Endres (@inSeas0n) Research Profile</title>
-  <desc id="prof-hero-dark-d">Profile hero summarizing 244 exact packing and covering records, 86 S3-S5 spherical coverings, 456 packing/code + 168-job covering + 113 systems + 489 Mathlib4 Lean 4 proofs, and 11 permanent Zenodo DOIs.</desc>
+  <desc id="prof-hero-dark-d">Profile hero summarizing exact packing, covering, and Deletion-LABS records, 86 S3-S5 spherical coverings, 1,100+ Lean 4 proofs, and 12 permanent Zenodo DOIs.</desc>
   <defs>
     <linearGradient id="prof-hero-dark-crown" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#4C96FF"/>
@@ -178,7 +178,7 @@
     <rect x="0" y="0" width="304.0" height="56.0" rx="12" fill="#1A1C20" stroke="#2C313C" stroke-width="1"/>
     <rect x="0" y="0" width="4" height="56.0" rx="2" fill="#FFD22E" opacity="0.9"/>
     <circle cx="17" cy="19" r="4" fill="#FFD22E"/>
-    <text x="28" y="23.5" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.0" font-weight="700" fill="#F0F2F5">11 Permanent Zenodo DOIs</text>
+    <text x="28" y="23.5" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.0" font-weight="700" fill="#F0F2F5">12 Permanent Zenodo DOIs</text>
     <text x="14" y="42" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" fill="#FFE074">CC0-1.0 / MIT / Apache-2.0 / CC-BY</text>
     <rect x="0" y="0" width="304.0" height="56.0" rx="12" fill="none" stroke="#6B561B" stroke-width="0.6" opacity="0.55"/>
   </g>
