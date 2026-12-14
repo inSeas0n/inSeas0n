@@ -83,7 +83,7 @@
     <rect x="12" y="158" width="332" height="52" rx="10" fill="#141619" stroke="#2C313C" stroke-width="0.9"/>
     <circle cx="24" cy="184" r="3.4" fill="#4C96FF"/>
     <text x="35" y="179" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#F0F2F5">SphereLUT</text>
-    <text x="336" y="179" text-anchor="end" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" fill="#8EBCFF">v1.0.0 · 11 Lean + QAT</text>
+    <text x="336" y="179" text-anchor="end" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" fill="#8EBCFF">v1.1.0 · 11 Lean + QAT</text>
     <text x="35" y="197" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" fill="#8F97A6">0-mul K(4) LLM · 304.9 tok/s · 16/16 exact parity</text>
   </g>
   <g>
