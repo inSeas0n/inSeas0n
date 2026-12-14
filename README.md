@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img alt="Jordan D. Endres — Independent Researcher: Exact Packing/Covering/Deletion-LABS Records + 86 S3-S5 Coverings + 17 Quantizer SOTA, 12 Permanent Zenodo DOIs, 0 sorryAx" src="assets/hero-light.svg" width="100%">
+    <img alt="Jordan D. Endres — Independent Researcher: Exact Packing/Covering/Deletion-LABS/Erasure-Frames Records + 86 S3-S5 Coverings + 17 Quantizer SOTA, 13 Permanent Zenodo DOIs, 0 sorryAx" src="assets/hero-light.svg" width="100%">
   </picture>
 </p>
 
@@ -21,7 +21,7 @@
 
 ---
 
-### At-a-Glance Research & Software Portfolio (12/12 Archived on Zenodo)
+### At-a-Glance Research & Software Portfolio (13/13 Archived on Zenodo)
 
 | Repository | Release | Zenodo Version DOI | CI Status | Licenses | Interactive Showcase |
 | :--- | :---: | :---: | :---: | :--- | :--- |
@@ -31,6 +31,7 @@
 | [**`high-d-spherical-coverings`**](https://github.com/inSeas0n/high-d-spherical-coverings) | [![Release](https://img.shields.io/github/v/release/inSeas0n/high-d-spherical-coverings?style=flat-square&color=01ad57&label=)](https://github.com/inSeas0n/high-d-spherical-coverings/releases/tag/v1.0.0) | [`10.5281/zenodo.25108994`](https://doi.org/10.5281/zenodo.25108994) | [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/high-d-spherical-coverings/ci.yml?branch=main&style=flat-square&label=ci)](https://github.com/inSeas0n/high-d-spherical-coverings/actions/workflows/ci.yml) | `CC0-1.0` / `MIT` | [Spherical Coverings Hub](https://jordanendres.com/records#spherical-coverings) |
 | [**`lattice-quantizer-records`**](https://github.com/inSeas0n/lattice-quantizer-records) | [![Release](https://img.shields.io/github/v/release/inSeas0n/lattice-quantizer-records?style=flat-square&color=e5a000&label=)](https://github.com/inSeas0n/lattice-quantizer-records/releases/tag/v1.2.1) | [`10.5281/zenodo.25100226`](https://doi.org/10.5281/zenodo.25100226) | [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/lattice-quantizer-records/verify.yml?branch=main&style=flat-square&label=verify)](https://github.com/inSeas0n/lattice-quantizer-records/actions/workflows/verify.yml) | `CC0-1.0` / `MIT` / `Apache-2.0` / `CC-BY-4.0` | [Lattice Quantizers Hub](https://jordanendres.com/records#lattice-quantizers) |
 | [**`deletion-labs-frontier`**](https://github.com/inSeas0n/deletion-labs-frontier) | [![Release](https://img.shields.io/github/v/release/inSeas0n/deletion-labs-frontier?style=flat-square&color=01ad57&label=)](https://github.com/inSeas0n/deletion-labs-frontier/releases/tag/v1.0.0) | [`10.5281/zenodo.25193546`](https://doi.org/10.5281/zenodo.25193546) | [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/deletion-labs-frontier/ci.yml?branch=main&style=flat-square&label=ci)](https://github.com/inSeas0n/deletion-labs-frontier/actions/workflows/ci.yml) | `MIT` / `CC0-1.0` / `CC-BY-4.0` | [Deletion-LABS Hub](https://jordanendres.com/records#deletion-labs) |
+| [**`erasure-frames-frontier`**](https://github.com/inSeas0n/erasure-frames-frontier) | [![Release](https://img.shields.io/github/v/release/inSeas0n/erasure-frames-frontier?style=flat-square&color=01ad57&label=)](https://github.com/inSeas0n/erasure-frames-frontier/releases/tag/v1.0.0) | [`10.5281/zenodo.25201451`](https://doi.org/10.5281/zenodo.25201451) | [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/erasure-frames-frontier/ci.yml?branch=main&style=flat-square&label=ci)](https://github.com/inSeas0n/erasure-frames-frontier/actions/workflows/ci.yml) | `MIT` / `CC0-1.0` / `CC-BY-4.0` | [Erasure Frames Hub](https://jordanendres.com/records#erasure-frames) |
 | [**`Cone-RaBitQ`**](https://github.com/inSeas0n/Cone-RaBitQ) | [![Release](https://img.shields.io/github/v/release/inSeas0n/Cone-RaBitQ?style=flat-square&color=3085ff&label=)](https://github.com/inSeas0n/Cone-RaBitQ/releases/tag/v3.0.0) | [`10.5281/zenodo.25184750`](https://doi.org/10.5281/zenodo.25184750) | [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/Cone-RaBitQ/ci.yml?branch=main&style=flat-square&label=ci)](https://github.com/inSeas0n/Cone-RaBitQ/actions/workflows/ci.yml) | `MIT` / `CC0` / `CC-BY-4.0` | [Theorem Explorer](https://jordanendres.com/cone-rabitq) |
 | [**`lattice-simd`**](https://github.com/inSeas0n/lattice-simd) | [![Release](https://img.shields.io/github/v/release/inSeas0n/lattice-simd?style=flat-square&color=3085ff&label=)](https://github.com/inSeas0n/lattice-simd/releases/tag/v1.0.1) | [`10.5281/zenodo.25025978`](https://doi.org/10.5281/zenodo.25025978) | [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/lattice-simd/verify.yml?branch=main&style=flat-square&label=verify)](https://github.com/inSeas0n/lattice-simd/actions/workflows/verify.yml) | `MIT OR Apache-2.0` / `CC0` / `CC-BY-4.0` | [Pareto & Silicon Hub](https://jordanendres.com/systems#lattice-simd) |
 | [**`SphereLUT`**](https://github.com/inSeas0n/SphereLUT) | [![Release](https://img.shields.io/github/v/release/inSeas0n/SphereLUT?style=flat-square&color=01ad57&label=)](https://github.com/inSeas0n/SphereLUT/releases/tag/v1.1.0) | [`10.5281/zenodo.25181077`](https://doi.org/10.5281/zenodo.25181077) | [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/SphereLUT/ci.yml?branch=main&style=flat-square&label=ci)](https://github.com/inSeas0n/SphereLUT/actions/workflows/ci.yml) | `MIT OR Apache-2.0` / `CC0` / `CC-BY-4.0` | [SphereLUT Explorer](https://jordanendres.com/spherelut) |
@@ -42,7 +43,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/research-map-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/research-map-light.svg">
-    <img alt="Research Architecture Map connecting 12 repositories across Discrete Geometry Packings, Coverings & Deletion-LABS, Bare-Metal SIMD/CUDA & LLM Runtime, and Formal Synthesis & Local Tools" src="assets/research-map-light.svg" width="100%">
+    <img alt="Research Architecture Map connecting 13 repositories across Discrete Geometry Packings, Coverings, Deletion-LABS & Erasure Frames, Bare-Metal SIMD/CUDA & LLM Runtime, and Formal Synthesis & Local Tools" src="assets/research-map-light.svg" width="100%">
   </picture>
 </p>
 
@@ -118,11 +119,19 @@ Three-pillar release maintaining strict epistemic separation between **zero-Mont
 
 Formal, analytic, and computational foundation for minimax single- and multi-deletion Low-Autocorrelation Binary Sequences (`P102`): **26 zero-sorry pure `Init`-only Lean 4.36.0 theorems + 3 failing negative controls** (exact $`\mathbb{Z}_2 \times \mathbb{Z}_2`$ symmetry collapse, 2- and 3-block Cross-Cut Decompositions, Universal Cross-Cut Parseval, generalized $`t`$-deletion mod-4 parity, Multi-Deletion Mertens pruning, GPU Gray updates, and exact `Int` / $`\mathbb{Z}[\sqrt{71}]`$ Legendre ceiling certificates); a mixed Weil–Perel'muter cross-shift lemma and exact fixed-$`t`$ Rotated Legendre ceilings $`12/7 \approx 1.7143`$ ($`t = 1`$) and globally Bernstein-certified $`(326328 - 852\sqrt{71})/244349 \approx 1.3061`$ across all 13 polygonal chambers ($`t = 2`$); unimodular & $`M`$-harmonic Fresnel chirp universal $`\zeta(5)`$ floor ($`2.9411`$) + Diophantine $`(1,-3;3,3)`$ resonance verified through $`n = 262{,}144`$; **8 consecutive newly proved exact global optima (`n = 40..47`, `256×` beyond `n = 39`)** audited across `1,192/1,192` SHA-256 outer shards via zero-shared-code C++20 (`4.19M` CPU leaves) and pure Python (`435/435` 1-flip negative controls); and a blind `sm_89` $`L_4`$-smoothed GPU Tabu + Delete-Reinsert discovery breaking $`F_{\mathrm{del}} = 3.0188 > 3.00`$ at `n = 200`, with a 16-page arXiv-ready `CC-BY-4.0` preprint.
 
+#### 7. [Erasure-Robust Measurement Frames (`erasure-frames-frontier`)](https://github.com/inSeas0n/erasure-frames-frontier) (`v1.0.0` · Dec 14, 2026)
+[![v1.0.0 DOI](https://img.shields.io/badge/v1.0.0_DOI-10.5281%2Fzenodo.25201451-01ad57?style=flat-square)](https://doi.org/10.5281/zenodo.25201451)
+[![Concept DOI](https://img.shields.io/badge/Concept_DOI-10.5281%2Fzenodo.25201450-5c6370?style=flat-square)](https://doi.org/10.5281/zenodo.25201450)
+[![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/erasure-frames-frontier/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/inSeas0n/erasure-frames-frontier/actions/workflows/ci.yml)
+[![Showcase](https://img.shields.io/badge/Showcase-Erasure_Frames-7472fe?style=flat-square)](https://jordanendres.com/records#erasure-frames)
+
+Analytic ceilings, Init-only Lean 4.36.0 kernel certificates, exact closed-form algebraic constructions, an `sm_89` CUDA + Clarabel SQP 20-instance frontier, and a dual-regime quantized erasure phase diagram for maximin frame-volume robustness $`V_{\min}(d,n)`$ (MinMax Arena `P65`): **Universal Grassmannian Volume-Ratio Monotonicity Tower** solving the infinite family $`(d, d+2)`$ for all $`d \ge 2`$ and giving a zero-enumeration proof for the `(3,6)` icosahedron ETF; **John/Forster weighted-tightness KKT** and **Heilbronn $(d-1)$-simplex equivalence** ($\Omega((\log n)^2/n^{2d-2})$ vs. Vandermonde $\Theta(n^{-d(d-1)})$); **29 Init-only Lean 4.36.0 theorems + 6 failing negative controls** (`0 sorryAx`, zero Mathlib), certifying all **70 minors** of the `(4,8)` Clifford FUNTF, the Petersen `(5,10)` ETF catastrophe (`90/252` exact zero $5$-minors), and new closed-form constructions on open benchmarks **`(5,12)`** ($`729\sqrt{5}(13-3\sqrt{13})/549250`$, degree-4 biquadratic) and **`(4,14)`** (cubic cyclotomic in $`2\cos(2\pi/7)`$); 240-digit `(3,8)` KKT determination; a live **`+1.602%` MinMax Arena `P65` open world record on `(5,14)`** (`588,357,657,666,677` vs. prior `579,079,602,433,763`, `[4,4,4,1,1]` projective $`C_4`$ + 2 poles); a 20-instance map proving universal tightness breaking on 14/20 instances (up to `+24.56%`); and a real `768`-dim `embeddinggemma-2` LS/MMSE quantized erasure phase diagram (`1.94×`–`3.47×` lower 4-bit random MSE, `+7.1%`–`+13.5%` `Recall@5`), with a 10-page arXiv-ready `CC-BY-4.0` monograph.
+
 ---
 
 ### Pillar II — Bare-Metal SIMD/CUDA Vector Search, Lattice Quantization & LLM Runtime
 
-#### 7. [Cone-RaBitQ](https://github.com/inSeas0n/Cone-RaBitQ) (`v3.0.0` · Dec 14, 2026)
+#### 8. [Cone-RaBitQ](https://github.com/inSeas0n/Cone-RaBitQ) (`v3.0.0` · Dec 14, 2026)
 [![v3.0.0 DOI](https://img.shields.io/badge/v3.0.0_DOI-10.5281%2Fzenodo.25184750-3085ff?style=flat-square)](https://doi.org/10.5281/zenodo.25184750)
 [![Concept DOI](https://img.shields.io/badge/Concept_DOI-10.5281%2Fzenodo.24975817-5c6370?style=flat-square)](https://doi.org/10.5281/zenodo.24975817)
 [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/Cone-RaBitQ/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/inSeas0n/Cone-RaBitQ/actions/workflows/ci.yml)
@@ -130,7 +139,7 @@ Formal, analytic, and computational foundation for minimax single- and multi-del
 
 Header-only **C++20** (`AVX-512+GFNI+VBMI` / `AVX2` / scalar) + zero-SDK **`sm_89` CUDA `lop3.b32`** + `Python nanobind` + `JS WASM SIMD128` vector quantization library fusing Cone-Axis $\alpha^*$ projection and exact Spherical–Wilson bounds with **codebook-free algebraic 24D `GFNI-Golay/Leech` & `Progressive Split-Slab 2xGolay` codecs** (`GIST-1M` L3-resident `GFNI-Leech-0.75b` hitting **#1 QPS overall at `1,887 QPS`**, `GFNI-2xGolay` setting fewest reranks at `453.4` (`-74.5%` vs 1-bit), `Progressive-2xGolay` beating every `1.0b` baseline at `np=128` (`1,183 QPS`), and RTX `sm_89` Cold-L2 hitting **`8.49 Bvecs/s` = `57.6×` FP16**), `SphereScan-16D-NR16-0.5b`, zero-padding Kronecker–Hadamard rotators, native `RaBitQ-Library` and Meta `Faiss` adapters (`5.06×–5.43×` fewer reranks), and **61 standalone `Init`/`Std`-only Lean 4.36.0 kernel theorems** (+ 3 failing negative soundness gates) and factored Z3 `QF_NRA` certificates.
 
-#### 8. [lattice-simd](https://github.com/inSeas0n/lattice-simd) (`v1.0.1` · Dec 9, 2026)
+#### 9. [lattice-simd](https://github.com/inSeas0n/lattice-simd) (`v1.0.1` · Dec 9, 2026)
 [![v1.0.1 DOI](https://img.shields.io/badge/v1.0.1_DOI-10.5281%2Fzenodo.25025978-3085ff?style=flat-square)](https://doi.org/10.5281/zenodo.25025978)
 [![Concept DOI](https://img.shields.io/badge/Concept_DOI-10.5281%2Fzenodo.25025977-5c6370?style=flat-square)](https://doi.org/10.5281/zenodo.25025977)
 [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/lattice-simd/verify.yml?branch=main&style=flat-square&label=Verify)](https://github.com/inSeas0n/lattice-simd/actions/workflows/verify.yml)
@@ -142,7 +151,7 @@ Bare-metal lattice quantization & silicon algebra on **Zen 5 AVX-512+GFNI+VBMI**
 - **Alien-Silicon `GFNI`/`lop3`/`vpternlogd` Superoptimization**: Z3-verified circuits (`30.2×` Golay BDD with `0` mismatches over $2^{24}$ words, `23.7×` Leech packing), **`GFNI-2xGolay 1.00b` 7-for-7 Pareto dominance** over `E8Q-FS`, and **`14.03 Bv/s`** `sm_89` CUDA FastScan (`33.5×` vs FP16).
 - **Stage 4 `SphereLUT` & Honest Stage 2 PTQ Audit**: `0 ULP` AVX-512 parity, `17.83 eq-TFLOPS` L3-resident 1B 0.5-bit scan, `21.9×` 152K-vocab `lm_head` pruner — paired transparently with the full 91-run Stage 2 PTQ falsification scorecard (`GO=0, PIVOT=9, KILL=82`), whose Lean-guided QAT turnaround ships in [`inSeas0n/SphereLUT`](https://github.com/inSeas0n/SphereLUT).
 
-#### 9. [SphereLUT & Dual-Bent K(4)](https://github.com/inSeas0n/SphereLUT) (`v1.1.0` · Dec 14, 2026)
+#### 10. [SphereLUT & Dual-Bent K(4)](https://github.com/inSeas0n/SphereLUT) (`v1.1.0` · Dec 14, 2026)
 [![v1.1.0 DOI](https://img.shields.io/badge/v1.1.0_DOI-10.5281%2Fzenodo.25181077-01ad57?style=flat-square)](https://doi.org/10.5281/zenodo.25181077)
 [![Concept DOI](https://img.shields.io/badge/Concept_DOI-10.5281%2Fzenodo.25168960-5c6370?style=flat-square)](https://doi.org/10.5281/zenodo.25168960)
 [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/SphereLUT/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/inSeas0n/SphereLUT/actions/workflows/ci.yml)
@@ -155,7 +164,7 @@ Dequantization-free lattice-native LLM architecture, LDLQ-anchored Sparse-Logit 
 
 ### Pillar III — Formal Synthesis & Open-Source Tooling
 
-#### 10. [MathAbstract](https://github.com/inSeas0n/MathAbstract) (`v2.0.0` · Dec 10, 2026)
+#### 11. [MathAbstract](https://github.com/inSeas0n/MathAbstract) (`v2.0.0` · Dec 10, 2026)
 [![v2.0.0 DOI](https://img.shields.io/badge/v2.0.0_DOI-10.5281%2Fzenodo.25062816-7472fe?style=flat-square)](https://doi.org/10.5281/zenodo.25062816)
 [![Concept DOI](https://img.shields.io/badge/Concept_DOI-10.5281%2Fzenodo.25025981-5c6370?style=flat-square)](https://doi.org/10.5281/zenodo.25025981)
 [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/MathAbstract/verify.yml?branch=main&style=flat-square&label=Verify)](https://github.com/inSeas0n/MathAbstract/actions/workflows/verify.yml)
@@ -164,7 +173,7 @@ Dequantization-free lattice-native LLM architecture, LDLQ-anchored Sparse-Logit 
 
 Autonomous Dual-Track Mathematical Abstraction Invention Engine for **Lean 4.36.0** & **Mathlib4** combining a Rust Dependent-Telescope Slotted E-Graph Anti-Unification (`DTS-EGAU`) engine, Formal Concept Analysis (Duquenne–Guigues basis), and HiGHS MILP selection over 13,242 live Mathlib4 declarations. Produced an 11-module Mathlib4 PR-ready `SetLike.DirectedSupClosed` stack unifying **34 Mathlib4 subobject families** across 9 domains with **30 brand-new `IsCompactlyGenerated` instances** (`3 → 33`, `323` theorems, `+0` transitive imports, `v4.37` packager) plus 3 kernel-verified `SetLikeNext` modules (`InfClosed`, `MapComap`, GI-free Birkhoff–Frink, Universal Noetherian/ACC; `100` theorems — **423 total Lean 4.36.0 theorems**, `0 sorry`, `0` Batteries `#lint`), paired with an honest Phase-1 `HARD_KILL` on `Mathlib.Order.Heyting.Hom`.
 
-#### 11. [DRed-CC v2: Proof-Carrying Decremental Egglog (`dred-egglog`)](https://github.com/inSeas0n/dred-egglog) (`v1.0.0` · Dec 11, 2026)
+#### 12. [DRed-CC v2: Proof-Carrying Decremental Egglog (`dred-egglog`)](https://github.com/inSeas0n/dred-egglog) (`v1.0.0` · Dec 11, 2026)
 [![v1.0.0 DOI](https://img.shields.io/badge/v1.0.0_DOI-10.5281%2Fzenodo.25168015-01ad57?style=flat-square)](https://doi.org/10.5281/zenodo.25168015)
 [![Concept DOI](https://img.shields.io/badge/Concept_DOI-10.5281%2Fzenodo.25168014-5c6370?style=flat-square)](https://doi.org/10.5281/zenodo.25168014)
 [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/dred-egglog/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/inSeas0n/dred-egglog/actions/workflows/ci.yml)
@@ -172,7 +181,7 @@ Autonomous Dual-Track Mathematical Abstraction Invention Engine for **Lean 4.36.
 
 Zero-dependency Go implementation of **Proof-Carrying Decremental Egglog (DRed-CC v2)** combining adaptive two-tier Minimum-Rank Spanning Forest (`Rank-MSF`) dynamic connectivity (Tier-S array forest + Tier-L Sleator–Tarjan Link-Cut Trees and Treap Euler-Tour Trees), rank-stratified well-founded Delete-and-Rederive over congruence closure and bounded lattices, zero-ghost decremental proof DAG extraction (`ExplainDAG`), and standalone pure `Init`-only Lean 4.36.0 certificate emission (`EmitLeanProof`). Backed by **11 pure `Init`-only Lean 4.36.0 kernel theorems** (T1–T4, literally **zero axioms**), **3 failing negative `.lean` controls**, a **Z3 5.4.1 suite** (5 `UNSAT` theorems including Skolem `termRank` T5 + 5 explicit `SAT` counterexamples), an arXiv-ready `CC-BY-4.0` manuscript, and measured Go 1.27.4 speedups up to **5,250.7×** on 1-file leaf edits (`3.64 us` vs `19,112.7 us`) and **1,827.8×** on giant-class leaf peels (`|C| = 1,000`).
 
-#### 12. [Engram](https://github.com/inSeas0n/Engram) (`v1.0.1` · Dec 9, 2026)
+#### 13. [Engram](https://github.com/inSeas0n/Engram) (`v1.0.1` · Dec 9, 2026)
 [![v1.0.1 DOI](https://img.shields.io/badge/v1.0.1_DOI-10.5281%2Fzenodo.25025933-3085ff?style=flat-square)](https://doi.org/10.5281/zenodo.25025933)
 [![Concept DOI](https://img.shields.io/badge/Concept_DOI-10.5281%2Fzenodo.25025932-5c6370?style=flat-square)](https://doi.org/10.5281/zenodo.25025932)
 [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/Engram/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/inSeas0n/Engram/actions/workflows/ci.yml)
