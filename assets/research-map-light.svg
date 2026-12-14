@@ -73,8 +73,8 @@
     <rect x="12" y="46" width="332" height="46" rx="10" fill="#FFFFFF" stroke="#E3E7EE" stroke-width="0.9"/>
     <circle cx="24" cy="69" r="3.4" fill="#3085FF"/>
     <text x="35" y="65" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#181A1D">Cone-RaBitQ</text>
-    <text x="336" y="65" text-anchor="end" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" fill="#1557C9">v2.0.0 · 46 Lean + Z3</text>
-    <text x="35" y="82" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" fill="#5C6370">α* cone bounds · SphereScan 0.5b · 5.43× vs Faiss</text>
+    <text x="336" y="65" text-anchor="end" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" fill="#1557C9">v3.0.0 · 61 Lean + Z3</text>
+    <text x="35" y="82" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" fill="#5C6370">GFNI-Golay/Leech · 1,887 QPS L3 · 8.49 Bv/s sm_89</text>
     <rect x="12" y="102" width="332" height="46" rx="10" fill="#FFFFFF" stroke="#E3E7EE" stroke-width="0.9"/>
     <circle cx="24" cy="125" r="3.4" fill="#3085FF"/>
     <text x="35" y="121" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#181A1D">lattice-simd</text>
