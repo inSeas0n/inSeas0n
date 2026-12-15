@@ -87,8 +87,8 @@
     <rect x="12" y="178" width="332" height="62" rx="10" fill="#FFFFFF" stroke="#E3E7EE" stroke-width="0.9"/>
     <circle cx="24" cy="209" r="3.4" fill="#3085FF"/>
     <text x="35" y="203" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#181A1D">SphereLUT</text>
-    <text x="336" y="203" text-anchor="end" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" fill="#1557C9">v1.1.0 · 11 Lean + QAT</text>
-    <text x="35" y="222" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" fill="#5C6370">0-mul K(4) LLM · 304.9 tok/s · WMMA + kvhist20</text>
+    <text x="336" y="203" text-anchor="end" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" fill="#1557C9">v2.0.0 · 20 Lean + SpecJSON</text>
+    <text x="35" y="222" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" fill="#5C6370">0-mul K(4) LLM · 260.8 JSON (3.64×) · +90.6pp CRANE</text>
   </g>
   <g>
     <line x1="784" y1="203.0" x2="808" y2="203.0" stroke="#CFD6E1" stroke-width="2.2" stroke-linecap="round"/>
