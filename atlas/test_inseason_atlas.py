@@ -42,7 +42,7 @@ class TestInseasonAtlas(unittest.TestCase):
 
     def test_tier1_eager_and_tier2_strictly_lazy(self) -> None:
         store = atlas.AtlasStore(data_dir=self.data_dir)
-        self.assertEqual(len(store.repos), 23)
+        self.assertEqual(len(store.repos), 24)
         self.assertFalse(store.theorems_loaded)
 
         # Tier-1 operations must NEVER load theorems.json

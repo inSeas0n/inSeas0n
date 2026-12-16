@@ -1,4 +1,4 @@
-# @inSeas0n Full Research Catalog (23 Archived Repositories)
+# @inSeas0n Full Research Catalog (24 Archived Repositories)
 
 Offloaded L2 reference companion to [`../README.md`](../README.md). Machine-readable graph: [`../catalog.json`](../catalog.json) · [`../llms.txt`](../llms.txt).
 
@@ -282,7 +282,7 @@ Formally audited algebraic, computational, and physical-benchmark study of four-
 
 ## Pillar II — Bare-Metal SIMD/CUDA, LLM Runtime & Neural Packing
 
-Algebraic geometry compiled into AVX-512+GFNI and sm_89 CUDA kernels for vector search, dequantization-free LLMs, and sparse neural dictionaries.
+Algebraic geometry compiled into AVX-512+GFNI and sm_89 CUDA kernels for vector search, dequantization-free LLMs, sparse neural dictionaries, and Grassmannian multi-LoRA / SafeKV protection.
 
 ### [Cone-RaBitQ](https://github.com/inSeas0n/Cone-RaBitQ) (`v3.0.0` · `2026-12-14`)
 
@@ -419,6 +419,34 @@ Preserves spectral anisotropy in neural embeddings and LLM KV caches with 0 B le
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.25270858},
   url          = {https://doi.org/10.5281/zenodo.25270858}
+}
+```
+
+</details>
+
+### [grassmann-lora](https://github.com/inSeas0n/grassmann-lora) (`v1.0.0` · `2026-12-16`)
+
+**Version DOI:** [`10.5281/zenodo.25275842`](https://doi.org/10.5281/zenodo.25275842) · **Concept DOI:** [`10.5281/zenodo.25275841`](https://doi.org/10.5281/zenodo.25275841) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#grassmann-lora](https://jordanendres.com/systems#grassmann-lora)
+
+Overcomplete Grassmannian subspace packing framework for multi-LoRA continual learning and merging strictly inside the orthogonal complement of a contrastive safety subspace, paired with byte-exact 2.000 bpd Fiber-SafeKV and Hybrid SafeKV+EZ KV-cache protection (strictly 0 B GPU): (1) 4-module Pure-Init Lean 4.37.0 proof tower with 112 theorems (27 audited #print axioms <= {propext, Quot.sound}, zero Classical.choice, zero Mathlib, zero sorryAx, zero native_decide, including a pure-Nat kernel certificate for the Gr(2,16) N=49 Kronecker GQA lift to Gr(16,128) max_spec < 0.4622) plus 8/8 failing negative controls (rc=1); (2) 23/23 SymPy and Z3 QF_NRA checks with anti-vacuity gates and 6 bundled CC0-1.0 seed packings attributed to inSeas0n/grassmannian-records (DOI 10.5281/zenodo.25024246); (3) sealed CPU benchmarks showing -68.7% to -87.1% multi-LoRA interference energy cuts across 1x–8x overcompleteness with 0 dead tasks (vs 105 O-LoRA/OSF), ~1e-16 safety-nullspace leakage, byte-exact 2.000 bpd (32 B/vec) Hybrid SafeKV+EZ achieving +7.66 dB bulk / +36.06 dB safety SQNR, 1.000 refusal retention, 0.000 benign FPR, and standalone PEFT & EZ-Lattice SafeKV adapters.
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_RATIONAL, Z3_SMT, EMPIRICAL_BENCH`
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python -m pytest -v`
+- **Related:** [`grassmannian-records`](https://github.com/inSeas0n/grassmannian-records), [`ez-lattice`](https://github.com/inSeas0n/ez-lattice), [`relu-cone-packing`](https://github.com/inSeas0n/relu-cone-packing), [`SphereLUT`](https://github.com/inSeas0n/SphereLUT)
+
+<details>
+<summary>BibTeX (grassmann-lora v1.0.0)</summary>
+
+```bibtex
+@software{endres2026grassmannlora,
+  author       = {Jordan D. Endres},
+  title        = {Grassmann-LoRA: Overcomplete Grassmannian Subspace Packing for Multi-LoRA Continual Learning \\& Contrastive Fibered Safety-Subspace KV Protection},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25275842},
+  url          = {https://doi.org/10.5281/zenodo.25275842}
 }
 ```
 

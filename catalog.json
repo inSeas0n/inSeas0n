@@ -42,7 +42,7 @@
       "short_label": "Pillar II · Silicon & ML",
       "color": "blue",
       "site_anchor": "https://jordanendres.com/systems",
-      "description": "Algebraic geometry compiled into AVX-512+GFNI and sm_89 CUDA kernels for vector search, dequantization-free LLMs, and sparse neural dictionaries."
+      "description": "Algebraic geometry compiled into AVX-512+GFNI and sm_89 CUDA kernels for vector search, dequantization-free LLMs, sparse neural dictionaries, and Grassmannian multi-LoRA / SafeKV protection."
     },
     {
       "id": "formal",
@@ -953,6 +953,64 @@
         "cuda/ez_lattice_sm89.cu",
         "proofs/lean/",
         "paper/ez_lattice_frontier.tex"
+      ]
+    },
+    {
+      "repo": "grassmann-lora",
+      "registryId": "grassmann-lora",
+      "title": "Grassmann-LoRA: Overcomplete Grassmannian Subspace Packing for Multi-LoRA Continual Learning & Contrastive Fibered Safety-Subspace KV Protection",
+      "pillar": "silicon",
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_RATIONAL",
+        "Z3_SMT",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-16",
+      "tagline": "Overcomplete Grassmannian multi-LoRA continual learning & byte-exact 2.000 bpd Fiber-SafeKV (0 B GPU)",
+      "headlineMetric": "112 Lean 4.37 (0 choice) · -68.7%..-87.1% LoRA interf · 2.000 bpd SafeKV (+36.1 dB)",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/grassmann-lora",
+      "releaseUrl": "https://github.com/inSeas0n/grassmann-lora/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#grassmann-lora",
+      "versionDoi": "10.5281/zenodo.25275842",
+      "conceptDoi": "10.5281/zenodo.25275841",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python -m pytest -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "relatedRepos": [
+        "grassmannian-records",
+        "ez-lattice",
+        "relu-cone-packing",
+        "SphereLUT"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-silicon",
+        "lean4-verified",
+        "grassmannian",
+        "lora",
+        "continual-learning",
+        "model-merging",
+        "kv-cache-quantization",
+        "ai-safety",
+        "formal-verification",
+        "lean4",
+        "z3"
+      ],
+      "keyPaths": [
+        "src/grassmann_lora/packers.py",
+        "src/grassmann_lora/fiber_safekv.py",
+        "lean/",
+        "proofs/symbolic/verify_grassmann_z3.py",
+        "data/packings/"
       ]
     },
     {
