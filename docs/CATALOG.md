@@ -1,4 +1,4 @@
-# @inSeas0n Full Research Catalog (16 Archived Repositories)
+# @inSeas0n Full Research Catalog (17 Archived Repositories)
 
 Offloaded L2 reference companion to [`../README.md`](../README.md). Machine-readable graph: [`../catalog.json`](../catalog.json) · [`../llms.txt`](../llms.txt).
 
@@ -8,6 +8,8 @@ Offloaded L2 reference companion to [`../README.md`](../README.md). Machine-read
 - **`lattice-quantizer-records`** -> **`lattice-simd`**: E8 / BW16 / Leech24 -> AVX-512 & sm_89 silicon
 - **`lattice-simd`** -> **`Cone-RaBitQ`**: GFNI-Golay/Leech -> 1,887 QPS vector search
 - **`lattice-simd`** -> **`SphereLUT`**: Dual-Bent K(4) & PTQ audit -> 0-mul LLM runtime
+- **`lattice-simd`** -> **`ez-lattice`**: E8 / BW16 / Leech24 -> anisotropic mixed-lattice DP
+- **`Cone-RaBitQ`** -> **`ez-lattice`**: GFNI-Golay/Leech & SW -> progressive Split-Slab & KV
 - **`spherical-codes-records`** -> **`relu-cone-packing`**: one-sided spherical cones -> SAE & MoE routers
 - **`grassmannian-records`** -> **`erasure-frames-frontier`**: subspace packings -> erasure-robust frames
 - **`grassmannian-records`** -> **`complex-projective-frontier`**: real Gr(n,m) -> complex CP^{d-1} packings
@@ -385,6 +387,34 @@ Closes the gap between symmetric Welch/Gerzon line packing and asymmetric one-si
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.25262447},
   url          = {https://doi.org/10.5281/zenodo.25262447}
+}
+```
+
+</details>
+
+### [ez-lattice](https://github.com/inSeas0n/ez-lattice) (`v1.0.0` · `2026-12-15`)
+
+**Version DOI:** [`10.5281/zenodo.25270858`](https://doi.org/10.5281/zenodo.25270858) · **Concept DOI:** [`10.5281/zenodo.25270857`](https://doi.org/10.5281/zenodo.25270857) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/ez-lattice](https://jordanendres.com/ez-lattice) · **Preprint:** [13 pp PDF](https://jordanendres.com/papers/ez-lattice.pdf)
+
+Preserves spectral anisotropy in neural embeddings and LLM KV caches with 0 B learned codebook RAM: (1) 29 pure Init-only Lean 4.37.0 theorems + 9/9 failing negative controls and Z3 QF_NRA/SymPy certificates; (2) Ledoit-Wolf SVD + metadata-exact Extended-Zador (EZ) mixed-lattice DP (E₈/BW₁₆/NR₁₆/𝒢₂₄/Λ₂₄) with zero-padding WHT/DCT-II band equalizers (+4.84 to +32.97 dB SQNR on blind holdouts, <=0.0047 dB drift on N(0,I)); (3) bare-metal C++20 AVX-512+GFNI+VBMI Split-Slab scanner, SiftMax, and CapCover (0/100,003 cross-ISA mismatches; 3,081.5 QPS GIST-1M 2.95×, 99.93% S1 prune, 40× OpenAI SW FPR cut) + zero-#include CUDA sm_89 NVRTC kernels (3.31 Bv/s 1M ANNS 3.16×; compile-time-specialized GQA-fused KV decode beating PyTorch BF16 SDPA up to 1.64× at 11.91× compression; live 1.40× Qwen2.5-3B & 853 tok/s @ B=16 where BF16 OOMs); (4) cross-architecture Suite B on Qwen2.5-7B-Instruct (67.5 B < 68 B: beats TurboQuant/E8-KV/KIVI on 5/5 PPLs, 100% 32K NIAH, 89% ARC-C, 78.1% GSM8K +12.5..+21.9 pp, -59.4% OOD KL p=0.0004, 0/256 T3b violations) and SmolLM2-1.7B (llama 0-bias, 34.7 B < 36 B: beats 5/5 baselines on 5/5 PPLs, 0.9855 refusal cosine).
+
+- **Epistemic Tiers:** `LEAN_KERNEL, Z3_SMT, EMPIRICAL_BENCH`
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python scripts/verify_all.py --check-clean-git`
+- **Related:** [`Cone-RaBitQ`](https://github.com/inSeas0n/Cone-RaBitQ), [`lattice-simd`](https://github.com/inSeas0n/lattice-simd), [`SphereLUT`](https://github.com/inSeas0n/SphereLUT)
+
+<details>
+<summary>BibTeX (ez-lattice v1.0.0)</summary>
+
+```bibtex
+@software{endres2026ezlattice,
+  author       = {Jordan D. Endres},
+  title        = {EZ-Lattice v1.0.0: Anisotropic SVD + Bin-Packed Mixed-Lattice Quantization & Covering-Bound Progressive Retrieval for ANNS/MaxSim and Long-Context LLM KV Cache},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25270858},
+  url          = {https://doi.org/10.5281/zenodo.25270858}
 }
 ```
 

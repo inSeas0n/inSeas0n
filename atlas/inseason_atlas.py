@@ -476,7 +476,7 @@ class AtlasStore:
 MCP_TOOLS: list[dict[str, Any]] = [
     {
         "name": "atlas_search",
-        "description": "Search @inSeas0n's 16 Zenodo-archived repos, typed claims, and honest kills (Tier-1 BM25, eager).",
+        "description": "Search @inSeas0n's 17 Zenodo-archived repos, typed claims, and honest kills (Tier-1 BM25, eager).",
         "inputSchema": {
             "type": "object",
             "properties": {

@@ -76,6 +76,16 @@
       "label": "Dual-Bent K(4) & PTQ audit -> 0-mul LLM runtime"
     },
     {
+      "from": "lattice-simd",
+      "to": "ez-lattice",
+      "label": "E8 / BW16 / Leech24 -> anisotropic mixed-lattice DP"
+    },
+    {
+      "from": "Cone-RaBitQ",
+      "to": "ez-lattice",
+      "label": "GFNI-Golay/Leech & SW -> progressive Split-Slab & KV"
+    },
+    {
       "from": "spherical-codes-records",
       "to": "relu-cone-packing",
       "label": "one-sided spherical cones -> SAE & MoE routers"
@@ -864,6 +874,68 @@
       ]
     },
     {
+      "repo": "ez-lattice",
+      "registryId": "ez-lattice",
+      "title": "EZ-Lattice: Anisotropic SVD + Bin-Packed Mixed-Lattice Quantization & Covering-Bound Progressive Retrieval for ANNS/MaxSim and LLM KV Cache",
+      "pillar": "silicon",
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "Z3_SMT",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-15",
+      "tagline": "Anisotropic SVD + metadata-exact mixed-lattice quantization & covering-bound retrieval for ANNS and LLM KV caches",
+      "headlineMetric": "3,081 QPS · 1.64× SDPA · 29 Lean 4.37",
+      "licenses": [
+        "MIT",
+        "CC0-1.0",
+        "CC-BY-4.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/ez-lattice",
+      "releaseUrl": "https://github.com/inSeas0n/ez-lattice/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/ez-lattice",
+      "versionDoi": "10.5281/zenodo.25270858",
+      "conceptDoi": "10.5281/zenodo.25270857",
+      "preprint": {
+        "slug": "ez-lattice",
+        "pages": 13,
+        "page_url": "https://jordanendres.com/papers/ez-lattice",
+        "pdf_url": "https://jordanendres.com/papers/ez-lattice.pdf"
+      },
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python scripts/verify_all.py --check-clean-git",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "relatedRepos": [
+        "Cone-RaBitQ",
+        "lattice-simd",
+        "SphereLUT"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-silicon",
+        "lean4-verified",
+        "formal-verification",
+        "vector-quantization",
+        "lattice-quantization",
+        "kv-cache",
+        "vector-search",
+        "avx512",
+        "cuda",
+        "cpp20",
+        "lean4"
+      ],
+      "keyPaths": [
+        "scripts/verify_all.py",
+        "include/ez_lattice/",
+        "cuda/ez_lattice_sm89.cu",
+        "proofs/lean/",
+        "paper/ez_lattice_frontier.tex"
+      ]
+    },
+    {
       "repo": "MathAbstract",
       "registryId": "math-abstract",
       "title": "MathAbstract: Autonomous Concept Invention (DirectedSupClosed + SetLikeNext)",
@@ -1024,7 +1096,7 @@
       ]
     }
   ],
-  "preprintCount": 11,
+  "preprintCount": 12,
   "siteRegistryJson": "https://jordanendres.com/registry.json",
   "factsJson": "https://raw.githubusercontent.com/inSeas0n/inSeas0n/main/facts.json",
   "theoremsJson": "https://raw.githubusercontent.com/inSeas0n/inSeas0n/main/theorems.json",

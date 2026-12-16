@@ -2,32 +2,32 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img alt="Jordan D. Endres (@inSeas0n) — 16 Zenodo-Archived Research Repositories" src="assets/hero-light.svg" width="100%">
+    <img alt="Jordan D. Endres (@inSeas0n) — 17 Zenodo-Archived Repos" src="assets/hero-light.svg" width="100%">
   </picture>
 </p>
 
 <p align="center">
   <a href="https://jordanendres.com"><img src="https://img.shields.io/badge/Website-jordanendres.com-1a73e8?style=flat-square" alt="Website"></a>
-  <a href="https://jordanendres.com/papers"><img src="https://img.shields.io/badge/Preprints-11_Open_PDFs-0f9d58?style=flat-square" alt="Preprints"></a>
+  <a href="https://jordanendres.com/papers"><img src="https://img.shields.io/badge/Preprints-12_Open_PDFs-0f9d58?style=flat-square" alt="Preprints"></a>
   <a href="https://huggingface.co/jdendres93"><img src="https://img.shields.io/badge/HuggingFace-%40jdendres93-ffd21e?style=flat-square" alt="HuggingFace"></a>
   <a href="https://orcid.org/0009-0007-1081-324X"><img src="https://img.shields.io/badge/ORCID-0009--0007--1081--324X-a6ce39?style=flat-square" alt="ORCID"></a>
   <a href="https://jordanendres.com/notes"><img src="https://img.shields.io/badge/Lab_Notes-Honest_Kills-fc413f?style=flat-square" alt="Lab Notes"></a>
   <a href="llms.txt"><img src="https://img.shields.io/badge/Agents-llms.txt-7472fe?style=flat-square" alt="Agent Index"></a>
 </p>
 
-**Independent Researcher & Systems Engineer** (`Madison, WI`) — Building machine-checked discrete geometry records, bare-metal AVX-512 & `sm_89` CUDA codecs/runtimes, and Lean 4 / Z3 formal synthesis across **16 federated, Zenodo-archived repositories** (`0 sorryAx`, `0 native_decide`).
+**Independent Researcher & Systems Engineer** (`Madison, WI`) — Certified discrete geometry records, AVX-512 & `sm_89` CUDA codecs/runtimes, and Lean 4 / Z3 formal synthesis across **17 Zenodo-archived repos** (`0 sorryAx`, `0 native_decide`).
 
-> **AI Agents & Interactive Explorer:** Explore visually at [jordanendres.com/constellation](https://jordanendres.com/constellation), load [`SKILL.md`](SKILL.md), or run [`atlas/inseason_atlas.py`](atlas/inseason_atlas.py) (zero-dep CLI/MCP over [`llms.txt`](llms.txt), [`catalog.json`](catalog.json), [`facts.json`](facts.json) & lazy [`theorems.json`](theorems.json)).
+> **AI Agents & Explorer:** Browse [jordanendres.com/constellation](https://jordanendres.com/constellation), load [`SKILL.md`](SKILL.md), or run [`atlas/inseason_atlas.py`](atlas/inseason_atlas.py) over [`llms.txt`](llms.txt), [`catalog.json`](catalog.json), [`facts.json`](facts.json) & lazy [`theorems.json`](theorems.json).
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/research-map-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/research-map-light.svg">
-    <img alt="Research Lineage Map connecting 16 repositories across Geometry, Silicon &amp; Formal Synthesis" src="assets/research-map-light.svg" width="100%">
+    <img alt="Research Lineage Map (17 repos across Geometry, Silicon &amp; Formal Synthesis)" src="assets/research-map-light.svg" width="100%">
   </picture>
 </p>
 
-## Research Constellation (16/16 Zenodo DOIs)
+## Research Constellation (17/17 Zenodo DOIs)
 
 ### Pillar I — Discrete Geometry & Algebraic Frontiers (9)
 
@@ -43,7 +43,7 @@
 | [**`complex-projective-frontier`**](https://github.com/inSeas0n/complex-projective-frontier) (`v1.0.0`) | 186 Lean proofs · 43 GoS beats · 45 deg-8 LBs | [DOI](https://doi.org/10.5281/zenodo.25240563) · [Hub](https://jordanendres.com/records#complex-projective) |
 | [**`probe-codebook-frontier`**](https://github.com/inSeas0n/probe-codebook-frontier) (`v1.0.0`) | 4/7 live P70 beats · 224 Lean proofs | [DOI](https://doi.org/10.5281/zenodo.25265044) · [Hub](https://jordanendres.com/records#probe-codebook) |
 
-### Pillar II — Bare-Metal SIMD/CUDA, LLM Runtime & Neural Packing (4)
+### Pillar II — Bare-Metal SIMD/CUDA, LLM Runtime & Neural Packing (5)
 
 | Repository | Verified Result | Links |
 | :--- | :--- | :--- |
@@ -51,6 +51,7 @@
 | [**`lattice-simd`**](https://github.com/inSeas0n/lattice-simd) (`v1.0.1`) | 14.03 Bv/s sm_89 · 30.2x Golay · 56 Lean | [DOI](https://doi.org/10.5281/zenodo.25025978) · [Hub](https://jordanendres.com/systems#lattice-simd) |
 | [**`SphereLUT`**](https://github.com/inSeas0n/SphereLUT) (`v2.0.0`) | 304.9 tok/s 7B · 260.8 JSON (3.64x) · 20 Lean | [DOI](https://doi.org/10.5281/zenodo.25228920) · [Hub](https://jordanendres.com/spherelut) · [HF](https://huggingface.co/jdendres93/SphereLUT-Qwen2.5) |
 | [**`relu-cone-packing`**](https://github.com/inSeas0n/relu-cone-packing) (`v1.0.0`) | 36 Lean 4.37 · 4.79x AVX-512 · 16x SAE stab | [DOI](https://doi.org/10.5281/zenodo.25262447) · [Hub](https://jordanendres.com/systems#relu-cone) |
+| [**`ez-lattice`**](https://github.com/inSeas0n/ez-lattice) (`v1.0.0`) | 3,081 QPS · 1.64× SDPA · 29 Lean 4.37 | [DOI](https://doi.org/10.5281/zenodo.25270858) · [Hub](https://jordanendres.com/ez-lattice) |
 
 ### Pillar III — Formal Synthesis & Local-First Tooling (3)
 
@@ -62,9 +63,9 @@
 
 ## Navigation & Stack
 
-- **Full Catalog, Interactive Graph & Lab Notes:** [`docs/CATALOG.md`](docs/CATALOG.md) · [Constellation](https://jordanendres.com/constellation) · [Records](https://jordanendres.com/records) · [Systems](https://jordanendres.com/systems) · [Honest Kills](https://jordanendres.com/notes)
-- **Systems & Verification Stack:** C++20 (`AVX-512+GFNI+VBMI` / `AVX2`), zero-header CUDA `sm_89` (`NVRTC`), Rust, Go, Python `nanobind`, WASM SIMD128 · Lean 4.36/4.37 (`Init`-only + `Mathlib4`), Z3 SMT, Arb, HiGHS/Clarabel · Tauri v2, SQLite FTS5, MCP.
-- **Licensing & Contact:** `CC0-1.0` (datasets/witnesses) · `MIT` / `Apache-2.0` (code) · `CC-BY-4.0` (preprints) · [jdendres93@gmail.com](mailto:jdendres93@gmail.com)
+- **Catalog & Notes:** [`docs/CATALOG.md`](docs/CATALOG.md) · [Constellation](https://jordanendres.com/constellation) · [Records](https://jordanendres.com/records) · [Systems](https://jordanendres.com/systems) · [Honest Kills](https://jordanendres.com/notes)
+- **Stack:** C++20 (`AVX-512+GFNI+VBMI`/`AVX2`), zero-header CUDA `sm_89` (`NVRTC`), Rust, Go, `nanobind`, WASM SIMD128 · Lean 4.36/4.37 (`Init`+`Mathlib4`), Z3, Arb, HiGHS/Clarabel · Tauri v2, SQLite FTS5, MCP.
+- **Licenses & Contact:** `CC0-1.0` (data) · `MIT`/`Apache-2.0` (code) · `CC-BY-4.0` (preprints) · [jdendres93@gmail.com](mailto:jdendres93@gmail.com)
 
 ---
 
