@@ -1,6 +1,8 @@
 # Jordan D. Endres (@inSeas0n) — GitHub Research Constellation (llms.txt)
-# Site: https://jordanendres.com | GitHub: https://github.com/inSeas0n | HF: https://huggingface.co/jdendres93 | ORCID: https://orcid.org/0009-0007-1081-324X
-# Catalog JSON: https://raw.githubusercontent.com/inSeas0n/inSeas0n/main/catalog.json
+# Site: https://jordanendres.com | Explorer: https://jordanendres.com/constellation | GitHub: https://github.com/inSeas0n | HF: https://huggingface.co/jdendres93 | ORCID: https://orcid.org/0009-0007-1081-324X
+# Tier-1 JSON: https://raw.githubusercontent.com/inSeas0n/inSeas0n/main/catalog.json | https://raw.githubusercontent.com/inSeas0n/inSeas0n/main/facts.json
+# Tier-2 Lazy Lean Index: https://raw.githubusercontent.com/inSeas0n/inSeas0n/main/theorems.json
+# Agent Skill & Zero-Dep CLI/MCP: https://raw.githubusercontent.com/inSeas0n/inSeas0n/main/SKILL.md | atlas/inseason_atlas.py
 # Site Registry JSON: https://jordanendres.com/registry.json
 # Licenses: CC0-1.0 (data/witnesses), MIT / Apache-2.0 (code), CC-BY-4.0 (preprints)
 # AI Disclosure: Research tooling, formalization scripts, and manuscript drafts are developed with AI assistance (Gemini 4 Neon xHigh); all mathematical statements, Lean 4 / Z3 proofs, and empirical benchmarks are independently machine-verified and human-reviewed.

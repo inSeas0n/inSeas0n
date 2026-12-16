@@ -1,0 +1,188 @@
+name: Constellation Health Check
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '0 13 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-constellation:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run inseason-atlas self-test & unit tests
+        run: |
+          python3 atlas/inseason_atlas.py self-test
+          python3 -m unittest discover -s atlas -p "test_*.py" -v
+
+      - name: Validate compiled Constellation artifacts & UX budgets
+        run: |
+          python3 - <<'PY'
+          import json
+          import re
+          from pathlib import Path
+
+          root = Path(".")
+          forbidden = (
+              "analytica.gg",
+              "linkedin.com",
+              "x.com/analyticagg",
+              "youtube.com/@analytica_gg",
+              "google research",
+          )
+          text_targets = [
+              "README.md",
+              "llms.txt",
+              "SKILL.md",
+              "catalog.json",
+              "facts.json",
+              "theorems.json",
+              "docs/CATALOG.md",
+              "atlas/inseason_atlas.py",
+              "atlas/test_inseason_atlas.py",
+          ]
+          for rel in text_targets:
+              p = root / rel
+              assert p.is_file(), f"Missing required artifact: {rel}"
+              raw = p.read_bytes()
+              assert b"\r\n" not in raw, f"CRLF detected in {rel}"
+              low = raw.decode("utf-8").lower()
+              for bad in forbidden:
+                  assert bad not in low, f"Forbidden string {bad!r} found in {rel}"
+
+          readme = (root / "README.md").read_bytes()
+          assert len(readme) <= 8192, f"README.md exceeds 8192 B: {len(readme)}"
+          readme_txt = readme.decode("utf-8")
+          badges = len(re.findall(r"img\.shields\.io|badge\.svg", readme_txt))
+          assert badges <= 12, f"README.md badge count {badges} > 12"
+          assert "not affiliated with" in readme_txt.lower() and "google" in readme_txt.lower()
+
+          llms_bytes = (root / "llms.txt").read_bytes()
+          assert len(llms_bytes) <= 8192, f"llms.txt exceeds 8192 B: {len(llms_bytes)}"
+
+          skill_txt = (root / "SKILL.md").read_text(encoding="utf-8")
+          assert len(skill_txt.encode("utf-8")) <= 6500
+          assert skill_txt.startswith("---\nname: inseason-constellation\n")
+          assert "## Decision Tree" in skill_txt and "## Verification" in skill_txt
+
+          cat = json.loads((root / "catalog.json").read_text(encoding="utf-8"))
+          facts = json.loads((root / "facts.json").read_text(encoding="utf-8"))
+          thms = json.loads((root / "theorems.json").read_text(encoding="utf-8"))
+          assert cat["schema"] == "inseason-github-constellation-v1"
+          assert facts["schema"] == "inseason-facts-v1"
+          assert thms["schema"] == "inseason-theorems-v1"
+          assert len(cat["repos"]) == len(facts["repos"]) == 16
+          assert thms["total_theorems"] == len(thms["theorems"]) > 0
+          for frow in thms["files"]:
+              rel = str(frow[1])
+              assert "/neg/" not in f"/{rel.lower()}/", f"Negative control leaked: {rel}"
+              assert not re.search(r"(?:^neg|neg_|_neg|negative|Neg)", Path(rel).name), f"Neg file leaked: {rel}"
+
+          print(
+              f"ALL ARTIFACTS VALID: README={len(readme)} B ({badges} badges), "
+              f"facts={len((root / 'facts.json').read_bytes())} B, "
+              f"theorems={thms['total_theorems']} ({len((root / 'theorems.json').read_bytes())} B), "
+              f"SKILL={len(skill_txt.encode('utf-8'))} B"
+          )
+          PY
+
+      - name: Weekly live Zenodo DOI & 16-repo GitHub CI health probe
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import urllib.error
+          import urllib.request
+          from pathlib import Path
+
+          cat = json.loads(Path("catalog.json").read_text(encoding="utf-8"))
+          gh_token = os.environ.get("GITHUB_TOKEN", "")
+          summary_lines = [
+              "## Weekly Constellation Health Probe",
+              "",
+              "| Repository | Version | Zenodo API | Main CI |",
+              "| :--- | :--- | :--- | :--- |",
+          ]
+          failures = []
+
+          def http_get_json(url: str, headers: dict[str, str]) -> tuple[int, dict]:
+              req = urllib.request.Request(url, headers=headers)
+              try:
+                  with urllib.request.urlopen(req, timeout=15) as resp:
+                      return resp.status, json.loads(resp.read().decode("utf-8"))
+              except urllib.error.HTTPError as exc:
+                  return exc.code, {}
+              except Exception:
+                  return 0, {}
+
+          for r in cat["repos"]:
+              repo = r["repo"]
+              ver = r["version"]
+              doi = r.get("versionDoi", "")
+              rec_id = doi.split("zenodo.")[-1] if "zenodo." in doi else ""
+              z_status = "SKIP"
+              if rec_id:
+                  code, _ = http_get_json(
+                      f"https://zenodo.org/api/records/{rec_id}",
+                      {"User-Agent": "inseason-constellation-health/1.0", "Accept": "application/json"},
+                  )
+                  z_status = f"HTTP {code}"
+                  if code != 200:
+                      failures.append(f"{repo}: Zenodo API {rec_id} returned {code}")
+
+              gh_headers = {
+                  "User-Agent": "inseason-constellation-health/1.0",
+                  "Accept": "application/vnd.github+json",
+              }
+              if gh_token:
+                  gh_headers["Authorization"] = f"Bearer {gh_token}"
+              c_code, c_data = http_get_json(
+                  f"https://api.github.com/repos/inSeas0n/{repo}/actions/runs?branch=main&per_page=10",
+                  gh_headers,
+              )
+              ci_status = f"HTTP {c_code}"
+              if c_code == 200:
+                  runs = [
+                      run for run in c_data.get("workflow_runs", [])
+                      if "release" not in (run.get("name") or "").lower()
+                  ]
+                  if runs:
+                      latest = runs[0]
+                      ci_status = f"{latest.get('status')}/{latest.get('conclusion')}"
+                      if latest.get("conclusion") not in ("success", None):
+                          failures.append(f"{repo}: latest main CI {ci_status}")
+                  else:
+                      ci_status = "no-runs"
+              else:
+                  failures.append(f"{repo}: GitHub Actions API returned {c_code}")
+
+              summary_lines.append(f"| `{repo}` | `{ver}` | {z_status} | {ci_status} |")
+
+          report = "\n".join(summary_lines) + "\n"
+          print(report)
+          step_summary = os.environ.get("GITHUB_STEP_SUMMARY")
+          if step_summary:
+              with open(step_summary, "a", encoding="utf-8") as fh:
+                  fh.write(report)
+          if failures:
+              print("Health probe warnings:")
+              for f in failures:
+                  print(f"  - {f}")
+              raise SystemExit(1)
+          PY

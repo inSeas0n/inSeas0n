@@ -12,12 +12,12 @@
   <a href="https://huggingface.co/jdendres93"><img src="https://img.shields.io/badge/HuggingFace-%40jdendres93-ffd21e?style=flat-square" alt="HuggingFace"></a>
   <a href="https://orcid.org/0009-0007-1081-324X"><img src="https://img.shields.io/badge/ORCID-0009--0007--1081--324X-a6ce39?style=flat-square" alt="ORCID"></a>
   <a href="https://jordanendres.com/notes"><img src="https://img.shields.io/badge/Lab_Notes-Honest_Kills-fc413f?style=flat-square" alt="Lab Notes"></a>
-  <a href="llms.txt"><img src="https://img.shields.io/badge/Agents-llms.txt_%7C_catalog.json-7472fe?style=flat-square" alt="Agent Index"></a>
+  <a href="llms.txt"><img src="https://img.shields.io/badge/Agents-llms.txt-7472fe?style=flat-square" alt="Agent Index"></a>
 </p>
 
 **Independent Researcher & Systems Engineer** (`Madison, WI`) — Building machine-checked discrete geometry records, bare-metal AVX-512 & `sm_89` CUDA codecs/runtimes, and Lean 4 / Z3 formal synthesis across **16 federated, Zenodo-archived repositories** (`0 sorryAx`, `0 native_decide`).
 
-> **AI Agents:** Fetch [`llms.txt`](llms.txt) (L0 router) or [`catalog.json`](catalog.json) (typed graph with DOIs, epistemic tiers & verify commands). Full summaries & BibTeX: [`docs/CATALOG.md`](docs/CATALOG.md).
+> **AI Agents & Interactive Explorer:** Explore visually at [jordanendres.com/constellation](https://jordanendres.com/constellation), load [`SKILL.md`](SKILL.md), or run [`atlas/inseason_atlas.py`](atlas/inseason_atlas.py) (zero-dep CLI/MCP over [`llms.txt`](llms.txt), [`catalog.json`](catalog.json), [`facts.json`](facts.json) & lazy [`theorems.json`](theorems.json)).
 
 <p align="center">
   <picture>
@@ -62,7 +62,7 @@
 
 ## Navigation & Stack
 
-- **Full Abstracts, BibTeX & Honest Kills:** [`docs/CATALOG.md`](docs/CATALOG.md) · [https://jordanendres.com/notes](https://jordanendres.com/notes) · [https://jordanendres.com/records](https://jordanendres.com/records) · [https://jordanendres.com/systems](https://jordanendres.com/systems)
+- **Full Catalog, Interactive Graph & Lab Notes:** [`docs/CATALOG.md`](docs/CATALOG.md) · [Constellation](https://jordanendres.com/constellation) · [Records](https://jordanendres.com/records) · [Systems](https://jordanendres.com/systems) · [Honest Kills](https://jordanendres.com/notes)
 - **Systems & Verification Stack:** C++20 (`AVX-512+GFNI+VBMI` / `AVX2`), zero-header CUDA `sm_89` (`NVRTC`), Rust, Go, Python `nanobind`, WASM SIMD128 · Lean 4.36/4.37 (`Init`-only + `Mathlib4`), Z3 SMT, Arb, HiGHS/Clarabel · Tauri v2, SQLite FTS5, MCP.
 - **Licensing & Contact:** `CC0-1.0` (datasets/witnesses) · `MIT` / `Apache-2.0` (code) · `CC-BY-4.0` (preprints) · [jdendres93@gmail.com](mailto:jdendres93@gmail.com)
 

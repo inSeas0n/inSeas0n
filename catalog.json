@@ -1025,5 +1025,9 @@
     }
   ],
   "preprintCount": 11,
-  "siteRegistryJson": "https://jordanendres.com/registry.json"
+  "siteRegistryJson": "https://jordanendres.com/registry.json",
+  "factsJson": "https://raw.githubusercontent.com/inSeas0n/inSeas0n/main/facts.json",
+  "theoremsJson": "https://raw.githubusercontent.com/inSeas0n/inSeas0n/main/theorems.json",
+  "skillMd": "https://raw.githubusercontent.com/inSeas0n/inSeas0n/main/SKILL.md",
+  "constellationExplorer": "https://jordanendres.com/constellation"
 }

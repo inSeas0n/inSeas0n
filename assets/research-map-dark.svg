@@ -165,7 +165,7 @@
     <rect x="0" y="0" width="812" height="42" rx="10" fill="#141619" stroke="#2C313C" stroke-width="1"/>
     <rect x="10" y="8" width="4" height="26" rx="2" fill="#4C96FF"/>
     <text x="24" y="26.5" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#F0F2F5">relu-cone-packing</text>
-    <text x="186" y="26.5" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#C2C9D6">Asym SAE/MoE Packing · 4.79× AVX-512 · 2.0–5.55× LP</text>
+    <text x="198" y="26.5" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#C2C9D6">Asym SAE/MoE Packing · 4.79× AVX-512 · 2.0–5.55× LP</text>
     <text x="798" y="26.5" text-anchor="end" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#8EBCFF">v1.0.0 · 36 Lean + sm_89</text>
   </g>
   <rect x="28" y="936" width="844" height="216" rx="16" fill="#1A1C20" stroke="#424087" stroke-width="1.2"/>
