@@ -2,13 +2,13 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img alt="Jordan D. Endres — Independent Researcher: Exact Packing/Covering/Deletion-LABS/Erasure-Frames/Complex-Projective Records + 86 S3-S5 Coverings + 17 Quantizer SOTA, 14 Permanent Zenodo DOIs, 0 sorryAx" src="assets/hero-light.svg" width="100%">
+    <img alt="Jordan D. Endres — Independent Researcher: Exact Packing/Covering/Deletion-LABS/Erasure-Frames/Complex-Projective Records + 86 S3-S5 Coverings + 17 Quantizer SOTA + ReLU-Cone, 15 Permanent Zenodo DOIs, 0 sorryAx" src="assets/hero-light.svg" width="100%">
   </picture>
 </p>
 
 <p align="center">
   <a href="https://jordanendres.com"><img src="https://img.shields.io/badge/Website-jordanendres.com-1a73e8?style=flat-square&logo=googlechrome&logoColor=white" alt="jordanendres.com"></a>
-  <a href="https://jordanendres.com/papers"><img src="https://img.shields.io/badge/Preprints-9_Open_PDFs-0f9d58?style=flat-square" alt="9 Open-Access Preprints"></a>
+  <a href="https://jordanendres.com/papers"><img src="https://img.shields.io/badge/Preprints-10_Open_PDFs-0f9d58?style=flat-square" alt="10 Open-Access Preprints"></a>
   <a href="https://huggingface.co/jdendres93"><img src="https://img.shields.io/badge/HuggingFace-%40jdendres93-ffd21e?style=flat-square&logo=huggingface&logoColor=black" alt="HuggingFace jdendres93"></a>
   <a href="https://orcid.org/0009-0007-1081-324X"><img src="https://img.shields.io/badge/ORCID-0009--0007--1081--324X-a6ce39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID 0009-0007-1081-324X"></a>
   <a href="https://jordanendres.com/records"><img src="https://img.shields.io/badge/Records_%26_Verifier-Live_Hub-01ad57?style=flat-square" alt="Records and Verifier"></a>
@@ -21,7 +21,7 @@
 
 ---
 
-### At-a-Glance Research & Software Portfolio (14/14 Archived on Zenodo)
+### At-a-Glance Research & Software Portfolio (15/15 Archived on Zenodo)
 
 | Repository | Release | Zenodo Version DOI | CI Status | Licenses | Interactive Showcase |
 | :--- | :---: | :---: | :---: | :--- | :--- |
@@ -36,6 +36,7 @@
 | [**`Cone-RaBitQ`**](https://github.com/inSeas0n/Cone-RaBitQ) | [![Release](https://img.shields.io/github/v/release/inSeas0n/Cone-RaBitQ?style=flat-square&color=3085ff&label=)](https://github.com/inSeas0n/Cone-RaBitQ/releases/tag/v3.0.0) | [`10.5281/zenodo.25184750`](https://doi.org/10.5281/zenodo.25184750) | [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/Cone-RaBitQ/ci.yml?branch=main&style=flat-square&label=ci)](https://github.com/inSeas0n/Cone-RaBitQ/actions/workflows/ci.yml) | `MIT` / `CC0` / `CC-BY-4.0` | [Theorem Explorer](https://jordanendres.com/cone-rabitq) |
 | [**`lattice-simd`**](https://github.com/inSeas0n/lattice-simd) | [![Release](https://img.shields.io/github/v/release/inSeas0n/lattice-simd?style=flat-square&color=3085ff&label=)](https://github.com/inSeas0n/lattice-simd/releases/tag/v1.0.1) | [`10.5281/zenodo.25025978`](https://doi.org/10.5281/zenodo.25025978) | [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/lattice-simd/verify.yml?branch=main&style=flat-square&label=verify)](https://github.com/inSeas0n/lattice-simd/actions/workflows/verify.yml) | `MIT OR Apache-2.0` / `CC0` / `CC-BY-4.0` | [Pareto & Silicon Hub](https://jordanendres.com/systems#lattice-simd) |
 | [**`SphereLUT`**](https://github.com/inSeas0n/SphereLUT) | [![Release](https://img.shields.io/github/v/release/inSeas0n/SphereLUT?style=flat-square&color=01ad57&label=)](https://github.com/inSeas0n/SphereLUT/releases/tag/v2.0.0) | [`10.5281/zenodo.25228920`](https://doi.org/10.5281/zenodo.25228920) | [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/SphereLUT/ci.yml?branch=main&style=flat-square&label=ci)](https://github.com/inSeas0n/SphereLUT/actions/workflows/ci.yml) | `MIT OR Apache-2.0` / `CC0` / `CC-BY-4.0` | [SphereLUT Explorer](https://jordanendres.com/spherelut) |
+| [**`relu-cone-packing`**](https://github.com/inSeas0n/relu-cone-packing) | [![Release](https://img.shields.io/github/v/release/inSeas0n/relu-cone-packing?style=flat-square&color=3085ff&label=)](https://github.com/inSeas0n/relu-cone-packing/releases/tag/v1.0.0) | [`10.5281/zenodo.25262447`](https://doi.org/10.5281/zenodo.25262447) | [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/relu-cone-packing/ci.yml?branch=main&style=flat-square&label=ci)](https://github.com/inSeas0n/relu-cone-packing/actions/workflows/ci.yml) | `MIT` / `CC0-1.0` / `CC-BY-4.0` | [ReLU-Cone Hub](https://jordanendres.com/systems#relu-cone) |
 | [**`MathAbstract`**](https://github.com/inSeas0n/MathAbstract) | [![Release](https://img.shields.io/github/v/release/inSeas0n/MathAbstract?style=flat-square&color=7472fe&label=)](https://github.com/inSeas0n/MathAbstract/releases/tag/v2.0.0) | [`10.5281/zenodo.25062816`](https://doi.org/10.5281/zenodo.25062816) | [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/MathAbstract/verify.yml?branch=main&style=flat-square&label=verify)](https://github.com/inSeas0n/MathAbstract/actions/workflows/verify.yml) | `Apache-2.0` / `CC0-1.0` | [Formal Synthesis Hub](https://jordanendres.com/systems#math-abstract) |
 | [**`dred-egglog`**](https://github.com/inSeas0n/dred-egglog) | [![Release](https://img.shields.io/github/v/release/inSeas0n/dred-egglog?style=flat-square&color=01ad57&label=)](https://github.com/inSeas0n/dred-egglog/releases/tag/v1.0.0) | [`10.5281/zenodo.25168015`](https://doi.org/10.5281/zenodo.25168015) | [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/dred-egglog/ci.yml?branch=main&style=flat-square&label=ci)](https://github.com/inSeas0n/dred-egglog/actions/workflows/ci.yml) | `MIT` / `CC-BY-4.0` | [DRed-CC v2 Hub](https://jordanendres.com/systems#dred-egglog) |
 | [**`Engram`**](https://github.com/inSeas0n/Engram) | [![Release](https://img.shields.io/github/v/release/inSeas0n/Engram?style=flat-square&color=3085ff&label=)](https://github.com/inSeas0n/Engram/releases/tag/v1.0.1) | [`10.5281/zenodo.25025933`](https://doi.org/10.5281/zenodo.25025933) | [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/Engram/ci.yml?branch=main&style=flat-square&label=ci)](https://github.com/inSeas0n/Engram/actions/workflows/ci.yml) | `MIT` | [Local-First Tools](https://jordanendres.com/systems#tools) |
@@ -44,7 +45,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/research-map-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/research-map-light.svg">
-    <img alt="Research Architecture Map connecting 14 repositories across Discrete Geometry Packings, Coverings, Deletion-LABS, Erasure Frames & Complex Projective, Bare-Metal SIMD/CUDA & LLM Runtime, and Formal Synthesis & Local Tools" src="assets/research-map-light.svg" width="100%">
+    <img alt="Research Architecture Map connecting 15 repositories across Discrete Geometry Packings, Coverings, Deletion-LABS, Erasure Frames & Complex Projective, Bare-Metal SIMD/CUDA, LLM Runtime & ReLU-Cone SAE/MoE Packing, and Formal Synthesis & Local Tools" src="assets/research-map-light.svg" width="100%">
   </picture>
 </p>
 
@@ -138,7 +139,7 @@ Formally audited study of optimal line packings in complex projective space $`\m
 
 ---
 
-### Pillar II — Bare-Metal SIMD/CUDA Vector Search, Lattice Quantization & LLM Runtime
+### Pillar II — Bare-Metal SIMD/CUDA Vector Search, Lattice Quantization, LLM Runtime & SAE/MoE Packing
 
 #### 9. [Cone-RaBitQ](https://github.com/inSeas0n/Cone-RaBitQ) (`v3.0.0` · Dec 14, 2026)
 [![v3.0.0 DOI](https://img.shields.io/badge/v3.0.0_DOI-10.5281%2Fzenodo.25184750-3085ff?style=flat-square)](https://doi.org/10.5281/zenodo.25184750)
@@ -169,11 +170,20 @@ Bare-metal lattice quantization & silicon algebra on **Zen 5 AVX-512+GFNI+VBMI**
 
 Dequantization-free lattice-native LLM architecture, LDLQ-anchored Sparse-Logit Group STE QAT pipeline (`4.19M` zero-leakage tokens, `0` 32-token holdout overlaps), and standalone zero-Python, zero-dependency C++20 inference runtime (`CUDA sm_89` dynamic NVRTC + `Zen 5 AVX-512 VPERMI2W` + portable scalar fallback). Precomputes exact block inner products into compact lookup tables once per token—using **zero floating-point weight multiplications** for algebraic Kerdock `K(4)` (`8× FWHT16`) and a Lean-certified **56-byte Dual-Bent algebra**—achieving **`304.87 tok/s`** (`7B 3x K(4)` GPU `S=0`), **`249.24 tok/s`** (`7B 4x K(4)`, +45.5% faster & better WT2 PPL than `llama.cpp IQ2_XS`), **`39.72 / 72.59 tok/s`** (`7B` / `3B` 8T AVX-512 CPU), fused `sm_89` WMMA prefill (`2,127–3,259 tok/s`, zero cuBLAS), 16-split `kvhist20` FlashDecoding (`7.51×` smaller KV), built-in Qwen2.5 BPE/ChatML/OpenAI HTTP server, and **`16/16` exact 128-token FP32 parity** (`cos = 1.00000000` CUDA). **`v2.0.0` (`SpecGrammarLUT`)** follows honest KG0 falsification of truncated self-speculation (`0.720×`) with a distilled `0.6977 GiB` `Qwen2.5-0.5B 8x K(4)` draft + zero-dep C++20 Canonical-BPE Byte-DFA, deterministic `|M(s)|=1` Jump-Forward Fused `F+D`, and CRANE `<think>...</think>` phased reasoning: **`236.82 tok/s`** free-text (`1.503×` vs `v1.1`), **`260.83 tok/s`** structured JSON (**`3.12×–3.64×` faster than `llama.cpp --json-schema`** in `3.85 GiB` combined VRAM), **`50/50` (`100%`)** live valid JSON (`0` non-canonical BPE), **`+90.62 pp`** CRANE accuracy recovery (`6.25% -> 96.88%`, `N=64`), **`4/4` `TRUSTED`** live GPU `MicroOre v2` Z3 HTTP verification, **20 pure `Init`/`Std`-only Lean 4.36.0 theorems + 4 failing negative controls**, a 9-page `CC-BY-4.0` monograph, and 6 Apache-2.0 `.slm` checkpoints on HuggingFace.
 
+#### 12. [ReLU-Cone Packing (`relu-cone-packing`)](https://github.com/inSeas0n/relu-cone-packing) (`v1.0.0` · Dec 15, 2026)
+[![v1.0.0 DOI](https://img.shields.io/badge/v1.0.0_DOI-10.5281%2Fzenodo.25262447-3085ff?style=flat-square)](https://doi.org/10.5281/zenodo.25262447)
+[![Concept DOI](https://img.shields.io/badge/Concept_DOI-10.5281%2Fzenodo.25262446-5c6370?style=flat-square)](https://doi.org/10.5281/zenodo.25262446)
+[![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/relu-cone-packing/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/inSeas0n/relu-cone-packing/actions/workflows/ci.yml)
+[![Showcase](https://img.shields.io/badge/Systems_Hub-ReLU--Cone-7472fe?style=flat-square)](https://jordanendres.com/systems#relu-cone)
+[![Monograph](https://img.shields.io/badge/PDF-12_pp_CC--BY--4.0-01ad57?style=flat-square)](https://jordanendres.com/papers/relu-cone-packing)
+
+Formally verified asymmetric one-sided and $`(a,b)`$-avoiding spherical packing (`arXiv:2611.08709`) for non-negative sparse neural layers (`JumpReLU`/`BatchTopK` Sparse Autoencoders, noisy Hopfield/SDM associative memory, and overcomplete `Top-k` MoE routers): **36 pure `Init`-only Lean 4.37.0 theorems across 4 modules + `6/6` failing negative controls** (`0 sorryAx`, `0 Mathlib`, `0 Std`), **6 zero-axiom finite `(a,b)`-avoiding spherical codes** (`d = 8..32`) beating symmetric LP ceilings by `1.20×–2.00×`, and Z3 `QF_NRA` / SymPy LP certificates reproducing `47104 / 11178 / 2025` with **`2.00×–5.55×` degree-8 headroom** (`90.9%–100%` one-sided retention); zero-dependency header-only **C++20 `AVX-512`/`AVX2`/scalar** engine + `nanobind` (**`4.79×`** Gram repulsion, **`3.60×`** JumpReLU on Ryzen 7 9800X3D) and zero-`#include` **`sm_89` CUDA NVRTC** kernels achieving **`0.0` max float32 error vs. Scalar**, **`0/100,000` support mismatches**, and a **`128×` VRAM cut** at `N = 32,768` (`32 MiB` vs. `4,096 MiB`); and sealed contiguous blind-holdout benchmarks showing **`+15.5` to `+25.3 pp`** $`k = 3`$ exact recovery, **`16×` `Qwen2.5-1.5B` SAE stabilization** (`FVU 0.4183` vs. `1.5328` Random, **`0` duplicate pairs** vs. `180,612` DataSample, `p = 0.0002`), **`12.7×–32.8×` JumpReLU dead-latent suppression**, and **`2.0×–2.65×` lower MoE peak load** (`E = 128..512`) via `SigmaCone` Sinkhorn/bias calibration, with a 12-page `CC-BY-4.0` monograph.
+
 ---
 
 ### Pillar III — Formal Synthesis & Open-Source Tooling
 
-#### 12. [MathAbstract](https://github.com/inSeas0n/MathAbstract) (`v2.0.0` · Dec 10, 2026)
+#### 13. [MathAbstract](https://github.com/inSeas0n/MathAbstract) (`v2.0.0` · Dec 10, 2026)
 [![v2.0.0 DOI](https://img.shields.io/badge/v2.0.0_DOI-10.5281%2Fzenodo.25062816-7472fe?style=flat-square)](https://doi.org/10.5281/zenodo.25062816)
 [![Concept DOI](https://img.shields.io/badge/Concept_DOI-10.5281%2Fzenodo.25025981-5c6370?style=flat-square)](https://doi.org/10.5281/zenodo.25025981)
 [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/MathAbstract/verify.yml?branch=main&style=flat-square&label=Verify)](https://github.com/inSeas0n/MathAbstract/actions/workflows/verify.yml)
@@ -182,7 +192,7 @@ Dequantization-free lattice-native LLM architecture, LDLQ-anchored Sparse-Logit 
 
 Autonomous Dual-Track Mathematical Abstraction Invention Engine for **Lean 4.36.0** & **Mathlib4** combining a Rust Dependent-Telescope Slotted E-Graph Anti-Unification (`DTS-EGAU`) engine, Formal Concept Analysis (Duquenne–Guigues basis), and HiGHS MILP selection over 13,242 live Mathlib4 declarations. Produced an 11-module Mathlib4 PR-ready `SetLike.DirectedSupClosed` stack unifying **34 Mathlib4 subobject families** across 9 domains with **30 brand-new `IsCompactlyGenerated` instances** (`3 → 33`, `323` theorems, `+0` transitive imports, `v4.37` packager) plus 3 kernel-verified `SetLikeNext` modules (`InfClosed`, `MapComap`, GI-free Birkhoff–Frink, Universal Noetherian/ACC; `100` theorems — **423 total Lean 4.36.0 theorems**, `0 sorry`, `0` Batteries `#lint`), paired with an honest Phase-1 `HARD_KILL` on `Mathlib.Order.Heyting.Hom`.
 
-#### 13. [DRed-CC v2: Proof-Carrying Decremental Egglog (`dred-egglog`)](https://github.com/inSeas0n/dred-egglog) (`v1.0.0` · Dec 11, 2026)
+#### 14. [DRed-CC v2: Proof-Carrying Decremental Egglog (`dred-egglog`)](https://github.com/inSeas0n/dred-egglog) (`v1.0.0` · Dec 11, 2026)
 [![v1.0.0 DOI](https://img.shields.io/badge/v1.0.0_DOI-10.5281%2Fzenodo.25168015-01ad57?style=flat-square)](https://doi.org/10.5281/zenodo.25168015)
 [![Concept DOI](https://img.shields.io/badge/Concept_DOI-10.5281%2Fzenodo.25168014-5c6370?style=flat-square)](https://doi.org/10.5281/zenodo.25168014)
 [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/dred-egglog/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/inSeas0n/dred-egglog/actions/workflows/ci.yml)
@@ -190,7 +200,7 @@ Autonomous Dual-Track Mathematical Abstraction Invention Engine for **Lean 4.36.
 
 Zero-dependency Go implementation of **Proof-Carrying Decremental Egglog (DRed-CC v2)** combining adaptive two-tier Minimum-Rank Spanning Forest (`Rank-MSF`) dynamic connectivity (Tier-S array forest + Tier-L Sleator–Tarjan Link-Cut Trees and Treap Euler-Tour Trees), rank-stratified well-founded Delete-and-Rederive over congruence closure and bounded lattices, zero-ghost decremental proof DAG extraction (`ExplainDAG`), and standalone pure `Init`-only Lean 4.36.0 certificate emission (`EmitLeanProof`). Backed by **11 pure `Init`-only Lean 4.36.0 kernel theorems** (T1–T4, literally **zero axioms**), **3 failing negative `.lean` controls**, a **Z3 5.4.1 suite** (5 `UNSAT` theorems including Skolem `termRank` T5 + 5 explicit `SAT` counterexamples), an arXiv-ready `CC-BY-4.0` manuscript, and measured Go 1.27.4 speedups up to **5,250.7×** on 1-file leaf edits (`3.64 us` vs `19,112.7 us`) and **1,827.8×** on giant-class leaf peels (`|C| = 1,000`).
 
-#### 14. [Engram](https://github.com/inSeas0n/Engram) (`v1.0.1` · Dec 9, 2026)
+#### 15. [Engram](https://github.com/inSeas0n/Engram) (`v1.0.1` · Dec 9, 2026)
 [![v1.0.1 DOI](https://img.shields.io/badge/v1.0.1_DOI-10.5281%2Fzenodo.25025933-3085ff?style=flat-square)](https://doi.org/10.5281/zenodo.25025933)
 [![Concept DOI](https://img.shields.io/badge/Concept_DOI-10.5281%2Fzenodo.25025932-5c6370?style=flat-square)](https://doi.org/10.5281/zenodo.25025932)
 [![CI](https://img.shields.io/github/actions/workflow/status/inSeas0n/Engram/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/inSeas0n/Engram/actions/workflows/ci.yml)
