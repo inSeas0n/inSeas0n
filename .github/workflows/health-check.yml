@@ -83,7 +83,7 @@ jobs:
           assert cat["schema"] == "inseason-github-constellation-v1"
           assert facts["schema"] == "inseason-facts-v1"
           assert thms["schema"] == "inseason-theorems-v1"
-          assert len(cat["repos"]) == len(facts["repos"]) == 17
+          assert len(cat["repos"]) == len(facts["repos"]) == 23
           assert thms["total_theorems"] == len(thms["theorems"]) > 0
           for frow in thms["files"]:
               rel = str(frow[1])
@@ -98,7 +98,7 @@ jobs:
           )
           PY
 
-      - name: Weekly live Zenodo DOI & 17-repo GitHub CI health probe
+      - name: Weekly live Zenodo DOI & 23-repo GitHub CI health probe
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         continue-on-error: true
         env:

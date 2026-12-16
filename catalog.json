@@ -1,6 +1,6 @@
 {
   "schema": "inseason-github-constellation-v1",
-  "generated": "2026-12-15",
+  "generated": "2026-12-16",
   "owner": "inSeas0n",
   "author": {
     "name": "Jordan D. Endres",
@@ -47,11 +47,11 @@
     {
       "id": "formal",
       "num": "III",
-      "label": "Formal Synthesis & Local-First Tooling",
+      "label": "Formal Verification, Synthesis & Tooling",
       "short_label": "Pillar III · Formal & Tools",
       "color": "violet",
       "site_anchor": "https://jordanendres.com/systems#math-abstract",
-      "description": "Automated mathematical abstraction discovery for Mathlib4, proof-carrying decremental e-graphs, and privacy-gated MCP developer tools."
+      "description": "Pure-Init Lean 4.37.0 proof-carrying verifiers (GPU kernels, Linux eBPF, hybrid CBF shields, PQ zkML, IEEE-754 Taylor repair, qLDPC), Mathlib4 abstraction synthesis, decremental e-graphs, and local-first MCP tools."
     }
   ],
   "lineage": [
@@ -109,6 +109,26 @@
       "from": "MathAbstract",
       "to": "dred-egglog",
       "label": "e-graph synthesis -> decremental proof-carrying egglog"
+    },
+    {
+      "from": "SphereLUT",
+      "to": "zklut-frontier",
+      "label": "Dual-Bent K(4) FWHT16 -> PQ lookup-native zkML"
+    },
+    {
+      "from": "dred-egglog",
+      "to": "kernelguard-frontier",
+      "label": "DRed-CC incremental DAG -> DRed-HB GPU kernel verifier"
+    },
+    {
+      "from": "dred-egglog",
+      "to": "bpfcert-frontier",
+      "label": "decremental e-graphs -> EqSat-AI eBPF verifier"
+    },
+    {
+      "from": "safebarrier-av",
+      "to": "reltaylor-fp",
+      "label": "Clarabel exact-Q certs -> Farkas Taylor-model FP repair"
     }
   ],
   "repos": [
@@ -1024,8 +1044,8 @@
       "leanToolchain": "leanprover/lean4:v4.36.0",
       "relatedRepos": [
         "MathAbstract",
-        "Engram",
-        "SphereLUT"
+        "kernelguard-frontier",
+        "bpfcert-frontier"
       ],
       "topics": [
         "inseason-constellation",
@@ -1044,6 +1064,344 @@
         "formal/DecrementalEgglog.lean",
         "paper/main.tex",
         "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "kernelguard-frontier",
+      "registryId": "kernelguard",
+      "title": "KernelGuard: Proof-Carrying Warp-Specialized & Async GPU Kernel Verifier (Go DRed-HB + Z3 + Pure-Init Lean 4.37.0)",
+      "pillar": "formal",
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "Z3_SMT",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-15",
+      "tagline": "Proof-carrying warp-specialized GPU kernel verifier: Go DRed-HB + Z3 + Pure-Init Lean 4.37.0",
+      "headlineMetric": "32 Lean + 42 0-axiom certs · 32.8x DRed-HB · 0 FN",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/kernelguard-frontier",
+      "releaseUrl": "https://github.com/inSeas0n/kernelguard-frontier/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#kernelguard",
+      "versionDoi": "10.5281/zenodo.25271728",
+      "conceptDoi": "10.5281/zenodo.25271727",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CGO_ENABLED=0 go -C go test -v ./... && CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python -m pytest -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "relatedRepos": [
+        "dred-egglog",
+        "bpfcert-frontier",
+        "SphereLUT",
+        "Cone-RaBitQ"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "gpu-verification",
+        "cuda",
+        "happens-before",
+        "mbarrier",
+        "golang",
+        "z3",
+        "lean4"
+      ],
+      "keyPaths": [
+        "go/cmd/kernelguard/main.go",
+        "src/kernelguard/shim.py",
+        "lean/VerifyAxioms.lean",
+        "bench/phase1_audit_results.json",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "bpfcert-frontier",
+      "registryId": "bpfcert",
+      "title": "BPFCert: Proof-Carrying Linux eBPF Abstract Interpreter (tnum_step + Exact 3-Slab 5-Domain + EqSat-AI + Pure-Init Lean 4.37.0 + C++20 AVX-512 + Zero-Dep Go)",
+      "pillar": "formal",
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "Z3_SMT",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-16",
+      "tagline": "Proof-carrying Linux eBPF verifier: AVX-512 tnum_step32 + 3-slab 5-domain + EqSat-AI + Lean 4.37.0",
+      "headlineMetric": "46 Lean · 8/8 CVEs cured · 30.43x AVX-512",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/bpfcert-frontier",
+      "releaseUrl": "https://github.com/inSeas0n/bpfcert-frontier/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#bpfcert",
+      "versionDoi": "10.5281/zenodo.25272505",
+      "conceptDoi": "10.5281/zenodo.25272504",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CGO_ENABLED=0 go -C go test -v ./... && CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python -m pytest -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "relatedRepos": [
+        "kernelguard-frontier",
+        "dred-egglog",
+        "lattice-simd"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "ebpf",
+        "linux-kernel",
+        "abstract-interpretation",
+        "equality-saturation",
+        "avx512",
+        "golang",
+        "lean4"
+      ],
+      "keyPaths": [
+        "include/bpfcert/tnum_step_zmm16.hpp",
+        "go/cmd/bpfcert/main.go",
+        "src/bpfcert/shim.py",
+        "lean/VerifyAxioms.lean",
+        "bench/results/PHASE1_AUDIT_SUMMARY.md"
+      ]
+    },
+    {
+      "repo": "safebarrier-av",
+      "registryId": "safebarrier",
+      "title": "SafeBarrier-AV: Proof-Carrying Anytime-Valid Hybrid Control Barrier Shield (Pure-Init Lean 4.37.0 + Clarabel Exact-Rational LDL^T + Z3 + C++20 AVX-512)",
+      "pillar": "formal",
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_RATIONAL",
+        "Z3_SMT",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-16",
+      "tagline": "Anytime-valid hybrid Control Barrier Shield: Lean 4.37.0 + Clarabel exact-Q LDL^T + AVX-512",
+      "headlineMetric": "26 Lean + 4 certs · 0.525 us p95 (819x) · 100% DAE",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/safebarrier-av",
+      "releaseUrl": "https://github.com/inSeas0n/safebarrier-av/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#safebarrier",
+      "versionDoi": "10.5281/zenodo.25273171",
+      "conceptDoi": "10.5281/zenodo.25273170",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python -m pytest -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "relatedRepos": [
+        "reltaylor-fp",
+        "kernelguard-frontier",
+        "bpfcert-frontier",
+        "dred-egglog"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "control-barrier-functions",
+        "anytime-valid-inference",
+        "sum-of-squares",
+        "safe-control",
+        "avx512",
+        "z3",
+        "lean4"
+      ],
+      "keyPaths": [
+        "include/safebarrier/",
+        "src/safebarrier/shim.py",
+        "src/safebarrier/lean_emitter.py",
+        "lean/VerifyAxioms.lean",
+        "lean/certs/"
+      ]
+    },
+    {
+      "repo": "zklut-frontier",
+      "registryId": "zklut",
+      "title": "ZKLUT-Frontier: Proof-Carrying Post-Quantum Lookup-Native zkML (K(4) FWHT16 + WH-LogUp-GKR + F_{p^4} Affine-Combiner BaseFold + Pure-Init Lean 4.37.0)",
+      "pillar": "formal",
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "Z3_SMT",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-16",
+      "tagline": "Post-quantum lookup-native zkML: K(4) FWHT16, WH-LogUp-GKR & 104.5-bit Affine BaseFold PCS",
+      "headlineMetric": "104.5-bit PQ · 3.92x Sable-Fp8 · 24 Lean + 3 certs",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/zklut-frontier",
+      "releaseUrl": "https://github.com/inSeas0n/zklut-frontier/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#zklut",
+      "versionDoi": "10.5281/zenodo.25274222",
+      "conceptDoi": "10.5281/zenodo.25274221",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python -m pytest -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "relatedRepos": [
+        "SphereLUT",
+        "kernelguard-frontier",
+        "bpfcert-frontier",
+        "safebarrier-av"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "zkml",
+        "zero-knowledge-proofs",
+        "post-quantum-cryptography",
+        "basefold",
+        "koalabear",
+        "avx512",
+        "lean4"
+      ],
+      "keyPaths": [
+        "include/zklut/",
+        "src/zklut_frontier/shim.py",
+        "lean/VerifyAxioms.lean",
+        "lean/certs/",
+        "bench/phase1_report.md"
+      ]
+    },
+    {
+      "repo": "reltaylor-fp",
+      "registryId": "reltaylor-fp",
+      "title": "RelTaylor-FP: Proof-Carrying IEEE-754 Rounding-Aware Relational Taylor-Model Verifier and AVX-512 Numerical Repair Engine",
+      "pillar": "formal",
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_RATIONAL",
+        "Z3_SMT",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-16",
+      "tagline": "IEEE-754 relational Taylor-model verifier & AVX-512 EFT repair with exact-Q Farkas Lean certs",
+      "headlineMetric": "43 Lean + 44 certs · 7.61x FP64 · 2,237x repair",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/reltaylor-fp",
+      "releaseUrl": "https://github.com/inSeas0n/reltaylor-fp/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#reltaylor-fp",
+      "versionDoi": "10.5281/zenodo.25274884",
+      "conceptDoi": "10.5281/zenodo.25274883",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python -m pytest -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "relatedRepos": [
+        "safebarrier-av",
+        "kernelguard-frontier",
+        "bpfcert-frontier",
+        "zklut-frontier"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "floating-point-verification",
+        "ieee-754",
+        "taylor-models",
+        "numerical-repair",
+        "avx512",
+        "z3",
+        "lean4"
+      ],
+      "keyPaths": [
+        "include/reltaylor/",
+        "src/reltaylor_fp/shim.py",
+        "lean/VerifyAxioms.lean",
+        "lean/emitted/",
+        "results/phase1_report.md"
+      ]
+    },
+    {
+      "repo": "qldpc-frontier",
+      "registryId": "qldpc",
+      "title": "QLDPC-Frontier: Proof-Carrying Quantum LDPC Circuit-Distance Certification, Proxima/Cutwidth SEC Co-Design & AVX-512 ZMM16 Guided-Frontier Sliding-Window Decoder",
+      "pillar": "formal",
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "Z3_SMT",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-16",
+      "tagline": "Quantum LDPC circuit-distance certs, Proxima/Cutwidth SEC co-design & ZMM16 sliding-window decoder",
+      "headlineMetric": "17 Lean + 14 certs · 4,284 Stim parity · ZMM16",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/qldpc-frontier",
+      "releaseUrl": "https://github.com/inSeas0n/qldpc-frontier/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#qldpc",
+      "versionDoi": "10.5281/zenodo.25275054",
+      "conceptDoi": "10.5281/zenodo.25275053",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python -m pytest -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "relatedRepos": [
+        "kernelguard-frontier",
+        "bpfcert-frontier",
+        "safebarrier-av",
+        "zklut-frontier"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "quantum-error-correction",
+        "qldpc",
+        "bivariate-bicycle-codes",
+        "sliding-window-decoder",
+        "avx512",
+        "z3",
+        "lean4"
+      ],
+      "keyPaths": [
+        "include/qldpc_frontier/",
+        "src/qldpc_frontier/shim.py",
+        "lean/VerifyAxioms.lean",
+        "lean/certs/",
+        "bench/phase1_benchmark_report.md"
       ]
     },
     {

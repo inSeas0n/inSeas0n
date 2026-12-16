@@ -1,4 +1,4 @@
-# @inSeas0n Full Research Catalog (17 Archived Repositories)
+# @inSeas0n Full Research Catalog (23 Archived Repositories)
 
 Offloaded L2 reference companion to [`../README.md`](../README.md). Machine-readable graph: [`../catalog.json`](../catalog.json) · [`../llms.txt`](../llms.txt).
 
@@ -15,6 +15,10 @@ Offloaded L2 reference companion to [`../README.md`](../README.md). Machine-read
 - **`grassmannian-records`** -> **`complex-projective-frontier`**: real Gr(n,m) -> complex CP^{d-1} packings
 - **`deletion-labs-frontier`** -> **`probe-codebook-frontier`**: exact-integer CUDA search -> Z[i] MIMO radar
 - **`MathAbstract`** -> **`dred-egglog`**: e-graph synthesis -> decremental proof-carrying egglog
+- **`SphereLUT`** -> **`zklut-frontier`**: Dual-Bent K(4) FWHT16 -> PQ lookup-native zkML
+- **`dred-egglog`** -> **`kernelguard-frontier`**: DRed-CC incremental DAG -> DRed-HB GPU kernel verifier
+- **`dred-egglog`** -> **`bpfcert-frontier`**: decremental e-graphs -> EqSat-AI eBPF verifier
+- **`safebarrier-av`** -> **`reltaylor-fp`**: Clarabel exact-Q certs -> Farkas Taylor-model FP repair
 
 ---
 
@@ -422,9 +426,9 @@ Preserves spectral anisotropy in neural embeddings and LLM KV caches with 0 B le
 
 ---
 
-## Pillar III — Formal Synthesis & Local-First Tooling
+## Pillar III — Formal Verification, Synthesis & Tooling
 
-Automated mathematical abstraction discovery for Mathlib4, proof-carrying decremental e-graphs, and privacy-gated MCP developer tools.
+Pure-Init Lean 4.37.0 proof-carrying verifiers (GPU kernels, Linux eBPF, hybrid CBF shields, PQ zkML, IEEE-754 Taylor repair, qLDPC), Mathlib4 abstraction synthesis, decremental e-graphs, and local-first MCP tools.
 
 ### [MathAbstract](https://github.com/inSeas0n/MathAbstract) (`v2.0.0` · `2026-12-10`)
 
@@ -462,7 +466,7 @@ Zero-dependency Go implementation of Proof-Carrying Decremental Egglog (DRed-CC 
 
 - **Epistemic Tiers:** `LEAN_KERNEL, Z3_SMT, EMPIRICAL_BENCH`
 - **Primary Verification:** `go test -race ./... && lean -D warningAsError=true -D warn.sorry=true formal/DecrementalEgglog.lean`
-- **Related:** [`MathAbstract`](https://github.com/inSeas0n/MathAbstract), [`Engram`](https://github.com/inSeas0n/Engram), [`SphereLUT`](https://github.com/inSeas0n/SphereLUT)
+- **Related:** [`MathAbstract`](https://github.com/inSeas0n/MathAbstract), [`kernelguard-frontier`](https://github.com/inSeas0n/kernelguard-frontier), [`bpfcert-frontier`](https://github.com/inSeas0n/bpfcert-frontier)
 
 <details>
 <summary>BibTeX (dred-egglog v1.0.0)</summary>
@@ -477,6 +481,174 @@ Zero-dependency Go implementation of Proof-Carrying Decremental Egglog (DRed-CC 
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.25168015},
   url          = {https://doi.org/10.5281/zenodo.25168015}
+}
+```
+
+</details>
+
+### [kernelguard-frontier](https://github.com/inSeas0n/kernelguard-frontier) (`v1.0.0` · `2026-12-15`)
+
+**Version DOI:** [`10.5281/zenodo.25271728`](https://doi.org/10.5281/zenodo.25271728) · **Concept DOI:** [`10.5281/zenodo.25271727`](https://doi.org/10.5281/zenodo.25271727) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#kernelguard](https://jordanendres.com/systems#kernelguard)
+
+3-Stage Proof-Carrying Warp-Specialized & Async GPU Kernel Verifier (strictly 0 B GPU) combining a zero-dependency Go (CGO_ENABLED=0) incremental DRed-HB happens-before engine (32.8× p50 / 262.6× p95 speedup, 0 ghost edges), parametric Z3 SMT oracle, standalone zero-axiom Pure-Init Lean 4.37.0 certificate emitter, and 1-line Python/NVRTC drop-in compile gate. Ships 32/32 audited T1–T4 Lean meta-theory theorems, 9/9 failing negative controls, and 42/42 zero-axiom per-kernel certificates across 23 real sm_89 kernels, 6 async templates, and 13 adversarial bug classes (100% catch rate, TP=14, FP=0, TN=28, FN=0).
+
+- **Epistemic Tiers:** `LEAN_KERNEL, Z3_SMT, EMPIRICAL_BENCH`
+- **Primary Verification:** `CGO_ENABLED=0 go -C go test -v ./... && CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python -m pytest -v`
+- **Related:** [`dred-egglog`](https://github.com/inSeas0n/dred-egglog), [`bpfcert-frontier`](https://github.com/inSeas0n/bpfcert-frontier), [`SphereLUT`](https://github.com/inSeas0n/SphereLUT), [`Cone-RaBitQ`](https://github.com/inSeas0n/Cone-RaBitQ)
+
+<details>
+<summary>BibTeX (kernelguard-frontier v1.0.0)</summary>
+
+```bibtex
+@software{endres2026kernelguard,
+  author       = {Jordan D. Endres},
+  title        = {KernelGuard: Proof-Carrying Warp-Specialized \\& Async GPU Kernel Verifier (Go DRed-HB + Z3 + Pure-Init Lean 4.37.0)},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25271728},
+  url          = {https://doi.org/10.5281/zenodo.25271728}
+}
+```
+
+</details>
+
+### [bpfcert-frontier](https://github.com/inSeas0n/bpfcert-frontier) (`v1.0.0` · `2026-12-16`)
+
+**Version DOI:** [`10.5281/zenodo.25272505`](https://doi.org/10.5281/zenodo.25272505) · **Concept DOI:** [`10.5281/zenodo.25272504`](https://doi.org/10.5281/zenodo.25272504) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#bpfcert](https://jordanendres.com/systems#bpfcert)
+
+3-Stage Proof-Carrying Linux eBPF Abstract Interpreter (strictly 0 B GPU) combining header-only C++20 AVX-512 ZMM16 16-lane tnum_step32 & exact 3-slab 5-domain emptiness kernels (30.43× p50 speedup, 0/120,015 cross-engine bit mismatches), zero-dep Go (CGO_ENABLED=0) CFG/EqSat-AI verifier and zero-axiom Pure-Init Lean 4.37.0 certificate emitter, and Z3 QF_BV(64) CVE oracle. Ships 46/46 audited T1–T4 meta-theory theorems (9 empty-axiom), 9/9 failing negative controls, 14/14 zero-axiom XDP/Cilium certs eliminating 8/8 false rejections (51.2% dead-path reduction), 8/8 historical Linux eBPF CVE exploit-and-cure proofs (CVE-2020-8835 through CVE-2024-41009), and 16/16 adversarial attacks caught (0 FN).
+
+- **Epistemic Tiers:** `LEAN_KERNEL, Z3_SMT, EMPIRICAL_BENCH`
+- **Primary Verification:** `CGO_ENABLED=0 go -C go test -v ./... && CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python -m pytest -v`
+- **Related:** [`kernelguard-frontier`](https://github.com/inSeas0n/kernelguard-frontier), [`dred-egglog`](https://github.com/inSeas0n/dred-egglog), [`lattice-simd`](https://github.com/inSeas0n/lattice-simd)
+
+<details>
+<summary>BibTeX (bpfcert-frontier v1.0.0)</summary>
+
+```bibtex
+@software{endres2026bpfcert,
+  author       = {Jordan D. Endres},
+  title        = {BPFCert: Proof-Carrying Linux eBPF Abstract Interpreter (tnum\\_step + Exact 3-Slab 5-Domain + EqSat-AI + Pure-Init Lean 4.37.0 + C++20 AVX-512 + Zero-Dep Go)},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25272505},
+  url          = {https://doi.org/10.5281/zenodo.25272505}
+}
+```
+
+</details>
+
+### [safebarrier-av](https://github.com/inSeas0n/safebarrier-av) (`v1.0.0` · `2026-12-16`)
+
+**Version DOI:** [`10.5281/zenodo.25273171`](https://doi.org/10.5281/zenodo.25273171) · **Concept DOI:** [`10.5281/zenodo.25273170`](https://doi.org/10.5281/zenodo.25273170) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#safebarrier](https://jordanendres.com/systems#safebarrier)
+
+Proof-Carrying Anytime-Valid Hybrid Control Barrier Shield (strictly 0 B GPU) fusing Pure-Init Lean 4.37.0 meta-theory (26/26 audited T1–T4 theorems, 4 empty-axiom, 8/8 failing negative controls), zero-trust Clarabel conic SDP to exact-rational LDL^T to standalone Lean 4.37.0 certificate emission (4/4 verified certs, 0 polynomial residual), Z3 parametric checks, and header-only C++20 AVX-512/AVX2/scalar Dual E-Process + Spectral-MCBF QP kernels. Achieves 0.525 μs p95 fused shield latency at 64×8 (819.0× faster than 0.43 ms), 0.00% valid-null Type-I error vs 29.33% CUSUM breach (99.2% shift detection), 46.8× Spectral-MCBF speedup over Clarabel SDP, 100.0% Index-1 Power DAE safety vs 4.0% naive ODE-CBF, 0.0% unsafe VLA exits (81.7% task completion), and 10/10 red-team attacks caught.
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_RATIONAL, Z3_SMT, EMPIRICAL_BENCH`
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python -m pytest -v`
+- **Related:** [`reltaylor-fp`](https://github.com/inSeas0n/reltaylor-fp), [`kernelguard-frontier`](https://github.com/inSeas0n/kernelguard-frontier), [`bpfcert-frontier`](https://github.com/inSeas0n/bpfcert-frontier), [`dred-egglog`](https://github.com/inSeas0n/dred-egglog)
+
+<details>
+<summary>BibTeX (safebarrier-av v1.0.0)</summary>
+
+```bibtex
+@software{endres2026safebarrier,
+  author       = {Jordan D. Endres},
+  title        = {SafeBarrier-AV: Proof-Carrying Anytime-Valid Hybrid Control Barrier Shield (Pure-Init Lean 4.37.0 + Clarabel Exact-Rational LDL\\^{}T + Z3 + C++20 AVX-512)},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25273171},
+  url          = {https://doi.org/10.5281/zenodo.25273171}
+}
+```
+
+</details>
+
+### [zklut-frontier](https://github.com/inSeas0n/zklut-frontier) (`v1.0.0` · `2026-12-16`)
+
+**Version DOI:** [`10.5281/zenodo.25274222`](https://doi.org/10.5281/zenodo.25274222) · **Concept DOI:** [`10.5281/zenodo.25274221`](https://doi.org/10.5281/zenodo.25274221) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#zklut](https://jordanendres.com/systems#zklut)
+
+Proof-Carrying Post-Quantum Lookup-Native zkML engine (strictly 0 B GPU) fusing Kerdock K(4) 8× sign-twisted FWHT16 lookup linear layers, stage-collapsed Weighted-Histogram LogUp-GKR, dual-mode (open_weight and zk_blinded) KoalaBear F_{p^4} Affine-Combiner BaseFold PCS (104.48-bit PQ soundness at ρ=1/2 q=162 with 30-bit PoW vs -57.52-bit broken scalar F_{p^4}), header-only C++20 AVX-512/AVX2/scalar kernels (0 mod-p drift, bit-exact BLAKE3), Z3/SymPy 9/9 checks, 10/10 cryptographic red-team rejections, ZK KS p=0.7246 audit, and Pure-Init Lean 4.37.0 verification (24/24 T1–T4 theorems, 8/8 neg controls, 3/3 Qwen2.5 layer certs). Reaches up to 3.92× speedup vs Sable-Fp8, 2.01× vs Sable-Fp4-Affine, 16× weight-commit reduction, proves a 4,902.7× GF(2^128) carry tax, and certifies Qwen2.5-0.5B (93.65% greedy match) and Qwen2.5-7B (0.998642 cosine).
+
+- **Epistemic Tiers:** `LEAN_KERNEL, Z3_SMT, EMPIRICAL_BENCH`
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python -m pytest -v`
+- **Related:** [`SphereLUT`](https://github.com/inSeas0n/SphereLUT), [`kernelguard-frontier`](https://github.com/inSeas0n/kernelguard-frontier), [`bpfcert-frontier`](https://github.com/inSeas0n/bpfcert-frontier), [`safebarrier-av`](https://github.com/inSeas0n/safebarrier-av)
+
+<details>
+<summary>BibTeX (zklut-frontier v1.0.0)</summary>
+
+```bibtex
+@software{endres2026zklut,
+  author       = {Jordan D. Endres},
+  title        = {ZKLUT-Frontier: Proof-Carrying Post-Quantum Lookup-Native zkML (K(4) FWHT16 + WH-LogUp-GKR + F\\_{p\\^{}4} Affine-Combiner BaseFold + Pure-Init Lean 4.37.0)},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25274222},
+  url          = {https://doi.org/10.5281/zenodo.25274222}
+}
+```
+
+</details>
+
+### [reltaylor-fp](https://github.com/inSeas0n/reltaylor-fp) (`v1.0.0` · `2026-12-16`)
+
+**Version DOI:** [`10.5281/zenodo.25274884`](https://doi.org/10.5281/zenodo.25274884) · **Concept DOI:** [`10.5281/zenodo.25274883`](https://doi.org/10.5281/zenodo.25274883) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#reltaylor-fp](https://jordanendres.com/systems#reltaylor-fp)
+
+Proof-carrying IEEE-754 floating-point roundoff verifier and automated numerical repair engine (strictly 0 B GPU) combining rounding-aware Taylor models, exact-rational HiGHS/Clarabel Farkas joint-LP conflict certificates (6/6 + 6/6 projected to exact ℚ), Z3 QF_FP/QF_NRA counterexamples, header-only C++20 AVX-512/AVX2/scalar outward-rounded SIMD branch-and-bound and Boldo-Muller guarded EFT kernels (7.61× FP64 and 6.93× FP32 geomean speedups, 0 raw IEEE-754 bit mismatches across 100k+ boxes, 0 enclosure breaches), and a Pure-Init Lean 4.37.0 tower (43/43 audited T1–T4 theorems, 9/9 failing neg controls, 44/44 standalone emitted certificates). Certifies 25/25 FPBench/FPTaylor/Real2Float benchmarks (3.52× vs Interval, 1.95× vs Affine), repairs 13/13 ML/scientific kernels (3 overflows eliminated, 2,237.0× geomean error drop), and catches 12/12 adversarial soundness attacks.
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_RATIONAL, Z3_SMT, EMPIRICAL_BENCH`
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python -m pytest -v`
+- **Related:** [`safebarrier-av`](https://github.com/inSeas0n/safebarrier-av), [`kernelguard-frontier`](https://github.com/inSeas0n/kernelguard-frontier), [`bpfcert-frontier`](https://github.com/inSeas0n/bpfcert-frontier), [`zklut-frontier`](https://github.com/inSeas0n/zklut-frontier)
+
+<details>
+<summary>BibTeX (reltaylor-fp v1.0.0)</summary>
+
+```bibtex
+@software{endres2026reltaylorfp,
+  author       = {Jordan D. Endres},
+  title        = {RelTaylor-FP: Proof-Carrying IEEE-754 Rounding-Aware Relational Taylor-Model Verifier and AVX-512 Numerical Repair Engine},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25274884},
+  url          = {https://doi.org/10.5281/zenodo.25274884}
+}
+```
+
+</details>
+
+### [qldpc-frontier](https://github.com/inSeas0n/qldpc-frontier) (`v1.0.0` · `2026-12-16`)
+
+**Version DOI:** [`10.5281/zenodo.25275054`](https://doi.org/10.5281/zenodo.25275054) · **Concept DOI:** [`10.5281/zenodo.25275053`](https://doi.org/10.5281/zenodo.25275053) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#qldpc](https://jordanendres.com/systems#qldpc)
+
+Proof-carrying Quantum LDPC circuit-distance verifier, Proxima/Cutwidth syndrome-extraction-circuit (SEC) co-design compiler, and zero-dependency header-only C++20 AVX-512/AVX2/scalar ZMM16 Guided-Frontier & Sliding-Window decoder (strictly 0 B GPU). Combines a Pure-Init Lean 4.37.0 T1–T4 tower (17/17 audited theorems, 8/8 failing neg controls) with 14 standalone code/schedule certificates across BB72–BB288 and non-abelian Mitten [[300,60,14]] over C₁₀ × S₃; triple-solver exact distance parity (HiGHS, CP-SAT, Z3); Pauli-tableau Heisenberg SEC crosstalk verification catching 36/36 bad entanglements fail-closed; 4,284/4,284 exact Stim DEM mechanism parity; 100k-step bit-exact f32/f64 ZMM16 XOR-convolution parity (0.00e+00 drift); and sealed B=1 circuit-level LER benchmarks (0/160 Gross144 Y-bias fails vs 4/160 Relay-BP and 1/160 BP+OSD0) with transparent exact-DP vs heuristic latency trade-offs.
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, Z3_SMT, EMPIRICAL_BENCH`
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python -m pytest -v`
+- **Related:** [`kernelguard-frontier`](https://github.com/inSeas0n/kernelguard-frontier), [`bpfcert-frontier`](https://github.com/inSeas0n/bpfcert-frontier), [`safebarrier-av`](https://github.com/inSeas0n/safebarrier-av), [`zklut-frontier`](https://github.com/inSeas0n/zklut-frontier)
+
+<details>
+<summary>BibTeX (qldpc-frontier v1.0.0)</summary>
+
+```bibtex
+@software{endres2026qldpc,
+  author       = {Jordan D. Endres},
+  title        = {QLDPC-Frontier: Proof-Carrying Quantum LDPC Circuit-Distance Certification, Proxima/Cutwidth SEC Co-Design \\& AVX-512 ZMM16 Guided-Frontier Sliding-Window Decoder},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25275054},
+  url          = {https://doi.org/10.5281/zenodo.25275054}
 }
 ```
 

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 496" width="900" height="496" role="img" aria-labelledby="prof-hero-light-t prof-hero-light-d">
   <title id="prof-hero-light-t">Jordan D. Endres (@inSeas0n) Research Profile</title>
-  <desc id="prof-hero-light-d">Profile hero summarizing 17 Zenodo-archived public repositories across discrete geometry, bare-metal SIMD/CUDA/ML runtimes, and 1,704+ Lean 4 machine-checked proofs.</desc>
+  <desc id="prof-hero-light-d">Profile hero summarizing 23 Zenodo-archived public repositories across discrete geometry, bare-metal SIMD/CUDA/ML runtimes, and 2,000+ Lean 4 machine-checked proofs.</desc>
   <defs>
     <linearGradient id="prof-hero-light-crown" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#3085FF"/>
@@ -142,17 +142,17 @@
   <text x="226" y="55.5" font-family="'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.2" font-weight="700" letter-spacing="0.8" fill="#1557C9">INDEPENDENT RESEARCHER · MADISON, WI · @inSeas0n</text>
   <text x="198" y="106" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="-0.6" fill="#181A1D">Jordan D. Endres</text>
   <text x="198" y="139" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="18.2" font-weight="500" fill="#3B4048">Discrete Geometry Packings, Coverings &amp; Quantizers</text>
-  <text x="198" y="166" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="18.2" font-weight="500" fill="#3B4048">Bare-Metal SIMD/CUDA · Lean 4.36 &amp; Z3 Formal Synthesis</text>
+  <text x="198" y="166" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="18.2" font-weight="500" fill="#3B4048">Bare-Metal SIMD/CUDA · Lean 4.36/4.37 &amp; Z3 Formal Verifiers</text>
   <g transform="translate(32.0,200.0)">
     <rect x="0" y="0" width="410" height="80" rx="14" fill="#F3F5F8" stroke="#9CE3C8" stroke-width="1.2"/>
     <rect x="14" y="15" width="5" height="50" rx="2.5" fill="#01AD57"/>
-    <text x="32" y="38" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22.5" font-weight="800" fill="#181A1D">17 Archived Repos</text>
-    <text x="32" y="63" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.8" font-weight="600" fill="#0A7740">17 Permanent Zenodo DOIs · 100% CI</text>
+    <text x="32" y="38" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22.5" font-weight="800" fill="#181A1D">23 Archived Repos</text>
+    <text x="32" y="63" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.8" font-weight="600" fill="#0A7740">23 Permanent Zenodo DOIs · 100% CI</text>
   </g>
   <g transform="translate(458.0,200.0)">
     <rect x="0" y="0" width="410" height="80" rx="14" fill="#F3F5F8" stroke="#9CE3C8" stroke-width="1.2"/>
     <rect x="14" y="15" width="5" height="50" rx="2.5" fill="#01AD57"/>
-    <text x="32" y="38" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22.5" font-weight="800" fill="#181A1D">1,704+ Lean 4 Proofs</text>
+    <text x="32" y="38" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22.5" font-weight="800" fill="#181A1D">2,000+ Lean 4 Proofs</text>
     <text x="32" y="63" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.8" font-weight="600" fill="#0A7740">0 sorryAx · 0 native_decide · Neg Gates</text>
   </g>
   <g transform="translate(32.0,294.0)">
@@ -171,12 +171,12 @@
     <rect x="0" y="0" width="410" height="80" rx="14" fill="#F3F5F8" stroke="#C7C6FF" stroke-width="1.2"/>
     <rect x="14" y="15" width="5" height="50" rx="2.5" fill="#7472FE"/>
     <text x="32" y="38" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22.5" font-weight="800" fill="#181A1D">SIMD, CUDA &amp; ML</text>
-    <text x="32" y="63" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.8" font-weight="600" fill="#4D48D6">EZ-Lattice 3,081 QPS · 1.64× SDPA · SphereLUT</text>
+    <text x="32" y="63" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.8" font-weight="600" fill="#4D48D6">EZ-Lattice · SphereLUT · ReLU-Cone · RaBitQ</text>
   </g>
   <g transform="translate(458.0,388.0)">
     <rect x="0" y="0" width="410" height="80" rx="14" fill="#F3F5F8" stroke="#FCDFA0" stroke-width="1.2"/>
     <rect x="14" y="15" width="5" height="50" rx="2.5" fill="#E5A000"/>
-    <text x="32" y="38" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22.5" font-weight="800" fill="#181A1D">Synthesis &amp; Tools</text>
-    <text x="32" y="63" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.8" font-weight="600" fill="#945200">423 Mathlib4 · 5,251× DRed · Engram</text>
+    <text x="32" y="38" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22.5" font-weight="800" fill="#181A1D">Verifiers &amp; Synthesis</text>
+    <text x="32" y="63" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.8" font-weight="600" fill="#945200">6 Lean 4.37 Verifiers · MathAbstract · DRed</text>
   </g>
 </svg>

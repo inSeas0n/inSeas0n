@@ -42,7 +42,7 @@ class TestInseasonAtlas(unittest.TestCase):
 
     def test_tier1_eager_and_tier2_strictly_lazy(self) -> None:
         store = atlas.AtlasStore(data_dir=self.data_dir)
-        self.assertEqual(len(store.repos), 17)
+        self.assertEqual(len(store.repos), 23)
         self.assertFalse(store.theorems_loaded)
 
         # Tier-1 operations must NEVER load theorems.json
@@ -130,7 +130,7 @@ class TestInseasonAtlas(unittest.TestCase):
 
         rc, out = run_cli("lineage", "--json")
         self.assertEqual(rc, 0)
-        self.assertEqual(len(json.loads(out)["edges"]), 11)
+        self.assertEqual(len(json.loads(out)["edges"]), 15)
 
         rc, out = run_cli("verify-cmd", "Cone-RaBitQ")
         self.assertEqual(rc, 0)
