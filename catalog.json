@@ -1,0 +1,1029 @@
+{
+  "schema": "inseason-github-constellation-v1",
+  "generated": "2026-12-15",
+  "owner": "inSeas0n",
+  "author": {
+    "name": "Jordan D. Endres",
+    "role": "Independent Researcher & Systems Engineer",
+    "location": "Madison, WI",
+    "email": "jdendres93@gmail.com",
+    "site": "https://jordanendres.com",
+    "github": "https://github.com/inSeas0n",
+    "huggingface": "https://huggingface.co/jdendres93",
+    "orcid": "0009-0007-1081-324X",
+    "orcid_url": "https://orcid.org/0009-0007-1081-324X"
+  },
+  "aiDisclosure": "Research tooling, formalization scripts, and manuscript drafts are developed with AI assistance (Gemini 4 Neon xHigh); all mathematical statements, Lean 4 / Z3 proofs, and empirical benchmarks are independently machine-verified and human-reviewed.",
+  "affiliationDisclaimer": "This work is independent research by Jordan D. Endres and is not affiliated with, endorsed by, sponsored by, or officially connected to Google LLC, Google DeepMind, or Alphabet Inc. Any references to Gemini or Google products denote third-party tools used or evaluated; all trademarks belong to their respective owners.",
+  "uxBudgets": {
+    "profile_readme_max_bytes": 8192,
+    "profile_readme_max_badges": 12,
+    "repo_readme_max_bytes": 12288,
+    "repo_readme_max_paragraph_words": 100,
+    "repo_readme_max_badges": 6,
+    "repo_llms_txt_max_bytes": 2560,
+    "repo_agents_md_max_bytes": 2048,
+    "github_description_max_chars": 140
+  },
+  "pillars": [
+    {
+      "id": "geometry",
+      "num": "I",
+      "label": "Discrete Geometry & Algebraic Frontiers",
+      "short_label": "Pillar I · Geometry",
+      "color": "green",
+      "site_anchor": "https://jordanendres.com/records",
+      "description": "Certified packings, coverings, vector quantizers, and combinatorial sequences backed by exact arithmetic and pure Init-only Lean 4 proofs."
+    },
+    {
+      "id": "silicon",
+      "num": "II",
+      "label": "Bare-Metal SIMD/CUDA, LLM Runtime & Neural Packing",
+      "short_label": "Pillar II · Silicon & ML",
+      "color": "blue",
+      "site_anchor": "https://jordanendres.com/systems",
+      "description": "Algebraic geometry compiled into AVX-512+GFNI and sm_89 CUDA kernels for vector search, dequantization-free LLMs, and sparse neural dictionaries."
+    },
+    {
+      "id": "formal",
+      "num": "III",
+      "label": "Formal Synthesis & Local-First Tooling",
+      "short_label": "Pillar III · Formal & Tools",
+      "color": "violet",
+      "site_anchor": "https://jordanendres.com/systems#math-abstract",
+      "description": "Automated mathematical abstraction discovery for Mathlib4, proof-carrying decremental e-graphs, and privacy-gated MCP developer tools."
+    }
+  ],
+  "lineage": [
+    {
+      "from": "spherical-codes-records",
+      "to": "lattice-quantizer-records",
+      "label": "packing geometry -> Voronoi quantizers"
+    },
+    {
+      "from": "lattice-quantizer-records",
+      "to": "lattice-simd",
+      "label": "E8 / BW16 / Leech24 -> AVX-512 & sm_89 silicon"
+    },
+    {
+      "from": "lattice-simd",
+      "to": "Cone-RaBitQ",
+      "label": "GFNI-Golay/Leech -> 1,887 QPS vector search"
+    },
+    {
+      "from": "lattice-simd",
+      "to": "SphereLUT",
+      "label": "Dual-Bent K(4) & PTQ audit -> 0-mul LLM runtime"
+    },
+    {
+      "from": "spherical-codes-records",
+      "to": "relu-cone-packing",
+      "label": "one-sided spherical cones -> SAE & MoE routers"
+    },
+    {
+      "from": "grassmannian-records",
+      "to": "erasure-frames-frontier",
+      "label": "subspace packings -> erasure-robust frames"
+    },
+    {
+      "from": "grassmannian-records",
+      "to": "complex-projective-frontier",
+      "label": "real Gr(n,m) -> complex CP^{d-1} packings"
+    },
+    {
+      "from": "deletion-labs-frontier",
+      "to": "probe-codebook-frontier",
+      "label": "exact-integer CUDA search -> Z[i] MIMO radar"
+    },
+    {
+      "from": "MathAbstract",
+      "to": "dred-egglog",
+      "label": "e-graph synthesis -> decremental proof-carrying egglog"
+    }
+  ],
+  "repos": [
+    {
+      "repo": "grassmannian-records",
+      "registryId": "grassmannian-records",
+      "title": "Real Grassmannian Line & Subspace Packing Records",
+      "pillar": "geometry",
+      "tier": "CERTIFIED RECORD",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_RATIONAL"
+      ],
+      "version": "v3.0.0",
+      "date": "2026-12-09",
+      "tagline": "KKT-optimal real Grassmannian line & subspace packings merged into MIT Table [22]",
+      "headlineMetric": "124 MIT [22] + 10 P64 · 272 Lean proofs",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/grassmannian-records",
+      "releaseUrl": "https://github.com/inSeas0n/grassmannian-records/releases/tag/v3.0.0",
+      "homepageUrl": "https://jordanendres.com/grassmannian-records",
+      "versionDoi": "10.5281/zenodo.25024246",
+      "conceptDoi": "10.5281/zenodo.24975413",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "verify.yml",
+      "verifyCmd": "python3 verify_submission.py --check-sha256 --check-consistency",
+      "leanToolchain": "leanprover/lean4:v4.36.0",
+      "relatedRepos": [
+        "spherical-codes-records",
+        "complex-projective-frontier",
+        "erasure-frames-frontier"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-geometry",
+        "lean4-verified",
+        "formal-verification",
+        "discrete-geometry",
+        "grassmannian-packings",
+        "equiangular-lines",
+        "kkt-optimality",
+        "delsarte-bound",
+        "lean4",
+        "cc0"
+      ],
+      "keyPaths": [
+        "verify_submission.py",
+        "packings/",
+        "p64_minmaxarena/",
+        "lean/",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "spherical-codes-records",
+      "registryId": "spherical-codes-records",
+      "title": "One Hundred Five KKT-Optimal Improved Spherical Codes Across 17 Dimensions",
+      "pillar": "geometry",
+      "tier": "CERTIFIED RECORD",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_RATIONAL"
+      ],
+      "version": "v1.2.0",
+      "date": "2026-12-14",
+      "tagline": "105 KKT-locked improved spherical codes across 17 dimensions beating spherical-codes.org",
+      "headlineMetric": "105 KKT codes (17 dims) · 210 Lean proofs",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/spherical-codes-records",
+      "releaseUrl": "https://github.com/inSeas0n/spherical-codes-records/releases/tag/v1.2.0",
+      "homepageUrl": "https://jordanendres.com/records#spherical-codes",
+      "versionDoi": "10.5281/zenodo.25193555",
+      "conceptDoi": "10.5281/zenodo.25025971",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "verify.yml",
+      "verifyCmd": "python3 scripts/verify_codes.py --check-sha256",
+      "leanToolchain": "leanprover/lean4:v4.36.0",
+      "relatedRepos": [
+        "grassmannian-records",
+        "lattice-quantizer-records",
+        "relu-cone-packing"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-geometry",
+        "lean4-verified",
+        "formal-verification",
+        "spherical-codes",
+        "discrete-geometry",
+        "tammes-problem",
+        "kkt-optimality",
+        "lean4",
+        "cc0"
+      ],
+      "keyPaths": [
+        "scripts/verify_codes.py",
+        "codes/",
+        "lean/",
+        "tests/",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "lattice-covering-records",
+      "registryId": "lattice-covering-records",
+      "title": "Machine-Checked High-Dimensional Lattice Covering & Packing-Covering Records (n = 13, 15, 18, 19, 21)",
+      "pillar": "geometry",
+      "tier": "CERTIFIED RECORD",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "MATHLIB4",
+        "EXACT_RATIONAL"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-12",
+      "tagline": "8 zero-float machine-checked lattice covering & packing-covering world records (n=13..21)",
+      "headlineMetric": "8 open Θ/γ records · 168 Init + 47 Mathlib4",
+      "licenses": [
+        "MIT",
+        "CC0-1.0",
+        "CC-BY-4.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/lattice-covering-records",
+      "releaseUrl": "https://github.com/inSeas0n/lattice-covering-records/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/records#lattice-coverings",
+      "versionDoi": "10.5281/zenodo.25109001",
+      "conceptDoi": "10.5281/zenodo.25109000",
+      "preprint": {
+        "slug": "lattice-covering-records",
+        "pages": 8,
+        "page_url": "https://jordanendres.com/papers/lattice-covering-records",
+        "pdf_url": "https://jordanendres.com/papers/lattice-covering-records.pdf"
+      },
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "pytest tests/ -v && python3 verify_coverings_exact.py",
+      "leanToolchain": "leanprover/lean4:v4.36.0",
+      "relatedRepos": [
+        "high-d-spherical-coverings",
+        "lattice-quantizer-records",
+        "grassmannian-records"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-geometry",
+        "lean4-verified",
+        "formal-verification",
+        "lattice-coverings",
+        "discrete-geometry",
+        "branch-and-bound",
+        "exact-rational",
+        "lean4",
+        "mathlib4"
+      ],
+      "keyPaths": [
+        "verify_coverings_exact.py",
+        "lean_coverings/",
+        "paper/main.tex",
+        "tests/",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "high-d-spherical-coverings",
+      "registryId": "high-d-spherical-coverings",
+      "title": "Eighty-Six Exact-Verified Higher-Dimensional Spherical Coverings (S³, S⁴, S⁵)",
+      "pillar": "geometry",
+      "tier": "CERTIFIED RECORD",
+      "epistemicTiers": [
+        "EXACT_RATIONAL"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-11",
+      "tagline": "86 exact 0-drift Degree-1 Ray-Shooting spherical coverings across S3, S4, and S5",
+      "headlineMetric": "86 exact S3–S5 coverings · 12,385 simplices",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/high-d-spherical-coverings",
+      "releaseUrl": "https://github.com/inSeas0n/high-d-spherical-coverings/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/records#spherical-coverings",
+      "versionDoi": "10.5281/zenodo.25108994",
+      "conceptDoi": "10.5281/zenodo.25108993",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "python3 verify_coverings.py --check-sha256",
+      "leanToolchain": null,
+      "relatedRepos": [
+        "lattice-covering-records",
+        "spherical-codes-records",
+        "grassmannian-records"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-geometry",
+        "spherical-coverings",
+        "sphere-covering",
+        "discrete-geometry",
+        "exact-arithmetic",
+        "convex-polytopes",
+        "python",
+        "cc0"
+      ],
+      "keyPaths": [
+        "verify_coverings.py",
+        "coverings/",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "lattice-quantizer-records",
+      "registryId": "lattice-quantizer-records",
+      "title": "High-Dimensional Lattice & Periodic Quantizers: n = 17..23, Multi-Shell Deeb Proofs, Zero-MC G(NR₁₆) < G(BW₁₆) & Pure-Lean G(D₇⁺) < G(E₇*)",
+      "pillar": "geometry",
+      "tier": "NUMERICAL FRONTIER",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "ARB_RIGOROUS",
+        "FP64_MC_FRONTIER"
+      ],
+      "version": "v1.2.1",
+      "date": "2026-12-11",
+      "tagline": "High-D lattice (n=17..23) & periodic quantizers + zero-MC NR16<BW16 and D7+<E7* proofs",
+      "headlineMetric": "17 quantizer SOTA (MC) + 0-MC NR16 & D7+ proofs",
+      "licenses": [
+        "MIT",
+        "CC0-1.0",
+        "CC-BY-4.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/lattice-quantizer-records",
+      "releaseUrl": "https://github.com/inSeas0n/lattice-quantizer-records/releases/tag/v1.2.1",
+      "homepageUrl": "https://jordanendres.com/records#lattice-quantizers",
+      "versionDoi": "10.5281/zenodo.25100226",
+      "conceptDoi": "10.5281/zenodo.25025975",
+      "preprint": {
+        "slug": "lattice-quantizer-records",
+        "pages": 14,
+        "page_url": "https://jordanendres.com/papers/lattice-quantizer-records",
+        "pdf_url": "https://jordanendres.com/papers/lattice-quantizer-records.pdf"
+      },
+      "hfUrl": null,
+      "ciWorkflow": "verify.yml",
+      "verifyCmd": "python3 verify_quantizers.py --samples 32 --periodic-samples 4 --check-sha256 && pytest tests/ -q",
+      "leanToolchain": "leanprover/lean4:v4.36.0",
+      "relatedRepos": [
+        "lattice-simd",
+        "spherical-codes-records",
+        "lattice-covering-records"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-geometry",
+        "lean4-verified",
+        "formal-verification",
+        "lattice-quantizers",
+        "vector-quantization",
+        "leech-lattice",
+        "nordstrom-robinson",
+        "arb",
+        "lean4",
+        "cuda"
+      ],
+      "keyPaths": [
+        "verify_quantizers.py",
+        "multishell_deeb/",
+        "nr16_box_proof/",
+        "paper/main.tex",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "deletion-labs-frontier",
+      "registryId": "deletion-labs-frontier",
+      "title": "Deletion-Robust Low-Autocorrelation Binary Sequences: General t-Deletion Legendre Ceilings, Fresnel Chirp ζ(5) Resonance & Exact Optima Through n = 47",
+      "pillar": "geometry",
+      "tier": "CERTIFIED RECORD",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_EXHAUSTIVE",
+        "GPU_DISCOVERY"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-14",
+      "tagline": "Deletion-robust LABS (P102): Legendre/Fresnel theory, n=40..47 exact optima & 26 Lean certs",
+      "headlineMetric": "n=40..47 exact optima · F_del=3.0188 · 26 Lean",
+      "licenses": [
+        "MIT",
+        "CC0-1.0",
+        "CC-BY-4.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/deletion-labs-frontier",
+      "releaseUrl": "https://github.com/inSeas0n/deletion-labs-frontier/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/records#deletion-labs",
+      "versionDoi": "10.5281/zenodo.25193546",
+      "conceptDoi": "10.5281/zenodo.25193545",
+      "preprint": {
+        "slug": "deletion-labs-frontier",
+        "pages": 15,
+        "page_url": "https://jordanendres.com/papers/deletion-labs-frontier",
+        "pdf_url": "https://jordanendres.com/papers/deletion-labs-frontier.pdf"
+      },
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "python3 verify_all.py",
+      "leanToolchain": "leanprover/lean4:v4.36.0",
+      "relatedRepos": [
+        "probe-codebook-frontier",
+        "erasure-frames-frontier",
+        "complex-projective-frontier"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-geometry",
+        "lean4-verified",
+        "formal-verification",
+        "labs",
+        "deletion-channels",
+        "combinatorics",
+        "legendre-sequences",
+        "cuda",
+        "lean4"
+      ],
+      "keyPaths": [
+        "verify_all.py",
+        "lean/DeletionLabs.lean",
+        "cuda/",
+        "cpp/independent_shard_auditor.cpp",
+        "paper/deletion_labs.tex"
+      ]
+    },
+    {
+      "repo": "erasure-frames-frontier",
+      "registryId": "erasure-frames-frontier",
+      "title": "Erasure-Robust Measurement Frames: Grassmannian Projection Ceilings, Tightness Breaking, Exact Algebraic Optima, Lean 4 Certificates & Quantized Phase Diagrams",
+      "pillar": "geometry",
+      "tier": "CERTIFIED RECORD",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_ALGEBRAIC",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-14",
+      "tagline": "Erasure-robust measurement frames (P65): exact (d,d+2), (5,12)/(4,14) & +1.60% (5,14) record",
+      "headlineMetric": "+1.60% live P65 (5,14) · 29 Lean proofs",
+      "licenses": [
+        "MIT",
+        "CC0-1.0",
+        "CC-BY-4.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/erasure-frames-frontier",
+      "releaseUrl": "https://github.com/inSeas0n/erasure-frames-frontier/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/records#erasure-frames",
+      "versionDoi": "10.5281/zenodo.25201451",
+      "conceptDoi": "10.5281/zenodo.25201450",
+      "preprint": {
+        "slug": "erasure-frames-frontier",
+        "pages": 10,
+        "page_url": "https://jordanendres.com/papers/erasure-frames-frontier",
+        "pdf_url": "https://jordanendres.com/papers/erasure-frames-frontier.pdf"
+      },
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "uv run --no-sync pytest -v tests/test_erasure_frames.py",
+      "leanToolchain": "leanprover/lean4:v4.36.0",
+      "relatedRepos": [
+        "grassmannian-records",
+        "complex-projective-frontier",
+        "probe-codebook-frontier"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-geometry",
+        "lean4-verified",
+        "formal-verification",
+        "frame-theory",
+        "erasure-coding",
+        "grassmannian",
+        "minmax-arena",
+        "cuda",
+        "lean4"
+      ],
+      "keyPaths": [
+        "src/erasure_frames/core.py",
+        "lean/ErasureFrames.lean",
+        "lean/ErasureCertificates.lean",
+        "tests/test_erasure_frames.py",
+        "paper/erasure_frames_frontier.tex"
+      ]
+    },
+    {
+      "repo": "complex-projective-frontier",
+      "registryId": "complex-projective-frontier",
+      "title": "Complex Projective Packing Frontier: Constructive Lean 4 Bounds, Cyclotomic Gauss-Sum AMUBs, Degree-8 Delsarte-Jacobi Certificates, and Physical MIMO/QST/Sparse Recovery",
+      "pillar": "geometry",
+      "tier": "CERTIFIED RECORD",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_ALGEBRAIC",
+        "KKT_LOCKED",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-15",
+      "tagline": "CP^{d-1} packings: 186 Init Lean proofs, Z[zeta_42] AMUB, 45 deg-8 bounds & 43 GoS beats",
+      "headlineMetric": "186 Lean proofs · 43 GoS beats · 45 deg-8 LBs",
+      "licenses": [
+        "MIT",
+        "CC0-1.0",
+        "CC-BY-4.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/complex-projective-frontier",
+      "releaseUrl": "https://github.com/inSeas0n/complex-projective-frontier/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/records#complex-projective",
+      "versionDoi": "10.5281/zenodo.25240563",
+      "conceptDoi": "10.5281/zenodo.25240562",
+      "preprint": {
+        "slug": "complex-projective-frontier",
+        "pages": 9,
+        "page_url": "https://jordanendres.com/papers/complex-projective-frontier",
+        "pdf_url": "https://jordanendres.com/papers/complex-projective-frontier.pdf"
+      },
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "python3 verify_all.py",
+      "leanToolchain": "leanprover/lean4:v4.36.0",
+      "relatedRepos": [
+        "grassmannian-records",
+        "erasure-frames-frontier",
+        "probe-codebook-frontier"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-geometry",
+        "lean4-verified",
+        "formal-verification",
+        "complex-projective-packing",
+        "delsarte-bound",
+        "mutually-unbiased-bases",
+        "quantum-state-tomography",
+        "cuda",
+        "lean4"
+      ],
+      "keyPaths": [
+        "verify_all.py",
+        "lean/",
+        "cuda/",
+        "paper/complex_projective_frontier.tex",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "probe-codebook-frontier",
+      "registryId": "probe-codebook-frontier",
+      "title": "Four-Phase MIMO Radar Probe Codebook Frontier (P70): Complementary-Set Parseval Theory, Init-Only Lean 4.36.0 Certificates, SMEM sm_89 CUDA Exact-Integer Engine, and Physical MIMO/Doppler/Pilot Benchmarks",
+      "pillar": "geometry",
+      "tier": "CERTIFIED RECORD",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-15",
+      "tagline": "Four-phase Z[i] MIMO radar probe codebooks (P70): 224 Lean proofs & 4/7 live beats",
+      "headlineMetric": "4/7 live P70 beats · 224 Lean proofs",
+      "licenses": [
+        "MIT",
+        "CC0-1.0",
+        "CC-BY-4.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/probe-codebook-frontier",
+      "releaseUrl": "https://github.com/inSeas0n/probe-codebook-frontier/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/records#probe-codebook",
+      "versionDoi": "10.5281/zenodo.25265044",
+      "conceptDoi": "10.5281/zenodo.25265043",
+      "preprint": {
+        "slug": "probe-codebook-frontier",
+        "pages": 8,
+        "page_url": "https://jordanendres.com/papers/probe-codebook-frontier",
+        "pdf_url": "https://jordanendres.com/papers/probe-codebook-frontier.pdf"
+      },
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python scripts/verify_all.py",
+      "leanToolchain": "leanprover/lean4:v4.36.0",
+      "relatedRepos": [
+        "deletion-labs-frontier",
+        "complex-projective-frontier",
+        "erasure-frames-frontier"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-geometry",
+        "lean4-verified",
+        "formal-verification",
+        "mimo-radar",
+        "minmax-arena",
+        "qpsk",
+        "signal-processing",
+        "cuda",
+        "lean4"
+      ],
+      "keyPaths": [
+        "scripts/verify_all.py",
+        "lean/P70Core.lean",
+        "cuda/p70_smem_sm89.cu",
+        "paper/probe_codebook_frontier.tex",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "Cone-RaBitQ",
+      "registryId": "cone-rabitq",
+      "title": "Cone-RaBitQ v3.0.0: Spherical–Wilson Bounds, GFNI-Golay/Leech & Progressive 2xGolay",
+      "pillar": "silicon",
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "Z3_SMT",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v3.0.0",
+      "date": "2026-12-14",
+      "tagline": "Codebook-free 24D GFNI-Golay/Leech & Cone-Axis vector search (C++20, CUDA, Python, WASM)",
+      "headlineMetric": "1,887 QPS GIST-1M · 8.49 Bv/s · 61 Lean",
+      "licenses": [
+        "MIT",
+        "CC-BY-4.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/Cone-RaBitQ",
+      "releaseUrl": "https://github.com/inSeas0n/Cone-RaBitQ/releases/tag/v3.0.0",
+      "homepageUrl": "https://jordanendres.com/cone-rabitq",
+      "versionDoi": "10.5281/zenodo.25184750",
+      "conceptDoi": "10.5281/zenodo.24975817",
+      "preprint": {
+        "slug": "cone-rabitq",
+        "pages": 18,
+        "page_url": "https://jordanendres.com/papers/cone-rabitq",
+        "pdf_url": "https://jordanendres.com/papers/cone-rabitq.pdf"
+      },
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "uv run pytest proofs/ tests/ -q",
+      "leanToolchain": "leanprover/lean4:v4.36.0",
+      "relatedRepos": [
+        "lattice-simd",
+        "SphereLUT",
+        "relu-cone-packing"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-silicon",
+        "lean4-verified",
+        "formal-verification",
+        "vector-search",
+        "rabitq",
+        "avx512",
+        "cuda",
+        "cpp20",
+        "faiss",
+        "lean4"
+      ],
+      "keyPaths": [
+        "include/",
+        "proofs/lean/",
+        "python/",
+        "js/",
+        "paper/main.tex"
+      ]
+    },
+    {
+      "repo": "lattice-simd",
+      "registryId": "lattice-simd",
+      "title": "Exact-Integer NV/HNV (E₈, BW₁₆, Λ₂₄) & Alien Silicon GFNI/VBMI/lop3 Algebra",
+      "pillar": "silicon",
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "Z3_SMT",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.1",
+      "date": "2026-12-09",
+      "tagline": "Bare-metal AVX-512+GFNI & sm_89 CUDA lattice codecs (E8/BW16/Leech24) + Z3/Lean proofs",
+      "headlineMetric": "14.03 Bv/s sm_89 · 30.2x Golay · 56 Lean",
+      "licenses": [
+        "MIT OR Apache-2.0",
+        "CC0-1.0",
+        "CC-BY-4.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/lattice-simd",
+      "releaseUrl": "https://github.com/inSeas0n/lattice-simd/releases/tag/v1.0.1",
+      "homepageUrl": "https://jordanendres.com/systems#lattice-simd",
+      "versionDoi": "10.5281/zenodo.25025978",
+      "conceptDoi": "10.5281/zenodo.25025977",
+      "preprint": {
+        "slug": "lattice-simd",
+        "pages": 6,
+        "page_url": "https://jordanendres.com/papers/lattice-simd",
+        "pdf_url": "https://jordanendres.com/papers/lattice-simd.pdf"
+      },
+      "hfUrl": null,
+      "ciWorkflow": "verify.yml",
+      "verifyCmd": "uv run python verify_lattice_simd.py --check-sha256 --check-lean && uv run pytest tests/ -q",
+      "leanToolchain": "leanprover/lean4:v4.36.0",
+      "relatedRepos": [
+        "lattice-quantizer-records",
+        "Cone-RaBitQ",
+        "SphereLUT"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-silicon",
+        "lean4-verified",
+        "formal-verification",
+        "lattice-quantization",
+        "avx512",
+        "gfni",
+        "cuda",
+        "leech-lattice",
+        "lean4",
+        "z3"
+      ],
+      "keyPaths": [
+        "verify_lattice_simd.py",
+        "docs/lattice_llm_ptq_audit.md",
+        "lean/",
+        "paper/main.tex",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "SphereLUT",
+      "registryId": "spherelut",
+      "title": "SphereLUT & SpecGrammarLUT: Zero-Mul K(4) LLM, Speculative Pairing & Verified JSON/CRANE",
+      "pillar": "silicon",
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "Z3_SMT",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v2.0.0",
+      "date": "2026-12-15",
+      "tagline": "Zero-multiply K(4) lattice-native LLM runtime with speculative JSON-Schema & CRANE decoding",
+      "headlineMetric": "304.9 tok/s 7B · 260.8 JSON (3.64x) · 20 Lean",
+      "licenses": [
+        "MIT OR Apache-2.0",
+        "CC0-1.0",
+        "CC-BY-4.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/SphereLUT",
+      "releaseUrl": "https://github.com/inSeas0n/SphereLUT/releases/tag/v2.0.0",
+      "homepageUrl": "https://jordanendres.com/spherelut",
+      "versionDoi": "10.5281/zenodo.25228920",
+      "conceptDoi": "10.5281/zenodo.25168960",
+      "preprint": {
+        "slug": "spherelut",
+        "pages": 9,
+        "page_url": "https://jordanendres.com/papers/spherelut",
+        "pdf_url": "https://jordanendres.com/papers/spherelut.pdf"
+      },
+      "hfUrl": "https://huggingface.co/jdendres93/SphereLUT-Qwen2.5",
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "cmake -S . -B build -DCMAKE_BUILD_TYPE=Release && cmake --build build -j && pytest tests/ -q",
+      "leanToolchain": "leanprover/lean4:v4.36.0",
+      "relatedRepos": [
+        "lattice-simd",
+        "Cone-RaBitQ",
+        "relu-cone-packing"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-silicon",
+        "lean4-verified",
+        "formal-verification",
+        "llm-quantization",
+        "inference-engine",
+        "kerdock-code",
+        "avx512",
+        "cuda",
+        "cpp20",
+        "lean4"
+      ],
+      "keyPaths": [
+        "runtime/",
+        "lean/",
+        "hf/SHA256SUMS.txt",
+        "paper/main.tex",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "relu-cone-packing",
+      "registryId": "relu-cone-packing",
+      "title": "ReLU-Cone: Asymmetric One-Sided & (a,b)-Avoiding Spherical Packing for Sparse Autoencoders & MoE Routers",
+      "pillar": "silicon",
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "Z3_SMT",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-15",
+      "tagline": "Asymmetric one-sided spherical packing for Sparse Autoencoders & overcomplete MoE routers",
+      "headlineMetric": "36 Lean 4.37 · 4.79x AVX-512 · 16x SAE stab",
+      "licenses": [
+        "MIT",
+        "CC0-1.0",
+        "CC-BY-4.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/relu-cone-packing",
+      "releaseUrl": "https://github.com/inSeas0n/relu-cone-packing/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#relu-cone",
+      "versionDoi": "10.5281/zenodo.25262447",
+      "conceptDoi": "10.5281/zenodo.25262446",
+      "preprint": {
+        "slug": "relu-cone-packing",
+        "pages": 12,
+        "page_url": "https://jordanendres.com/papers/relu-cone-packing",
+        "pdf_url": "https://jordanendres.com/papers/relu-cone-packing.pdf"
+      },
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python scripts/verify_all.py",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "relatedRepos": [
+        "spherical-codes-records",
+        "Cone-RaBitQ",
+        "SphereLUT"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-silicon",
+        "lean4-verified",
+        "formal-verification",
+        "sparse-autoencoders",
+        "mixture-of-experts",
+        "mechanistic-interpretability",
+        "spherical-codes",
+        "avx512",
+        "cuda",
+        "lean4"
+      ],
+      "keyPaths": [
+        "scripts/verify_all.py",
+        "include/",
+        "cuda/",
+        "lean/",
+        "paper/relu_cone_frontier.tex"
+      ]
+    },
+    {
+      "repo": "MathAbstract",
+      "registryId": "math-abstract",
+      "title": "MathAbstract: Autonomous Concept Invention (DirectedSupClosed + SetLikeNext)",
+      "pillar": "formal",
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "MATHLIB4",
+        "EMPIRICAL_SYNTHESIS"
+      ],
+      "version": "v2.0.0",
+      "date": "2026-12-10",
+      "tagline": "Autonomous abstraction invention for Lean 4 / Mathlib4 unifying 34 subobject families",
+      "headlineMetric": "423 Lean thms · 34 Mathlib4 families · +30 CG",
+      "licenses": [
+        "Apache-2.0",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/MathAbstract",
+      "releaseUrl": "https://github.com/inSeas0n/MathAbstract/releases/tag/v2.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#math-abstract",
+      "versionDoi": "10.5281/zenodo.25062816",
+      "conceptDoi": "10.5281/zenodo.25025981",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "verify.yml",
+      "verifyCmd": "cargo test --release && uv run pytest tests/ -q && uv run python -m mathabstract.pr_packager --audit",
+      "leanToolchain": "leanprover/lean4:v4.36.0",
+      "relatedRepos": [
+        "dred-egglog",
+        "Engram",
+        "lattice-covering-records"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "mathlib4",
+        "automated-theorem-proving",
+        "e-graphs",
+        "anti-unification",
+        "rust",
+        "lean4"
+      ],
+      "keyPaths": [
+        "src/",
+        "lean/",
+        "tests/",
+        "mathabstract/"
+      ]
+    },
+    {
+      "repo": "dred-egglog",
+      "registryId": "dred-egglog",
+      "title": "DRed-CC v2: Proof-Carrying Decremental Egglog & Pure Init-Only Lean 4 Emitter",
+      "pillar": "formal",
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "Z3_SMT",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-11",
+      "tagline": "Zero-dep Go proof-carrying decremental egglog with Rank-MSF connectivity & 0-axiom Lean certs",
+      "headlineMetric": "5,251x leaf speedup · 11 0-axiom Lean + Z3",
+      "licenses": [
+        "MIT",
+        "CC-BY-4.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/dred-egglog",
+      "releaseUrl": "https://github.com/inSeas0n/dred-egglog/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#dred-egglog",
+      "versionDoi": "10.5281/zenodo.25168015",
+      "conceptDoi": "10.5281/zenodo.25168014",
+      "preprint": {
+        "slug": "dred-egglog",
+        "pages": 7,
+        "page_url": "https://jordanendres.com/papers/dred-egglog",
+        "pdf_url": "https://jordanendres.com/papers/dred-egglog.pdf"
+      },
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "go test -race ./... && lean -D warningAsError=true -D warn.sorry=true formal/DecrementalEgglog.lean",
+      "leanToolchain": "leanprover/lean4:v4.36.0",
+      "relatedRepos": [
+        "MathAbstract",
+        "Engram",
+        "SphereLUT"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "egglog",
+        "e-graphs",
+        "congruence-closure",
+        "golang",
+        "lean4",
+        "z3"
+      ],
+      "keyPaths": [
+        "pkg/",
+        "formal/DecrementalEgglog.lean",
+        "paper/main.tex",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "Engram",
+      "registryId": "engram",
+      "title": "Engram: Local-First Working-Memory Markdown Rail & Quiet MCP Whispers",
+      "pillar": "formal",
+      "tier": "OPEN-SOURCE TOOL",
+      "epistemicTiers": [
+        "SYSTEM_SOFTWARE"
+      ],
+      "version": "v1.0.1",
+      "date": "2026-12-09",
+      "tagline": "Local-first Tauri v2 Live Markdown scratchpad & privacy-gated Rust MCP companion",
+      "headlineMetric": "Tauri v2 · SQLite FTS5 · Wall-5 Rust MCP",
+      "licenses": [
+        "MIT"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/Engram",
+      "releaseUrl": "https://github.com/inSeas0n/Engram/releases/tag/v1.0.1",
+      "homepageUrl": "https://jordanendres.com/systems#tools",
+      "versionDoi": "10.5281/zenodo.25025933",
+      "conceptDoi": "10.5281/zenodo.25025932",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "cargo test --workspace --offline && npx tsc --noEmit",
+      "leanToolchain": null,
+      "relatedRepos": [
+        "MathAbstract",
+        "dred-egglog"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "mcp",
+        "model-context-protocol",
+        "local-first",
+        "tauri-v2",
+        "rust",
+        "sqlite",
+        "fts5",
+        "markdown"
+      ],
+      "keyPaths": [
+        "crates/engram-core/",
+        "crates/engram-mcp/",
+        "src/",
+        "AGENTS.md"
+      ]
+    }
+  ],
+  "preprintCount": 11,
+  "siteRegistryJson": "https://jordanendres.com/registry.json"
+}
