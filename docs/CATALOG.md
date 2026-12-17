@@ -1,4 +1,4 @@
-# @inSeas0n Full Research Catalog (36 Archived Repositories)
+# @inSeas0n Full Research Catalog (40 Archived Repositories)
 
 Offloaded L2 reference companion to [`../README.md`](../README.md). Machine-readable index: [`../llms.txt`](../llms.txt) · [`../llms-full.txt`](../llms-full.txt) · [`../catalog.json`](../catalog.json).
 
@@ -31,6 +31,10 @@ Offloaded L2 reference companion to [`../README.md`](../README.md). Machine-read
 - **`safebarrier-av`** -> **`costcert-frontier`**: Clarabel exact-Q Farkas -> WCET & CoreFi real-time cost certifier
 - **`safebarrier-av`** -> **`probcert-frontier`**: exact-Q certificate emitters -> signed probabilistic loop & Bezoutian certifier
 - **`dred-egglog`** -> **`eqabscert-frontier`**: decremental e-graphs -> flow-sensitive abstract-interp EqSat & B-hyperpaths
+- **`Cone-RaBitQ`** -> **`vistacert-frontier`**: verifiable ANN & multiset conservation -> 2,144x semantic-facet RAG
+- **`lattice-simd`** -> **`simdcert-frontier`**: AVX-512+GFNI intrinsics -> cross-ISA SIMD, GFNI AES & MLIR certifier
+- **`bpfcert-frontier`** -> **`typeconfguard-frontier`**: boundary soundness -> MCP/contract type-confusion & graded effects
+- **`sqlcert-frontier`** -> **`chopcert-frontier`**: SQL integrity constraints -> trigger-aware chopping & Lipton movers
 
 ---
 
@@ -604,6 +608,62 @@ Proof-carrying BPE tokenization and grammar-aligned constrained-decoding certifi
 
 </details>
 
+### [vistacert-frontier](https://github.com/inSeas0n/vistacert-frontier) (`v1.0.0` · `2026-12-16` · `simd-cuda-search`)
+
+**Version DOI:** [`10.5281/zenodo.25315662`](https://doi.org/10.5281/zenodo.25315662) · **Concept DOI:** [`10.5281/zenodo.25315661`](https://doi.org/10.5281/zenodo.25315661) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#vistacert](https://jordanendres.com/systems#vistacert)
+
+Proof-carrying verifiable Random Projection Forest (RPF) ANN index synthesis with folded-PCA adjoints, KoalaBear prime-field multiset record conservation, certified top-k candidate dominance, and 40-byte overflow-safe online max-shifted softmax semantic-facet RAG aggregation backed by 86 Pure-Init Lean 4.37.0 theorems (0 Classical.choice, 10 failing negative controls) and 15/15 Z3 checks. Delivers 24/24 4-way parity, 24/24 (100%) Hippo facet recall at 0.0 max error (vs. 9/24 global top-k), 2,144.5× AVX-512F L2 top-k / 1,628.0× RPF / 1,301.0× O(1) facet maintenance, and 12/12 red-team defenses strictly at 0 B GPU.
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, Z3_SMT, EMPIRICAL_BENCH`
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v`
+- **Related:** [`Cone-RaBitQ`](https://github.com/inSeas0n/Cone-RaBitQ), [`ez-lattice`](https://github.com/inSeas0n/ez-lattice), [`lattice-simd`](https://github.com/inSeas0n/lattice-simd), [`simdcert-frontier`](https://github.com/inSeas0n/simdcert-frontier)
+
+<details>
+<summary>BibTeX (vistacert-frontier v1.0.0)</summary>
+
+```bibtex
+@software{endres2026vistacert,
+  author       = {Jordan D. Endres},
+  title        = {VISTACert: Proof-Carrying Verifiable ANN Index Synthesis, Multiset Record Conservation, and Certified Online Softmax Semantic-Facet RAG Aggregation},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25315662},
+  url          = {https://doi.org/10.5281/zenodo.25315662}
+}
+```
+
+</details>
+
+### [simdcert-frontier](https://github.com/inSeas0n/simdcert-frontier) (`v1.0.0` · `2026-12-16` · `simd-cuda-search`)
+
+**Version DOI:** [`10.5281/zenodo.25315668`](https://doi.org/10.5281/zenodo.25315668) · **Concept DOI:** [`10.5281/zenodo.25315667`](https://doi.org/10.5281/zenodo.25315667) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#simdcert](https://jordanendres.com/systems#simdcert)
+
+Proof-carrying cross-ISA SIMD translation, Zen 5 GFNI / Fixsliced AES-128 cryptographic MIR, and MLIR CPU nano-kernel certifier backed by 78 Pure-Init Lean 4.37.0 theorems (0 Classical.choice, 10 failing negative controls) and 23/23 Z3 QF_BV/QF_FP/QF_LIA checks. Delivers 26/26 4-way parity, 38.61 GiB/s GFNI affine throughput, 2.75 GiB/s constant-time ZMM GFNI AES-128 passing 2/2 FIPS-197 KATs, 33.39 GFLOPS zero-FMA GEMM, read-only audits of 2,613 lattice-simd intrinsics and hippo_premise_simd.wasm, and 12/12 red-team blocks strictly at 0 B GPU.
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, Z3_SMT, EMPIRICAL_BENCH`
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v`
+- **Related:** [`lattice-simd`](https://github.com/inSeas0n/lattice-simd), [`kernelguard-frontier`](https://github.com/inSeas0n/kernelguard-frontier), [`codeccert-frontier`](https://github.com/inSeas0n/codeccert-frontier), [`vistacert-frontier`](https://github.com/inSeas0n/vistacert-frontier)
+
+<details>
+<summary>BibTeX (simdcert-frontier v1.0.0)</summary>
+
+```bibtex
+@software{endres2026simdcert,
+  author       = {Jordan D. Endres},
+  title        = {SIMDCert: Proof-Carrying Cross-ISA SIMD Translation, Zen 5 GFNI / Fixsliced Crypto MIR \\& MLIR CPU Nano-Kernel Certifier},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25315668},
+  url          = {https://doi.org/10.5281/zenodo.25315668}
+}
+```
+
+</details>
+
 ---
 
 ## Pillar III — Formal Verification, Synthesis & Tooling
@@ -1053,6 +1113,62 @@ Proof-carrying flow-sensitive abstract-interpretation equality saturation and lo
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.25314335},
   url          = {https://doi.org/10.5281/zenodo.25314335}
+}
+```
+
+</details>
+
+### [typeconfguard-frontier](https://github.com/inSeas0n/typeconfguard-frontier) (`v1.0.0` · `2026-12-16` · `systems-hardware-verifiers`)
+
+**Version DOI:** [`10.5281/zenodo.25315660`](https://doi.org/10.5281/zenodo.25315660) · **Concept DOI:** [`10.5281/zenodo.25315659`](https://doi.org/10.5281/zenodo.25315659) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#typeconfguard](https://jordanendres.com/systems#typeconfguard)
+
+Proof-carrying real-ideal type-confusion security verifier for MCP tool boundaries and smart contracts unified with flexibly graded effect trees over typed partially ordered monoids, backed by 78 Pure-Init Lean 4.37.0 theorems (0 Classical.choice, 10 failing negative controls) and 5/5 Z3 algebraic laws + 6/6 witnesses. Delivers 28/28 4-way bit-exact parity, read-only audit of 100/100 live MCP schemas, 991.47 Mchecks/s (128.14×) AVX-512F boundary checking, and 12/12 fail-closed red-team defenses strictly at 0 B GPU.
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, Z3_SMT, EMPIRICAL_BENCH`
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v`
+- **Related:** [`bpfcert-frontier`](https://github.com/inSeas0n/bpfcert-frontier), [`kernelguard-frontier`](https://github.com/inSeas0n/kernelguard-frontier), [`datalog-guard-frontier`](https://github.com/inSeas0n/datalog-guard-frontier), [`weakmemcert-frontier`](https://github.com/inSeas0n/weakmemcert-frontier)
+
+<details>
+<summary>BibTeX (typeconfguard-frontier v1.0.0)</summary>
+
+```bibtex
+@software{endres2026typeconfguard,
+  author       = {Jordan D. Endres},
+  title        = {TypeConfGuard: Proof-Carrying MCP \\& Smart-Contract Type-Confusion Security, Real-Ideal Emulation \\& Flexibly Graded Effect Tree Certifier},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25315660},
+  url          = {https://doi.org/10.5281/zenodo.25315660}
+}
+```
+
+</details>
+
+### [chopcert-frontier](https://github.com/inSeas0n/chopcert-frontier) (`v1.0.0` · `2026-12-16` · `egraphs-data-prob-tools`)
+
+**Version DOI:** [`10.5281/zenodo.25315670`](https://doi.org/10.5281/zenodo.25315670) · **Concept DOI:** [`10.5281/zenodo.25315669`](https://doi.org/10.5281/zenodo.25315669) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#chopcert](https://jordanendres.com/systems#chopcert)
+
+Proof-carrying certifier for trigger-aware transaction chopping, selfish-model query containment under integrity constraints, and induction-reduction Lipton mover linearizability, backed by 79 Pure-Init Lean 4.37.0 theorems (0 Classical.choice, 10 failing negative controls) and 5/5 Z3 checks. Delivers 19/19 4-way bit-exact parity, 24/24 OLTP/IR workload certifications, read-only audit of 25/25 local SQLite databases, up to 111.04× AVX-512F bitmatrix SC-cycle speedup, and 12/12 fail-closed red-team defenses strictly at 0 B GPU.
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, Z3_SMT, EMPIRICAL_BENCH`
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v`
+- **Related:** [`sqlcert-frontier`](https://github.com/inSeas0n/sqlcert-frontier), [`datalog-guard-frontier`](https://github.com/inSeas0n/datalog-guard-frontier), [`weakmemcert-frontier`](https://github.com/inSeas0n/weakmemcert-frontier), [`eqabscert-frontier`](https://github.com/inSeas0n/eqabscert-frontier)
+
+<details>
+<summary>BibTeX (chopcert-frontier v1.0.0)</summary>
+
+```bibtex
+@software{endres2026chopcert,
+  author       = {Jordan D. Endres},
+  title        = {ChopCert: Proof-Carrying Trigger-Aware Transaction Chopping, Selfish-Model Query Containment \\& Induction-Reduction Concurrency Certifier},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25315670},
+  url          = {https://doi.org/10.5281/zenodo.25315670}
 }
 ```
 

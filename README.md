@@ -2,7 +2,7 @@
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
 <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-<img alt="Jordan D. Endres (@inSeas0n) — 36 Repos" src="assets/hero-light.svg" width="100%">
+<img alt="Jordan D. Endres (@inSeas0n) — 40 Repos" src="assets/hero-light.svg" width="100%">
 </picture>
 </p>
 
@@ -15,21 +15,21 @@
 <a href="llms.txt"><img src="https://img.shields.io/badge/Agents-llms.txt-7472fe?style=flat-square" alt="Agent Index"></a>
 </p>
 
-**Independent Researcher & Systems Engineer** (`Madison, WI`) — Certified discrete geometry, AVX-512/`sm_89` CUDA codecs & LLMs, and Pure-`Init` Lean 4/Z3 verification (**36 Zenodo repos**, `0 sorryAx`).
+**Independent Researcher & Systems Engineer** (`Madison, WI`) — Certified discrete geometry, AVX-512/`sm_89` CUDA codecs & LLMs, and Pure-`Init` Lean 4/Z3 verification (**40 Zenodo repos**, `0 sorryAx`).
 
-> **Explorer & Full Index:** [Constellation (36 Repos)](https://jordanendres.com/constellation) · [Full Catalog](docs/CATALOG.md) · [SKILL.md](SKILL.md) · [inseason_atlas.py](atlas/inseason_atlas.py) · [llms.txt](llms.txt) · [llms-full.txt](llms-full.txt) · [catalog.json](catalog.json) · [facts.json](facts.json) · [theorems.json](theorems.json)
+> **Explorer & Full Index:** [Constellation (40 Repos)](https://jordanendres.com/constellation) · [Full Catalog](docs/CATALOG.md) · [SKILL.md](SKILL.md) · [inseason_atlas.py](atlas/inseason_atlas.py) · [llms.txt](llms.txt) · [llms-full.txt](llms-full.txt) · [catalog.json](catalog.json) · [facts.json](facts.json) · [theorems.json](theorems.json)
 
 <p align="center">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/research-map-dark.svg">
 <source media="(prefers-color-scheme: light)" srcset="assets/research-map-light.svg">
-<img alt="Research Lineage Map (36 Repos)" src="assets/research-map-light.svg" width="100%">
+<img alt="Research Lineage Map (40 Repos)" src="assets/research-map-light.svg" width="100%">
 </picture>
 </p>
 
-## Flagship Showcase (15 Flagships · 36/36 Zenodo DOIs · 8 Sub-Tracks)
+## Flagship Showcase (15 Flagships · 40/40 Zenodo DOIs · 8 Sub-Tracks)
 
-Browse all **36** repositories, DOIs, verification commands, and BibTeX in [docs/CATALOG.md](docs/CATALOG.md), [llms-full.txt](llms-full.txt), or the interactive [Constellation Explorer](https://jordanendres.com/constellation).
+Browse all **40** repositories, DOIs, verification commands, and BibTeX in [docs/CATALOG.md](docs/CATALOG.md), [llms-full.txt](llms-full.txt), or the interactive [Constellation Explorer](https://jordanendres.com/constellation).
 
 ### Pillar I — [Discrete Geometry & Algebraic Frontiers](https://jordanendres.com/records) (9 Repos · 2 Sub-Tracks)
 
@@ -43,9 +43,9 @@ Browse all **36** repositories, DOIs, verification commands, and BibTeX in [docs
 | [lattice-quantizer-records](https://github.com/inSeas0n/lattice-quantizer-records) [v1.2.1](https://doi.org/10.5281/zenodo.25100226) | 17 quantizer SOTA (MC) + 0-MC NR16 & D7+ proofs |
 | [complex-projective-frontier](https://github.com/inSeas0n/complex-projective-frontier) [v1.0.0](https://doi.org/10.5281/zenodo.25240563) | 186 Lean proofs · 43 GoS beats · 45 deg-8 LBs |
 
-### Pillar II — [Bare-Metal SIMD/CUDA, LLM Runtime & Neural Packing](https://jordanendres.com/systems) (11 Repos · 3 Sub-Tracks)
+### Pillar II — [Bare-Metal SIMD/CUDA, LLM Runtime & Neural Packing](https://jordanendres.com/systems) (13 Repos · 3 Sub-Tracks)
 
-**Sub-Tracks:** `SIMD, CUDA & Search` (3) · `LLM Runtime & Inference` (4) · `Neural & Tensor Compilers` (4) — [All 11 in CATALOG](docs/CATALOG.md)
+**Sub-Tracks:** `SIMD, CUDA & Search` (5) · `LLM Runtime & Inference` (4) · `Neural & Tensor Compilers` (4) — [All 13 in CATALOG](docs/CATALOG.md)
 
 | Flagship Repo | Verified Result |
 |---|---|
@@ -55,9 +55,9 @@ Browse all **36** repositories, DOIs, verification commands, and BibTeX in [docs
 | [ez-lattice](https://github.com/inSeas0n/ez-lattice) [v1.0.0](https://doi.org/10.5281/zenodo.25270858) | 3,081 QPS · 1.64× SDPA · 29 Lean 4.37 |
 | [grassmann-lora](https://github.com/inSeas0n/grassmann-lora) [v1.0.0](https://doi.org/10.5281/zenodo.25275842) | 112 Lean 4.37 (0 choice) · -68.7%..-87.1% LoRA interf · 2.000 bpd SafeKV (+36.1 dB) |
 
-### Pillar III — [Formal Verification, Synthesis & Tooling](https://jordanendres.com/systems#math-abstract) (16 Repos · 3 Sub-Tracks)
+### Pillar III — [Formal Verification, Synthesis & Tooling](https://jordanendres.com/systems#math-abstract) (18 Repos · 3 Sub-Tracks)
 
-**Sub-Tracks:** `Systems & Hardware Verifiers` (5) · `Math, Crypto & Numeric` (5) · `E-Graphs, Data, Prob & Tools` (6) — [All 16 in CATALOG](docs/CATALOG.md)
+**Sub-Tracks:** `Systems & Hardware Verifiers` (6) · `Math, Crypto & Numeric` (5) · `E-Graphs, Data, Prob & Tools` (7) — [All 18 in CATALOG](docs/CATALOG.md)
 
 | Flagship Repo | Verified Result |
 |---|---|

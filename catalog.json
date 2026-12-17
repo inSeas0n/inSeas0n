@@ -228,6 +228,26 @@
       "from": "dred-egglog",
       "to": "eqabscert-frontier",
       "label": "decremental e-graphs -> flow-sensitive abstract-interp EqSat & B-hyperpaths"
+    },
+    {
+      "from": "Cone-RaBitQ",
+      "to": "vistacert-frontier",
+      "label": "verifiable ANN & multiset conservation -> 2,144x semantic-facet RAG"
+    },
+    {
+      "from": "lattice-simd",
+      "to": "simdcert-frontier",
+      "label": "AVX-512+GFNI intrinsics -> cross-ISA SIMD, GFNI AES & MLIR certifier"
+    },
+    {
+      "from": "bpfcert-frontier",
+      "to": "typeconfguard-frontier",
+      "label": "boundary soundness -> MCP/contract type-confusion & graded effects"
+    },
+    {
+      "from": "sqlcert-frontier",
+      "to": "chopcert-frontier",
+      "label": "SQL integrity constraints -> trigger-aware chopping & Lipton movers"
     }
   ],
   "repos": [
@@ -2486,6 +2506,238 @@
         "src/eqabscert/",
         "csrc/eqabscert_core.cpp",
         "proofs/symbolic/",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "vistacert-frontier",
+      "registryId": "vistacert",
+      "title": "VISTACert: Proof-Carrying Verifiable ANN Index Synthesis, Multiset Record Conservation, and Certified Online Softmax Semantic-Facet RAG Aggregation",
+      "pillar": "silicon",
+      "subtrack": "simd-cuda-search",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "Z3_SMT",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-16",
+      "tagline": "Proof-carrying verifiable ANN index synthesis, multiset conservation & semantic-facet RAG certifier",
+      "headlineMetric": "86 Lean 4.37 · 2,144.5× L2 / 1,628× RPF · 24/24 RAG",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/vistacert-frontier",
+      "releaseUrl": "https://github.com/inSeas0n/vistacert-frontier/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#vistacert",
+      "versionDoi": "10.5281/zenodo.25315662",
+      "conceptDoi": "10.5281/zenodo.25315661",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "relatedRepos": [
+        "Cone-RaBitQ",
+        "ez-lattice",
+        "lattice-simd",
+        "simdcert-frontier"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-silicon",
+        "lean4-verified",
+        "formal-verification",
+        "vector-search",
+        "ann-index",
+        "rag",
+        "avx512",
+        "z3",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/VerifyAxioms.lean",
+        "src/vistacert/",
+        "csrc/vistacert_core.cpp",
+        "proofs/",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "simdcert-frontier",
+      "registryId": "simdcert",
+      "title": "SIMDCert: Proof-Carrying Cross-ISA SIMD Translation, Zen 5 GFNI / Fixsliced Crypto MIR & MLIR CPU Nano-Kernel Certifier",
+      "pillar": "silicon",
+      "subtrack": "simd-cuda-search",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "Z3_SMT",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-16",
+      "tagline": "Proof-carrying cross-ISA SIMD translation, Zen 5 GFNI crypto MIR & MLIR CPU nano-kernel certifier",
+      "headlineMetric": "78 Lean 4.37 · 38.61 GiB/s GFNI · 2.75 GiB/s AES-128",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/simdcert-frontier",
+      "releaseUrl": "https://github.com/inSeas0n/simdcert-frontier/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#simdcert",
+      "versionDoi": "10.5281/zenodo.25315668",
+      "conceptDoi": "10.5281/zenodo.25315667",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "relatedRepos": [
+        "lattice-simd",
+        "kernelguard-frontier",
+        "codeccert-frontier",
+        "vistacert-frontier"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-silicon",
+        "lean4-verified",
+        "formal-verification",
+        "simd",
+        "gfni",
+        "avx512",
+        "cryptography",
+        "mlir",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/VerifyAxioms.lean",
+        "src/simdcert/",
+        "csrc/simdcert_avx512.cpp",
+        "proofs/",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "typeconfguard-frontier",
+      "registryId": "typeconfguard",
+      "title": "TypeConfGuard: Proof-Carrying MCP & Smart-Contract Type-Confusion Security, Real-Ideal Emulation & Flexibly Graded Effect Tree Certifier",
+      "pillar": "formal",
+      "subtrack": "systems-hardware-verifiers",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "Z3_SMT",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-16",
+      "tagline": "Proof-carrying MCP & smart-contract type-confusion security & flexibly graded effect-tree certifier",
+      "headlineMetric": "78 Lean 4.37 · 991.47 Mchecks/s (128.1×) · 100 MCP",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/typeconfguard-frontier",
+      "releaseUrl": "https://github.com/inSeas0n/typeconfguard-frontier/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#typeconfguard",
+      "versionDoi": "10.5281/zenodo.25315660",
+      "conceptDoi": "10.5281/zenodo.25315659",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "relatedRepos": [
+        "bpfcert-frontier",
+        "kernelguard-frontier",
+        "datalog-guard-frontier",
+        "weakmemcert-frontier"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "type-safety",
+        "effect-systems",
+        "mcp-security",
+        "avx512",
+        "z3",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/VerifyAxioms.lean",
+        "src/typeconfguard/",
+        "csrc/typeconfguard_core.cpp",
+        "proofs/",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "chopcert-frontier",
+      "registryId": "chopcert",
+      "title": "ChopCert: Proof-Carrying Trigger-Aware Transaction Chopping, Selfish-Model Query Containment & Induction-Reduction Concurrency Certifier",
+      "pillar": "formal",
+      "subtrack": "egraphs-data-prob-tools",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "Z3_SMT",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-16",
+      "tagline": "Proof-carrying trigger-aware transaction chopping, query containment & Lipton-mover concurrency certifier",
+      "headlineMetric": "79 Lean 4.37 · 111.04× AVX-512F · 25 SQLite DBs",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/chopcert-frontier",
+      "releaseUrl": "https://github.com/inSeas0n/chopcert-frontier/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#chopcert",
+      "versionDoi": "10.5281/zenodo.25315670",
+      "conceptDoi": "10.5281/zenodo.25315669",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "relatedRepos": [
+        "sqlcert-frontier",
+        "datalog-guard-frontier",
+        "weakmemcert-frontier",
+        "eqabscert-frontier"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "transactions",
+        "concurrency",
+        "query-containment",
+        "avx512",
+        "z3",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/VerifyAxioms.lean",
+        "src/chopcert/",
+        "csrc/chopcert_avx512.cpp",
+        "proofs/",
         "SHA256SUMS.txt"
       ]
     }

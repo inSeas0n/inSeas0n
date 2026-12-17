@@ -9,7 +9,7 @@
 # AI Disclosure: Research tooling, formalization scripts, and manuscript drafts are developed with AI assistance (Gemini 4 Neon xHigh); all mathematical statements, Lean 4 / Z3 proofs, and empirical benchmarks are independently machine-verified and human-reviewed.
 # Affiliation Disclaimer: This work is independent research by Jordan D. Endres and is not affiliated with, endorsed by, sponsored by, or officially connected to Google LLC, Google DeepMind, Alphabet Inc., or Springer Nature / Nature Portfolio. Preprints are self-published independent technical reports; any references to Gemini or Google products denote third-party tools used or evaluated, and all trademarks belong to their respective owners.
 
-## All Repositories (36/36 Zenodo-Archived; format: repo | ver | pillar/subtrack | flagship | tiers | DOI | headline)
+## All Repositories (40/40 Zenodo-Archived; format: repo | ver | pillar/subtrack | flagship | tiers | DOI | headline)
 - grassmannian-records | v3.0.0 | geometry/packing-codes | flagship | [LEAN_KERNEL,EXACT_RATIONAL] | doi:10.5281/zenodo.25024246 | 124 MIT [22] + 10 P64 · 272 Lean proofs
 - spherical-codes-records | v1.2.0 | geometry/packing-codes | flagship | [LEAN_KERNEL,EXACT_RATIONAL] | doi:10.5281/zenodo.25193555 | 105 KKT codes (17 dims) · 210 Lean proofs
 - lattice-covering-records | v1.0.0 | geometry/coverings-quantizers | flagship | [LEAN_KERNEL,MATHLIB4,EXACT_RATIONAL] | doi:10.5281/zenodo.25109001 | 8 open Θ/γ records · 168 Init + 47 Mathlib4
@@ -46,6 +46,10 @@
 - costcert-frontier | v1.0.0 | formal/systems-hardware-verifiers | track | [LEAN_KERNEL,EXACT_RATIONAL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25314326 | 89 Lean 4.37 · 1,421.2× AVX-512F · 0.049 µs
 - probcert-frontier | v1.0.0 | formal/egraphs-data-prob-tools | track | [LEAN_KERNEL,EXACT_RATIONAL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25314332 | 210 Lean 4.37 · 2,702× poly · 1,582× Bellman
 - eqabscert-frontier | v1.0.0 | formal/egraphs-data-prob-tools | track | [LEAN_KERNEL,EXACT_INTEGER,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25314335 | 89 Lean 4.37 · 3,275.9× AVX-512F · 105.2× DRed
+- vistacert-frontier | v1.0.0 | silicon/simd-cuda-search | track | [LEAN_KERNEL,EXACT_INTEGER,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25315662 | 86 Lean 4.37 · 2,144.5× L2 / 1,628× RPF · 24/24 RAG
+- simdcert-frontier | v1.0.0 | silicon/simd-cuda-search | track | [LEAN_KERNEL,EXACT_INTEGER,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25315668 | 78 Lean 4.37 · 38.61 GiB/s GFNI · 2.75 GiB/s AES-128
+- typeconfguard-frontier | v1.0.0 | formal/systems-hardware-verifiers | track | [LEAN_KERNEL,EXACT_INTEGER,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25315660 | 78 Lean 4.37 · 991.47 Mchecks/s (128.1×) · 100 MCP
+- chopcert-frontier | v1.0.0 | formal/egraphs-data-prob-tools | track | [LEAN_KERNEL,EXACT_INTEGER,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25315670 | 79 Lean 4.37 · 111.04× AVX-512F · 25 SQLite DBs
 
 ## Cross-Repo Lineage
 - spherical-codes-records -> lattice-quantizer-records: packing geometry -> Voronoi quantizers
@@ -75,6 +79,10 @@
 - safebarrier-av -> costcert-frontier: Clarabel exact-Q Farkas -> WCET & CoreFi real-time cost certifier
 - safebarrier-av -> probcert-frontier: exact-Q certificate emitters -> signed probabilistic loop & Bezoutian certifier
 - dred-egglog -> eqabscert-frontier: decremental e-graphs -> flow-sensitive abstract-interp EqSat & B-hyperpaths
+- Cone-RaBitQ -> vistacert-frontier: verifiable ANN & multiset conservation -> 2,144x semantic-facet RAG
+- lattice-simd -> simdcert-frontier: AVX-512+GFNI intrinsics -> cross-ISA SIMD, GFNI AES & MLIR certifier
+- bpfcert-frontier -> typeconfguard-frontier: boundary soundness -> MCP/contract type-confusion & graded effects
+- sqlcert-frontier -> chopcert-frontier: SQL integrity constraints -> trigger-aware chopping & Lipton movers
 
 ## Deep Reference
 - Full GitHub Catalog & BibTeX: https://github.com/inSeas0n/inSeas0n/blob/main/docs/CATALOG.md
