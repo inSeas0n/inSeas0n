@@ -138,6 +138,7 @@ class AtlasStore:
                     " ".join(r.get("topics", [])),
                     " ".join(r.get("epistemic_tiers", [])),
                     r.get("pillar", ""),
+                    r.get("subtrack", ""),
                     r.get("summary", ""),
                     preprint_title,
                     preprint_kw,
@@ -440,7 +441,9 @@ class AtlasStore:
 
     def run_self_test(self) -> dict[str, Any]:
         checks: list[str] = []
-        assert len(self.repos) >= 1, "facts.json contains zero repos"
+        cat_repos = self._catalog.get("repos", [])
+        assert len(self.repos) >= 24, f"facts.json repo count unexpectedly low: {len(self.repos)}"
+        assert len(self.repos) == len(cat_repos), f"catalog/facts mismatch: {len(cat_repos)} vs {len(self.repos)}"
         checks.append(f"tier1_repos={len(self.repos)}")
         assert not self.theorems_loaded, "theorems.json must remain lazy before theorem queries"
         checks.append("lazy_before_theorems=true")
@@ -476,7 +479,7 @@ class AtlasStore:
 MCP_TOOLS: list[dict[str, Any]] = [
     {
         "name": "atlas_search",
-        "description": "Search @inSeas0n's 24 Zenodo-archived repos, typed claims, and honest kills (Tier-1 BM25, eager).",
+        "description": "Search @inSeas0n's Zenodo-archived repos, typed claims, and honest kills (Tier-1 BM25, eager).",
         "inputSchema": {
             "type": "object",
             "properties": {

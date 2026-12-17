@@ -42,7 +42,9 @@ class TestInseasonAtlas(unittest.TestCase):
 
     def test_tier1_eager_and_tier2_strictly_lazy(self) -> None:
         store = atlas.AtlasStore(data_dir=self.data_dir)
-        self.assertEqual(len(store.repos), 26)
+        cat = json.loads((self.data_dir / "catalog.json").read_text(encoding="utf-8"))
+        self.assertGreaterEqual(len(store.repos), 26)
+        self.assertEqual(len(store.repos), len(cat["repos"]))
         self.assertFalse(store.theorems_loaded)
 
         # Tier-1 operations must NEVER load theorems.json
@@ -130,11 +132,21 @@ class TestInseasonAtlas(unittest.TestCase):
 
         rc, out = run_cli("lineage", "--json")
         self.assertEqual(rc, 0)
-        self.assertEqual(len(json.loads(out)["edges"]), 17)
+        self.assertGreaterEqual(len(json.loads(out)["edges"]), 17)
 
         rc, out = run_cli("verify-cmd", "Cone-RaBitQ")
         self.assertEqual(rc, 0)
         self.assertIn("pytest", out)
+
+    def test_llms_full_and_catalog_cross_invariants(self) -> None:
+        store = atlas.AtlasStore(data_dir=self.data_dir)
+        cat_md = (self.data_dir / "docs" / "CATALOG.md").read_text(encoding="utf-8")
+        llms_full = self.data_dir / "llms-full.txt"
+        llms_full_txt = llms_full.read_text(encoding="utf-8") if llms_full.is_file() else ""
+        for r in store.repos:
+            self.assertIn(r["repo"], cat_md)
+            if llms_full_txt:
+                self.assertIn(r["repo"], llms_full_txt)
 
     def test_mcp_stdio_ndjson_roundtrip_live_subprocess(self) -> None:
         requests = [

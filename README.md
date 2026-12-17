@@ -2,7 +2,7 @@
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
 <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-<img alt="Jordan D. Endres (@inSeas0n) — 26 Repos" src="assets/hero-light.svg" width="100%">
+<img alt="Jordan D. Endres (@inSeas0n) — 36 Repos" src="assets/hero-light.svg" width="100%">
 </picture>
 </p>
 
@@ -15,60 +15,57 @@
 <a href="llms.txt"><img src="https://img.shields.io/badge/Agents-llms.txt-7472fe?style=flat-square" alt="Agent Index"></a>
 </p>
 
-**Independent Researcher & Systems Engineer** (`Madison, WI`) — Certified discrete geometry, AVX-512/`sm_89` CUDA codecs & LLMs, and Lean 4/Z3 verification (**26 Zenodo repos**, `0 sorryAx`).
+**Independent Researcher & Systems Engineer** (`Madison, WI`) — Certified discrete geometry, AVX-512/`sm_89` CUDA codecs & LLMs, and Pure-`Init` Lean 4/Z3 verification (**36 Zenodo repos**, `0 sorryAx`).
 
-> **Explorer & Agents:** [Constellation](https://jordanendres.com/constellation) · [SKILL.md](SKILL.md) · [inseason_atlas.py](atlas/inseason_atlas.py) · [llms.txt](llms.txt) · [catalog.json](catalog.json) · [facts.json](facts.json) · [theorems.json](theorems.json)
+> **Explorer & Full Index:** [Constellation (36 Repos)](https://jordanendres.com/constellation) · [Full Catalog](docs/CATALOG.md) · [SKILL.md](SKILL.md) · [inseason_atlas.py](atlas/inseason_atlas.py) · [llms.txt](llms.txt) · [llms-full.txt](llms-full.txt) · [catalog.json](catalog.json) · [facts.json](facts.json) · [theorems.json](theorems.json)
 
 <p align="center">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/research-map-dark.svg">
 <source media="(prefers-color-scheme: light)" srcset="assets/research-map-light.svg">
-<img alt="Research Lineage Map (26 Repos)" src="assets/research-map-light.svg" width="100%">
+<img alt="Research Lineage Map (36 Repos)" src="assets/research-map-light.svg" width="100%">
 </picture>
 </p>
 
-## Research Constellation (26/26 Zenodo DOIs)
+## Flagship Showcase (15 Flagships · 36/36 Zenodo DOIs · 8 Sub-Tracks)
 
-### Pillar I — [Discrete Geometry & Algebraic Frontiers](https://jordanendres.com/records) (9)
+Browse all **36** repositories, DOIs, verification commands, and BibTeX in [docs/CATALOG.md](docs/CATALOG.md), [llms-full.txt](llms-full.txt), or the interactive [Constellation Explorer](https://jordanendres.com/constellation).
 
-| Repo | Verified Result |
+### Pillar I — [Discrete Geometry & Algebraic Frontiers](https://jordanendres.com/records) (9 Repos · 2 Sub-Tracks)
+
+**Sub-Tracks:** `Packing & Codes` (5) · `Coverings & Quantizers` (4) — [All 9 in CATALOG](docs/CATALOG.md)
+
+| Flagship Repo | Verified Result |
 |---|---|
 | [grassmannian-records](https://github.com/inSeas0n/grassmannian-records) [v3.0.0](https://doi.org/10.5281/zenodo.25024246) | 124 MIT [22] + 10 P64 · 272 Lean proofs |
 | [spherical-codes-records](https://github.com/inSeas0n/spherical-codes-records) [v1.2.0](https://doi.org/10.5281/zenodo.25193555) | 105 KKT codes (17 dims) · 210 Lean proofs |
 | [lattice-covering-records](https://github.com/inSeas0n/lattice-covering-records) [v1.0.0](https://doi.org/10.5281/zenodo.25109001) | 8 open Θ/γ records · 168 Init + 47 Mathlib4 |
-| [high-d-spherical-coverings](https://github.com/inSeas0n/high-d-spherical-coverings) [v1.0.0](https://doi.org/10.5281/zenodo.25108994) | 86 exact S3–S5 coverings · 12,385 simplices |
 | [lattice-quantizer-records](https://github.com/inSeas0n/lattice-quantizer-records) [v1.2.1](https://doi.org/10.5281/zenodo.25100226) | 17 quantizer SOTA (MC) + 0-MC NR16 & D7+ proofs |
-| [deletion-labs-frontier](https://github.com/inSeas0n/deletion-labs-frontier) [v1.0.0](https://doi.org/10.5281/zenodo.25193546) | n=40..47 exact optima · F_del=3.0188 · 26 Lean |
-| [erasure-frames-frontier](https://github.com/inSeas0n/erasure-frames-frontier) [v1.0.0](https://doi.org/10.5281/zenodo.25201451) | +1.60% live P65 (5,14) · 29 Lean proofs |
 | [complex-projective-frontier](https://github.com/inSeas0n/complex-projective-frontier) [v1.0.0](https://doi.org/10.5281/zenodo.25240563) | 186 Lean proofs · 43 GoS beats · 45 deg-8 LBs |
-| [probe-codebook-frontier](https://github.com/inSeas0n/probe-codebook-frontier) [v1.0.0](https://doi.org/10.5281/zenodo.25265044) | 4/7 live P70 beats · 224 Lean proofs |
 
-### Pillar II — [Bare-Metal SIMD/CUDA, LLM Runtime & Neural Packing](https://jordanendres.com/systems) (7)
+### Pillar II — [Bare-Metal SIMD/CUDA, LLM Runtime & Neural Packing](https://jordanendres.com/systems) (11 Repos · 3 Sub-Tracks)
 
-| Repo | Verified Result |
+**Sub-Tracks:** `SIMD, CUDA & Search` (3) · `LLM Runtime & Inference` (4) · `Neural & Tensor Compilers` (4) — [All 11 in CATALOG](docs/CATALOG.md)
+
+| Flagship Repo | Verified Result |
 |---|---|
 | [Cone-RaBitQ](https://github.com/inSeas0n/Cone-RaBitQ) [v3.0.0](https://doi.org/10.5281/zenodo.25184750) | 1,887 QPS GIST-1M · 8.49 Bv/s · 61 Lean |
-| [lattice-simd](https://github.com/inSeas0n/lattice-simd) [v1.0.1](https://doi.org/10.5281/zenodo.25025978) | 14.03 Bv/s sm_89 · 30.2x Golay · 56 Lean |
 | [SphereLUT](https://github.com/inSeas0n/SphereLUT) [v2.0.0](https://doi.org/10.5281/zenodo.25228920) · [HF](https://huggingface.co/jdendres93/SphereLUT-Qwen2.5) | 304.9 tok/s 7B · 260.8 JSON (3.64x) · 20 Lean |
 | [relu-cone-packing](https://github.com/inSeas0n/relu-cone-packing) [v1.0.0](https://doi.org/10.5281/zenodo.25262447) | 36 Lean 4.37 · 4.79x AVX-512 · 16x SAE stab |
 | [ez-lattice](https://github.com/inSeas0n/ez-lattice) [v1.0.0](https://doi.org/10.5281/zenodo.25270858) | 3,081 QPS · 1.64× SDPA · 29 Lean 4.37 |
 | [grassmann-lora](https://github.com/inSeas0n/grassmann-lora) [v1.0.0](https://doi.org/10.5281/zenodo.25275842) | 112 Lean 4.37 (0 choice) · -68.7%..-87.1% LoRA interf · 2.000 bpd SafeKV (+36.1 dB) |
-| [cover-ttc](https://github.com/inSeas0n/cover-ttc) [v1.0.0](https://doi.org/10.5281/zenodo.25280144) | 21 Lean 4.37 · 49.43x AVX-512 CELF · Qwen-0.5B GSM8K +17.2 pp |
 
-### Pillar III — [Formal Verification, Synthesis & Tooling](https://jordanendres.com/systems#math-abstract) (10)
+### Pillar III — [Formal Verification, Synthesis & Tooling](https://jordanendres.com/systems#math-abstract) (16 Repos · 3 Sub-Tracks)
 
-| Repo | Verified Result |
+**Sub-Tracks:** `Systems & Hardware Verifiers` (5) · `Math, Crypto & Numeric` (5) · `E-Graphs, Data, Prob & Tools` (6) — [All 16 in CATALOG](docs/CATALOG.md)
+
+| Flagship Repo | Verified Result |
 |---|---|
 | [MathAbstract](https://github.com/inSeas0n/MathAbstract) [v2.0.0](https://doi.org/10.5281/zenodo.25062816) | 423 Lean thms · 34 Mathlib4 families · +30 CG |
 | [dred-egglog](https://github.com/inSeas0n/dred-egglog) [v1.0.0](https://doi.org/10.5281/zenodo.25168015) | 5,251x leaf speedup · 11 0-axiom Lean + Z3 |
 | [kernelguard-frontier](https://github.com/inSeas0n/kernelguard-frontier) [v1.0.0](https://doi.org/10.5281/zenodo.25271728) | 32 Lean + 42 0-axiom certs · 32.8x DRed-HB · 0 FN |
 | [bpfcert-frontier](https://github.com/inSeas0n/bpfcert-frontier) [v1.0.0](https://doi.org/10.5281/zenodo.25272505) | 46 Lean · 8/8 CVEs cured · 30.43x AVX-512 |
-| [safebarrier-av](https://github.com/inSeas0n/safebarrier-av) [v1.0.0](https://doi.org/10.5281/zenodo.25273171) | 26 Lean + 4 certs · 0.525 us p95 (819x) · 100% DAE |
-| [zklut-frontier](https://github.com/inSeas0n/zklut-frontier) [v1.0.0](https://doi.org/10.5281/zenodo.25274222) | 104.5-bit PQ · 3.92x Sable-Fp8 · 24 Lean + 3 certs |
-| [reltaylor-fp](https://github.com/inSeas0n/reltaylor-fp) [v1.0.0](https://doi.org/10.5281/zenodo.25274884) | 43 Lean + 44 certs · 7.61x FP64 · 2,237x repair |
-| [qldpc-frontier](https://github.com/inSeas0n/qldpc-frontier) [v1.0.0](https://doi.org/10.5281/zenodo.25275054) | 17 Lean + 14 certs · 4,284 Stim parity · ZMM16 |
 | [ckks-slot-compiler](https://github.com/inSeas0n/ckks-slot-compiler) [v1.0.0](https://doi.org/10.5281/zenodo.25276496) | 51 Lean 4.37 + 7 neg · DRed-CC v2 + HiGHS==CP-SAT · 21 sm_89 |
-| [Engram](https://github.com/inSeas0n/Engram) [v1.0.1](https://doi.org/10.5281/zenodo.25025933) | Tauri v2 · SQLite FTS5 · Wall-5 Rust MCP |
 
 ## Stack & Licenses
 

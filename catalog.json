@@ -23,7 +23,8 @@
     "repo_readme_max_badges": 6,
     "repo_llms_txt_max_bytes": 2560,
     "repo_agents_md_max_bytes": 2048,
-    "github_description_max_chars": 140
+    "github_description_max_chars": 140,
+    "profile_llms_txt_max_bytes": 8192
   },
   "pillars": [
     {
@@ -33,7 +34,17 @@
       "short_label": "Pillar I · Geometry",
       "color": "green",
       "site_anchor": "https://jordanendres.com/records",
-      "description": "Certified packings, coverings, vector quantizers, and combinatorial sequences backed by exact arithmetic and pure Init-only Lean 4 proofs."
+      "description": "Certified packings, coverings, vector quantizers, and combinatorial sequences backed by exact arithmetic and pure Init-only Lean 4 proofs.",
+      "subtracks": [
+        {
+          "id": "packing-codes",
+          "label": "Packing & Codes"
+        },
+        {
+          "id": "coverings-quantizers",
+          "label": "Coverings & Quantizers"
+        }
+      ]
     },
     {
       "id": "silicon",
@@ -42,7 +53,21 @@
       "short_label": "Pillar II · Silicon & ML",
       "color": "blue",
       "site_anchor": "https://jordanendres.com/systems",
-      "description": "Algebraic geometry compiled into AVX-512+GFNI and sm_89 CUDA kernels for vector search, dequantization-free LLMs, sparse neural dictionaries, and Grassmannian multi-LoRA / SafeKV protection."
+      "description": "Algebraic geometry compiled into AVX-512+GFNI and sm_89 CUDA kernels for vector search, dequantization-free LLMs, sparse neural dictionaries, and Grassmannian multi-LoRA / SafeKV protection.",
+      "subtracks": [
+        {
+          "id": "simd-cuda-search",
+          "label": "SIMD, CUDA & Search"
+        },
+        {
+          "id": "llm-runtime-inference",
+          "label": "LLM Runtime & Inference"
+        },
+        {
+          "id": "neural-tensor-compilers",
+          "label": "Neural & Tensor Compilers"
+        }
+      ]
     },
     {
       "id": "formal",
@@ -51,7 +76,21 @@
       "short_label": "Pillar III · Formal & Tools",
       "color": "violet",
       "site_anchor": "https://jordanendres.com/systems#math-abstract",
-      "description": "Pure-Init Lean 4.37.0 proof-carrying verifiers (GPU kernels, Linux eBPF, hybrid CBF shields, PQ zkML, IEEE-754 Taylor repair, qLDPC), Mathlib4 abstraction synthesis, decremental e-graphs, and local-first MCP tools."
+      "description": "Pure-Init Lean 4.37.0 proof-carrying verifiers (GPU kernels, Linux eBPF, hybrid CBF shields, PQ zkML, IEEE-754 Taylor repair, qLDPC), Mathlib4 abstraction synthesis, decremental e-graphs, and local-first MCP tools.",
+      "subtracks": [
+        {
+          "id": "systems-hardware-verifiers",
+          "label": "Systems & Hardware Verifiers"
+        },
+        {
+          "id": "math-crypto-numeric",
+          "label": "Math, Crypto & Numeric"
+        },
+        {
+          "id": "egraphs-data-prob-tools",
+          "label": "E-Graphs, Data, Prob & Tools"
+        }
+      ]
     }
   ],
   "lineage": [
@@ -139,6 +178,56 @@
       "from": "high-d-spherical-coverings",
       "to": "cover-ttc",
       "label": "S^3-S^5 certified templates -> Q-Cover-TTC test-time compute"
+    },
+    {
+      "from": "SphereLUT",
+      "to": "codeccert-frontier",
+      "label": "Dual-Bent K(4) & GGML codecs -> 36-pair proof-carrying codec compiler"
+    },
+    {
+      "from": "dred-egglog",
+      "to": "einsumcert-frontier",
+      "label": "e-graph extraction -> witnessed einsum & tiled layout compiler"
+    },
+    {
+      "from": "reltaylor-fp",
+      "to": "certflow-frontier",
+      "label": "outward FP rounding -> quantized DNN certifier compiler"
+    },
+    {
+      "from": "SphereLUT",
+      "to": "tokencert-frontier",
+      "label": "Canonical-BPE Byte-DFA -> BPE left-ripple & streaming splice certifier"
+    },
+    {
+      "from": "dred-egglog",
+      "to": "datalog-guard-frontier",
+      "label": "DRed retraction -> decremental Datalog capability reference monitor"
+    },
+    {
+      "from": "datalog-guard-frontier",
+      "to": "sqlcert-frontier",
+      "label": "Datalog integrity -> U-expression SQL equivalence & fan-out guard"
+    },
+    {
+      "from": "kernelguard-frontier",
+      "to": "weakmemcert-frontier",
+      "label": "happens-before graphs -> KAT weak-memory SC-robustness & fence synth"
+    },
+    {
+      "from": "safebarrier-av",
+      "to": "costcert-frontier",
+      "label": "Clarabel exact-Q Farkas -> WCET & CoreFi real-time cost certifier"
+    },
+    {
+      "from": "safebarrier-av",
+      "to": "probcert-frontier",
+      "label": "exact-Q certificate emitters -> signed probabilistic loop & Bezoutian certifier"
+    },
+    {
+      "from": "dred-egglog",
+      "to": "eqabscert-frontier",
+      "label": "decremental e-graphs -> flow-sensitive abstract-interp EqSat & B-hyperpaths"
     }
   ],
   "repos": [
@@ -147,6 +236,8 @@
       "registryId": "grassmannian-records",
       "title": "Real Grassmannian Line & Subspace Packing Records",
       "pillar": "geometry",
+      "subtrack": "packing-codes",
+      "flagship": true,
       "tier": "CERTIFIED RECORD",
       "epistemicTiers": [
         "LEAN_KERNEL",
@@ -201,6 +292,8 @@
       "registryId": "spherical-codes-records",
       "title": "One Hundred Five KKT-Optimal Improved Spherical Codes Across 17 Dimensions",
       "pillar": "geometry",
+      "subtrack": "packing-codes",
+      "flagship": true,
       "tier": "CERTIFIED RECORD",
       "epistemicTiers": [
         "LEAN_KERNEL",
@@ -254,6 +347,8 @@
       "registryId": "lattice-covering-records",
       "title": "Machine-Checked High-Dimensional Lattice Covering & Packing-Covering Records (n = 13, 15, 18, 19, 21)",
       "pillar": "geometry",
+      "subtrack": "coverings-quantizers",
+      "flagship": true,
       "tier": "CERTIFIED RECORD",
       "epistemicTiers": [
         "LEAN_KERNEL",
@@ -314,6 +409,8 @@
       "registryId": "high-d-spherical-coverings",
       "title": "Eighty-Six Exact-Verified Higher-Dimensional Spherical Coverings (S³, S⁴, S⁵)",
       "pillar": "geometry",
+      "subtrack": "coverings-quantizers",
+      "flagship": false,
       "tier": "CERTIFIED RECORD",
       "epistemicTiers": [
         "EXACT_RATIONAL"
@@ -363,6 +460,8 @@
       "registryId": "lattice-quantizer-records",
       "title": "High-Dimensional Lattice & Periodic Quantizers: n = 17..23, Multi-Shell Deeb Proofs, Zero-MC G(NR₁₆) < G(BW₁₆) & Pure-Lean G(D₇⁺) < G(E₇*)",
       "pillar": "geometry",
+      "subtrack": "coverings-quantizers",
+      "flagship": true,
       "tier": "NUMERICAL FRONTIER",
       "epistemicTiers": [
         "LEAN_KERNEL",
@@ -424,6 +523,8 @@
       "registryId": "deletion-labs-frontier",
       "title": "Deletion-Robust Low-Autocorrelation Binary Sequences: General t-Deletion Legendre Ceilings, Fresnel Chirp ζ(5) Resonance & Exact Optima Through n = 47",
       "pillar": "geometry",
+      "subtrack": "coverings-quantizers",
+      "flagship": false,
       "tier": "CERTIFIED RECORD",
       "epistemicTiers": [
         "LEAN_KERNEL",
@@ -484,6 +585,8 @@
       "registryId": "erasure-frames-frontier",
       "title": "Erasure-Robust Measurement Frames: Grassmannian Projection Ceilings, Tightness Breaking, Exact Algebraic Optima, Lean 4 Certificates & Quantized Phase Diagrams",
       "pillar": "geometry",
+      "subtrack": "packing-codes",
+      "flagship": false,
       "tier": "CERTIFIED RECORD",
       "epistemicTiers": [
         "LEAN_KERNEL",
@@ -544,6 +647,8 @@
       "registryId": "complex-projective-frontier",
       "title": "Complex Projective Packing Frontier: Constructive Lean 4 Bounds, Cyclotomic Gauss-Sum AMUBs, Degree-8 Delsarte-Jacobi Certificates, and Physical MIMO/QST/Sparse Recovery",
       "pillar": "geometry",
+      "subtrack": "packing-codes",
+      "flagship": true,
       "tier": "CERTIFIED RECORD",
       "epistemicTiers": [
         "LEAN_KERNEL",
@@ -605,6 +710,8 @@
       "registryId": "probe-codebook-frontier",
       "title": "Four-Phase MIMO Radar Probe Codebook Frontier (P70): Complementary-Set Parseval Theory, Init-Only Lean 4.36.0 Certificates, SMEM sm_89 CUDA Exact-Integer Engine, and Physical MIMO/Doppler/Pilot Benchmarks",
       "pillar": "geometry",
+      "subtrack": "packing-codes",
+      "flagship": false,
       "tier": "CERTIFIED RECORD",
       "epistemicTiers": [
         "LEAN_KERNEL",
@@ -665,6 +772,8 @@
       "registryId": "cone-rabitq",
       "title": "Cone-RaBitQ v3.0.0: Spherical–Wilson Bounds, GFNI-Golay/Leech & Progressive 2xGolay",
       "pillar": "silicon",
+      "subtrack": "simd-cuda-search",
+      "flagship": true,
       "tier": "SYSTEM / PREPRINT",
       "epistemicTiers": [
         "LEAN_KERNEL",
@@ -725,6 +834,8 @@
       "registryId": "lattice-simd",
       "title": "Exact-Integer NV/HNV (E₈, BW₁₆, Λ₂₄) & Alien Silicon GFNI/VBMI/lop3 Algebra",
       "pillar": "silicon",
+      "subtrack": "simd-cuda-search",
+      "flagship": false,
       "tier": "SYSTEM / PREPRINT",
       "epistemicTiers": [
         "LEAN_KERNEL",
@@ -786,6 +897,8 @@
       "registryId": "spherelut",
       "title": "SphereLUT & SpecGrammarLUT: Zero-Mul K(4) LLM, Speculative Pairing & Verified JSON/CRANE",
       "pillar": "silicon",
+      "subtrack": "llm-runtime-inference",
+      "flagship": true,
       "tier": "SYSTEM / PREPRINT",
       "epistemicTiers": [
         "LEAN_KERNEL",
@@ -847,6 +960,8 @@
       "registryId": "relu-cone-packing",
       "title": "ReLU-Cone: Asymmetric One-Sided & (a,b)-Avoiding Spherical Packing for Sparse Autoencoders & MoE Routers",
       "pillar": "silicon",
+      "subtrack": "neural-tensor-compilers",
+      "flagship": true,
       "tier": "SYSTEM / PREPRINT",
       "epistemicTiers": [
         "LEAN_KERNEL",
@@ -908,6 +1023,8 @@
       "registryId": "ez-lattice",
       "title": "EZ-Lattice: Anisotropic SVD + Bin-Packed Mixed-Lattice Quantization & Covering-Bound Progressive Retrieval for ANNS/MaxSim and LLM KV Cache",
       "pillar": "silicon",
+      "subtrack": "simd-cuda-search",
+      "flagship": true,
       "tier": "SYSTEM / PREPRINT",
       "epistemicTiers": [
         "LEAN_KERNEL",
@@ -970,6 +1087,8 @@
       "registryId": "grassmann-lora",
       "title": "Grassmann-LoRA: Overcomplete Grassmannian Subspace Packing for Multi-LoRA Continual Learning & Contrastive Fibered Safety-Subspace KV Protection",
       "pillar": "silicon",
+      "subtrack": "llm-runtime-inference",
+      "flagship": true,
       "tier": "SYSTEM / PREPRINT",
       "epistemicTiers": [
         "LEAN_KERNEL",
@@ -1034,6 +1153,8 @@
       "registryId": "cover-ttc",
       "title": "Cover-TTC: Quality-Weighted Sequential Covering-Radius Packing for Test-Time Compute, Evolutionary Search & Blind-Spot Auditing",
       "pillar": "silicon",
+      "subtrack": "llm-runtime-inference",
+      "flagship": false,
       "tier": "SYSTEM / PREPRINT",
       "epistemicTiers": [
         "LEAN_KERNEL",
@@ -1087,10 +1208,241 @@
       ]
     },
     {
+      "repo": "codeccert-frontier",
+      "registryId": "codeccert",
+      "title": "CodecCert: Proof-Carrying Composable Quantization Codec Compiler",
+      "pillar": "silicon",
+      "subtrack": "neural-tensor-compilers",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "Z3_SMT",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-16",
+      "tagline": "Proof-carrying composable quantization codec compiler across 36 fused GGML & lattice pairs",
+      "headlineMetric": "78 Lean 4.37 · 72/72 pair parity · 15.68× GEMV",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/codeccert-frontier",
+      "releaseUrl": "https://github.com/inSeas0n/codeccert-frontier/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#codeccert",
+      "versionDoi": "10.5281/zenodo.25314294",
+      "conceptDoi": "10.5281/zenodo.25314293",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "relatedRepos": [
+        "SphereLUT",
+        "ez-lattice",
+        "grassmann-lora",
+        "einsumcert-frontier"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-silicon",
+        "lean4-verified",
+        "formal-verification",
+        "quantization",
+        "avx512",
+        "cuda",
+        "z3",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/VerifyAxioms.lean",
+        "src/codeccert/",
+        "proofs/symbolic/verify_codeccert_z3.py",
+        "artifacts/emitted/codeccert_kernels.cpp",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "einsumcert-frontier",
+      "registryId": "einsumcert",
+      "title": "EinsumCert: Proof-Carrying E-Graph Einsum & Tensor-Layout Compiler",
+      "pillar": "silicon",
+      "subtrack": "neural-tensor-compilers",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_RATIONAL",
+        "Z3_SMT",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-16",
+      "tagline": "Proof-carrying e-graph einsum & tiled tensor-layout compiler with zero-FMA AVX-512F",
+      "headlineMetric": "86 Lean 4.37 · 69.03 GFLOP/s · 12/12 0-ULP",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/einsumcert-frontier",
+      "releaseUrl": "https://github.com/inSeas0n/einsumcert-frontier/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#einsumcert",
+      "versionDoi": "10.5281/zenodo.25314299",
+      "conceptDoi": "10.5281/zenodo.25314298",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "relatedRepos": [
+        "dred-egglog",
+        "reltaylor-fp",
+        "kernelguard-frontier",
+        "codeccert-frontier"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-silicon",
+        "lean4-verified",
+        "formal-verification",
+        "einsum",
+        "tensor-compiler",
+        "e-graphs",
+        "avx512",
+        "z3",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/VerifyAxioms.lean",
+        "src/einsumcert/",
+        "csrc/einsumcert_kernels.cpp",
+        "proofs/symbolic/",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "certflow-frontier",
+      "registryId": "certflow",
+      "title": "CertFlow: Proof-Carrying Outward-Rounded & Quantized DNN Certifier Compiler",
+      "pillar": "silicon",
+      "subtrack": "neural-tensor-compilers",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_RATIONAL",
+        "Z3_SMT",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-16",
+      "tagline": "Proof-carrying outward-rounded & quantized DNN certifier compiler (EVEX AVX-512F)",
+      "headlineMetric": "133 Lean 4.37 · 143/143 sound · 411.63× quant",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/certflow-frontier",
+      "releaseUrl": "https://github.com/inSeas0n/certflow-frontier/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#certflow",
+      "versionDoi": "10.5281/zenodo.25314303",
+      "conceptDoi": "10.5281/zenodo.25314302",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "relatedRepos": [
+        "reltaylor-fp",
+        "codeccert-frontier",
+        "einsumcert-frontier",
+        "relu-cone-packing"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-silicon",
+        "lean4-verified",
+        "formal-verification",
+        "neural-network-verification",
+        "ieee754",
+        "avx512",
+        "z3",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/VerifyAxioms.lean",
+        "src/certflow/",
+        "csrc/certflow_kernels.cpp",
+        "proofs/symbolic/",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "tokencert-frontier",
+      "registryId": "tokencert",
+      "title": "TokenCert: Proof-Carrying BPE Left-Ripple Lookbehind Radius, Safe Streaming Cut Splicing & Grammar-Aligned Constrained-Decoding Certifier",
+      "pillar": "silicon",
+      "subtrack": "llm-runtime-inference",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "Z3_SMT",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-16",
+      "tagline": "Proof-carrying BPE left-ripple lookbehind, streaming splice & grammar-aligned decoding certifier",
+      "headlineMetric": "67 Lean 4.37 · 106.1× DAG · 0 RAG desyncs",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/tokencert-frontier",
+      "releaseUrl": "https://github.com/inSeas0n/tokencert-frontier/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#tokencert",
+      "versionDoi": "10.5281/zenodo.25314306",
+      "conceptDoi": "10.5281/zenodo.25314305",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "relatedRepos": [
+        "SphereLUT",
+        "cover-ttc",
+        "dred-egglog",
+        "codeccert-frontier"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-silicon",
+        "lean4-verified",
+        "formal-verification",
+        "bpe-tokenizer",
+        "constrained-decoding",
+        "avx512",
+        "z3",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/VerifyAxioms.lean",
+        "src/tokencert/",
+        "csrc/tokencert_core.cpp",
+        "proofs/symbolic/",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
       "repo": "MathAbstract",
       "registryId": "math-abstract",
       "title": "MathAbstract: Autonomous Concept Invention (DirectedSupClosed + SetLikeNext)",
       "pillar": "formal",
+      "subtrack": "math-crypto-numeric",
+      "flagship": true,
       "tier": "SYSTEM / PREPRINT",
       "epistemicTiers": [
         "LEAN_KERNEL",
@@ -1144,6 +1496,8 @@
       "registryId": "dred-egglog",
       "title": "DRed-CC v2: Proof-Carrying Decremental Egglog & Pure Init-Only Lean 4 Emitter",
       "pillar": "formal",
+      "subtrack": "egraphs-data-prob-tools",
+      "flagship": true,
       "tier": "SYSTEM / PREPRINT",
       "epistemicTiers": [
         "LEAN_KERNEL",
@@ -1202,6 +1556,8 @@
       "registryId": "kernelguard",
       "title": "KernelGuard: Proof-Carrying Warp-Specialized & Async GPU Kernel Verifier (Go DRed-HB + Z3 + Pure-Init Lean 4.37.0)",
       "pillar": "formal",
+      "subtrack": "systems-hardware-verifiers",
+      "flagship": true,
       "tier": "SYSTEM / PREPRINT",
       "epistemicTiers": [
         "LEAN_KERNEL",
@@ -1264,6 +1620,8 @@
       "registryId": "bpfcert",
       "title": "BPFCert: Proof-Carrying Linux eBPF Abstract Interpreter (tnum_step + Exact 3-Slab 5-Domain + EqSat-AI + Pure-Init Lean 4.37.0 + C++20 AVX-512 + Zero-Dep Go)",
       "pillar": "formal",
+      "subtrack": "systems-hardware-verifiers",
+      "flagship": true,
       "tier": "SYSTEM / PREPRINT",
       "epistemicTiers": [
         "LEAN_KERNEL",
@@ -1325,6 +1683,8 @@
       "registryId": "safebarrier",
       "title": "SafeBarrier-AV: Proof-Carrying Anytime-Valid Hybrid Control Barrier Shield (Pure-Init Lean 4.37.0 + Clarabel Exact-Rational LDL^T + Z3 + C++20 AVX-512)",
       "pillar": "formal",
+      "subtrack": "systems-hardware-verifiers",
+      "flagship": false,
       "tier": "SYSTEM / PREPRINT",
       "epistemicTiers": [
         "LEAN_KERNEL",
@@ -1388,6 +1748,8 @@
       "registryId": "zklut",
       "title": "ZKLUT-Frontier: Proof-Carrying Post-Quantum Lookup-Native zkML (K(4) FWHT16 + WH-LogUp-GKR + F_{p^4} Affine-Combiner BaseFold + Pure-Init Lean 4.37.0)",
       "pillar": "formal",
+      "subtrack": "math-crypto-numeric",
+      "flagship": false,
       "tier": "SYSTEM / PREPRINT",
       "epistemicTiers": [
         "LEAN_KERNEL",
@@ -1450,6 +1812,8 @@
       "registryId": "reltaylor-fp",
       "title": "RelTaylor-FP: Proof-Carrying IEEE-754 Rounding-Aware Relational Taylor-Model Verifier and AVX-512 Numerical Repair Engine",
       "pillar": "formal",
+      "subtrack": "math-crypto-numeric",
+      "flagship": false,
       "tier": "SYSTEM / PREPRINT",
       "epistemicTiers": [
         "LEAN_KERNEL",
@@ -1507,6 +1871,8 @@
       "registryId": "qldpc",
       "title": "QLDPC-Frontier: Proof-Carrying Quantum LDPC Circuit-Distance Certification, Proxima/Cutwidth SEC Co-Design & AVX-512 ZMM16 Guided-Frontier Sliding-Window Decoder",
       "pillar": "formal",
+      "subtrack": "math-crypto-numeric",
+      "flagship": false,
       "tier": "SYSTEM / PREPRINT",
       "epistemicTiers": [
         "LEAN_KERNEL",
@@ -1570,6 +1936,8 @@
       "registryId": "slotgraph",
       "title": "SlotGraph: Proof-Carrying Cross-Layer CKKS Complex-Slot and Matrix Packing Compilation via DRed-CC v2 E-Graphs, Exact ILP/CP-SAT, and Bare-Metal AVX-512IFMA RNS-CKKS",
       "pillar": "formal",
+      "subtrack": "math-crypto-numeric",
+      "flagship": true,
       "tier": "SYSTEM / PREPRINT",
       "epistemicTiers": [
         "LEAN_KERNEL",
@@ -1633,6 +2001,8 @@
       "registryId": "engram",
       "title": "Engram: Local-First Working-Memory Markdown Rail & Quiet MCP Whispers",
       "pillar": "formal",
+      "subtrack": "egraphs-data-prob-tools",
+      "flagship": false,
       "tier": "OPEN-SOURCE TOOL",
       "epistemicTiers": [
         "SYSTEM_SOFTWARE"
@@ -1676,10 +2046,357 @@
         "src/",
         "AGENTS.md"
       ]
+    },
+    {
+      "repo": "datalog-guard-frontier",
+      "registryId": "datalog-guard",
+      "title": "DatalogGuard: Proof-Carrying Decremental Datalog & Capability Reference Monitor for Reliable Agentic Data Systems",
+      "pillar": "formal",
+      "subtrack": "egraphs-data-prob-tools",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "Z3_SMT",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-16",
+      "tagline": "Proof-carrying decremental Datalog & capability reference monitor for agentic data systems",
+      "headlineMetric": "62 Lean 4.37 · 441.05× vs SQLite · 58.7 µs",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/datalog-guard-frontier",
+      "releaseUrl": "https://github.com/inSeas0n/datalog-guard-frontier/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#datalog-guard",
+      "versionDoi": "10.5281/zenodo.25314309",
+      "conceptDoi": "10.5281/zenodo.25314308",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "relatedRepos": [
+        "dred-egglog",
+        "sqlcert-frontier",
+        "eqabscert-frontier",
+        "Engram"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "datalog",
+        "capability-security",
+        "dred",
+        "avx512",
+        "z3",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/VerifyAxioms.lean",
+        "src/datalog_guard/",
+        "csrc/datalog_guard_core.cpp",
+        "proofs/symbolic/",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "sqlcert-frontier",
+      "registryId": "sqlcert",
+      "title": "SQLCert: Proof-Carrying U-Expression SQL Equivalence, Grain-Aware Fan-Out Guard & Verified Rewrite Compiler",
+      "pillar": "formal",
+      "subtrack": "egraphs-data-prob-tools",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "Z3_SMT",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-16",
+      "tagline": "Proof-carrying U-expression SQL equivalence, grain-aware fan-out guard & rewrite compiler",
+      "headlineMetric": "80 Lean 4.37 · 7/7 GrainTraps · 219.26× AVX-512F",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/sqlcert-frontier",
+      "releaseUrl": "https://github.com/inSeas0n/sqlcert-frontier/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#sqlcert",
+      "versionDoi": "10.5281/zenodo.25314311",
+      "conceptDoi": "10.5281/zenodo.25314310",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "relatedRepos": [
+        "datalog-guard-frontier",
+        "dred-egglog",
+        "eqabscert-frontier",
+        "probcert-frontier"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "sql-equivalence",
+        "query-optimization",
+        "avx512",
+        "z3",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/VerifyAxioms.lean",
+        "src/sqlcert/",
+        "csrc/sqlcert_core.cpp",
+        "proofs/symbolic/",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "weakmemcert-frontier",
+      "registryId": "weakmemcert",
+      "title": "WeakMemCert: Proof-Carrying KAT Weak-Memory SC-Robustness Verifier, Coarser-DPOR Explorer & Minimal-Fence Synthesizer",
+      "pillar": "formal",
+      "subtrack": "systems-hardware-verifiers",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "Z3_SMT",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-16",
+      "tagline": "Proof-carrying KAT weak-memory SC-robustness verifier, Coarser-DPOR & minimal-fence synth",
+      "headlineMetric": "62 Lean 4.37 · 418.47× TC · 8.89× Coarser-DPOR",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/weakmemcert-frontier",
+      "releaseUrl": "https://github.com/inSeas0n/weakmemcert-frontier/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#weakmemcert",
+      "versionDoi": "10.5281/zenodo.25314320",
+      "conceptDoi": "10.5281/zenodo.25314319",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "relatedRepos": [
+        "kernelguard-frontier",
+        "bpfcert-frontier",
+        "costcert-frontier",
+        "dred-egglog"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "weak-memory",
+        "memory-models",
+        "dpor",
+        "avx512",
+        "z3",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/VerifyAxioms.lean",
+        "src/weakmemcert/",
+        "csrc/weakmemcert_core.cpp",
+        "csrc/litmus_runner.cpp",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "costcert-frontier",
+      "registryId": "costcert",
+      "title": "CostCert: Proof-Carrying WCET, Overshoot-Safe Farkas/Degree-2/2-Phase/Halving Cost Bounds & CoreFi Real-Time Pipeline Certifier",
+      "pillar": "formal",
+      "subtrack": "systems-hardware-verifiers",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_RATIONAL",
+        "Z3_SMT",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-16",
+      "tagline": "Proof-carrying WCET, overshoot-safe Farkas/degree-2/halving cost bounds & CoreFi certifier",
+      "headlineMetric": "89 Lean 4.37 · 1,421.2× AVX-512F · 0.049 µs",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/costcert-frontier",
+      "releaseUrl": "https://github.com/inSeas0n/costcert-frontier/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#costcert",
+      "versionDoi": "10.5281/zenodo.25314326",
+      "conceptDoi": "10.5281/zenodo.25314325",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "relatedRepos": [
+        "safebarrier-av",
+        "weakmemcert-frontier",
+        "bpfcert-frontier",
+        "probcert-frontier"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "wcet",
+        "real-time-systems",
+        "farkas-lemma",
+        "avx512",
+        "z3",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/VerifyAxioms.lean",
+        "src/costcert/",
+        "csrc/costcert_core.cpp",
+        "proofs/symbolic/",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "probcert-frontier",
+      "registryId": "probcert",
+      "title": "ProbCert: Proof-Carrying Exact Probabilistic Loop Kernels, Signed Fixed-Point Inference, and Dilated Schur-Cohn-Bezoutian Certifier",
+      "pillar": "formal",
+      "subtrack": "egraphs-data-prob-tools",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_RATIONAL",
+        "Z3_SMT",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-16",
+      "tagline": "Proof-carrying exact probabilistic loop kernels, signed fixed-point & Bezoutian certifier",
+      "headlineMetric": "210 Lean 4.37 · 2,702× poly · 1,582× Bellman",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/probcert-frontier",
+      "releaseUrl": "https://github.com/inSeas0n/probcert-frontier/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#probcert",
+      "versionDoi": "10.5281/zenodo.25314332",
+      "conceptDoi": "10.5281/zenodo.25314331",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "relatedRepos": [
+        "safebarrier-av",
+        "costcert-frontier",
+        "eqabscert-frontier",
+        "dred-egglog"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "probabilistic-programming",
+        "generating-functions",
+        "avx512",
+        "z3",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/VerifyAxioms.lean",
+        "src/probcert/",
+        "csrc/probcert_core.cpp",
+        "proofs/symbolic/",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "eqabscert-frontier",
+      "registryId": "eqabscert",
+      "title": "EqAbsCert: Proof-Carrying Flow-Sensitive Abstract-Interpretation Equality Saturation and Lossless B-Hyperpath E-Graph Cycle Certifier",
+      "pillar": "formal",
+      "subtrack": "egraphs-data-prob-tools",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "Z3_SMT",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-16",
+      "tagline": "Proof-carrying flow-sensitive abstract-interp EqSat & lossless B-hyperpath cycle certifier",
+      "headlineMetric": "89 Lean 4.37 · 3,275.9× AVX-512F · 105.2× DRed",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/eqabscert-frontier",
+      "releaseUrl": "https://github.com/inSeas0n/eqabscert-frontier/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#eqabscert",
+      "versionDoi": "10.5281/zenodo.25314335",
+      "conceptDoi": "10.5281/zenodo.25314334",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "relatedRepos": [
+        "dred-egglog",
+        "bpfcert-frontier",
+        "datalog-guard-frontier",
+        "sqlcert-frontier"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "equality-saturation",
+        "e-graphs",
+        "abstract-interpretation",
+        "avx512",
+        "z3",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/VerifyAxioms.lean",
+        "src/eqabscert/",
+        "csrc/eqabscert_core.cpp",
+        "proofs/symbolic/",
+        "SHA256SUMS.txt"
+      ]
     }
   ],
   "preprintCount": 19,
   "siteRegistryJson": "https://jordanendres.com/registry.json",
+  "llmsFullTxt": "https://raw.githubusercontent.com/inSeas0n/inSeas0n/main/llms-full.txt",
   "factsJson": "https://raw.githubusercontent.com/inSeas0n/inSeas0n/main/facts.json",
   "theoremsJson": "https://raw.githubusercontent.com/inSeas0n/inSeas0n/main/theorems.json",
   "skillMd": "https://raw.githubusercontent.com/inSeas0n/inSeas0n/main/SKILL.md",

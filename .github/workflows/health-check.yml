@@ -45,6 +45,7 @@ jobs:
           text_targets = [
               "README.md",
               "llms.txt",
+              "llms-full.txt",
               "SKILL.md",
               "catalog.json",
               "facts.json",
@@ -71,6 +72,8 @@ jobs:
 
           llms_bytes = (root / "llms.txt").read_bytes()
           assert len(llms_bytes) <= 8192, f"llms.txt exceeds 8192 B: {len(llms_bytes)}"
+          llms_full_txt = (root / "llms-full.txt").read_text(encoding="utf-8")
+          catalog_md_txt = (root / "docs/CATALOG.md").read_text(encoding="utf-8")
 
           skill_txt = (root / "SKILL.md").read_text(encoding="utf-8")
           assert len(skill_txt.encode("utf-8")) <= 6500
@@ -83,7 +86,13 @@ jobs:
           assert cat["schema"] == "inseason-github-constellation-v1"
           assert facts["schema"] == "inseason-facts-v1"
           assert thms["schema"] == "inseason-theorems-v1"
-          assert len(cat["repos"]) == len(facts["repos"]) == 26
+          cat_names = [r["repo"] for r in cat["repos"]]
+          facts_names = [r["repo"] for r in facts["repos"]]
+          assert len(cat_names) == len(facts_names) >= 24, f"Repo count mismatch: {len(cat_names)} vs {len(facts_names)}"
+          assert set(cat_names) == set(facts_names), "catalog.json and facts.json repo sets diverge"
+          for rname in cat_names:
+              assert rname in llms_full_txt, f"Missing {rname} in llms-full.txt"
+              assert rname in catalog_md_txt, f"Missing {rname} in docs/CATALOG.md"
           assert thms["total_theorems"] == len(thms["theorems"]) > 0
           for frow in thms["files"]:
               rel = str(frow[1])
@@ -91,14 +100,15 @@ jobs:
               assert not re.search(r"(?:^neg|neg_|_neg|negative|Neg)", Path(rel).name), f"Neg file leaked: {rel}"
 
           print(
-              f"ALL ARTIFACTS VALID: README={len(readme)} B ({badges} badges), "
+              f"ALL ARTIFACTS VALID ({len(cat_names)} repos): README={len(readme)} B ({badges} badges), "
+              f"llms={len(llms_bytes)} B, llms-full={len(llms_full_txt.encode('utf-8'))} B, "
               f"facts={len((root / 'facts.json').read_bytes())} B, "
               f"theorems={thms['total_theorems']} ({len((root / 'theorems.json').read_bytes())} B), "
               f"SKILL={len(skill_txt.encode('utf-8'))} B"
           )
           PY
 
-      - name: Weekly live Zenodo DOI & 26-repo GitHub CI health probe
+      - name: Weekly live Zenodo DOI & fleet GitHub CI health probe
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         continue-on-error: true
         env:

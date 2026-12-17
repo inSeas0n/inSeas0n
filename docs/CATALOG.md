@@ -1,6 +1,6 @@
-# @inSeas0n Full Research Catalog (26 Archived Repositories)
+# @inSeas0n Full Research Catalog (36 Archived Repositories)
 
-Offloaded L2 reference companion to [`../README.md`](../README.md). Machine-readable graph: [`../catalog.json`](../catalog.json) · [`../llms.txt`](../llms.txt).
+Offloaded L2 reference companion to [`../README.md`](../README.md). Machine-readable index: [`../llms.txt`](../llms.txt) · [`../llms-full.txt`](../llms-full.txt) · [`../catalog.json`](../catalog.json).
 
 ## Cross-Repo Lineage
 
@@ -21,6 +21,16 @@ Offloaded L2 reference companion to [`../README.md`](../README.md). Machine-read
 - **`dred-egglog`** -> **`ckks-slot-compiler`**: DRed-CC v2 e-graphs -> proof-carrying CKKS slot compiler
 - **`safebarrier-av`** -> **`reltaylor-fp`**: Clarabel exact-Q certs -> Farkas Taylor-model FP repair
 - **`high-d-spherical-coverings`** -> **`cover-ttc`**: S^3-S^5 certified templates -> Q-Cover-TTC test-time compute
+- **`SphereLUT`** -> **`codeccert-frontier`**: Dual-Bent K(4) & GGML codecs -> 36-pair proof-carrying codec compiler
+- **`dred-egglog`** -> **`einsumcert-frontier`**: e-graph extraction -> witnessed einsum & tiled layout compiler
+- **`reltaylor-fp`** -> **`certflow-frontier`**: outward FP rounding -> quantized DNN certifier compiler
+- **`SphereLUT`** -> **`tokencert-frontier`**: Canonical-BPE Byte-DFA -> BPE left-ripple & streaming splice certifier
+- **`dred-egglog`** -> **`datalog-guard-frontier`**: DRed retraction -> decremental Datalog capability reference monitor
+- **`datalog-guard-frontier`** -> **`sqlcert-frontier`**: Datalog integrity -> U-expression SQL equivalence & fan-out guard
+- **`kernelguard-frontier`** -> **`weakmemcert-frontier`**: happens-before graphs -> KAT weak-memory SC-robustness & fence synth
+- **`safebarrier-av`** -> **`costcert-frontier`**: Clarabel exact-Q Farkas -> WCET & CoreFi real-time cost certifier
+- **`safebarrier-av`** -> **`probcert-frontier`**: exact-Q certificate emitters -> signed probabilistic loop & Bezoutian certifier
+- **`dred-egglog`** -> **`eqabscert-frontier`**: decremental e-graphs -> flow-sensitive abstract-interp EqSat & B-hyperpaths
 
 ---
 
@@ -28,7 +38,7 @@ Offloaded L2 reference companion to [`../README.md`](../README.md). Machine-read
 
 Certified packings, coverings, vector quantizers, and combinatorial sequences backed by exact arithmetic and pure Init-only Lean 4 proofs.
 
-### [grassmannian-records](https://github.com/inSeas0n/grassmannian-records) (`v3.0.0` · `2026-12-09`)
+### [grassmannian-records](https://github.com/inSeas0n/grassmannian-records) (`v3.0.0` · `2026-12-09` · `packing-codes` · Flagship)
 
 **Version DOI:** [`10.5281/zenodo.25024246`](https://doi.org/10.5281/zenodo.25024246) · **Concept DOI:** [`10.5281/zenodo.24975413`](https://doi.org/10.5281/zenodo.24975413) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/grassmannian-records](https://jordanendres.com/grassmannian-records)
 
@@ -56,7 +66,7 @@ KKT-optimal real Grassmannian line packings across 9 dimensions plus 13 pure-Nat
 
 </details>
 
-### [spherical-codes-records](https://github.com/inSeas0n/spherical-codes-records) (`v1.2.0` · `2026-12-14`)
+### [spherical-codes-records](https://github.com/inSeas0n/spherical-codes-records) (`v1.2.0` · `2026-12-14` · `packing-codes` · Flagship)
 
 **Version DOI:** [`10.5281/zenodo.25193555`](https://doi.org/10.5281/zenodo.25193555) · **Concept DOI:** [`10.5281/zenodo.25025971`](https://doi.org/10.5281/zenodo.25025971) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/records#spherical-codes](https://jordanendres.com/records#spherical-codes)
 
@@ -84,7 +94,7 @@ KKT-optimal real Grassmannian line packings across 9 dimensions plus 13 pure-Nat
 
 </details>
 
-### [lattice-covering-records](https://github.com/inSeas0n/lattice-covering-records) (`v1.0.0` · `2026-12-12`)
+### [lattice-covering-records](https://github.com/inSeas0n/lattice-covering-records) (`v1.0.0` · `2026-12-12` · `coverings-quantizers` · Flagship)
 
 **Version DOI:** [`10.5281/zenodo.25109001`](https://doi.org/10.5281/zenodo.25109001) · **Concept DOI:** [`10.5281/zenodo.25109000`](https://doi.org/10.5281/zenodo.25109000) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/records#lattice-coverings](https://jordanendres.com/records#lattice-coverings) · **Preprint:** [6 pp PDF](https://jordanendres.com/papers/lattice-covering-records.pdf)
 
@@ -112,7 +122,7 @@ Eight machine-checked open world records for lattice covering thickness (Θ₁�
 
 </details>
 
-### [high-d-spherical-coverings](https://github.com/inSeas0n/high-d-spherical-coverings) (`v1.0.0` · `2026-12-11`)
+### [high-d-spherical-coverings](https://github.com/inSeas0n/high-d-spherical-coverings) (`v1.0.0` · `2026-12-11` · `coverings-quantizers`)
 
 **Version DOI:** [`10.5281/zenodo.25108994`](https://doi.org/10.5281/zenodo.25108994) · **Concept DOI:** [`10.5281/zenodo.25108993`](https://doi.org/10.5281/zenodo.25108993) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/records#spherical-coverings](https://jordanendres.com/records#spherical-coverings)
 
@@ -140,7 +150,7 @@ Eight machine-checked open world records for lattice covering thickness (Θ₁�
 
 </details>
 
-### [lattice-quantizer-records](https://github.com/inSeas0n/lattice-quantizer-records) (`v1.2.1` · `2026-12-11`)
+### [lattice-quantizer-records](https://github.com/inSeas0n/lattice-quantizer-records) (`v1.2.1` · `2026-12-11` · `coverings-quantizers` · Flagship)
 
 **Version DOI:** [`10.5281/zenodo.25100226`](https://doi.org/10.5281/zenodo.25100226) · **Concept DOI:** [`10.5281/zenodo.25025975`](https://doi.org/10.5281/zenodo.25025975) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/records#lattice-quantizers](https://jordanendres.com/records#lattice-quantizers) · **Preprint:** [11 pp PDF](https://jordanendres.com/papers/lattice-quantizer-records.pdf)
 
@@ -168,7 +178,7 @@ Three-pillar release with strict epistemic separation between zero-Monte-Carlo m
 
 </details>
 
-### [deletion-labs-frontier](https://github.com/inSeas0n/deletion-labs-frontier) (`v1.0.0` · `2026-12-14`)
+### [deletion-labs-frontier](https://github.com/inSeas0n/deletion-labs-frontier) (`v1.0.0` · `2026-12-14` · `coverings-quantizers`)
 
 **Version DOI:** [`10.5281/zenodo.25193546`](https://doi.org/10.5281/zenodo.25193546) · **Concept DOI:** [`10.5281/zenodo.25193545`](https://doi.org/10.5281/zenodo.25193545) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/records#deletion-labs](https://jordanendres.com/records#deletion-labs) · **Preprint:** [12 pp PDF](https://jordanendres.com/papers/deletion-labs-frontier.pdf)
 
@@ -196,7 +206,7 @@ Formal, analytic, and computational foundation for minimax single- and multi-del
 
 </details>
 
-### [erasure-frames-frontier](https://github.com/inSeas0n/erasure-frames-frontier) (`v1.0.0` · `2026-12-14`)
+### [erasure-frames-frontier](https://github.com/inSeas0n/erasure-frames-frontier) (`v1.0.0` · `2026-12-14` · `packing-codes`)
 
 **Version DOI:** [`10.5281/zenodo.25201451`](https://doi.org/10.5281/zenodo.25201451) · **Concept DOI:** [`10.5281/zenodo.25201450`](https://doi.org/10.5281/zenodo.25201450) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/records#erasure-frames](https://jordanendres.com/records#erasure-frames) · **Preprint:** [8 pp PDF](https://jordanendres.com/papers/erasure-frames-frontier.pdf)
 
@@ -224,7 +234,7 @@ Formal, analytic, algebraic, and empirical study of extremal volume-robust measu
 
 </details>
 
-### [complex-projective-frontier](https://github.com/inSeas0n/complex-projective-frontier) (`v1.0.0` · `2026-12-15`)
+### [complex-projective-frontier](https://github.com/inSeas0n/complex-projective-frontier) (`v1.0.0` · `2026-12-15` · `packing-codes` · Flagship)
 
 **Version DOI:** [`10.5281/zenodo.25240563`](https://doi.org/10.5281/zenodo.25240563) · **Concept DOI:** [`10.5281/zenodo.25240562`](https://doi.org/10.5281/zenodo.25240562) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/records#complex-projective](https://jordanendres.com/records#complex-projective) · **Preprint:** [8 pp PDF](https://jordanendres.com/papers/complex-projective-frontier.pdf)
 
@@ -252,7 +262,7 @@ Formally audited study of optimal line packings in complex projective space CP^{
 
 </details>
 
-### [probe-codebook-frontier](https://github.com/inSeas0n/probe-codebook-frontier) (`v1.0.0` · `2026-12-15`)
+### [probe-codebook-frontier](https://github.com/inSeas0n/probe-codebook-frontier) (`v1.0.0` · `2026-12-15` · `packing-codes`)
 
 **Version DOI:** [`10.5281/zenodo.25265044`](https://doi.org/10.5281/zenodo.25265044) · **Concept DOI:** [`10.5281/zenodo.25265043`](https://doi.org/10.5281/zenodo.25265043) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/records#probe-codebook](https://jordanendres.com/records#probe-codebook) · **Preprint:** [6 pp PDF](https://jordanendres.com/papers/probe-codebook-frontier.pdf)
 
@@ -286,7 +296,7 @@ Formally audited algebraic, computational, and physical-benchmark study of four-
 
 Algebraic geometry compiled into AVX-512+GFNI and sm_89 CUDA kernels for vector search, dequantization-free LLMs, sparse neural dictionaries, and Grassmannian multi-LoRA / SafeKV protection.
 
-### [Cone-RaBitQ](https://github.com/inSeas0n/Cone-RaBitQ) (`v3.0.0` · `2026-12-14`)
+### [Cone-RaBitQ](https://github.com/inSeas0n/Cone-RaBitQ) (`v3.0.0` · `2026-12-14` · `simd-cuda-search` · Flagship)
 
 **Version DOI:** [`10.5281/zenodo.25184750`](https://doi.org/10.5281/zenodo.25184750) · **Concept DOI:** [`10.5281/zenodo.24975817`](https://doi.org/10.5281/zenodo.24975817) · **Licenses:** `MIT` / `CC-BY-4.0` · **Showcase:** [/cone-rabitq](https://jordanendres.com/cone-rabitq) · **Preprint:** [14 pp PDF](https://jordanendres.com/papers/cone-rabitq.pdf)
 
@@ -314,7 +324,7 @@ Header-only C++20 AVX-512+GFNI+VBMI / AVX2 / Python nanobind / WASM SIMD128 / ze
 
 </details>
 
-### [lattice-simd](https://github.com/inSeas0n/lattice-simd) (`v1.0.1` · `2026-12-09`)
+### [lattice-simd](https://github.com/inSeas0n/lattice-simd) (`v1.0.1` · `2026-12-09` · `simd-cuda-search`)
 
 **Version DOI:** [`10.5281/zenodo.25025978`](https://doi.org/10.5281/zenodo.25025978) · **Concept DOI:** [`10.5281/zenodo.25025977`](https://doi.org/10.5281/zenodo.25025977) · **Licenses:** `MIT OR Apache-2.0` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#lattice-simd](https://jordanendres.com/systems#lattice-simd) · **Preprint:** [5 pp PDF](https://jordanendres.com/papers/lattice-simd.pdf)
 
@@ -342,7 +352,7 @@ Unified norm-2 Gaussian similarity S_d for exact-integer half-integer Nested Vor
 
 </details>
 
-### [SphereLUT](https://github.com/inSeas0n/SphereLUT) (`v2.0.0` · `2026-12-15`)
+### [SphereLUT](https://github.com/inSeas0n/SphereLUT) (`v2.0.0` · `2026-12-15` · `llm-runtime-inference` · Flagship)
 
 **Version DOI:** [`10.5281/zenodo.25228920`](https://doi.org/10.5281/zenodo.25228920) · **Concept DOI:** [`10.5281/zenodo.25168960`](https://doi.org/10.5281/zenodo.25168960) · **Licenses:** `MIT OR Apache-2.0` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/spherelut](https://jordanendres.com/spherelut) · **Preprint:** [7 pp PDF](https://jordanendres.com/papers/spherelut.pdf) · **HuggingFace:** [Checkpoints](https://huggingface.co/jdendres93/SphereLUT-Qwen2.5)
 
@@ -370,7 +380,7 @@ Dequantization-free lattice-native LLM architecture, LDLQ-anchored Sparse-Logit 
 
 </details>
 
-### [relu-cone-packing](https://github.com/inSeas0n/relu-cone-packing) (`v1.0.0` · `2026-12-15`)
+### [relu-cone-packing](https://github.com/inSeas0n/relu-cone-packing) (`v1.0.0` · `2026-12-15` · `neural-tensor-compilers` · Flagship)
 
 **Version DOI:** [`10.5281/zenodo.25262447`](https://doi.org/10.5281/zenodo.25262447) · **Concept DOI:** [`10.5281/zenodo.25262446`](https://doi.org/10.5281/zenodo.25262446) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#relu-cone](https://jordanendres.com/systems#relu-cone) · **Preprint:** [10 pp PDF](https://jordanendres.com/papers/relu-cone-packing.pdf)
 
@@ -398,7 +408,7 @@ Closes the gap between symmetric Welch/Gerzon line packing and asymmetric one-si
 
 </details>
 
-### [ez-lattice](https://github.com/inSeas0n/ez-lattice) (`v1.0.0` · `2026-12-15`)
+### [ez-lattice](https://github.com/inSeas0n/ez-lattice) (`v1.0.0` · `2026-12-15` · `simd-cuda-search` · Flagship)
 
 **Version DOI:** [`10.5281/zenodo.25270858`](https://doi.org/10.5281/zenodo.25270858) · **Concept DOI:** [`10.5281/zenodo.25270857`](https://doi.org/10.5281/zenodo.25270857) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/ez-lattice](https://jordanendres.com/ez-lattice) · **Preprint:** [11 pp PDF](https://jordanendres.com/papers/ez-lattice.pdf)
 
@@ -426,7 +436,7 @@ Preserves spectral anisotropy in neural embeddings and LLM KV caches with 0 B le
 
 </details>
 
-### [grassmann-lora](https://github.com/inSeas0n/grassmann-lora) (`v1.0.0` · `2026-12-16`)
+### [grassmann-lora](https://github.com/inSeas0n/grassmann-lora) (`v1.0.0` · `2026-12-16` · `llm-runtime-inference` · Flagship)
 
 **Version DOI:** [`10.5281/zenodo.25275842`](https://doi.org/10.5281/zenodo.25275842) · **Concept DOI:** [`10.5281/zenodo.25275841`](https://doi.org/10.5281/zenodo.25275841) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#grassmann-lora](https://jordanendres.com/systems#grassmann-lora) · **Preprint:** [8 pp PDF](https://jordanendres.com/papers/grassmann-lora.pdf)
 
@@ -454,7 +464,7 @@ Overcomplete Grassmannian subspace packing framework for multi-LoRA continual le
 
 </details>
 
-### [cover-ttc](https://github.com/inSeas0n/cover-ttc) (`v1.0.0` · `2026-12-16`)
+### [cover-ttc](https://github.com/inSeas0n/cover-ttc) (`v1.0.0` · `2026-12-16` · `llm-runtime-inference`)
 
 **Version DOI:** [`10.5281/zenodo.25280144`](https://doi.org/10.5281/zenodo.25280144) · **Concept DOI:** [`10.5281/zenodo.25280143`](https://doi.org/10.5281/zenodo.25280143) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#cover-ttc](https://jordanendres.com/systems#cover-ttc)
 
@@ -482,13 +492,125 @@ Quality-weighted sequential covering-radius packing framework (Q-Cover-TTC) reso
 
 </details>
 
+### [codeccert-frontier](https://github.com/inSeas0n/codeccert-frontier) (`v1.0.0` · `2026-12-16` · `neural-tensor-compilers`)
+
+**Version DOI:** [`10.5281/zenodo.25314294`](https://doi.org/10.5281/zenodo.25314294) · **Concept DOI:** [`10.5281/zenodo.25314293`](https://doi.org/10.5281/zenodo.25314293) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#codeccert](https://jordanendres.com/systems#codeccert)
+
+Proof-carrying composable quantization codec compiler unifying incumbent GGML scalar formats (Q4_0, Q4_K_M, Q8_0) and Constellation geometric/lattice formats (EZ_LATTICE_E8, SPHERELUT_K4, FIBER_SAFEKV_CONE) across all 36 fused weight-activation pairs. Backed by 78 Pure-Init Lean 4.37.0 theorems (+8 failing negative controls), 10/10 Z3 QF_BV/QF_NRA checks, 72/72 cross-language pair parity, 15.68× LLM decode GEMV (3.13× median / 12.28× peak AVX-512F/VNNI), static KernelGuard WF1–WF5 sm_89 CUDA schedules, and 12/12 fail-closed red-team defenses strictly at 0 B GPU.
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, Z3_SMT, EMPIRICAL_BENCH`
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v`
+- **Related:** [`SphereLUT`](https://github.com/inSeas0n/SphereLUT), [`ez-lattice`](https://github.com/inSeas0n/ez-lattice), [`grassmann-lora`](https://github.com/inSeas0n/grassmann-lora), [`einsumcert-frontier`](https://github.com/inSeas0n/einsumcert-frontier)
+
+<details>
+<summary>BibTeX (codeccert-frontier v1.0.0)</summary>
+
+```bibtex
+@software{endres2026codeccert,
+  author       = {Jordan D. Endres},
+  title        = {CodecCert: Proof-Carrying Composable Quantization Codec Compiler},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25314294},
+  url          = {https://doi.org/10.5281/zenodo.25314294}
+}
+```
+
+</details>
+
+### [einsumcert-frontier](https://github.com/inSeas0n/einsumcert-frontier) (`v1.0.0` · `2026-12-16` · `neural-tensor-compilers`)
+
+**Version DOI:** [`10.5281/zenodo.25314299`](https://doi.org/10.5281/zenodo.25314299) · **Concept DOI:** [`10.5281/zenodo.25314298`](https://doi.org/10.5281/zenodo.25314298) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#einsumcert](https://jordanendres.com/systems#einsumcert)
+
+Proof-carrying e-graph einsum and tiled/XOR-swizzled tensor-layout compiler combining 86 Pure-Init Lean 4.37.0 theorems (55 audited, 10 failing negative controls), 11/11 Z3 FP32 reassociation checks, RelTaylor-FP outward rational rounding envelopes, zero-FMA AVX-512F masked-tail kernels reaching 69.03 GFLOP/s (8.23× scalar C11, 7.05× opt_einsum), 12/12 golden 0-ULP parity, 2/2 static sm_89 KernelGuard barrier certificates, and 12/12 red-team defenses strictly at 0 B GPU.
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_RATIONAL, Z3_SMT, EMPIRICAL_BENCH`
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v`
+- **Related:** [`dred-egglog`](https://github.com/inSeas0n/dred-egglog), [`reltaylor-fp`](https://github.com/inSeas0n/reltaylor-fp), [`kernelguard-frontier`](https://github.com/inSeas0n/kernelguard-frontier), [`codeccert-frontier`](https://github.com/inSeas0n/codeccert-frontier)
+
+<details>
+<summary>BibTeX (einsumcert-frontier v1.0.0)</summary>
+
+```bibtex
+@software{endres2026einsumcert,
+  author       = {Jordan D. Endres},
+  title        = {EinsumCert: Proof-Carrying E-Graph Einsum \& Tensor-Layout Compiler},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25314299},
+  url          = {https://doi.org/10.5281/zenodo.25314299}
+}
+```
+
+</details>
+
+### [certflow-frontier](https://github.com/inSeas0n/certflow-frontier) (`v1.0.0` · `2026-12-16` · `neural-tensor-compilers`)
+
+**Version DOI:** [`10.5281/zenodo.25314303`](https://doi.org/10.5281/zenodo.25314303) · **Concept DOI:** [`10.5281/zenodo.25314302`](https://doi.org/10.5281/zenodo.25314302) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#certflow](https://jordanendres.com/systems#certflow)
+
+Proof-carrying outward-rounded and quantized deep neural network certifier compiler featuring 133 Pure-Init Lean 4.37.0 theorems (62 audited, 10 failing negative controls), 12/12 Z3 IEEE-754 FP(8,24) directed-rounding checks, 143/143 sound enclosures across 10 benchmark networks, AVX-512F EVEX embedded-rounding kernels delivering 68.85× FP32 and 411.63× quantized speedups over fesetround baselines, and 12/12 fail-closed red-team checks strictly at 0 B GPU.
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_RATIONAL, Z3_SMT, EMPIRICAL_BENCH`
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v`
+- **Related:** [`reltaylor-fp`](https://github.com/inSeas0n/reltaylor-fp), [`codeccert-frontier`](https://github.com/inSeas0n/codeccert-frontier), [`einsumcert-frontier`](https://github.com/inSeas0n/einsumcert-frontier), [`relu-cone-packing`](https://github.com/inSeas0n/relu-cone-packing)
+
+<details>
+<summary>BibTeX (certflow-frontier v1.0.0)</summary>
+
+```bibtex
+@software{endres2026certflow,
+  author       = {Jordan D. Endres},
+  title        = {CertFlow: Proof-Carrying Outward-Rounded \& Quantized DNN Certifier Compiler},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25314303},
+  url          = {https://doi.org/10.5281/zenodo.25314303}
+}
+```
+
+</details>
+
+### [tokencert-frontier](https://github.com/inSeas0n/tokencert-frontier) (`v1.0.0` · `2026-12-16` · `llm-runtime-inference`)
+
+**Version DOI:** [`10.5281/zenodo.25314306`](https://doi.org/10.5281/zenodo.25314306) · **Concept DOI:** [`10.5281/zenodo.25314305`](https://doi.org/10.5281/zenodo.25314305) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#tokencert](https://jordanendres.com/systems#tokencert)
+
+Proof-carrying BPE tokenization and grammar-aligned constrained-decoding certifier proving exact left-ripple lookbehind radii and safe streaming cut-splicing invariants in 67 Pure-Init Lean 4.37.0 theorems (+10 failing negative controls) and 18/18 Z3 checks, paired with a zero-dependency C++20 AVX-512F engine hitting 106.1× DAG, 88.1× grammar mask, and 118.3× DRed(128) speedups, 24/24 suite parity, 0 RAG chunking desyncs, and 12/12 red-team blocks strictly at 0 B GPU.
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, Z3_SMT, EMPIRICAL_BENCH`
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v`
+- **Related:** [`SphereLUT`](https://github.com/inSeas0n/SphereLUT), [`cover-ttc`](https://github.com/inSeas0n/cover-ttc), [`dred-egglog`](https://github.com/inSeas0n/dred-egglog), [`codeccert-frontier`](https://github.com/inSeas0n/codeccert-frontier)
+
+<details>
+<summary>BibTeX (tokencert-frontier v1.0.0)</summary>
+
+```bibtex
+@software{endres2026tokencert,
+  author       = {Jordan D. Endres},
+  title        = {TokenCert: Proof-Carrying BPE Left-Ripple Lookbehind Radius, Safe Streaming Cut Splicing \& Grammar-Aligned Constrained-Decoding Certifier},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25314306},
+  url          = {https://doi.org/10.5281/zenodo.25314306}
+}
+```
+
+</details>
+
 ---
 
 ## Pillar III — Formal Verification, Synthesis & Tooling
 
 Pure-Init Lean 4.37.0 proof-carrying verifiers (GPU kernels, Linux eBPF, hybrid CBF shields, PQ zkML, IEEE-754 Taylor repair, qLDPC), Mathlib4 abstraction synthesis, decremental e-graphs, and local-first MCP tools.
 
-### [MathAbstract](https://github.com/inSeas0n/MathAbstract) (`v2.0.0` · `2026-12-10`)
+### [MathAbstract](https://github.com/inSeas0n/MathAbstract) (`v2.0.0` · `2026-12-10` · `math-crypto-numeric` · Flagship)
 
 **Version DOI:** [`10.5281/zenodo.25062816`](https://doi.org/10.5281/zenodo.25062816) · **Concept DOI:** [`10.5281/zenodo.25025981`](https://doi.org/10.5281/zenodo.25025981) · **Licenses:** `Apache-2.0` / `CC0-1.0` · **Showcase:** [/systems#math-abstract](https://jordanendres.com/systems#math-abstract)
 
@@ -516,7 +638,7 @@ Track-1 Formal Concept Analysis over 13,242 live Mathlib4 v4.36.0 declarations p
 
 </details>
 
-### [dred-egglog](https://github.com/inSeas0n/dred-egglog) (`v1.0.0` · `2026-12-11`)
+### [dred-egglog](https://github.com/inSeas0n/dred-egglog) (`v1.0.0` · `2026-12-11` · `egraphs-data-prob-tools` · Flagship)
 
 **Version DOI:** [`10.5281/zenodo.25168015`](https://doi.org/10.5281/zenodo.25168015) · **Concept DOI:** [`10.5281/zenodo.25168014`](https://doi.org/10.5281/zenodo.25168014) · **Licenses:** `MIT` / `CC-BY-4.0` · **Showcase:** [/systems#dred-egglog](https://jordanendres.com/systems#dred-egglog) · **Preprint:** [6 pp PDF](https://jordanendres.com/papers/dred-egglog.pdf)
 
@@ -544,7 +666,7 @@ Zero-dependency Go implementation of Proof-Carrying Decremental Egglog (DRed-CC 
 
 </details>
 
-### [kernelguard-frontier](https://github.com/inSeas0n/kernelguard-frontier) (`v1.0.0` · `2026-12-15`)
+### [kernelguard-frontier](https://github.com/inSeas0n/kernelguard-frontier) (`v1.0.0` · `2026-12-15` · `systems-hardware-verifiers` · Flagship)
 
 **Version DOI:** [`10.5281/zenodo.25271728`](https://doi.org/10.5281/zenodo.25271728) · **Concept DOI:** [`10.5281/zenodo.25271727`](https://doi.org/10.5281/zenodo.25271727) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#kernelguard](https://jordanendres.com/systems#kernelguard) · **Preprint:** [9 pp PDF](https://jordanendres.com/papers/kernelguard-frontier.pdf)
 
@@ -572,7 +694,7 @@ Zero-dependency Go implementation of Proof-Carrying Decremental Egglog (DRed-CC 
 
 </details>
 
-### [bpfcert-frontier](https://github.com/inSeas0n/bpfcert-frontier) (`v1.0.0` · `2026-12-16`)
+### [bpfcert-frontier](https://github.com/inSeas0n/bpfcert-frontier) (`v1.0.0` · `2026-12-16` · `systems-hardware-verifiers` · Flagship)
 
 **Version DOI:** [`10.5281/zenodo.25272505`](https://doi.org/10.5281/zenodo.25272505) · **Concept DOI:** [`10.5281/zenodo.25272504`](https://doi.org/10.5281/zenodo.25272504) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#bpfcert](https://jordanendres.com/systems#bpfcert) · **Preprint:** [9 pp PDF](https://jordanendres.com/papers/bpfcert-frontier.pdf)
 
@@ -600,7 +722,7 @@ Zero-dependency Go implementation of Proof-Carrying Decremental Egglog (DRed-CC 
 
 </details>
 
-### [safebarrier-av](https://github.com/inSeas0n/safebarrier-av) (`v1.0.0` · `2026-12-16`)
+### [safebarrier-av](https://github.com/inSeas0n/safebarrier-av) (`v1.0.0` · `2026-12-16` · `systems-hardware-verifiers`)
 
 **Version DOI:** [`10.5281/zenodo.25273171`](https://doi.org/10.5281/zenodo.25273171) · **Concept DOI:** [`10.5281/zenodo.25273170`](https://doi.org/10.5281/zenodo.25273170) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#safebarrier](https://jordanendres.com/systems#safebarrier) · **Preprint:** [9 pp PDF](https://jordanendres.com/papers/safebarrier-av.pdf)
 
@@ -628,7 +750,7 @@ Proof-Carrying Anytime-Valid Hybrid Control Barrier Shield (strictly 0 B GPU) fu
 
 </details>
 
-### [zklut-frontier](https://github.com/inSeas0n/zklut-frontier) (`v1.0.0` · `2026-12-16`)
+### [zklut-frontier](https://github.com/inSeas0n/zklut-frontier) (`v1.0.0` · `2026-12-16` · `math-crypto-numeric`)
 
 **Version DOI:** [`10.5281/zenodo.25274222`](https://doi.org/10.5281/zenodo.25274222) · **Concept DOI:** [`10.5281/zenodo.25274221`](https://doi.org/10.5281/zenodo.25274221) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#zklut](https://jordanendres.com/systems#zklut) · **Preprint:** [9 pp PDF](https://jordanendres.com/papers/zklut-frontier.pdf)
 
@@ -656,7 +778,7 @@ Proof-Carrying Post-Quantum Lookup-Native zkML engine (strictly 0 B GPU) fusing 
 
 </details>
 
-### [reltaylor-fp](https://github.com/inSeas0n/reltaylor-fp) (`v1.0.0` · `2026-12-16`)
+### [reltaylor-fp](https://github.com/inSeas0n/reltaylor-fp) (`v1.0.0` · `2026-12-16` · `math-crypto-numeric`)
 
 **Version DOI:** [`10.5281/zenodo.25274884`](https://doi.org/10.5281/zenodo.25274884) · **Concept DOI:** [`10.5281/zenodo.25274883`](https://doi.org/10.5281/zenodo.25274883) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#reltaylor-fp](https://jordanendres.com/systems#reltaylor-fp)
 
@@ -684,7 +806,7 @@ Proof-carrying IEEE-754 floating-point roundoff verifier and automated numerical
 
 </details>
 
-### [qldpc-frontier](https://github.com/inSeas0n/qldpc-frontier) (`v1.0.0` · `2026-12-16`)
+### [qldpc-frontier](https://github.com/inSeas0n/qldpc-frontier) (`v1.0.0` · `2026-12-16` · `math-crypto-numeric`)
 
 **Version DOI:** [`10.5281/zenodo.25275054`](https://doi.org/10.5281/zenodo.25275054) · **Concept DOI:** [`10.5281/zenodo.25275053`](https://doi.org/10.5281/zenodo.25275053) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#qldpc](https://jordanendres.com/systems#qldpc) · **Preprint:** [9 pp PDF](https://jordanendres.com/papers/qldpc-frontier.pdf)
 
@@ -712,7 +834,7 @@ Proof-carrying Quantum LDPC circuit-distance verifier, Proxima/Cutwidth syndrome
 
 </details>
 
-### [ckks-slot-compiler](https://github.com/inSeas0n/ckks-slot-compiler) (`v1.0.0` · `2026-12-16`)
+### [ckks-slot-compiler](https://github.com/inSeas0n/ckks-slot-compiler) (`v1.0.0` · `2026-12-16` · `math-crypto-numeric` · Flagship)
 
 **Version DOI:** [`10.5281/zenodo.25276496`](https://doi.org/10.5281/zenodo.25276496) · **Concept DOI:** [`10.5281/zenodo.25276495`](https://doi.org/10.5281/zenodo.25276495) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#slotgraph](https://jordanendres.com/systems#slotgraph) · **Preprint:** [6 pp PDF](https://jordanendres.com/papers/ckks-slot-compiler.pdf)
 
@@ -740,7 +862,7 @@ Proof-carrying four-layer cross-layer CKKS complex-slot compiler and real 128-bi
 
 </details>
 
-### [Engram](https://github.com/inSeas0n/Engram) (`v1.0.1` · `2026-12-09`)
+### [Engram](https://github.com/inSeas0n/Engram) (`v1.0.1` · `2026-12-09` · `egraphs-data-prob-tools`)
 
 **Version DOI:** [`10.5281/zenodo.25025933`](https://doi.org/10.5281/zenodo.25025933) · **Concept DOI:** [`10.5281/zenodo.25025932`](https://doi.org/10.5281/zenodo.25025932) · **Licenses:** `MIT` · **Showcase:** [/systems#tools](https://jordanendres.com/systems#tools)
 
@@ -763,6 +885,174 @@ Minimalist floating-rail scratchpad (368×640 px) with zero in-window LLM, priva
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.25025933},
   url          = {https://doi.org/10.5281/zenodo.25025933}
+}
+```
+
+</details>
+
+### [datalog-guard-frontier](https://github.com/inSeas0n/datalog-guard-frontier) (`v1.0.0` · `2026-12-16` · `egraphs-data-prob-tools`)
+
+**Version DOI:** [`10.5281/zenodo.25314309`](https://doi.org/10.5281/zenodo.25314309) · **Concept DOI:** [`10.5281/zenodo.25314308`](https://doi.org/10.5281/zenodo.25314308) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#datalog-guard](https://jordanendres.com/systems#datalog-guard)
+
+Proof-carrying decremental Datalog (DRed) engine and fail-closed capability reference monitor for agentic data systems, verified by 62 Pure-Init Lean 4.37.0 theorems (44 zero-axiom, 10 failing negative controls) and 18/18 Z3 symbolic checks. Ships a zero-dependency C++20/AVX-512F core reaching 441.05× vs SQLite recursive CTEs (48.85× Python, 58.7 µs/retract), 12/12 3-way Lean/C++/Python golden parity, and 12/12 fail-closed red-team defenses strictly at 0 B GPU.
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, Z3_SMT, EMPIRICAL_BENCH`
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v`
+- **Related:** [`dred-egglog`](https://github.com/inSeas0n/dred-egglog), [`sqlcert-frontier`](https://github.com/inSeas0n/sqlcert-frontier), [`eqabscert-frontier`](https://github.com/inSeas0n/eqabscert-frontier), [`Engram`](https://github.com/inSeas0n/Engram)
+
+<details>
+<summary>BibTeX (datalog-guard-frontier v1.0.0)</summary>
+
+```bibtex
+@software{endres2026datalogguard,
+  author       = {Jordan D. Endres},
+  title        = {DatalogGuard: Proof-Carrying Decremental Datalog \& Capability Reference Monitor for Reliable Agentic Data Systems},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25314309},
+  url          = {https://doi.org/10.5281/zenodo.25314309}
+}
+```
+
+</details>
+
+### [sqlcert-frontier](https://github.com/inSeas0n/sqlcert-frontier) (`v1.0.0` · `2026-12-16` · `egraphs-data-prob-tools`)
+
+**Version DOI:** [`10.5281/zenodo.25314311`](https://doi.org/10.5281/zenodo.25314311) · **Concept DOI:** [`10.5281/zenodo.25314310`](https://doi.org/10.5281/zenodo.25314310) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#sqlcert](https://jordanendres.com/systems#sqlcert)
+
+Proof-carrying U-expression bag/Kleene-3VL SQL equivalence verifier, grain-aware join fan-out guard, and verified rewrite compiler certified by 80 Pure-Init Lean 4.37.0 theorems (+10 failing negative controls) and 29/29 Z3 symbolic checks. Achieves 35/35 4-way Lean/C++/AVX-512F/Python golden parity, repairs 7/7 GrainTraps with 0.0% metric distortion, runs at 219.26× AVX-512F (1.94B rows/s), and blocks 12/12 red-team attacks strictly at 0 B GPU.
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, Z3_SMT, EMPIRICAL_BENCH`
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v`
+- **Related:** [`datalog-guard-frontier`](https://github.com/inSeas0n/datalog-guard-frontier), [`dred-egglog`](https://github.com/inSeas0n/dred-egglog), [`eqabscert-frontier`](https://github.com/inSeas0n/eqabscert-frontier), [`probcert-frontier`](https://github.com/inSeas0n/probcert-frontier)
+
+<details>
+<summary>BibTeX (sqlcert-frontier v1.0.0)</summary>
+
+```bibtex
+@software{endres2026sqlcert,
+  author       = {Jordan D. Endres},
+  title        = {SQLCert: Proof-Carrying U-Expression SQL Equivalence, Grain-Aware Fan-Out Guard \& Verified Rewrite Compiler},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25314311},
+  url          = {https://doi.org/10.5281/zenodo.25314311}
+}
+```
+
+</details>
+
+### [weakmemcert-frontier](https://github.com/inSeas0n/weakmemcert-frontier) (`v1.0.0` · `2026-12-16` · `systems-hardware-verifiers`)
+
+**Version DOI:** [`10.5281/zenodo.25314320`](https://doi.org/10.5281/zenodo.25314320) · **Concept DOI:** [`10.5281/zenodo.25314319`](https://doi.org/10.5281/zenodo.25314319) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#weakmemcert](https://jordanendres.com/systems#weakmemcert)
+
+Proof-carrying Kleene Algebra with Tests (KAT) weak-memory sequential-consistency robustness verifier, Coarser-DPOR stateless explorer, and minimal-fence synthesizer backed by 62 Pure-Init Lean 4.37.0 theorems (61 zero-axiom, 10 failing negative controls) and 21/21 Z3 checks. Delivers 418.47× AVX-512 transitive closure (327 ns/graph), 8.89× Coarser-DPOR exploration speedup, live C++20 <atomic> litmus validation eliminating 3,878/40k relaxed anomalies to 0/40k, and 12/12 red-team blocks strictly at 0 B GPU.
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, Z3_SMT, EMPIRICAL_BENCH`
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v`
+- **Related:** [`kernelguard-frontier`](https://github.com/inSeas0n/kernelguard-frontier), [`bpfcert-frontier`](https://github.com/inSeas0n/bpfcert-frontier), [`costcert-frontier`](https://github.com/inSeas0n/costcert-frontier), [`dred-egglog`](https://github.com/inSeas0n/dred-egglog)
+
+<details>
+<summary>BibTeX (weakmemcert-frontier v1.0.0)</summary>
+
+```bibtex
+@software{endres2026weakmemcert,
+  author       = {Jordan D. Endres},
+  title        = {WeakMemCert: Proof-Carrying KAT Weak-Memory SC-Robustness Verifier, Coarser-DPOR Explorer \& Minimal-Fence Synthesizer},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25314320},
+  url          = {https://doi.org/10.5281/zenodo.25314320}
+}
+```
+
+</details>
+
+### [costcert-frontier](https://github.com/inSeas0n/costcert-frontier) (`v1.0.0` · `2026-12-16` · `systems-hardware-verifiers`)
+
+**Version DOI:** [`10.5281/zenodo.25314326`](https://doi.org/10.5281/zenodo.25314326) · **Concept DOI:** [`10.5281/zenodo.25314325`](https://doi.org/10.5281/zenodo.25314325) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#costcert](https://jordanendres.com/systems#costcert)
+
+Proof-carrying worst-case execution time (WCET), overshoot-safe Farkas, degree-2, 2-phase, and halving ranking-function cost bound certifier and CoreFi real-time pipeline verifier backed by 89 Pure-Init Lean 4.37.0 theorems (100 audited, 10 failing negative controls) and 20/20 Z3 symbolic checks. Delivers 20/20 4-way bit-exact parity, 1,421.2× AVX-512F certificate checking (0.049 µs/cert), and 12/12 fail-closed red-team defenses strictly at 0 B GPU.
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_RATIONAL, Z3_SMT, EMPIRICAL_BENCH`
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v`
+- **Related:** [`safebarrier-av`](https://github.com/inSeas0n/safebarrier-av), [`weakmemcert-frontier`](https://github.com/inSeas0n/weakmemcert-frontier), [`bpfcert-frontier`](https://github.com/inSeas0n/bpfcert-frontier), [`probcert-frontier`](https://github.com/inSeas0n/probcert-frontier)
+
+<details>
+<summary>BibTeX (costcert-frontier v1.0.0)</summary>
+
+```bibtex
+@software{endres2026costcert,
+  author       = {Jordan D. Endres},
+  title        = {CostCert: Proof-Carrying WCET, Overshoot-Safe Farkas/Degree-2/2-Phase/Halving Cost Bounds \& CoreFi Real-Time Pipeline Certifier},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25314326},
+  url          = {https://doi.org/10.5281/zenodo.25314326}
+}
+```
+
+</details>
+
+### [probcert-frontier](https://github.com/inSeas0n/probcert-frontier) (`v1.0.0` · `2026-12-16` · `egraphs-data-prob-tools`)
+
+**Version DOI:** [`10.5281/zenodo.25314332`](https://doi.org/10.5281/zenodo.25314332) · **Concept DOI:** [`10.5281/zenodo.25314331`](https://doi.org/10.5281/zenodo.25314331) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#probcert](https://jordanendres.com/systems#probcert)
+
+Proof-carrying exact probabilistic loop kernel, signed l1 fixed-point inference, and arbitrary-degree dilated Schur-Cohn-Bezoutian closed-unit-disk zero-freeness certifier backed by 210 Pure-Init Lean 4.37.0 theorems (78 audited, 10 failing negative controls) and 17/17 Z3 symbolic checks. Delivers 20/20 4-way golden parity, 2,702× polynomial and 1,582× Bellman AVX-512F kernels, 75.7× DRed(64) incremental maintenance, and 12/12 red-team defenses strictly at 0 B GPU.
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_RATIONAL, Z3_SMT, EMPIRICAL_BENCH`
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v`
+- **Related:** [`safebarrier-av`](https://github.com/inSeas0n/safebarrier-av), [`costcert-frontier`](https://github.com/inSeas0n/costcert-frontier), [`eqabscert-frontier`](https://github.com/inSeas0n/eqabscert-frontier), [`dred-egglog`](https://github.com/inSeas0n/dred-egglog)
+
+<details>
+<summary>BibTeX (probcert-frontier v1.0.0)</summary>
+
+```bibtex
+@software{endres2026probcert,
+  author       = {Jordan D. Endres},
+  title        = {ProbCert: Proof-Carrying Exact Probabilistic Loop Kernels, Signed Fixed-Point Inference, and Dilated Schur-Cohn-Bezoutian Certifier},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25314332},
+  url          = {https://doi.org/10.5281/zenodo.25314332}
+}
+```
+
+</details>
+
+### [eqabscert-frontier](https://github.com/inSeas0n/eqabscert-frontier) (`v1.0.0` · `2026-12-16` · `egraphs-data-prob-tools`)
+
+**Version DOI:** [`10.5281/zenodo.25314335`](https://doi.org/10.5281/zenodo.25314335) · **Concept DOI:** [`10.5281/zenodo.25314334`](https://doi.org/10.5281/zenodo.25314334) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#eqabscert](https://jordanendres.com/systems#eqabscert)
+
+Proof-carrying flow-sensitive abstract-interpretation equality saturation and lossless B-hyperpath e-graph cycle certifier verified by 89 Pure-Init Lean 4.37.0 theorems (64 audited, 10 failing negative controls) and 28/28 Z3 symbolic checks. Certifies 120 cyclic e-graphs with 0 lost DAGs and 0 cyclic leaks, achieves 38/38 4-way bit-exact parity, 3,275.9× AVX-512F bitset B-hypergraph throughput, 105.2× DRed retraction, and 12/12 red-team blocks strictly at 0 B GPU.
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, Z3_SMT, EMPIRICAL_BENCH`
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v`
+- **Related:** [`dred-egglog`](https://github.com/inSeas0n/dred-egglog), [`bpfcert-frontier`](https://github.com/inSeas0n/bpfcert-frontier), [`datalog-guard-frontier`](https://github.com/inSeas0n/datalog-guard-frontier), [`sqlcert-frontier`](https://github.com/inSeas0n/sqlcert-frontier)
+
+<details>
+<summary>BibTeX (eqabscert-frontier v1.0.0)</summary>
+
+```bibtex
+@software{endres2026eqabscert,
+  author       = {Jordan D. Endres},
+  title        = {EqAbsCert: Proof-Carrying Flow-Sensitive Abstract-Interpretation Equality Saturation and Lossless B-Hyperpath E-Graph Cycle Certifier},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25314335},
+  url          = {https://doi.org/10.5281/zenodo.25314335}
 }
 ```
 
