@@ -925,7 +925,7 @@
       ],
       "version": "v2.1.0",
       "date": "2026-12-16",
-      "tagline": "Zero-multiply K(4) instruct LLM runtime with speculative OpenAI tool-calling, prefix KV cache & CRANE",
+      "tagline": "Zero-multiply K(4) lattice-native LLM runtime with speculative JSON-Schema & CRANE decoding",
       "headlineMetric": "384.7 tok/s Tools (3.13x) · 28.8x TTFT · 26 Lean",
       "licenses": [
         "MIT OR Apache-2.0",
@@ -1251,14 +1251,20 @@
       "headlineMetric": "78 Lean 4.37 · 72/72 pair parity · 15.68× GEMV",
       "licenses": [
         "MIT",
-        "CC0-1.0"
+        "CC0-1.0",
+        "CC-BY-4.0"
       ],
       "repoUrl": "https://github.com/inSeas0n/codeccert-frontier",
       "releaseUrl": "https://github.com/inSeas0n/codeccert-frontier/releases/tag/v1.0.0",
       "homepageUrl": "https://jordanendres.com/systems#codeccert",
       "versionDoi": "10.5281/zenodo.25314294",
       "conceptDoi": "10.5281/zenodo.25314293",
-      "preprint": null,
+      "preprint": {
+        "slug": "codeccert-frontier",
+        "pages": 7,
+        "page_url": "https://jordanendres.com/papers/codeccert-frontier",
+        "pdf_url": "https://jordanendres.com/papers/codeccert-frontier.pdf"
+      },
       "hfUrl": null,
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
@@ -1308,14 +1314,20 @@
       "headlineMetric": "86 Lean 4.37 · 69.03 GFLOP/s · 12/12 0-ULP",
       "licenses": [
         "MIT",
-        "CC0-1.0"
+        "CC0-1.0",
+        "CC-BY-4.0"
       ],
       "repoUrl": "https://github.com/inSeas0n/einsumcert-frontier",
       "releaseUrl": "https://github.com/inSeas0n/einsumcert-frontier/releases/tag/v1.0.0",
       "homepageUrl": "https://jordanendres.com/systems#einsumcert",
       "versionDoi": "10.5281/zenodo.25314299",
       "conceptDoi": "10.5281/zenodo.25314298",
-      "preprint": null,
+      "preprint": {
+        "slug": "einsumcert-frontier",
+        "pages": 7,
+        "page_url": "https://jordanendres.com/papers/einsumcert-frontier",
+        "pdf_url": "https://jordanendres.com/papers/einsumcert-frontier.pdf"
+      },
       "hfUrl": null,
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
@@ -1366,14 +1378,20 @@
       "headlineMetric": "133 Lean 4.37 · 143/143 sound · 411.63× quant",
       "licenses": [
         "MIT",
-        "CC0-1.0"
+        "CC0-1.0",
+        "CC-BY-4.0"
       ],
       "repoUrl": "https://github.com/inSeas0n/certflow-frontier",
       "releaseUrl": "https://github.com/inSeas0n/certflow-frontier/releases/tag/v1.0.0",
       "homepageUrl": "https://jordanendres.com/systems#certflow",
       "versionDoi": "10.5281/zenodo.25314303",
       "conceptDoi": "10.5281/zenodo.25314302",
-      "preprint": null,
+      "preprint": {
+        "slug": "certflow-frontier",
+        "pages": 7,
+        "page_url": "https://jordanendres.com/papers/certflow-frontier",
+        "pdf_url": "https://jordanendres.com/papers/certflow-frontier.pdf"
+      },
       "hfUrl": null,
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
@@ -1423,14 +1441,20 @@
       "headlineMetric": "67 Lean 4.37 · 106.1× DAG · 0 RAG desyncs",
       "licenses": [
         "MIT",
-        "CC0-1.0"
+        "CC0-1.0",
+        "CC-BY-4.0"
       ],
       "repoUrl": "https://github.com/inSeas0n/tokencert-frontier",
       "releaseUrl": "https://github.com/inSeas0n/tokencert-frontier/releases/tag/v1.0.0",
       "homepageUrl": "https://jordanendres.com/systems#tokencert",
       "versionDoi": "10.5281/zenodo.25314306",
       "conceptDoi": "10.5281/zenodo.25314305",
-      "preprint": null,
+      "preprint": {
+        "slug": "tokencert-frontier",
+        "pages": 7,
+        "page_url": "https://jordanendres.com/papers/tokencert-frontier",
+        "pdf_url": "https://jordanendres.com/papers/tokencert-frontier.pdf"
+      },
       "hfUrl": null,
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
@@ -2103,14 +2127,20 @@
       "headlineMetric": "62 Lean 4.37 · 441.05× vs SQLite · 58.7 µs",
       "licenses": [
         "MIT",
-        "CC0-1.0"
+        "CC0-1.0",
+        "CC-BY-4.0"
       ],
       "repoUrl": "https://github.com/inSeas0n/datalog-guard-frontier",
       "releaseUrl": "https://github.com/inSeas0n/datalog-guard-frontier/releases/tag/v1.0.0",
       "homepageUrl": "https://jordanendres.com/systems#datalog-guard",
       "versionDoi": "10.5281/zenodo.25314309",
       "conceptDoi": "10.5281/zenodo.25314308",
-      "preprint": null,
+      "preprint": {
+        "slug": "datalog-guard-frontier",
+        "pages": 7,
+        "page_url": "https://jordanendres.com/papers/datalog-guard-frontier",
+        "pdf_url": "https://jordanendres.com/papers/datalog-guard-frontier.pdf"
+      },
       "hfUrl": null,
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
@@ -2161,14 +2191,20 @@
       "headlineMetric": "80 Lean 4.37 · 7/7 GrainTraps · 219.26× AVX-512F",
       "licenses": [
         "MIT",
-        "CC0-1.0"
+        "CC0-1.0",
+        "CC-BY-4.0"
       ],
       "repoUrl": "https://github.com/inSeas0n/sqlcert-frontier",
       "releaseUrl": "https://github.com/inSeas0n/sqlcert-frontier/releases/tag/v1.0.0",
       "homepageUrl": "https://jordanendres.com/systems#sqlcert",
       "versionDoi": "10.5281/zenodo.25314311",
       "conceptDoi": "10.5281/zenodo.25314310",
-      "preprint": null,
+      "preprint": {
+        "slug": "sqlcert-frontier",
+        "pages": 7,
+        "page_url": "https://jordanendres.com/papers/sqlcert-frontier",
+        "pdf_url": "https://jordanendres.com/papers/sqlcert-frontier.pdf"
+      },
       "hfUrl": null,
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
@@ -2218,14 +2254,20 @@
       "headlineMetric": "62 Lean 4.37 · 418.47× TC · 8.89× Coarser-DPOR",
       "licenses": [
         "MIT",
-        "CC0-1.0"
+        "CC0-1.0",
+        "CC-BY-4.0"
       ],
       "repoUrl": "https://github.com/inSeas0n/weakmemcert-frontier",
       "releaseUrl": "https://github.com/inSeas0n/weakmemcert-frontier/releases/tag/v1.0.0",
       "homepageUrl": "https://jordanendres.com/systems#weakmemcert",
       "versionDoi": "10.5281/zenodo.25314320",
       "conceptDoi": "10.5281/zenodo.25314319",
-      "preprint": null,
+      "preprint": {
+        "slug": "weakmemcert-frontier",
+        "pages": 7,
+        "page_url": "https://jordanendres.com/papers/weakmemcert-frontier",
+        "pdf_url": "https://jordanendres.com/papers/weakmemcert-frontier.pdf"
+      },
       "hfUrl": null,
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
@@ -2276,14 +2318,20 @@
       "headlineMetric": "89 Lean 4.37 · 1,421.2× AVX-512F · 0.049 µs",
       "licenses": [
         "MIT",
-        "CC0-1.0"
+        "CC0-1.0",
+        "CC-BY-4.0"
       ],
       "repoUrl": "https://github.com/inSeas0n/costcert-frontier",
       "releaseUrl": "https://github.com/inSeas0n/costcert-frontier/releases/tag/v1.0.0",
       "homepageUrl": "https://jordanendres.com/systems#costcert",
       "versionDoi": "10.5281/zenodo.25314326",
       "conceptDoi": "10.5281/zenodo.25314325",
-      "preprint": null,
+      "preprint": {
+        "slug": "costcert-frontier",
+        "pages": 7,
+        "page_url": "https://jordanendres.com/papers/costcert-frontier",
+        "pdf_url": "https://jordanendres.com/papers/costcert-frontier.pdf"
+      },
       "hfUrl": null,
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
@@ -2334,14 +2382,20 @@
       "headlineMetric": "210 Lean 4.37 · 2,702× poly · 1,582× Bellman",
       "licenses": [
         "MIT",
-        "CC0-1.0"
+        "CC0-1.0",
+        "CC-BY-4.0"
       ],
       "repoUrl": "https://github.com/inSeas0n/probcert-frontier",
       "releaseUrl": "https://github.com/inSeas0n/probcert-frontier/releases/tag/v1.0.0",
       "homepageUrl": "https://jordanendres.com/systems#probcert",
       "versionDoi": "10.5281/zenodo.25314332",
       "conceptDoi": "10.5281/zenodo.25314331",
-      "preprint": null,
+      "preprint": {
+        "slug": "probcert-frontier",
+        "pages": 7,
+        "page_url": "https://jordanendres.com/papers/probcert-frontier",
+        "pdf_url": "https://jordanendres.com/papers/probcert-frontier.pdf"
+      },
       "hfUrl": null,
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
@@ -2391,14 +2445,20 @@
       "headlineMetric": "89 Lean 4.37 · 3,275.9× AVX-512F · 105.2× DRed",
       "licenses": [
         "MIT",
-        "CC0-1.0"
+        "CC0-1.0",
+        "CC-BY-4.0"
       ],
       "repoUrl": "https://github.com/inSeas0n/eqabscert-frontier",
       "releaseUrl": "https://github.com/inSeas0n/eqabscert-frontier/releases/tag/v1.0.0",
       "homepageUrl": "https://jordanendres.com/systems#eqabscert",
       "versionDoi": "10.5281/zenodo.25314335",
       "conceptDoi": "10.5281/zenodo.25314334",
-      "preprint": null,
+      "preprint": {
+        "slug": "eqabscert-frontier",
+        "pages": 7,
+        "page_url": "https://jordanendres.com/papers/eqabscert-frontier",
+        "pdf_url": "https://jordanendres.com/papers/eqabscert-frontier.pdf"
+      },
       "hfUrl": null,
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
@@ -2430,7 +2490,7 @@
       ]
     }
   ],
-  "preprintCount": 25,
+  "preprintCount": 35,
   "siteRegistryJson": "https://jordanendres.com/registry.json",
   "llmsFullTxt": "https://raw.githubusercontent.com/inSeas0n/inSeas0n/main/llms-full.txt",
   "factsJson": "https://raw.githubusercontent.com/inSeas0n/inSeas0n/main/facts.json",

@@ -78,5 +78,5 @@
 
 ## Deep Reference
 - Full GitHub Catalog & BibTeX: https://github.com/inSeas0n/inSeas0n/blob/main/docs/CATALOG.md
-- Open-Access Preprints (25 PDFs): https://jordanendres.com/papers
+- Open-Access Preprints (35 PDFs): https://jordanendres.com/papers
 - Honest Kills & Negative Results: https://jordanendres.com/notes

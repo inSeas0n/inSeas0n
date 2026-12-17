@@ -8,7 +8,7 @@
 
 <p align="center">
 <a href="https://jordanendres.com"><img src="https://img.shields.io/badge/Website-jordanendres.com-1a73e8?style=flat-square" alt="Website"></a>
-<a href="https://jordanendres.com/papers"><img src="https://img.shields.io/badge/Preprints-25_Open_PDFs-0f9d58?style=flat-square" alt="Preprints"></a>
+<a href="https://jordanendres.com/papers"><img src="https://img.shields.io/badge/Preprints-35_Open_PDFs-0f9d58?style=flat-square" alt="Preprints"></a>
 <a href="https://huggingface.co/jdendres93"><img src="https://img.shields.io/badge/HuggingFace-%40jdendres93-ffd21e?style=flat-square" alt="HuggingFace"></a>
 <a href="https://orcid.org/0009-0007-1081-324X"><img src="https://img.shields.io/badge/ORCID-0009--0007--1081--324X-a6ce39?style=flat-square" alt="ORCID"></a>
 <a href="https://jordanendres.com/notes"><img src="https://img.shields.io/badge/Lab_Notes-Honest_Kills-fc413f?style=flat-square" alt="Lab Notes"></a>

@@ -354,7 +354,7 @@ Unified norm-2 Gaussian similarity S_d for exact-integer half-integer Nested Vor
 
 ### [SphereLUT](https://github.com/inSeas0n/SphereLUT) (`v2.1.0` · `2026-12-16` · `llm-runtime-inference` · Flagship)
 
-**Version DOI:** [`10.5281/zenodo.25315005`](https://doi.org/10.5281/zenodo.25315005) · **Concept DOI:** [`10.5281/zenodo.25168960`](https://doi.org/10.5281/zenodo.25168960) · **Licenses:** `MIT OR Apache-2.0` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/spherelut](https://jordanendres.com/spherelut) · **Preprint:** [8 pp PDF](https://jordanendres.com/papers/spherelut.pdf) · **HuggingFace:** [Instruct](https://huggingface.co/jdendres93/SphereLUT-Qwen2.5-Instruct) · [Base](https://huggingface.co/jdendres93/SphereLUT-Qwen2.5)
+**Version DOI:** [`10.5281/zenodo.25315005`](https://doi.org/10.5281/zenodo.25315005) · **Concept DOI:** [`10.5281/zenodo.25168960`](https://doi.org/10.5281/zenodo.25168960) · **Licenses:** `MIT OR Apache-2.0` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/spherelut](https://jordanendres.com/spherelut) · **Preprint:** [8 pp PDF](https://jordanendres.com/papers/spherelut.pdf) · **HuggingFace:** [Checkpoints](https://huggingface.co/jdendres93/SphereLUT-Qwen2.5-Instruct)
 
 Dequantization-free lattice-native LLM architecture, LDLQ-anchored Sparse-Logit Group STE QAT, and standalone zero-Python, zero-dependency C++20 runtime (dynamic NVRTC sm_89 CUDA LUT decode + fused WMMA prefill + 16-split kvhist20 FlashDecoding + Zen 5 AVX-512 + built-in Qwen2.5 BPE/ChatML/OpenAI HTTP server + x86 SHA-NI). Extending v2.0.0 SpecGrammarLUT (260.83 tok/s base JSON, 3.12x–3.64x llama.cpp) to instruction-following agents, v2.1.0 pairs Qwen2.5-7B-Instruct 5x K(4) (2.56 bpd, 0-mul) with a distilled 0.6977 GiB Qwen2.5-0.5B-Instruct 8x K(4) draft (<=4.50 GiB VRAM), OpenAI tools/tool_choice/parallel_tool_calls, multi-turn role:tool, --stop sequences, opt-in zero-VRAM single-slot LCP --prefix-cache (28.78x TTFT reduction, 1,907.8 ms -> 66.3 ms across 2,771 reused tokens), exact O(log10) integer-range DFAs with 16-digit RFC 8259 cap, and Natural-EOS CRANE cutoff: 384.71 tok/s tool-calling (2.562x plain 7B, 2.05x–3.13x standalone llama.cpp), 248.98 tok/s JSON+CRANE, 213.22 tok/s free ChatML (0 greedy mismatches), 100% tool schema compliance, 93.75% exact tool accuracy (beating BF16 92.19% and all llama.cpp quants), 83.93% GSM8K (+7.36 pp over IQ2_XS), +96.88 pp CRANE recovery (N=64), 50/50 valid JSON (BF16 39/50), 4/4 TRUSTED live Z3 MicroOre v2 + 9/9 agentic gates, and 26 pure Init/Std Lean 4.36.0 theorems (T1–T5b) + 5 failing negative controls.
 
@@ -494,7 +494,7 @@ Quality-weighted sequential covering-radius packing framework (Q-Cover-TTC) reso
 
 ### [codeccert-frontier](https://github.com/inSeas0n/codeccert-frontier) (`v1.0.0` · `2026-12-16` · `neural-tensor-compilers`)
 
-**Version DOI:** [`10.5281/zenodo.25314294`](https://doi.org/10.5281/zenodo.25314294) · **Concept DOI:** [`10.5281/zenodo.25314293`](https://doi.org/10.5281/zenodo.25314293) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#codeccert](https://jordanendres.com/systems#codeccert)
+**Version DOI:** [`10.5281/zenodo.25314294`](https://doi.org/10.5281/zenodo.25314294) · **Concept DOI:** [`10.5281/zenodo.25314293`](https://doi.org/10.5281/zenodo.25314293) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#codeccert](https://jordanendres.com/systems#codeccert) · **Preprint:** [7 pp PDF](https://jordanendres.com/papers/codeccert-frontier.pdf)
 
 Proof-carrying composable quantization codec compiler unifying incumbent GGML scalar formats (Q4_0, Q4_K_M, Q8_0) and Constellation geometric/lattice formats (EZ_LATTICE_E8, SPHERELUT_K4, FIBER_SAFEKV_CONE) across all 36 fused weight-activation pairs. Backed by 78 Pure-Init Lean 4.37.0 theorems (+8 failing negative controls), 10/10 Z3 QF_BV/QF_NRA checks, 72/72 cross-language pair parity, 15.68× LLM decode GEMV (3.13× median / 12.28× peak AVX-512F/VNNI), static KernelGuard WF1–WF5 sm_89 CUDA schedules, and 12/12 fail-closed red-team defenses strictly at 0 B GPU.
 
@@ -522,7 +522,7 @@ Proof-carrying composable quantization codec compiler unifying incumbent GGML sc
 
 ### [einsumcert-frontier](https://github.com/inSeas0n/einsumcert-frontier) (`v1.0.0` · `2026-12-16` · `neural-tensor-compilers`)
 
-**Version DOI:** [`10.5281/zenodo.25314299`](https://doi.org/10.5281/zenodo.25314299) · **Concept DOI:** [`10.5281/zenodo.25314298`](https://doi.org/10.5281/zenodo.25314298) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#einsumcert](https://jordanendres.com/systems#einsumcert)
+**Version DOI:** [`10.5281/zenodo.25314299`](https://doi.org/10.5281/zenodo.25314299) · **Concept DOI:** [`10.5281/zenodo.25314298`](https://doi.org/10.5281/zenodo.25314298) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#einsumcert](https://jordanendres.com/systems#einsumcert) · **Preprint:** [7 pp PDF](https://jordanendres.com/papers/einsumcert-frontier.pdf)
 
 Proof-carrying e-graph einsum and tiled/XOR-swizzled tensor-layout compiler combining 86 Pure-Init Lean 4.37.0 theorems (55 audited, 10 failing negative controls), 11/11 Z3 FP32 reassociation checks, RelTaylor-FP outward rational rounding envelopes, zero-FMA AVX-512F masked-tail kernels reaching 69.03 GFLOP/s (8.23× scalar C11, 7.05× opt_einsum), 12/12 golden 0-ULP parity, 2/2 static sm_89 KernelGuard barrier certificates, and 12/12 red-team defenses strictly at 0 B GPU.
 
@@ -550,7 +550,7 @@ Proof-carrying e-graph einsum and tiled/XOR-swizzled tensor-layout compiler comb
 
 ### [certflow-frontier](https://github.com/inSeas0n/certflow-frontier) (`v1.0.0` · `2026-12-16` · `neural-tensor-compilers`)
 
-**Version DOI:** [`10.5281/zenodo.25314303`](https://doi.org/10.5281/zenodo.25314303) · **Concept DOI:** [`10.5281/zenodo.25314302`](https://doi.org/10.5281/zenodo.25314302) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#certflow](https://jordanendres.com/systems#certflow)
+**Version DOI:** [`10.5281/zenodo.25314303`](https://doi.org/10.5281/zenodo.25314303) · **Concept DOI:** [`10.5281/zenodo.25314302`](https://doi.org/10.5281/zenodo.25314302) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#certflow](https://jordanendres.com/systems#certflow) · **Preprint:** [7 pp PDF](https://jordanendres.com/papers/certflow-frontier.pdf)
 
 Proof-carrying outward-rounded and quantized deep neural network certifier compiler featuring 133 Pure-Init Lean 4.37.0 theorems (62 audited, 10 failing negative controls), 12/12 Z3 IEEE-754 FP(8,24) directed-rounding checks, 143/143 sound enclosures across 10 benchmark networks, AVX-512F EVEX embedded-rounding kernels delivering 68.85× FP32 and 411.63× quantized speedups over fesetround baselines, and 12/12 fail-closed red-team checks strictly at 0 B GPU.
 
@@ -578,7 +578,7 @@ Proof-carrying outward-rounded and quantized deep neural network certifier compi
 
 ### [tokencert-frontier](https://github.com/inSeas0n/tokencert-frontier) (`v1.0.0` · `2026-12-16` · `llm-runtime-inference`)
 
-**Version DOI:** [`10.5281/zenodo.25314306`](https://doi.org/10.5281/zenodo.25314306) · **Concept DOI:** [`10.5281/zenodo.25314305`](https://doi.org/10.5281/zenodo.25314305) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#tokencert](https://jordanendres.com/systems#tokencert)
+**Version DOI:** [`10.5281/zenodo.25314306`](https://doi.org/10.5281/zenodo.25314306) · **Concept DOI:** [`10.5281/zenodo.25314305`](https://doi.org/10.5281/zenodo.25314305) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#tokencert](https://jordanendres.com/systems#tokencert) · **Preprint:** [7 pp PDF](https://jordanendres.com/papers/tokencert-frontier.pdf)
 
 Proof-carrying BPE tokenization and grammar-aligned constrained-decoding certifier proving exact left-ripple lookbehind radii and safe streaming cut-splicing invariants in 67 Pure-Init Lean 4.37.0 theorems (+10 failing negative controls) and 18/18 Z3 checks, paired with a zero-dependency C++20 AVX-512F engine hitting 106.1× DAG, 88.1× grammar mask, and 118.3× DRed(128) speedups, 24/24 suite parity, 0 RAG chunking desyncs, and 12/12 red-team blocks strictly at 0 B GPU.
 
@@ -892,7 +892,7 @@ Minimalist floating-rail scratchpad (368×640 px) with zero in-window LLM, priva
 
 ### [datalog-guard-frontier](https://github.com/inSeas0n/datalog-guard-frontier) (`v1.0.0` · `2026-12-16` · `egraphs-data-prob-tools`)
 
-**Version DOI:** [`10.5281/zenodo.25314309`](https://doi.org/10.5281/zenodo.25314309) · **Concept DOI:** [`10.5281/zenodo.25314308`](https://doi.org/10.5281/zenodo.25314308) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#datalog-guard](https://jordanendres.com/systems#datalog-guard)
+**Version DOI:** [`10.5281/zenodo.25314309`](https://doi.org/10.5281/zenodo.25314309) · **Concept DOI:** [`10.5281/zenodo.25314308`](https://doi.org/10.5281/zenodo.25314308) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#datalog-guard](https://jordanendres.com/systems#datalog-guard) · **Preprint:** [7 pp PDF](https://jordanendres.com/papers/datalog-guard-frontier.pdf)
 
 Proof-carrying decremental Datalog (DRed) engine and fail-closed capability reference monitor for agentic data systems, verified by 62 Pure-Init Lean 4.37.0 theorems (44 zero-axiom, 10 failing negative controls) and 18/18 Z3 symbolic checks. Ships a zero-dependency C++20/AVX-512F core reaching 441.05× vs SQLite recursive CTEs (48.85× Python, 58.7 µs/retract), 12/12 3-way Lean/C++/Python golden parity, and 12/12 fail-closed red-team defenses strictly at 0 B GPU.
 
@@ -920,7 +920,7 @@ Proof-carrying decremental Datalog (DRed) engine and fail-closed capability refe
 
 ### [sqlcert-frontier](https://github.com/inSeas0n/sqlcert-frontier) (`v1.0.0` · `2026-12-16` · `egraphs-data-prob-tools`)
 
-**Version DOI:** [`10.5281/zenodo.25314311`](https://doi.org/10.5281/zenodo.25314311) · **Concept DOI:** [`10.5281/zenodo.25314310`](https://doi.org/10.5281/zenodo.25314310) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#sqlcert](https://jordanendres.com/systems#sqlcert)
+**Version DOI:** [`10.5281/zenodo.25314311`](https://doi.org/10.5281/zenodo.25314311) · **Concept DOI:** [`10.5281/zenodo.25314310`](https://doi.org/10.5281/zenodo.25314310) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#sqlcert](https://jordanendres.com/systems#sqlcert) · **Preprint:** [7 pp PDF](https://jordanendres.com/papers/sqlcert-frontier.pdf)
 
 Proof-carrying U-expression bag/Kleene-3VL SQL equivalence verifier, grain-aware join fan-out guard, and verified rewrite compiler certified by 80 Pure-Init Lean 4.37.0 theorems (+10 failing negative controls) and 29/29 Z3 symbolic checks. Achieves 35/35 4-way Lean/C++/AVX-512F/Python golden parity, repairs 7/7 GrainTraps with 0.0% metric distortion, runs at 219.26× AVX-512F (1.94B rows/s), and blocks 12/12 red-team attacks strictly at 0 B GPU.
 
@@ -948,7 +948,7 @@ Proof-carrying U-expression bag/Kleene-3VL SQL equivalence verifier, grain-aware
 
 ### [weakmemcert-frontier](https://github.com/inSeas0n/weakmemcert-frontier) (`v1.0.0` · `2026-12-16` · `systems-hardware-verifiers`)
 
-**Version DOI:** [`10.5281/zenodo.25314320`](https://doi.org/10.5281/zenodo.25314320) · **Concept DOI:** [`10.5281/zenodo.25314319`](https://doi.org/10.5281/zenodo.25314319) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#weakmemcert](https://jordanendres.com/systems#weakmemcert)
+**Version DOI:** [`10.5281/zenodo.25314320`](https://doi.org/10.5281/zenodo.25314320) · **Concept DOI:** [`10.5281/zenodo.25314319`](https://doi.org/10.5281/zenodo.25314319) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#weakmemcert](https://jordanendres.com/systems#weakmemcert) · **Preprint:** [7 pp PDF](https://jordanendres.com/papers/weakmemcert-frontier.pdf)
 
 Proof-carrying Kleene Algebra with Tests (KAT) weak-memory sequential-consistency robustness verifier, Coarser-DPOR stateless explorer, and minimal-fence synthesizer backed by 62 Pure-Init Lean 4.37.0 theorems (61 zero-axiom, 10 failing negative controls) and 21/21 Z3 checks. Delivers 418.47× AVX-512 transitive closure (327 ns/graph), 8.89× Coarser-DPOR exploration speedup, live C++20 <atomic> litmus validation eliminating 3,878/40k relaxed anomalies to 0/40k, and 12/12 red-team blocks strictly at 0 B GPU.
 
@@ -976,7 +976,7 @@ Proof-carrying Kleene Algebra with Tests (KAT) weak-memory sequential-consistenc
 
 ### [costcert-frontier](https://github.com/inSeas0n/costcert-frontier) (`v1.0.0` · `2026-12-16` · `systems-hardware-verifiers`)
 
-**Version DOI:** [`10.5281/zenodo.25314326`](https://doi.org/10.5281/zenodo.25314326) · **Concept DOI:** [`10.5281/zenodo.25314325`](https://doi.org/10.5281/zenodo.25314325) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#costcert](https://jordanendres.com/systems#costcert)
+**Version DOI:** [`10.5281/zenodo.25314326`](https://doi.org/10.5281/zenodo.25314326) · **Concept DOI:** [`10.5281/zenodo.25314325`](https://doi.org/10.5281/zenodo.25314325) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#costcert](https://jordanendres.com/systems#costcert) · **Preprint:** [7 pp PDF](https://jordanendres.com/papers/costcert-frontier.pdf)
 
 Proof-carrying worst-case execution time (WCET), overshoot-safe Farkas, degree-2, 2-phase, and halving ranking-function cost bound certifier and CoreFi real-time pipeline verifier backed by 89 Pure-Init Lean 4.37.0 theorems (100 audited, 10 failing negative controls) and 20/20 Z3 symbolic checks. Delivers 20/20 4-way bit-exact parity, 1,421.2× AVX-512F certificate checking (0.049 µs/cert), and 12/12 fail-closed red-team defenses strictly at 0 B GPU.
 
@@ -1004,7 +1004,7 @@ Proof-carrying worst-case execution time (WCET), overshoot-safe Farkas, degree-2
 
 ### [probcert-frontier](https://github.com/inSeas0n/probcert-frontier) (`v1.0.0` · `2026-12-16` · `egraphs-data-prob-tools`)
 
-**Version DOI:** [`10.5281/zenodo.25314332`](https://doi.org/10.5281/zenodo.25314332) · **Concept DOI:** [`10.5281/zenodo.25314331`](https://doi.org/10.5281/zenodo.25314331) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#probcert](https://jordanendres.com/systems#probcert)
+**Version DOI:** [`10.5281/zenodo.25314332`](https://doi.org/10.5281/zenodo.25314332) · **Concept DOI:** [`10.5281/zenodo.25314331`](https://doi.org/10.5281/zenodo.25314331) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#probcert](https://jordanendres.com/systems#probcert) · **Preprint:** [7 pp PDF](https://jordanendres.com/papers/probcert-frontier.pdf)
 
 Proof-carrying exact probabilistic loop kernel, signed l1 fixed-point inference, and arbitrary-degree dilated Schur-Cohn-Bezoutian closed-unit-disk zero-freeness certifier backed by 210 Pure-Init Lean 4.37.0 theorems (78 audited, 10 failing negative controls) and 17/17 Z3 symbolic checks. Delivers 20/20 4-way golden parity, 2,702× polynomial and 1,582× Bellman AVX-512F kernels, 75.7× DRed(64) incremental maintenance, and 12/12 red-team defenses strictly at 0 B GPU.
 
@@ -1032,7 +1032,7 @@ Proof-carrying exact probabilistic loop kernel, signed l1 fixed-point inference,
 
 ### [eqabscert-frontier](https://github.com/inSeas0n/eqabscert-frontier) (`v1.0.0` · `2026-12-16` · `egraphs-data-prob-tools`)
 
-**Version DOI:** [`10.5281/zenodo.25314335`](https://doi.org/10.5281/zenodo.25314335) · **Concept DOI:** [`10.5281/zenodo.25314334`](https://doi.org/10.5281/zenodo.25314334) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#eqabscert](https://jordanendres.com/systems#eqabscert)
+**Version DOI:** [`10.5281/zenodo.25314335`](https://doi.org/10.5281/zenodo.25314335) · **Concept DOI:** [`10.5281/zenodo.25314334`](https://doi.org/10.5281/zenodo.25314334) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#eqabscert](https://jordanendres.com/systems#eqabscert) · **Preprint:** [7 pp PDF](https://jordanendres.com/papers/eqabscert-frontier.pdf)
 
 Proof-carrying flow-sensitive abstract-interpretation equality saturation and lossless B-hyperpath e-graph cycle certifier verified by 89 Pure-Init Lean 4.37.0 theorems (64 audited, 10 failing negative controls) and 28/28 Z3 symbolic checks. Certifies 120 cyclic e-graphs with 0 lost DAGs and 0 cyclic leaks, achieves 38/38 4-way bit-exact parity, 3,275.9× AVX-512F bitset B-hypergraph throughput, 105.2× DRed retraction, and 12/12 red-team blocks strictly at 0 B GPU.
 
