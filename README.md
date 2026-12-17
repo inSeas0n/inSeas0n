@@ -8,7 +8,7 @@
 
 <p align="center">
 <a href="https://jordanendres.com"><img src="https://img.shields.io/badge/Website-jordanendres.com-1a73e8?style=flat-square" alt="Website"></a>
-<a href="https://jordanendres.com/papers"><img src="https://img.shields.io/badge/Preprints-19_Open_PDFs-0f9d58?style=flat-square" alt="Preprints"></a>
+<a href="https://jordanendres.com/papers"><img src="https://img.shields.io/badge/Preprints-25_Open_PDFs-0f9d58?style=flat-square" alt="Preprints"></a>
 <a href="https://huggingface.co/jdendres93"><img src="https://img.shields.io/badge/HuggingFace-%40jdendres93-ffd21e?style=flat-square" alt="HuggingFace"></a>
 <a href="https://orcid.org/0009-0007-1081-324X"><img src="https://img.shields.io/badge/ORCID-0009--0007--1081--324X-a6ce39?style=flat-square" alt="ORCID"></a>
 <a href="https://jordanendres.com/notes"><img src="https://img.shields.io/badge/Lab_Notes-Honest_Kills-fc413f?style=flat-square" alt="Lab Notes"></a>
@@ -50,7 +50,7 @@ Browse all **36** repositories, DOIs, verification commands, and BibTeX in [docs
 | Flagship Repo | Verified Result |
 |---|---|
 | [Cone-RaBitQ](https://github.com/inSeas0n/Cone-RaBitQ) [v3.0.0](https://doi.org/10.5281/zenodo.25184750) | 1,887 QPS GIST-1M · 8.49 Bv/s · 61 Lean |
-| [SphereLUT](https://github.com/inSeas0n/SphereLUT) [v2.0.0](https://doi.org/10.5281/zenodo.25228920) · [HF](https://huggingface.co/jdendres93/SphereLUT-Qwen2.5) | 304.9 tok/s 7B · 260.8 JSON (3.64x) · 20 Lean |
+| [SphereLUT](https://github.com/inSeas0n/SphereLUT) [v2.1.0](https://doi.org/10.5281/zenodo.25228920) · [HF](https://huggingface.co/jdendres93/SphereLUT-Qwen2.5) | 304.9 tok/s 7B · 260.8 JSON (3.64x) · 20 Lean |
 | [relu-cone-packing](https://github.com/inSeas0n/relu-cone-packing) [v1.0.0](https://doi.org/10.5281/zenodo.25262447) | 36 Lean 4.37 · 4.79x AVX-512 · 16x SAE stab |
 | [ez-lattice](https://github.com/inSeas0n/ez-lattice) [v1.0.0](https://doi.org/10.5281/zenodo.25270858) | 3,081 QPS · 1.64× SDPA · 29 Lean 4.37 |
 | [grassmann-lora](https://github.com/inSeas0n/grassmann-lora) [v1.0.0](https://doi.org/10.5281/zenodo.25275842) | 112 Lean 4.37 (0 choice) · -68.7%..-87.1% LoRA interf · 2.000 bpd SafeKV (+36.1 dB) |

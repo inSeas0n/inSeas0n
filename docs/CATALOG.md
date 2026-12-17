@@ -40,7 +40,7 @@ Certified packings, coverings, vector quantizers, and combinatorial sequences ba
 
 ### [grassmannian-records](https://github.com/inSeas0n/grassmannian-records) (`v3.0.0` · `2026-12-09` · `packing-codes` · Flagship)
 
-**Version DOI:** [`10.5281/zenodo.25024246`](https://doi.org/10.5281/zenodo.25024246) · **Concept DOI:** [`10.5281/zenodo.24975413`](https://doi.org/10.5281/zenodo.24975413) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/grassmannian-records](https://jordanendres.com/grassmannian-records)
+**Version DOI:** [`10.5281/zenodo.25024246`](https://doi.org/10.5281/zenodo.25024246) · **Concept DOI:** [`10.5281/zenodo.24975413`](https://doi.org/10.5281/zenodo.24975413) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/grassmannian-records](https://jordanendres.com/grassmannian-records) · **Preprint:** [8 pp PDF](https://jordanendres.com/papers/grassmannian-records.pdf)
 
 KKT-optimal real Grassmannian line packings across 9 dimensions plus 13 pure-Nat Lean-certified higher-rank subspace packings (124 total merged live into Henry Cohn's MIT table as ref [22]: 121 Gr(1,m) + Gr(4,8) N=34, 73 & Gr(4,11) N=56) and 10 accepted MinMax Arena P64 Gr(2,d) records.
 
@@ -68,7 +68,7 @@ KKT-optimal real Grassmannian line packings across 9 dimensions plus 13 pure-Nat
 
 ### [spherical-codes-records](https://github.com/inSeas0n/spherical-codes-records) (`v1.2.0` · `2026-12-14` · `packing-codes` · Flagship)
 
-**Version DOI:** [`10.5281/zenodo.25193555`](https://doi.org/10.5281/zenodo.25193555) · **Concept DOI:** [`10.5281/zenodo.25025971`](https://doi.org/10.5281/zenodo.25025971) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/records#spherical-codes](https://jordanendres.com/records#spherical-codes)
+**Version DOI:** [`10.5281/zenodo.25193555`](https://doi.org/10.5281/zenodo.25193555) · **Concept DOI:** [`10.5281/zenodo.25025971`](https://doi.org/10.5281/zenodo.25025971) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/records#spherical-codes](https://jordanendres.com/records#spherical-codes) · **Preprint:** [7 pp PDF](https://jordanendres.com/papers/spherical-codes-records.pdf)
 
 105 KKT-locked (kkt_res <= 7.66e-8; all 13 new v1.2.0 live Dec 14 records kkt_res <= 1.03e-11, comp_slack <= 5.80e-15, including four generalized kissing number K(d, p/q) breakthroughs and exact 3/7 at (14, 606)), strictly non-redundant spherical codes across 17 dimensions D = 7, 8, 10, 11, 12, 13, 14, 15, 16, 17, 18, 20, 21, 24, 25, 26, 31 beating pinned spherical-codes.org baselines, each backed by standalone Init-only Pure-Nat Lean 4.36.0 positive and 1-ULP tight negative certificates.
 
@@ -124,7 +124,7 @@ Eight machine-checked open world records for lattice covering thickness (Θ₁�
 
 ### [high-d-spherical-coverings](https://github.com/inSeas0n/high-d-spherical-coverings) (`v1.0.0` · `2026-12-11` · `coverings-quantizers`)
 
-**Version DOI:** [`10.5281/zenodo.25108994`](https://doi.org/10.5281/zenodo.25108994) · **Concept DOI:** [`10.5281/zenodo.25108993`](https://doi.org/10.5281/zenodo.25108993) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/records#spherical-coverings](https://jordanendres.com/records#spherical-coverings)
+**Version DOI:** [`10.5281/zenodo.25108994`](https://doi.org/10.5281/zenodo.25108994) · **Concept DOI:** [`10.5281/zenodo.25108993`](https://doi.org/10.5281/zenodo.25108993) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/records#spherical-coverings](https://jordanendres.com/records#spherical-coverings) · **Preprint:** [7 pp PDF](https://jordanendres.com/papers/high-d-spherical-coverings.pdf)
 
 86 exact 0-drift Degree-1 Ray-Shooting certified higher-dimensional spherical coverings spanning 12,385 oriented simplices across S³ (39), S⁴ (28), and S⁵ (19), verified by a zero-dependency bare-stdlib Python 3 exact rational Bareiss/polar-polytope checker with 14 built-in negative tamper controls (including 2-sheet and 4-sheet branched covers).
 
@@ -352,26 +352,26 @@ Unified norm-2 Gaussian similarity S_d for exact-integer half-integer Nested Vor
 
 </details>
 
-### [SphereLUT](https://github.com/inSeas0n/SphereLUT) (`v2.0.0` · `2026-12-15` · `llm-runtime-inference` · Flagship)
+### [SphereLUT](https://github.com/inSeas0n/SphereLUT) (`v2.1.0` · `2026-12-16` · `llm-runtime-inference` · Flagship)
 
 **Version DOI:** [`10.5281/zenodo.25228920`](https://doi.org/10.5281/zenodo.25228920) · **Concept DOI:** [`10.5281/zenodo.25168960`](https://doi.org/10.5281/zenodo.25168960) · **Licenses:** `MIT OR Apache-2.0` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/spherelut](https://jordanendres.com/spherelut) · **Preprint:** [7 pp PDF](https://jordanendres.com/papers/spherelut.pdf) · **HuggingFace:** [Checkpoints](https://huggingface.co/jdendres93/SphereLUT-Qwen2.5)
 
-Dequantization-free lattice-native LLM architecture, LDLQ-anchored Sparse-Logit Group STE QAT (4.19M zero-leakage tokens), and standalone zero-Python, zero-dependency C++20 runtime (dynamic NVRTC sm_89 CUDA LUT decode + fused WMMA prefill + 16-split kvhist20 FlashDecoding + Zen 5 AVX-512 + built-in Qwen2.5 BPE/ChatML/OpenAI HTTP server + x86 SHA-NI). Following honest KG0 falsification of truncated self-speculation (0.720x), v2.0.0 SpecGrammarLUT pairs Qwen2.5-7B 5x K(4) with a distilled 0.6977 GiB Qwen2.5-0.5B 8x K(4) draft (3.85 GiB VRAM), Canonical-BPE Byte-DFA, deterministic |M(s)|=1 Jump-Forward Fused F+D, and CRANE phased reasoning: 236.82 tok/s free-text (1.503x v1.1), 260.83 tok/s structured JSON (3.12x–3.64x llama.cpp --json-schema), 50/50 valid JSON (0 non-canonical BPE), +90.62 pp CRANE recovery (N=64), 4/4 TRUSTED live Z3 MicroOre v2 HTTP verification, 20 pure Init/Std Lean 4.36.0 theorems + 4 failing negative controls, and 6 Apache-2.0 HF .slm checkpoints.
+Dequantization-free lattice-native LLM architecture, LDLQ-anchored Sparse-Logit Group STE QAT, and standalone zero-Python, zero-dependency C++20 runtime (dynamic NVRTC sm_89 CUDA LUT decode + fused WMMA prefill + 16-split kvhist20 FlashDecoding + Zen 5 AVX-512 + built-in Qwen2.5 BPE/ChatML/OpenAI HTTP server + x86 SHA-NI). Extending v2.0.0 SpecGrammarLUT (260.83 tok/s base JSON, 3.12x–3.64x llama.cpp) to instruction-following agents, v2.1.0 pairs Qwen2.5-7B-Instruct 5x K(4) (2.56 bpd, 0-mul) with a distilled 0.6977 GiB Qwen2.5-0.5B-Instruct 8x K(4) draft (<=4.50 GiB VRAM), OpenAI tools/tool_choice/parallel_tool_calls, multi-turn role:tool, --stop sequences, opt-in zero-VRAM single-slot LCP --prefix-cache (28.78x TTFT reduction, 1,907.8 ms -> 66.3 ms across 2,771 reused tokens), exact O(log10) integer-range DFAs with 16-digit RFC 8259 cap, and Natural-EOS CRANE cutoff: 384.71 tok/s tool-calling (2.562x plain 7B, 2.05x–3.13x standalone llama.cpp), 248.98 tok/s JSON+CRANE, 213.22 tok/s free ChatML (0 greedy mismatches), 100% tool schema compliance, 93.75% exact tool accuracy (beating BF16 92.19% and all llama.cpp quants), 83.93% GSM8K (+7.36 pp over IQ2_XS), +96.88 pp CRANE recovery (N=64), 50/50 valid JSON (BF16 39/50), 4/4 TRUSTED live Z3 MicroOre v2 + 9/9 agentic gates, and 26 pure Init/Std Lean 4.36.0 theorems (T1–T5b) + 5 failing negative controls.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, Z3_SMT, EMPIRICAL_BENCH`
 - **Primary Verification:** `cmake -S . -B build -DCMAKE_BUILD_TYPE=Release && cmake --build build -j && pytest tests/ -q`
 - **Related:** [`lattice-simd`](https://github.com/inSeas0n/lattice-simd), [`Cone-RaBitQ`](https://github.com/inSeas0n/Cone-RaBitQ), [`relu-cone-packing`](https://github.com/inSeas0n/relu-cone-packing)
 
 <details>
-<summary>BibTeX (SphereLUT v2.0.0)</summary>
+<summary>BibTeX (SphereLUT v2.1.0)</summary>
 
 ```bibtex
 @software{endres2026spherelut,
   author       = {Jordan D. Endres},
-  title        = {SphereLUT and SpecGrammarLUT: Dequantization-Free K(4) Lattice-Native LLM Runtime, Speculative Pairing, Canonical-BPE Constrained Decoding, and Lean 4.36.0 Proofs},
+  title        = {SphereLUT and SpecGrammarLUT: Zero-Mul K(4) Instruct LLM Runtime, Speculative Tool-Calling, Prefix-Cache, and Lean 4.36.0 Proofs},
   year         = {2026},
   month        = dec,
-  version      = {2.0.0},
+  version      = {2.1.0},
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.25228920},
   url          = {https://doi.org/10.5281/zenodo.25228920}
@@ -466,7 +466,7 @@ Overcomplete Grassmannian subspace packing framework for multi-LoRA continual le
 
 ### [cover-ttc](https://github.com/inSeas0n/cover-ttc) (`v1.0.0` · `2026-12-16` · `llm-runtime-inference`)
 
-**Version DOI:** [`10.5281/zenodo.25280144`](https://doi.org/10.5281/zenodo.25280144) · **Concept DOI:** [`10.5281/zenodo.25280143`](https://doi.org/10.5281/zenodo.25280143) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#cover-ttc](https://jordanendres.com/systems#cover-ttc)
+**Version DOI:** [`10.5281/zenodo.25280144`](https://doi.org/10.5281/zenodo.25280144) · **Concept DOI:** [`10.5281/zenodo.25280143`](https://doi.org/10.5281/zenodo.25280143) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#cover-ttc](https://jordanendres.com/systems#cover-ttc) · **Preprint:** [8 pp PDF](https://jordanendres.com/papers/cover-ttc.pdf)
 
 Quality-weighted sequential covering-radius packing framework (Q-Cover-TTC) resolving mode collapse in Best-of-N / Top-PRM selection and outlier waste in unweighted farthest-point sampling (strictly 0 B GPU): (1) 21 Pure-Init Lean 4.37.0 theorems (T1–T4; 0 Mathlib, 0 sorryAx, 0 native_decide, 0 Classical.choice) + 7/7 failing negative controls (rc=1) + 5/5 Z3/SymPy proofs + 10 vendored CC0-1.0 certified S³/S⁴/S⁵ spherical templates attributed to inSeas0n/high-d-spherical-coverings (DOI 10.5281/zenodo.25108994); (2) zero-dependency header-only C++20 AVX-512/POSIX engine with ctypes bridge (0/100,000 index mismatches vs scalar, 49.43× CELF speedup vs naive C++ = 55.1 ms vs 2,722.5 ms) plus fail-closed Python shim & cover-ttc CLI; (3) sealed 0 B-GPU holdouts (n_boot=5,000) achieving 100.0% Suite A Pass@k (+58.0 pp vs iid_bon, 0.0% trash), 4.00/4 unique evo basins + 100% certified PACE top-1, 35.1°/44.8° stereological Voronoi blind-spot discovery (p<=0.0004), and real Qwen2.5-0.5B-Instruct CPU 48-token prefix pruning on GSM8K (+17.2 pp at k=2, 67.3% tokens saved, p=0.0072) alongside an honest IFEval raw-logprob boundary.
 
@@ -612,7 +612,7 @@ Pure-Init Lean 4.37.0 proof-carrying verifiers (GPU kernels, Linux eBPF, hybrid 
 
 ### [MathAbstract](https://github.com/inSeas0n/MathAbstract) (`v2.0.0` · `2026-12-10` · `math-crypto-numeric` · Flagship)
 
-**Version DOI:** [`10.5281/zenodo.25062816`](https://doi.org/10.5281/zenodo.25062816) · **Concept DOI:** [`10.5281/zenodo.25025981`](https://doi.org/10.5281/zenodo.25025981) · **Licenses:** `Apache-2.0` / `CC0-1.0` · **Showcase:** [/systems#math-abstract](https://jordanendres.com/systems#math-abstract)
+**Version DOI:** [`10.5281/zenodo.25062816`](https://doi.org/10.5281/zenodo.25062816) · **Concept DOI:** [`10.5281/zenodo.25025981`](https://doi.org/10.5281/zenodo.25025981) · **Licenses:** `Apache-2.0` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#math-abstract](https://jordanendres.com/systems#math-abstract) · **Preprint:** [7 pp PDF](https://jordanendres.com/papers/mathabstract.pdf)
 
 Track-1 Formal Concept Analysis over 13,242 live Mathlib4 v4.36.0 declarations producing an 11-module Mathlib4 PR-ready DirectedSupClosed stack (34 families across 9 domains, 30 new IsCompactlyGenerated instances, 323 theorems, +0 transitive imports, v4.37 master packager, -69 LOC in-place diff demo) plus 3 SetLikeNext modules (InfClosed + Moore Closure Theorem, zero-typeclass MapComap, GI-free Birkhoff-Frink, Universal Noetherian/ACC, 2x2 sharpness; 100 theorems, 0 Batteries #lint), paired with an honest Phase-1 HARD_KILL on Heyting.Hom.
 
@@ -780,7 +780,7 @@ Proof-Carrying Post-Quantum Lookup-Native zkML engine (strictly 0 B GPU) fusing 
 
 ### [reltaylor-fp](https://github.com/inSeas0n/reltaylor-fp) (`v1.0.0` · `2026-12-16` · `math-crypto-numeric`)
 
-**Version DOI:** [`10.5281/zenodo.25274884`](https://doi.org/10.5281/zenodo.25274884) · **Concept DOI:** [`10.5281/zenodo.25274883`](https://doi.org/10.5281/zenodo.25274883) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#reltaylor-fp](https://jordanendres.com/systems#reltaylor-fp)
+**Version DOI:** [`10.5281/zenodo.25274884`](https://doi.org/10.5281/zenodo.25274884) · **Concept DOI:** [`10.5281/zenodo.25274883`](https://doi.org/10.5281/zenodo.25274883) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#reltaylor-fp](https://jordanendres.com/systems#reltaylor-fp) · **Preprint:** [7 pp PDF](https://jordanendres.com/papers/reltaylor-fp.pdf)
 
 Proof-carrying IEEE-754 floating-point roundoff verifier and automated numerical repair engine (strictly 0 B GPU) combining rounding-aware Taylor models, exact-rational HiGHS/Clarabel Farkas joint-LP conflict certificates (6/6 + 6/6 projected to exact ℚ), Z3 QF_FP/QF_NRA counterexamples, header-only C++20 AVX-512/AVX2/scalar outward-rounded SIMD branch-and-bound and Boldo-Muller guarded EFT kernels (7.61× FP64 and 6.93× FP32 geomean speedups, 0 raw IEEE-754 bit mismatches across 100k+ boxes, 0 enclosure breaches), and a Pure-Init Lean 4.37.0 tower (43/43 audited T1–T4 theorems, 9/9 failing neg controls, 44/44 standalone emitted certificates). Certifies 25/25 FPBench/FPTaylor/Real2Float benchmarks (3.52× vs Interval, 1.95× vs Affine), repairs 13/13 ML/scientific kernels (3 overflows eliminated, 2,237.0× geomean error drop), and catches 12/12 adversarial soundness attacks.
 

@@ -249,14 +249,20 @@
       "headlineMetric": "124 MIT [22] + 10 P64 · 272 Lean proofs",
       "licenses": [
         "MIT",
-        "CC0-1.0"
+        "CC0-1.0",
+        "CC-BY-4.0"
       ],
       "repoUrl": "https://github.com/inSeas0n/grassmannian-records",
       "releaseUrl": "https://github.com/inSeas0n/grassmannian-records/releases/tag/v3.0.0",
       "homepageUrl": "https://jordanendres.com/grassmannian-records",
       "versionDoi": "10.5281/zenodo.25024246",
       "conceptDoi": "10.5281/zenodo.24975413",
-      "preprint": null,
+      "preprint": {
+        "slug": "grassmannian-records",
+        "pages": 8,
+        "page_url": "https://jordanendres.com/papers/grassmannian-records",
+        "pdf_url": "https://jordanendres.com/papers/grassmannian-records.pdf"
+      },
       "hfUrl": null,
       "ciWorkflow": "verify.yml",
       "verifyCmd": "python3 verify_submission.py --check-sha256 --check-consistency",
@@ -305,14 +311,20 @@
       "headlineMetric": "105 KKT codes (17 dims) · 210 Lean proofs",
       "licenses": [
         "MIT",
-        "CC0-1.0"
+        "CC0-1.0",
+        "CC-BY-4.0"
       ],
       "repoUrl": "https://github.com/inSeas0n/spherical-codes-records",
       "releaseUrl": "https://github.com/inSeas0n/spherical-codes-records/releases/tag/v1.2.0",
       "homepageUrl": "https://jordanendres.com/records#spherical-codes",
       "versionDoi": "10.5281/zenodo.25193555",
       "conceptDoi": "10.5281/zenodo.25025971",
-      "preprint": null,
+      "preprint": {
+        "slug": "spherical-codes-records",
+        "pages": 7,
+        "page_url": "https://jordanendres.com/papers/spherical-codes-records",
+        "pdf_url": "https://jordanendres.com/papers/spherical-codes-records.pdf"
+      },
       "hfUrl": null,
       "ciWorkflow": "verify.yml",
       "verifyCmd": "python3 scripts/verify_codes.py --check-sha256",
@@ -421,14 +433,20 @@
       "headlineMetric": "86 exact S3–S5 coverings · 12,385 simplices",
       "licenses": [
         "MIT",
-        "CC0-1.0"
+        "CC0-1.0",
+        "CC-BY-4.0"
       ],
       "repoUrl": "https://github.com/inSeas0n/high-d-spherical-coverings",
       "releaseUrl": "https://github.com/inSeas0n/high-d-spherical-coverings/releases/tag/v1.0.0",
       "homepageUrl": "https://jordanendres.com/records#spherical-coverings",
       "versionDoi": "10.5281/zenodo.25108994",
       "conceptDoi": "10.5281/zenodo.25108993",
-      "preprint": null,
+      "preprint": {
+        "slug": "high-d-spherical-coverings",
+        "pages": 7,
+        "page_url": "https://jordanendres.com/papers/high-d-spherical-coverings",
+        "pdf_url": "https://jordanendres.com/papers/high-d-spherical-coverings.pdf"
+      },
       "hfUrl": null,
       "ciWorkflow": "ci.yml",
       "verifyCmd": "python3 verify_coverings.py --check-sha256",
@@ -895,7 +913,7 @@
     {
       "repo": "SphereLUT",
       "registryId": "spherelut",
-      "title": "SphereLUT & SpecGrammarLUT: Zero-Mul K(4) LLM, Speculative Pairing & Verified JSON/CRANE",
+      "title": "SphereLUT & SpecGrammarLUT: Zero-Mul K(4) Instruct LLM, Tool-Calling, Prefix-Cache & Lean 4",
       "pillar": "silicon",
       "subtrack": "llm-runtime-inference",
       "flagship": true,
@@ -905,8 +923,8 @@
         "Z3_SMT",
         "EMPIRICAL_BENCH"
       ],
-      "version": "v2.0.0",
-      "date": "2026-12-15",
+      "version": "v2.1.0",
+      "date": "2026-12-16",
       "tagline": "Zero-multiply K(4) lattice-native LLM runtime with speculative JSON-Schema & CRANE decoding",
       "headlineMetric": "304.9 tok/s 7B · 260.8 JSON (3.64x) · 20 Lean",
       "licenses": [
@@ -915,7 +933,7 @@
         "CC-BY-4.0"
       ],
       "repoUrl": "https://github.com/inSeas0n/SphereLUT",
-      "releaseUrl": "https://github.com/inSeas0n/SphereLUT/releases/tag/v2.0.0",
+      "releaseUrl": "https://github.com/inSeas0n/SphereLUT/releases/tag/v2.1.0",
       "homepageUrl": "https://jordanendres.com/spherelut",
       "versionDoi": "10.5281/zenodo.25228920",
       "conceptDoi": "10.5281/zenodo.25168960",
@@ -1167,14 +1185,20 @@
       "headlineMetric": "21 Lean 4.37 · 49.43x AVX-512 CELF · Qwen-0.5B GSM8K +17.2 pp",
       "licenses": [
         "MIT",
-        "CC0-1.0"
+        "CC0-1.0",
+        "CC-BY-4.0"
       ],
       "repoUrl": "https://github.com/inSeas0n/cover-ttc",
       "releaseUrl": "https://github.com/inSeas0n/cover-ttc/releases/tag/v1.0.0",
       "homepageUrl": "https://jordanendres.com/systems#cover-ttc",
       "versionDoi": "10.5281/zenodo.25280144",
       "conceptDoi": "10.5281/zenodo.25280143",
-      "preprint": null,
+      "preprint": {
+        "slug": "cover-ttc",
+        "pages": 8,
+        "page_url": "https://jordanendres.com/papers/cover-ttc",
+        "pdf_url": "https://jordanendres.com/papers/cover-ttc.pdf"
+      },
       "hfUrl": null,
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python -m pytest -v",
@@ -1455,14 +1479,20 @@
       "headlineMetric": "423 Lean thms · 34 Mathlib4 families · +30 CG",
       "licenses": [
         "Apache-2.0",
-        "CC0-1.0"
+        "CC0-1.0",
+        "CC-BY-4.0"
       ],
       "repoUrl": "https://github.com/inSeas0n/MathAbstract",
       "releaseUrl": "https://github.com/inSeas0n/MathAbstract/releases/tag/v2.0.0",
       "homepageUrl": "https://jordanendres.com/systems#math-abstract",
       "versionDoi": "10.5281/zenodo.25062816",
       "conceptDoi": "10.5281/zenodo.25025981",
-      "preprint": null,
+      "preprint": {
+        "slug": "mathabstract",
+        "pages": 7,
+        "page_url": "https://jordanendres.com/papers/mathabstract",
+        "pdf_url": "https://jordanendres.com/papers/mathabstract.pdf"
+      },
       "hfUrl": null,
       "ciWorkflow": "verify.yml",
       "verifyCmd": "cargo test --release && uv run pytest tests/ -q && uv run python -m mathabstract.pr_packager --audit",
@@ -1827,14 +1857,20 @@
       "headlineMetric": "43 Lean + 44 certs · 7.61x FP64 · 2,237x repair",
       "licenses": [
         "MIT",
-        "CC0-1.0"
+        "CC0-1.0",
+        "CC-BY-4.0"
       ],
       "repoUrl": "https://github.com/inSeas0n/reltaylor-fp",
       "releaseUrl": "https://github.com/inSeas0n/reltaylor-fp/releases/tag/v1.0.0",
       "homepageUrl": "https://jordanendres.com/systems#reltaylor-fp",
       "versionDoi": "10.5281/zenodo.25274884",
       "conceptDoi": "10.5281/zenodo.25274883",
-      "preprint": null,
+      "preprint": {
+        "slug": "reltaylor-fp",
+        "pages": 7,
+        "page_url": "https://jordanendres.com/papers/reltaylor-fp",
+        "pdf_url": "https://jordanendres.com/papers/reltaylor-fp.pdf"
+      },
       "hfUrl": null,
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python -m pytest -v",
@@ -2394,7 +2430,7 @@
       ]
     }
   ],
-  "preprintCount": 19,
+  "preprintCount": 25,
   "siteRegistryJson": "https://jordanendres.com/registry.json",
   "llmsFullTxt": "https://raw.githubusercontent.com/inSeas0n/inSeas0n/main/llms-full.txt",
   "factsJson": "https://raw.githubusercontent.com/inSeas0n/inSeas0n/main/facts.json",
