@@ -27,14 +27,14 @@
     "profile_llms_txt_max_bytes": 8192
   },
   "palomarSummary": {
-    "palomarReadyRepos": 42,
-    "leanRepos": 43,
-    "totalRepos": 45,
-    "fiveKernelRepos": 41,
+    "palomarReadyRepos": 43,
+    "leanRepos": 44,
+    "totalRepos": 46,
+    "fiveKernelRepos": 42,
     "mathlibChallengeRepos": 1,
-    "challengeTheoremsPinned": 1240,
-    "zeroAxiomPins": 340,
-    "zeroChoicePins": 881,
+    "challengeTheoremsPinned": 1269,
+    "zeroAxiomPins": 346,
+    "zeroChoicePins": 910,
     "kernels": [
       "lean-kernel-challenge",
       "leanchecker-paranoid",
@@ -275,6 +275,21 @@
       "from": "dred-egglog",
       "to": "fusecert-frontier",
       "label": "retractable e-graph keys & folds -> traversal fusion, ADT bit-layouts & RW certs"
+    },
+    {
+      "from": "spherical-codes-records",
+      "to": "flagspeccert-frontier",
+      "label": "KKT spherical contact graphs -> exact-Q Lovasz-Theta & tau-Cheeger audits"
+    },
+    {
+      "from": "qldpc-frontier",
+      "to": "flagspeccert-frontier",
+      "label": "BB72/BB144 Tanner graphs -> bipartite tau=1 & Lovasz-Theta certification"
+    },
+    {
+      "from": "dred-egglog",
+      "to": "flagspeccert-frontier",
+      "label": "e-graph connectivity -> Ramanujan 2-lift & spectral cut-Rayleigh checks"
     }
   ],
   "repos": [
@@ -3996,9 +4011,94 @@
         "csrc/infoflowcert_core.cpp",
         "SHA256SUMS.txt"
       ]
+    },
+    {
+      "repo": "flagspeccert-frontier",
+      "registryId": "flagspeccert",
+      "title": "FlagSpecCert: Proof-Carrying Flag Algebras, Local Clebsch Tightness, Exact-Rational Lovász-Theta Dual SDPs, Bilu–Linial Ramanujan 2-Lift Towers & Second-Gap τ-Cheeger Bounds",
+      "pillar": "geometry",
+      "subtrack": "packing-codes",
+      "flagship": true,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_RATIONAL",
+        "Z3_SMT",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-17",
+      "tagline": "Proof-carrying flag algebras, Clebsch local density, exact-ℚ Lovász-Theta SDPs, Ramanujan 2-lifts & τ-Cheeger",
+      "headlineMetric": "188 Lean 4.37 (0 Choice) · 6.7× Exact-ℚ LDLᵀ · 46/46 3-way parity · 40/40 Z3",
+      "licenses": [
+        "MIT",
+        "CC0-1.0",
+        "CC-BY-4.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/flagspeccert-frontier",
+      "releaseUrl": "https://github.com/inSeas0n/flagspeccert-frontier/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#flagspeccert",
+      "versionDoi": "10.5281/zenodo.25338354",
+      "conceptDoi": "10.5281/zenodo.25338353",
+      "preprint": {
+        "slug": "flagspeccert-frontier",
+        "pages": 6,
+        "page_url": "https://jordanendres.com/papers/flagspeccert-frontier",
+        "pdf_url": "https://jordanendres.com/papers/flagspeccert-frontier.pdf"
+      },
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "3034f40646a8b33bb7b5ba02aad6f4f460127ffdc840b0a34a06d73a3abe5300",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "lean/Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/flagspeccert-frontier/blob/main/lean/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/flagspeccert-frontier/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/flagspeccert-frontier/blob/main/formalization.yaml",
+        "challengeTheoremCount": 29,
+        "zeroAxiomCount": 6,
+        "zeroChoiceCount": 29,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
+      "relatedRepos": [
+        "spherical-codes-records",
+        "qldpc-frontier",
+        "dred-egglog",
+        "safebarrier-av"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-geometry",
+        "lean4-verified",
+        "formal-verification",
+        "flag-algebras",
+        "lovasz-theta",
+        "ramanujan-graphs",
+        "spectral-graph-theory",
+        "z3",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/VerifyAxioms.lean",
+        "lean/Challenge.lean",
+        "src/flagspeccert/",
+        "proofs/symbolic/verify_flagspec_z3.py",
+        "SHA256SUMS.txt"
+      ]
     }
   ],
-  "preprintCount": 44,
+  "preprintCount": 45,
   "siteRegistryJson": "https://jordanendres.com/registry.json",
   "llmsFullTxt": "https://raw.githubusercontent.com/inSeas0n/inSeas0n/main/llms-full.txt",
   "factsJson": "https://raw.githubusercontent.com/inSeas0n/inSeas0n/main/facts.json",

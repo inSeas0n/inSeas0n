@@ -1,8 +1,8 @@
-# @inSeas0n Full Research Catalog (45 Archived Repositories)
+# @inSeas0n Full Research Catalog (46 Archived Repositories)
 
 Offloaded L2 reference companion to [`../README.md`](../README.md). Machine-readable index: [`../llms.txt`](../llms.txt) · [`../llms-full.txt`](../llms-full.txt) · [`../catalog.json`](../catalog.json).
 
-> **Palomar Multi-Kernel Audit Rollup:** **42/43** Lean repos (`41 × 5/5` paranoid kernels + `1` Mathlib4 challenge) · **1,240** axiom-pinned `Challenge.lean` theorems (`340` zero-axiom, `881` zero-choice).
+> **Palomar Multi-Kernel Audit Rollup:** **43/44** Lean repos (`42 × 5/5` paranoid kernels + `1` Mathlib4 challenge) · **1,269** axiom-pinned `Challenge.lean` theorems (`346` zero-axiom, `910` zero-choice).
 
 ## Cross-Repo Lineage
 
@@ -39,6 +39,9 @@ Offloaded L2 reference companion to [`../README.md`](../README.md). Machine-read
 - **`sqlcert-frontier`** -> **`chopcert-frontier`**: SQL integrity constraints -> trigger-aware chopping & Lipton movers
 - **`probcert-frontier`** -> **`statcert-frontier`**: exact probabilistic certificates -> blind-holdout & Ville/Simon study-design types
 - **`dred-egglog`** -> **`fusecert-frontier`**: retractable e-graph keys & folds -> traversal fusion, ADT bit-layouts & RW certs
+- **`spherical-codes-records`** -> **`flagspeccert-frontier`**: KKT spherical contact graphs -> exact-Q Lovasz-Theta & tau-Cheeger audits
+- **`qldpc-frontier`** -> **`flagspeccert-frontier`**: BB72/BB144 Tanner graphs -> bipartite tau=1 & Lovasz-Theta certification
+- **`dred-egglog`** -> **`flagspeccert-frontier`**: e-graph connectivity -> Ramanujan 2-lift & spectral cut-Rayleigh checks
 
 ---
 
@@ -301,6 +304,35 @@ Formally audited algebraic, computational, and physical-benchmark study of four-
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.25265044},
   url          = {https://doi.org/10.5281/zenodo.25265044}
+}
+```
+
+</details>
+
+### [flagspeccert-frontier](https://github.com/inSeas0n/flagspeccert-frontier) (`v1.0.0` · `2026-12-17` · `packing-codes` · Flagship)
+
+**Version DOI:** [`10.5281/zenodo.25338354`](https://doi.org/10.5281/zenodo.25338354) · **Concept DOI:** [`10.5281/zenodo.25338353`](https://doi.org/10.5281/zenodo.25338353) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#flagspeccert](https://jordanendres.com/systems#flagspeccert) · **Preprint:** [6 pp PDF](https://jordanendres.com/papers/flagspeccert-frontier.pdf)
+
+Strictly 0 B GPU, zero-float-TCB proof-carrying certifier unifying five extremal and spectral graph pillars over one shared exact-rational LDLᵀ PSD kernel: Razborov flag algebras (Mantel 1/2, K₄-free Turán 2/3, Erdős pentagon 24/625, FS1), degree-normalized Clebsch local flag density (Fin-16 Cl P(Cl)=192 and parametric k-blowup 12/625 ≤ 1/40 invariance, FS2), Clarabel-to-exact-ℚ Lovász-Theta dual SDPs (8/8 graphs up to G(32,1/2) on attempt 1, 6.7× faster exact check at 201.9 ms vs 1,361 ms, FS3), Bilu–Linial H₂ Ramanujan 2-lift towers, switching-gauge canonicalization, Hilbert-modular mod-2ⁿ checks, and Garland links (FS4), and second-gap τ-Cheeger bounds with C₄ sharpness = 1 and compositional verifyFlagSpecPipeline (FS5). Backed by 188 positive / 157 public Pure-Init Lean 4.37.0 theorems (91 VerifyAxioms, 29 Challenge.lean pins, 0 Classical.choice, 5/5 Palomar + paranoid kernels, 10/10 failing neg controls), 40/40 exact-rational Z3 checks, 46/46 3-way golden parity, strictly read-only Channel-1 audits of qldpc-frontier (BB72/BB144), dred-egglog, and spherical-codes-records, and 12/12 fail-closed red-team blocks.
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_RATIONAL, Z3_SMT, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `29` axiom-pinned theorems (`29` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/flagspeccert-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/flagspeccert-frontier/blob/main/comparator.json)
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v`
+- **Related:** [`spherical-codes-records`](https://github.com/inSeas0n/spherical-codes-records), [`qldpc-frontier`](https://github.com/inSeas0n/qldpc-frontier), [`dred-egglog`](https://github.com/inSeas0n/dred-egglog), [`safebarrier-av`](https://github.com/inSeas0n/safebarrier-av)
+
+<details>
+<summary>BibTeX (flagspeccert-frontier v1.0.0)</summary>
+
+```bibtex
+@software{endres2026flagspeccert,
+  author       = {Jordan D. Endres},
+  title        = {FlagSpecCert: Proof-Carrying Flag Algebras, Local Clebsch Tightness, Exact-Rational Lovász-Theta Dual SDPs, Bilu--Linial Ramanujan 2-Lift Towers \\& Second-Gap τ-Cheeger Bounds},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25338354},
+  url          = {https://doi.org/10.5281/zenodo.25338354}
 }
 ```
 
