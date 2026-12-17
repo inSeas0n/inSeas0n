@@ -880,23 +880,23 @@
         "Z3_SMT",
         "EMPIRICAL_BENCH"
       ],
-      "version": "v1.0.1",
-      "date": "2026-12-09",
-      "tagline": "Bare-metal AVX-512+GFNI & sm_89 CUDA lattice codecs (E8/BW16/Leech24) + Z3/Lean proofs",
-      "headlineMetric": "14.03 Bv/s sm_89 · 30.2x Golay · 56 Lean",
+      "version": "v1.1.0",
+      "date": "2026-12-17",
+      "tagline": "Bare-metal AVX-512+GFNI & zero-spill V4 sm_89 CUDA lattice codecs (E8/BW16/Leech24) + Z3/Lean proofs",
+      "headlineMetric": "14.03 Bv/s sm_89 · 30.2x V4 Leech24 · 69 Lean",
       "licenses": [
         "MIT OR Apache-2.0",
         "CC0-1.0",
         "CC-BY-4.0"
       ],
       "repoUrl": "https://github.com/inSeas0n/lattice-simd",
-      "releaseUrl": "https://github.com/inSeas0n/lattice-simd/releases/tag/v1.0.1",
+      "releaseUrl": "https://github.com/inSeas0n/lattice-simd/releases/tag/v1.1.0",
       "homepageUrl": "https://jordanendres.com/systems#lattice-simd",
-      "versionDoi": "10.5281/zenodo.25025978",
+      "versionDoi": "10.5281/zenodo.25322631",
       "conceptDoi": "10.5281/zenodo.25025977",
       "preprint": {
         "slug": "lattice-simd",
-        "pages": 5,
+        "pages": 6,
         "page_url": "https://jordanendres.com/papers/lattice-simd",
         "pdf_url": "https://jordanendres.com/papers/lattice-simd.pdf"
       },

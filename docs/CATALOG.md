@@ -328,18 +328,18 @@ Header-only C++20 AVX-512+GFNI+VBMI / AVX2 / Python nanobind / WASM SIMD128 / ze
 
 </details>
 
-### [lattice-simd](https://github.com/inSeas0n/lattice-simd) (`v1.0.1` · `2026-12-09` · `simd-cuda-search`)
+### [lattice-simd](https://github.com/inSeas0n/lattice-simd) (`v1.1.0` · `2026-12-17` · `simd-cuda-search`)
 
-**Version DOI:** [`10.5281/zenodo.25025978`](https://doi.org/10.5281/zenodo.25025978) · **Concept DOI:** [`10.5281/zenodo.25025977`](https://doi.org/10.5281/zenodo.25025977) · **Licenses:** `MIT OR Apache-2.0` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#lattice-simd](https://jordanendres.com/systems#lattice-simd) · **Preprint:** [5 pp PDF](https://jordanendres.com/papers/lattice-simd.pdf)
+**Version DOI:** [`10.5281/zenodo.25322631`](https://doi.org/10.5281/zenodo.25322631) · **Concept DOI:** [`10.5281/zenodo.25025977`](https://doi.org/10.5281/zenodo.25025977) · **Licenses:** `MIT OR Apache-2.0` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#lattice-simd](https://jordanendres.com/systems#lattice-simd) · **Preprint:** [6 pp PDF](https://jordanendres.com/papers/lattice-simd.pdf)
 
-Unified norm-2 Gaussian similarity S_d for exact-integer half-integer Nested Voronoi quantization (E₈, BW₁₆, Λ₂₄ within 0.84 dB of Shannon), Z3-unsat superoptimized lop3/GFNI Golay & Leech circuits, 14.03 Bv/s RTX 4070 Ti SUPER Cold-L2 GPU FastScan, 7-for-7 Pareto dominance over E8Q-FS, and Stage 4 SphereLUT + honest Stage 2 PTQ audit.
+Unified norm-2 Gaussian similarity S_d for exact-integer Nested Voronoi quantization (E₈, BW₁₆, Λ₂₄ within 0.84 dB of Shannon), zero-spill V4 sm_89 CUDA fused GEMV (42/42 kernels 0 local bytes; 19.3×–30.2× faster Λ₂₄ vs V3 at 10.84–13.50 ms, BW₁₆ 2.94–3.38 ms, E₈ 170.5 GB/s), Z3-unsat lop3/GFNI Golay & Leech circuits, 14.03 Bv/s Cold-L2 GPU FastScan, 7-for-7 Pareto dominance, 69 Init-only Lean 4.36.0 theorems (+5 neg gates), and Stage 4 SphereLUT + honest Stage 2 PTQ audit.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, Z3_SMT, EMPIRICAL_BENCH`
 - **Primary Verification:** `uv run python verify_lattice_simd.py --check-sha256 --check-lean && uv run pytest tests/ -q`
 - **Related:** [`lattice-quantizer-records`](https://github.com/inSeas0n/lattice-quantizer-records), [`Cone-RaBitQ`](https://github.com/inSeas0n/Cone-RaBitQ), [`SphereLUT`](https://github.com/inSeas0n/SphereLUT)
 
 <details>
-<summary>BibTeX (lattice-simd v1.0.1)</summary>
+<summary>BibTeX (lattice-simd v1.1.0)</summary>
 
 ```bibtex
 @software{endres2026latticesimd,
@@ -347,10 +347,10 @@ Unified norm-2 Gaussian similarity S_d for exact-integer half-integer Nested Vor
   title        = {lattice-simd: Bare-Metal Exact-Integer Nested Voronoi (E8, BW16, Leech24), Alien-Silicon GFNI/lop3 Superoptimization, and SphereLUT Quantization Kernels},
   year         = {2026},
   month        = dec,
-  version      = {1.0.1},
+  version      = {1.1.0},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.25025978},
-  url          = {https://doi.org/10.5281/zenodo.25025978}
+  doi          = {10.5281/zenodo.25322631},
+  url          = {https://doi.org/10.5281/zenodo.25322631}
 }
 ```
 
