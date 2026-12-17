@@ -1,8 +1,8 @@
-# @inSeas0n Full Research Catalog (42 Archived Repositories)
+# @inSeas0n Full Research Catalog (44 Archived Repositories)
 
 Offloaded L2 reference companion to [`../README.md`](../README.md). Machine-readable index: [`../llms.txt`](../llms.txt) · [`../llms-full.txt`](../llms-full.txt) · [`../catalog.json`](../catalog.json).
 
-> **Palomar Multi-Kernel Audit Rollup:** **39/40** Lean repos (`38 × 5/5` paranoid kernels + `1` Mathlib4 challenge) · **1,145** axiom-pinned `Challenge.lean` theorems (`312` zero-axiom, `803` zero-choice).
+> **Palomar Multi-Kernel Audit Rollup:** **41/42** Lean repos (`40 × 5/5` paranoid kernels + `1` Mathlib4 challenge) · **1,204** axiom-pinned `Challenge.lean` theorems (`336` zero-axiom, `845` zero-choice).
 
 ## Cross-Repo Lineage
 
@@ -430,7 +430,7 @@ Closes the gap between symmetric Welch/Gerzon line packing and asymmetric one-si
 
 ### [ez-lattice](https://github.com/inSeas0n/ez-lattice) (`v2.0.0` · `2026-12-17` · `simd-cuda-search` · Flagship)
 
-**Version DOI:** [`10.5281/zenodo.25325788`](https://doi.org/10.5281/zenodo.25325788) · **Concept DOI:** [`10.5281/zenodo.25270857`](https://doi.org/10.5281/zenodo.25270857) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/ez-lattice](https://jordanendres.com/ez-lattice) · **Preprint:** [11 pp PDF](https://jordanendres.com/papers/ez-lattice.pdf)
+**Version DOI:** [`10.5281/zenodo.25325788`](https://doi.org/10.5281/zenodo.25325788) · **Concept DOI:** [`10.5281/zenodo.25270857`](https://doi.org/10.5281/zenodo.25270857) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/ez-lattice](https://jordanendres.com/ez-lattice) · **Preprint:** [15 pp PDF](https://jordanendres.com/papers/ez-lattice.pdf)
 
 Preserves spectral anisotropy in neural embeddings and LLM KV caches with 0 B learned codebook RAM and zero model weight mutation: (1) 43 pure Init-only Lean 4.37.0 theorems + 16/16 failing negative controls (rc=1) and Z3 QF_NRA/SymPy certificates; (2) Ledoit-Wolf SVD + metadata-exact Extended-Zador (EZ) mixed-lattice DP (E₈/BW₁₆/NR₁₆/𝒢₂₄/Λ₂₄) with zero-padding band equalizers (+4.84 to +32.97 dB SQNR on blind holdouts, <=0.0047 dB drift on N(0,I)); (3) bare-metal C++20 AVX-512+GFNI+VBMI Split-Slab scanner, SiftMax, and CapCover (0/100,003 cross-ISA mismatches; 3,081.5 QPS GIST-1M 2.95×, 99.93% S1 prune, 40× OpenAI SW FPR cut) + 16 zero-spill zero-#include CUDA sm_89 NVRTC kernels with pre-bound zero-copy host launchers (1.46×–4.00× Cold-L2 vs BF16 SDPA, 6/6 live eager wins 1.01×–1.19×, 509–837 tok/s where BF16 OOMs, <=4.77e-7 E2E parity); (4) v2.0.0 Honest-Kill Value ablation pairing exact R_m·μ_k-separated whole-pair RoPE Keys with on-chip FWHT + bijective NV-E8 + UE5M3 Values (64.0 B = 8.000× on Qwen2.5-7B-Instruct: 7.067 WT2-8K, 61.7% GSM8K-128, 86.5% ARC-200, 100% 32K NIAH/VT; 34.0 B = 7.53× on SmolLM2-1.7B: beats both centered baselines 5/5 s0 PPLs, 0/256 T3b violations).
 
@@ -1268,6 +1268,64 @@ Strictly 0 B GPU proof-carrying statistical study-design and claim certifier uni
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.25323449},
   url          = {https://doi.org/10.5281/zenodo.25323449}
+}
+```
+
+</details>
+
+### [proofindexcert-frontier](https://github.com/inSeas0n/proofindexcert-frontier) (`v1.0.0` · `2026-12-17` · `math-crypto-numeric`)
+
+**Version DOI:** [`10.5281/zenodo.25326209`](https://doi.org/10.5281/zenodo.25326209) · **Concept DOI:** [`10.5281/zenodo.25326208`](https://doi.org/10.5281/zenodo.25326208) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#proofindexcert](https://jordanendres.com/systems#proofindexcert) · **Preprint:** [6 pp PDF](https://jordanendres.com/papers/proofindexcert-frontier.pdf)
+
+Strictly 0 B GPU proof-carrying formal theorem indexing, rewrite-driven SMT-LIB compilation, and dependency-aware repository alignment certifier uniting four soundness laws (PI1–PI4): modulo-rewrite and dependent-safe (x not in FV(B)) binder-permutation theorem hashing (PI1), Smtlink-3 guarded Nat subtraction, UInt32 wraparound, and division-by-zero SMT-LIB lowering (PI2), FormalWeaver frozen-upstream DAG verification and canonical PI1 spec-hash semantic alignment (PI3), and mandatory SAT(H) anti-vacuity inhabitation (PI4). Backed by 83 positive (63 audited public, 26 Challenge.lean) Pure-Init Lean 4.37.0 theorems (5/5 paranoid + Palomar kernels, 10/10 failing neg controls), 16/16 fail-closed Z3 5.5.0 checks, 100% 3-way golden parity (15/15 pairs + 4/4 DAG nodes), Zen 5 AVX-512F 200k-theorem Merkle hashing at 57.97M thms/s (478.23M nodes/s, 1,110.93× vs Python, 1.894× vs scalar), strictly read-only Channel-1 audits of 12 Constellation repos (1,160 thms) and 72 mathlib4 files (1,892 thms), and 12/12 red-team blocks.
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, Z3_SMT, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `26` axiom-pinned theorems (`23` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/proofindexcert-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/proofindexcert-frontier/blob/main/comparator.json)
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v`
+- **Related:** [`MathAbstract`](https://github.com/inSeas0n/MathAbstract), [`dred-egglog`](https://github.com/inSeas0n/dred-egglog), [`eqabscert-frontier`](https://github.com/inSeas0n/eqabscert-frontier), [`probcert-frontier`](https://github.com/inSeas0n/probcert-frontier)
+
+<details>
+<summary>BibTeX (proofindexcert-frontier v1.0.0)</summary>
+
+```bibtex
+@software{endres2026proofindexcert,
+  author       = {Jordan D. Endres},
+  title        = {ProofIndexCert: Proof-Carrying Modulo-Rewrite \\& Binder-Permutation Theorem Equivalence Hashing, Rewrite-Driven SMT-LIB Compilation \\& Dependency-Aware Formal Repository Alignment Certifier},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25326209},
+  url          = {https://doi.org/10.5281/zenodo.25326209}
+}
+```
+
+</details>
+
+### [safefficert-frontier](https://github.com/inSeas0n/safefficert-frontier) (`v1.0.0` · `2026-12-17` · `systems-hardware-verifiers`)
+
+**Version DOI:** [`10.5281/zenodo.25326697`](https://doi.org/10.5281/zenodo.25326697) · **Concept DOI:** [`10.5281/zenodo.25326696`](https://doi.org/10.5281/zenodo.25326696) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#safefficert](https://jordanendres.com/systems#safefficert) · **Preprint:** [7 pp PDF](https://jordanendres.com/papers/safefficert-frontier.pdf)
+
+Strictly 0 B GPU proof-carrying cross-language FFI and ABI certification stack uniting four mechanized law families (SF1–SF4): C-ABI struct layout alignment, Rust bool niche validity, and disjoint/non-wrapping mutable slice boundaries (SF1), R2C2 C-to-Rust LLVM-IR BitVec refinement covering SignExt/ZeroExt and nsw/nuw/sdiv overflow guards (SF2), view-typed 64-bit partial-borrow disjointness and callee containment (SF3), and straight-line sail-x86 RFLAGS parity plus Win64/SysV callee-saved register preservation (SF4). Backed by 78 audited Pure-Init Lean 4.37.0 theorems (33 Challenge.lean pins, 5/5 paranoid + Palomar kernels, 10/10 failing neg controls), 24/24 separated QF_LIA/QF_BV Z3 5.5.0 checks (bv2int_used=false), 35/35 3-way golden parity, 24/24 structured suites (100% recall, 0 false accepts), strictly read-only Channel-1 audits of 13/13 Constellation FFI repos (17 structs, 169 functions, 0 drift) and 21 Rust files, Zen 5 AVX-512F throughput up to 2,322.9M rec/s (11.64× scalar, 249.68× Python on SF3), and 12/12 red-team blocks.
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, Z3_SMT, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `33` axiom-pinned theorems (`19` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/safefficert-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/safefficert-frontier/blob/main/comparator.json)
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v`
+- **Related:** [`kernelguard-frontier`](https://github.com/inSeas0n/kernelguard-frontier), [`bpfcert-frontier`](https://github.com/inSeas0n/bpfcert-frontier), [`simdcert-frontier`](https://github.com/inSeas0n/simdcert-frontier), [`weakmemcert-frontier`](https://github.com/inSeas0n/weakmemcert-frontier)
+
+<details>
+<summary>BibTeX (safefficert-frontier v1.0.0)</summary>
+
+```bibtex
+@software{endres2026safefficert,
+  author       = {Jordan D. Endres},
+  title        = {SafeFFICert: Proof-Carrying Safe Rust/Python FFI Contracts, R2C2 LLVM-IR Refinement, View-Typed Partial Borrows and sail-x86 Win64/SysV ABI Certifier},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25326697},
+  url          = {https://doi.org/10.5281/zenodo.25326697}
 }
 ```
 

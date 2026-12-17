@@ -27,14 +27,14 @@
     "profile_llms_txt_max_bytes": 8192
   },
   "palomarSummary": {
-    "palomarReadyRepos": 39,
-    "leanRepos": 40,
-    "totalRepos": 42,
-    "fiveKernelRepos": 38,
+    "palomarReadyRepos": 41,
+    "leanRepos": 42,
+    "totalRepos": 44,
+    "fiveKernelRepos": 40,
     "mathlibChallengeRepos": 1,
-    "challengeTheoremsPinned": 1145,
-    "zeroAxiomPins": 312,
-    "zeroChoicePins": 803,
+    "challengeTheoremsPinned": 1204,
+    "zeroAxiomPins": 336,
+    "zeroChoicePins": 845,
     "kernels": [
       "lean-kernel-challenge",
       "leanchecker-paranoid",
@@ -1365,7 +1365,7 @@
       "conceptDoi": "10.5281/zenodo.25270857",
       "preprint": {
         "slug": "ez-lattice",
-        "pages": 11,
+        "pages": 15,
         "page_url": "https://jordanendres.com/papers/ez-lattice",
         "pdf_url": "https://jordanendres.com/papers/ez-lattice.pdf"
       },
@@ -3738,9 +3738,181 @@
         "csrc/fusecert_avx512.cpp",
         "SHA256SUMS.txt"
       ]
+    },
+    {
+      "repo": "proofindexcert-frontier",
+      "registryId": "proofindexcert",
+      "title": "ProofIndexCert: Proof-Carrying Modulo-Rewrite & Binder-Permutation Theorem Equivalence Hashing, Rewrite-Driven SMT-LIB Compilation & Dependency-Aware Formal Repository Alignment Certifier",
+      "pillar": "formal",
+      "subtrack": "math-crypto-numeric",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "Z3_SMT",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-17",
+      "tagline": "Proof-carrying modulo-rewrite & binder-permutation theorem hashing, Smtlink-3 SMT-LIB lowering & FormalWeaver repo DAG alignment certifier",
+      "headlineMetric": "63 pub Lean 4.37 · 57.97M thm/s (1,111×) · 12 repos",
+      "licenses": [
+        "MIT",
+        "CC0-1.0",
+        "CC-BY-4.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/proofindexcert-frontier",
+      "releaseUrl": "https://github.com/inSeas0n/proofindexcert-frontier/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#proofindexcert",
+      "versionDoi": "10.5281/zenodo.25326209",
+      "conceptDoi": "10.5281/zenodo.25326208",
+      "preprint": {
+        "slug": "proofindexcert-frontier",
+        "pages": 6,
+        "page_url": "https://jordanendres.com/papers/proofindexcert-frontier",
+        "pdf_url": "https://jordanendres.com/papers/proofindexcert-frontier.pdf"
+      },
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "55e55693c73c03875a7a35630eb37e9a29376079bb1e8d7574419a5c43ddfb09",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "lean/Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/proofindexcert-frontier/blob/main/lean/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/proofindexcert-frontier/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/proofindexcert-frontier/blob/main/formalization.yaml",
+        "challengeTheoremCount": 26,
+        "zeroAxiomCount": 16,
+        "zeroChoiceCount": 23,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
+      "relatedRepos": [
+        "MathAbstract",
+        "dred-egglog",
+        "eqabscert-frontier",
+        "probcert-frontier"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "theorem-hashing",
+        "smt-lib",
+        "merkle-dag",
+        "anti-vacuity",
+        "avx512",
+        "z3",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/VerifyAxioms.lean",
+        "lean/Challenge.lean",
+        "src/proofindexcert/",
+        "csrc/proofindexcert_avx512.cpp",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "safefficert-frontier",
+      "registryId": "safefficert",
+      "title": "SafeFFICert: Proof-Carrying Safe Rust/Python FFI Contracts, R2C2 LLVM-IR Refinement, View-Typed Partial Borrows and sail-x86 Win64/SysV ABI Certifier",
+      "pillar": "formal",
+      "subtrack": "systems-hardware-verifiers",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "Z3_SMT",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-17",
+      "tagline": "Proof-carrying Rust/Python FFI contracts, R2C2 LLVM-IR refinement, view-typed partial borrows & sail-x86 Win64/SysV ABI certifier",
+      "headlineMetric": "78 pub Lean 4.37 · 2,323M/s SF1 · 11.64× SF3 · 13/13 repos",
+      "licenses": [
+        "MIT",
+        "CC0-1.0",
+        "CC-BY-4.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/safefficert-frontier",
+      "releaseUrl": "https://github.com/inSeas0n/safefficert-frontier/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#safefficert",
+      "versionDoi": "10.5281/zenodo.25326697",
+      "conceptDoi": "10.5281/zenodo.25326696",
+      "preprint": {
+        "slug": "safefficert-frontier",
+        "pages": 7,
+        "page_url": "https://jordanendres.com/papers/safefficert-frontier",
+        "pdf_url": "https://jordanendres.com/papers/safefficert-frontier.pdf"
+      },
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "d45d47c65858a9fac673931642caa209e4926fad3750221e37476baebab602e4",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "lean/Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/safefficert-frontier/blob/main/lean/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/safefficert-frontier/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/safefficert-frontier/blob/main/formalization.yaml",
+        "challengeTheoremCount": 33,
+        "zeroAxiomCount": 8,
+        "zeroChoiceCount": 19,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
+      "relatedRepos": [
+        "kernelguard-frontier",
+        "bpfcert-frontier",
+        "simdcert-frontier",
+        "weakmemcert-frontier"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "ffi-verification",
+        "rust-unsafe",
+        "view-types",
+        "x86-64-abi",
+        "avx512",
+        "z3",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/VerifyAxioms.lean",
+        "lean/Challenge.lean",
+        "src/safefficert/",
+        "csrc/safefficert_avx512.cpp",
+        "SHA256SUMS.txt"
+      ]
     }
   ],
-  "preprintCount": 41,
+  "preprintCount": 43,
   "siteRegistryJson": "https://jordanendres.com/registry.json",
   "llmsFullTxt": "https://raw.githubusercontent.com/inSeas0n/inSeas0n/main/llms-full.txt",
   "factsJson": "https://raw.githubusercontent.com/inSeas0n/inSeas0n/main/facts.json",
