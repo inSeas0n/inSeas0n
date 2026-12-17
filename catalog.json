@@ -27,14 +27,14 @@
     "profile_llms_txt_max_bytes": 8192
   },
   "palomarSummary": {
-    "palomarReadyRepos": 41,
-    "leanRepos": 42,
-    "totalRepos": 44,
-    "fiveKernelRepos": 40,
+    "palomarReadyRepos": 42,
+    "leanRepos": 43,
+    "totalRepos": 45,
+    "fiveKernelRepos": 41,
     "mathlibChallengeRepos": 1,
-    "challengeTheoremsPinned": 1204,
-    "zeroAxiomPins": 336,
-    "zeroChoicePins": 845,
+    "challengeTheoremsPinned": 1240,
+    "zeroAxiomPins": 340,
+    "zeroChoicePins": 881,
     "kernels": [
       "lean-kernel-challenge",
       "leanchecker-paranoid",
@@ -1136,9 +1136,9 @@
         "challengeUrl": "https://github.com/inSeas0n/lattice-simd/blob/main/proofs/lean/Challenge.lean",
         "comparatorUrl": "https://github.com/inSeas0n/lattice-simd/blob/main/comparator.json",
         "formalizationUrl": "https://github.com/inSeas0n/lattice-simd/blob/main/formalization.yaml",
-        "challengeTheoremCount": 28,
+        "challengeTheoremCount": 40,
         "zeroAxiomCount": 1,
-        "zeroChoiceCount": 11,
+        "zeroChoiceCount": 23,
         "leanTier": "Init",
         "formalizationSchema": "v0.4"
       },
@@ -3910,9 +3910,95 @@
         "csrc/safefficert_avx512.cpp",
         "SHA256SUMS.txt"
       ]
+    },
+    {
+      "repo": "infoflowcert-frontier",
+      "registryId": "infoflowcert",
+      "title": "InfoFlowCert: Proof-Carrying Nontransitive IFC, I-DSA Interval Heap Taint, Sightline Calibrated LLM Data-Flow & Semiring-Graded Multiplicity Certifier",
+      "pillar": "formal",
+      "subtrack": "systems-hardware-verifiers",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "Z3_SMT",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-17",
+      "tagline": "Proof-carrying nontransitive IFC (NTNI), I-DSA interval heap taint, Sightline calibrated LLM data-flow & semiring-graded multiplicity certifier",
+      "headlineMetric": "52 pub Lean 4.37 (0 Choice) · 7.90 B/s · 100% I-DSA FAR · 40/40 parity",
+      "licenses": [
+        "MIT",
+        "CC0-1.0",
+        "CC-BY-4.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/infoflowcert-frontier",
+      "releaseUrl": "https://github.com/inSeas0n/infoflowcert-frontier/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#infoflowcert",
+      "versionDoi": "10.5281/zenodo.25327594",
+      "conceptDoi": "10.5281/zenodo.25327593",
+      "preprint": {
+        "slug": "infoflowcert-frontier",
+        "pages": 6,
+        "page_url": "https://jordanendres.com/papers/infoflowcert-frontier",
+        "pdf_url": "https://jordanendres.com/papers/infoflowcert-frontier.pdf"
+      },
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "6936daec32fee9d399831d12725921a3193c0085a6a4cae6ec6caba9b29512fc",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "lean/Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/infoflowcert-frontier/blob/main/lean/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/infoflowcert-frontier/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/infoflowcert-frontier/blob/main/formalization.yaml",
+        "challengeTheoremCount": 24,
+        "zeroAxiomCount": 4,
+        "zeroChoiceCount": 24,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
+      "relatedRepos": [
+        "typeconfguard-frontier",
+        "datalog-guard-frontier",
+        "zklut-frontier",
+        "statcert-frontier"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "information-flow-control",
+        "nontransitive-noninterference",
+        "heap-taint",
+        "split-conformal",
+        "avx512",
+        "z3",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/VerifyAxioms.lean",
+        "lean/Challenge.lean",
+        "src/infoflowcert/",
+        "csrc/infoflowcert_core.cpp",
+        "SHA256SUMS.txt"
+      ]
     }
   ],
-  "preprintCount": 43,
+  "preprintCount": 44,
   "siteRegistryJson": "https://jordanendres.com/registry.json",
   "llmsFullTxt": "https://raw.githubusercontent.com/inSeas0n/inSeas0n/main/llms-full.txt",
   "factsJson": "https://raw.githubusercontent.com/inSeas0n/inSeas0n/main/facts.json",

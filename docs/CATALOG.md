@@ -1,8 +1,8 @@
-# @inSeas0n Full Research Catalog (44 Archived Repositories)
+# @inSeas0n Full Research Catalog (45 Archived Repositories)
 
 Offloaded L2 reference companion to [`../README.md`](../README.md). Machine-readable index: [`../llms.txt`](../llms.txt) · [`../llms-full.txt`](../llms-full.txt) · [`../catalog.json`](../catalog.json).
 
-> **Palomar Multi-Kernel Audit Rollup:** **41/42** Lean repos (`40 × 5/5` paranoid kernels + `1` Mathlib4 challenge) · **1,204** axiom-pinned `Challenge.lean` theorems (`336` zero-axiom, `845` zero-choice).
+> **Palomar Multi-Kernel Audit Rollup:** **42/43** Lean repos (`41 × 5/5` paranoid kernels + `1` Mathlib4 challenge) · **1,240** axiom-pinned `Challenge.lean` theorems (`340` zero-axiom, `881` zero-choice).
 
 ## Cross-Repo Lineage
 
@@ -348,7 +348,7 @@ Header-only C++20 AVX-512+GFNI+VBMI / AVX2 / Python nanobind / WASM SIMD128 / ze
 Unified norm-2 Gaussian similarity S_d for exact-integer Nested Voronoi quantization (E₈, BW₁₆, Λ₂₄ within 0.84 dB of Shannon), zero-spill V4 sm_89 CUDA fused GEMV (42/42 kernels 0 local bytes; 19.3×–30.2× faster Λ₂₄ vs V3 at 10.84–13.50 ms, BW₁₆ 2.94–3.38 ms, E₈ 170.5 GB/s), Z3-unsat lop3/GFNI Golay & Leech circuits, 14.03 Bv/s Cold-L2 GPU FastScan, 7-for-7 Pareto dominance, 69 Init-only Lean 4.36.0 theorems (+5 neg gates), and Stage 4 SphereLUT + honest Stage 2 PTQ audit.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, Z3_SMT, EMPIRICAL_BENCH`
-- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `28` axiom-pinned theorems (`11` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/lattice-simd/blob/main/proofs/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/lattice-simd/blob/main/comparator.json)
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `40` axiom-pinned theorems (`23` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/lattice-simd/blob/main/proofs/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/lattice-simd/blob/main/comparator.json)
 - **Primary Verification:** `uv run python verify_lattice_simd.py --check-sha256 --check-lean && uv run pytest tests/ -q`
 - **Related:** [`lattice-quantizer-records`](https://github.com/inSeas0n/lattice-quantizer-records), [`Cone-RaBitQ`](https://github.com/inSeas0n/Cone-RaBitQ), [`SphereLUT`](https://github.com/inSeas0n/SphereLUT)
 
@@ -1326,6 +1326,35 @@ Strictly 0 B GPU proof-carrying cross-language FFI and ABI certification stack u
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.25326697},
   url          = {https://doi.org/10.5281/zenodo.25326697}
+}
+```
+
+</details>
+
+### [infoflowcert-frontier](https://github.com/inSeas0n/infoflowcert-frontier) (`v1.0.0` · `2026-12-17` · `systems-hardware-verifiers`)
+
+**Version DOI:** [`10.5281/zenodo.25327594`](https://doi.org/10.5281/zenodo.25327594) · **Concept DOI:** [`10.5281/zenodo.25327593`](https://doi.org/10.5281/zenodo.25327593) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#infoflowcert](https://jordanendres.com/systems#infoflowcert) · **Preprint:** [6 pp PDF](https://jordanendres.com/papers/infoflowcert-frontier.pdf)
+
+Strictly 0 B GPU proof-carrying information-flow certifier uniting five formal laws (IF1–IF5): imperative nontransitive noninterference with pc-stack confinement, audited declassifiers, and Engram Wall-5 two-way certification (IF1), I-DSA interval-field-sensitive heap taint overlap soundness/completeness eliminating 100.0% spurious scalar-header taint across 352/352 fields (IF2), exact integer-scaled Sightline attention noninterference and Lipschitz sensitivity certifying 80.0% pruning while blocking 20/20 faint/duplicate traps (IF3), 128-bit discrete split-conformal finite-sample calibration (IF4), and Nat-semiring additive multiplicity tracking coupled into @ntni_guard and PromptFlowFirewall (IF5). Backed by 53 positive / 52 public Pure-Init Lean 4.37.0 theorems (24/24 Challenge.lean pins, 0 Classical.choice, 0 Quot.sound, 5/5 paranoid + Palomar kernels, 10/10 failing neg controls), 10/10 Z3 laws + 8/8 BUG witnesses, 40/40 4-way golden parity and 24/24 Cohort A workloads (0 drift), Zen 5 AVX-512F rates of 2.99 B checks/s NTNI (363.7× Py), 3.52 B fields/s I-DSA (117.6× Py), and 7.90 B tok/s Sightline (104.9× Py, 4.34× scalar), read-only audits of Engram Wall-5 and 100 local MCP schemas (0 bypass), and 12/12 red-team blocks.
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, Z3_SMT, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `24` axiom-pinned theorems (`24` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/infoflowcert-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/infoflowcert-frontier/blob/main/comparator.json)
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v`
+- **Related:** [`typeconfguard-frontier`](https://github.com/inSeas0n/typeconfguard-frontier), [`datalog-guard-frontier`](https://github.com/inSeas0n/datalog-guard-frontier), [`zklut-frontier`](https://github.com/inSeas0n/zklut-frontier), [`statcert-frontier`](https://github.com/inSeas0n/statcert-frontier)
+
+<details>
+<summary>BibTeX (infoflowcert-frontier v1.0.0)</summary>
+
+```bibtex
+@software{endres2026infoflowcert,
+  author       = {Jordan D. Endres},
+  title        = {InfoFlowCert: Proof-Carrying Nontransitive IFC, I-DSA Interval Heap Taint, Sightline Calibrated LLM Data-Flow \\& Semiring-Graded Multiplicity Certifier},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25327594},
+  url          = {https://doi.org/10.5281/zenodo.25327594}
 }
 ```
 
