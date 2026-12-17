@@ -31,14 +31,14 @@
 - certflow-frontier | v1.0.0 | silicon/neural-tensor-compilers | track | [LEAN_KERNEL,EXACT_RATIONAL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25314303 | 133 Lean 4.37 · 143/143 sound · 411.63× quant
 - tokencert-frontier | v1.0.0 | silicon/llm-runtime-inference | track | [LEAN_KERNEL,EXACT_INTEGER,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25314306 | 67 Lean 4.37 · 106.1× DAG · 0 RAG desyncs
 - MathAbstract | v2.0.0 | formal/math-crypto-numeric | flagship | [LEAN_KERNEL,MATHLIB4,EMPIRICAL_SYNTHESIS] | doi:10.5281/zenodo.25062816 | 423 Lean thms · 34 Mathlib4 families · +30 CG
-- dred-egglog | v1.0.0 | formal/egraphs-data-prob-tools | flagship | [LEAN_KERNEL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25168015 | 5,251x leaf speedup · 11 0-axiom Lean + Z3
-- kernelguard-frontier | v1.0.0 | formal/systems-hardware-verifiers | flagship | [LEAN_KERNEL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25271728 | 32 Lean + 42 0-axiom certs · 32.8x DRed-HB · 0 FN
-- bpfcert-frontier | v1.0.0 | formal/systems-hardware-verifiers | flagship | [LEAN_KERNEL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25272505 | 46 Lean · 8/8 CVEs cured · 30.43x AVX-512
+- dred-egglog | v1.1.0 | formal/egraphs-data-prob-tools | flagship | [LEAN_KERNEL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25316871 | 5,251x leaf speedup · 11 0-axiom Lean + Z3
+- kernelguard-frontier | v1.1.0 | formal/systems-hardware-verifiers | flagship | [LEAN_KERNEL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25316898 | 32 Lean + 42 0-axiom certs · 32.8x DRed-HB · 0 FN
+- bpfcert-frontier | v1.1.0 | formal/systems-hardware-verifiers | flagship | [LEAN_KERNEL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25316889 | 46 Lean · 8/8 CVEs cured · 30.43x AVX-512
 - safebarrier-av | v1.0.0 | formal/systems-hardware-verifiers | track | [LEAN_KERNEL,EXACT_RATIONAL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25273171 | 26 Lean + 4 certs · 0.525 us p95 (819x) · 100% DAE
 - zklut-frontier | v1.0.0 | formal/math-crypto-numeric | track | [LEAN_KERNEL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25274222 | 104.5-bit PQ · 3.92x Sable-Fp8 · 24 Lean + 3 certs
 - reltaylor-fp | v1.0.0 | formal/math-crypto-numeric | track | [LEAN_KERNEL,EXACT_RATIONAL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25274884 | 43 Lean + 44 certs · 7.61x FP64 · 2,237x repair
 - qldpc-frontier | v1.0.0 | formal/math-crypto-numeric | track | [LEAN_KERNEL,EXACT_INTEGER,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25275054 | 17 Lean + 14 certs · 4,284 Stim parity · ZMM16
-- ckks-slot-compiler | v1.0.0 | formal/math-crypto-numeric | flagship | [LEAN_KERNEL,EXACT_INTEGER,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25276496 | 51 Lean 4.37 + 7 neg · DRed-CC v2 + HiGHS==CP-SAT · 21 sm_89
+- ckks-slot-compiler | v1.1.0 | formal/math-crypto-numeric | flagship | [LEAN_KERNEL,EXACT_INTEGER,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25316901 | 51 Lean 4.37 + 7 neg · DRed-CC v2 + HiGHS==CP-SAT · 21 sm_89
 - Engram | v1.0.1 | formal/egraphs-data-prob-tools | track | [SYSTEM_SOFTWARE] | doi:10.5281/zenodo.25025933 | Tauri v2 · SQLite FTS5 · Wall-5 Rust MCP
 - datalog-guard-frontier | v1.0.0 | formal/egraphs-data-prob-tools | track | [LEAN_KERNEL,EXACT_INTEGER,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25314309 | 62 Lean 4.37 · 441.05× vs SQLite · 58.7 µs
 - sqlcert-frontier | v1.0.0 | formal/egraphs-data-prob-tools | track | [LEAN_KERNEL,EXACT_INTEGER,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25314311 | 80 Lean 4.37 · 7/7 GrainTraps · 219.26× AVX-512F

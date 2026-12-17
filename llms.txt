@@ -34,10 +34,10 @@
 - ez-lattice | v1.0.0 | silicon/simd-cuda-search | [LEAN_KERNEL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25270858 | 3,081 QPS · 1.64× SDPA · 29 Lean 4.37
 - grassmann-lora | v1.0.0 | silicon/llm-runtime-inference | [LEAN_KERNEL,EXACT_RATIONAL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25275842 | 112 Lean 4.37 (0 choice) · -68.7%..-87.1% LoRA interf · 2.000 bpd SafeKV (+36.1 dB)
 - MathAbstract | v2.0.0 | formal/math-crypto-numeric | [LEAN_KERNEL,MATHLIB4,EMPIRICAL_SYNTHESIS] | doi:10.5281/zenodo.25062816 | 423 Lean thms · 34 Mathlib4 families · +30 CG
-- dred-egglog | v1.0.0 | formal/egraphs-data-prob-tools | [LEAN_KERNEL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25168015 | 5,251x leaf speedup · 11 0-axiom Lean + Z3
-- kernelguard-frontier | v1.0.0 | formal/systems-hardware-verifiers | [LEAN_KERNEL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25271728 | 32 Lean + 42 0-axiom certs · 32.8x DRed-HB · 0 FN
-- bpfcert-frontier | v1.0.0 | formal/systems-hardware-verifiers | [LEAN_KERNEL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25272505 | 46 Lean · 8/8 CVEs cured · 30.43x AVX-512
-- ckks-slot-compiler | v1.0.0 | formal/math-crypto-numeric | [LEAN_KERNEL,EXACT_INTEGER,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25276496 | 51 Lean 4.37 + 7 neg · DRed-CC v2 + HiGHS==CP-SAT · 21 sm_89
+- dred-egglog | v1.1.0 | formal/egraphs-data-prob-tools | [LEAN_KERNEL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25316871 | 5,251x leaf speedup · 11 0-axiom Lean + Z3
+- kernelguard-frontier | v1.1.0 | formal/systems-hardware-verifiers | [LEAN_KERNEL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25316898 | 32 Lean + 42 0-axiom certs · 32.8x DRed-HB · 0 FN
+- bpfcert-frontier | v1.1.0 | formal/systems-hardware-verifiers | [LEAN_KERNEL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25316889 | 46 Lean · 8/8 CVEs cured · 30.43x AVX-512
+- ckks-slot-compiler | v1.1.0 | formal/math-crypto-numeric | [LEAN_KERNEL,EXACT_INTEGER,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25316901 | 51 Lean 4.37 + 7 neg · DRed-CC v2 + HiGHS==CP-SAT · 21 sm_89
 
 ## Deep Reference
 - Full N/N Machine Card (40 Repos): https://raw.githubusercontent.com/inSeas0n/inSeas0n/main/llms-full.txt

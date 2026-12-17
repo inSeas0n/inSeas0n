@@ -161,13 +161,13 @@
     <rect x="0" y="0" width="400" height="66" rx="11" fill="#FFFFFF" stroke="#E3E7EE" stroke-width="1"/>
     <rect x="10" y="12" width="4" height="42" rx="2" fill="#7472FE"/>
     <text x="24" y="27" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#181A1D">kernelguard-frontier</text>
-    <text x="24" y="49" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.2" font-weight="500" fill="#47505E">v1.0.0 · 32 Lean + 42 GPU certs</text>
+    <text x="24" y="49" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.2" font-weight="500" fill="#47505E">v1.1.0 · 32 Lean + 42 GPU certs</text>
   </g>
   <g transform="translate(456,856)">
     <rect x="0" y="0" width="400" height="66" rx="11" fill="#FFFFFF" stroke="#E3E7EE" stroke-width="1"/>
     <rect x="10" y="12" width="4" height="42" rx="2" fill="#7472FE"/>
     <text x="24" y="27" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#181A1D">bpfcert-frontier</text>
-    <text x="24" y="49" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.2" font-weight="500" fill="#47505E">v1.0.0 · 46 Lean · 8/8 eBPF CVEs</text>
+    <text x="24" y="49" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.2" font-weight="500" fill="#47505E">v1.1.0 · 46 Lean · 8/8 eBPF CVEs</text>
   </g>
   <g transform="translate(44,932)">
     <rect x="0" y="0" width="400" height="66" rx="11" fill="#FFFFFF" stroke="#E3E7EE" stroke-width="1"/>
@@ -179,13 +179,13 @@
     <rect x="0" y="0" width="400" height="66" rx="11" fill="#FFFFFF" stroke="#E3E7EE" stroke-width="1"/>
     <rect x="10" y="12" width="4" height="42" rx="2" fill="#7472FE"/>
     <text x="24" y="27" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#181A1D">ckks-slot-compiler</text>
-    <text x="24" y="49" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.2" font-weight="500" fill="#47505E">v1.0.0 · 51 Lean · 21 sm_89 CKKS</text>
+    <text x="24" y="49" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.2" font-weight="500" fill="#47505E">v1.1.0 · 51 Lean · 21 sm_89 CKKS</text>
   </g>
   <g transform="translate(44,1008)">
     <rect x="0" y="0" width="400" height="66" rx="11" fill="#FFFFFF" stroke="#E3E7EE" stroke-width="1"/>
     <rect x="10" y="12" width="4" height="42" rx="2" fill="#7472FE"/>
     <text x="24" y="27" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#181A1D">dred-egglog</text>
-    <text x="24" y="49" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.2" font-weight="500" fill="#47505E">v1.0.0 · 5,251× · 11 0-ax Lean</text>
+    <text x="24" y="49" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.2" font-weight="500" fill="#47505E">v1.1.0 · 5,251× · 11 0-ax Lean</text>
   </g>
   <g transform="translate(456,1008)">
     <rect x="0" y="0" width="400" height="66" rx="11" fill="#F0F0FF" stroke="#C7C6FF" stroke-width="1"/>

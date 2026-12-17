@@ -698,18 +698,18 @@ Track-1 Formal Concept Analysis over 13,242 live Mathlib4 v4.36.0 declarations p
 
 </details>
 
-### [dred-egglog](https://github.com/inSeas0n/dred-egglog) (`v1.0.0` · `2026-12-11` · `egraphs-data-prob-tools` · Flagship)
+### [dred-egglog](https://github.com/inSeas0n/dred-egglog) (`v1.1.0` · `2026-12-17` · `egraphs-data-prob-tools` · Flagship)
 
-**Version DOI:** [`10.5281/zenodo.25168015`](https://doi.org/10.5281/zenodo.25168015) · **Concept DOI:** [`10.5281/zenodo.25168014`](https://doi.org/10.5281/zenodo.25168014) · **Licenses:** `MIT` / `CC-BY-4.0` · **Showcase:** [/systems#dred-egglog](https://jordanendres.com/systems#dred-egglog) · **Preprint:** [6 pp PDF](https://jordanendres.com/papers/dred-egglog.pdf)
+**Version DOI:** [`10.5281/zenodo.25316871`](https://doi.org/10.5281/zenodo.25316871) · **Concept DOI:** [`10.5281/zenodo.25168014`](https://doi.org/10.5281/zenodo.25168014) · **Licenses:** `MIT` / `CC-BY-4.0` · **Showcase:** [/systems#dred-egglog](https://jordanendres.com/systems#dred-egglog) · **Preprint:** [6 pp PDF](https://jordanendres.com/papers/dred-egglog.pdf)
 
-Zero-dependency Go implementation of Proof-Carrying Decremental Egglog (DRed-CC v2) combining adaptive two-tier Minimum-Rank Spanning Forest (Rank-MSF: Tier-S array forest + Tier-L Sleator–Tarjan Link-Cut Trees and Treap Euler-Tour Trees), rank-stratified well-founded Delete-and-Rederive over congruence closure and bounded lattices, zero-ghost proof DAG extraction (ExplainDAG), and standalone pure Init-only Lean 4.36.0 certificate emission (EmitLeanProof). Verified by 11 zero-axiom Lean 4.36.0 theorems (T1–T4) + 3 failing negative controls and a Z3 5.4.1 suite (5 UNSAT + 5 SAT counterexamples), achieving up to 5,250.7× speedups on 1,500-file leaf edits.
+Zero-dependency Go implementation of Proof-Carrying Decremental Egglog (DRed-CC v2) combining adaptive two-tier Minimum-Rank Spanning Forest (Rank-MSF: Tier-S array forest + Tier-L Sleator–Tarjan Link-Cut Trees and Treap Euler-Tour Trees), rank-stratified well-founded Delete-and-Rederive over congruence closure and bounded lattices, zero-ghost proof DAG extraction (ExplainDAG), and standalone pure Init-only Lean 4.36.0 certificate emission (EmitLeanProof). v1.1.0 adds 29 reflection-asserted noscan arena/DLL pools, columnar WCOJ bitset e-matching (14.84× CyclicTriangleWCOJ, 3.36× TermArgDiamondJoin), and opt-in Go 1.27 AVX-512 SIMD kernels while preserving 11 zero-axiom Lean 4.36.0 theorems (T1–T4) + 3 failing negative controls and Z3 5 UNSAT + 5 SAT parity.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, Z3_SMT, EMPIRICAL_BENCH`
 - **Primary Verification:** `go test -race ./... && lean -D warningAsError=true -D warn.sorry=true formal/DecrementalEgglog.lean`
 - **Related:** [`MathAbstract`](https://github.com/inSeas0n/MathAbstract), [`kernelguard-frontier`](https://github.com/inSeas0n/kernelguard-frontier), [`bpfcert-frontier`](https://github.com/inSeas0n/bpfcert-frontier)
 
 <details>
-<summary>BibTeX (dred-egglog v1.0.0)</summary>
+<summary>BibTeX (dred-egglog v1.1.0)</summary>
 
 ```bibtex
 @software{endres2026dredegglog,
@@ -717,27 +717,27 @@ Zero-dependency Go implementation of Proof-Carrying Decremental Egglog (DRed-CC 
   title        = {Proof-Carrying Decremental Egglog (DRed-CC v2): Well-Founded Rank-MSF Connectivity, Zero-Ghost Proof Extraction, and Pure Init-Only Lean 4 Certificate Emission},
   year         = {2026},
   month        = dec,
-  version      = {1.0.0},
+  version      = {1.1.0},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.25168015},
-  url          = {https://doi.org/10.5281/zenodo.25168015}
+  doi          = {10.5281/zenodo.25316871},
+  url          = {https://doi.org/10.5281/zenodo.25316871}
 }
 ```
 
 </details>
 
-### [kernelguard-frontier](https://github.com/inSeas0n/kernelguard-frontier) (`v1.0.0` · `2026-12-15` · `systems-hardware-verifiers` · Flagship)
+### [kernelguard-frontier](https://github.com/inSeas0n/kernelguard-frontier) (`v1.1.0` · `2026-12-17` · `systems-hardware-verifiers` · Flagship)
 
-**Version DOI:** [`10.5281/zenodo.25271728`](https://doi.org/10.5281/zenodo.25271728) · **Concept DOI:** [`10.5281/zenodo.25271727`](https://doi.org/10.5281/zenodo.25271727) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#kernelguard](https://jordanendres.com/systems#kernelguard) · **Preprint:** [9 pp PDF](https://jordanendres.com/papers/kernelguard-frontier.pdf)
+**Version DOI:** [`10.5281/zenodo.25316898`](https://doi.org/10.5281/zenodo.25316898) · **Concept DOI:** [`10.5281/zenodo.25271727`](https://doi.org/10.5281/zenodo.25271727) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#kernelguard](https://jordanendres.com/systems#kernelguard) · **Preprint:** [9 pp PDF](https://jordanendres.com/papers/kernelguard-frontier.pdf)
 
-3-Stage Proof-Carrying Warp-Specialized & Async GPU Kernel Verifier (strictly 0 B GPU) combining a zero-dependency Go (CGO_ENABLED=0) incremental DRed-HB happens-before engine (32.8× p50 / 262.6× p95 speedup, 0 ghost edges), parametric Z3 SMT oracle, standalone zero-axiom Pure-Init Lean 4.37.0 certificate emitter, and 1-line Python/NVRTC drop-in compile gate. Ships 32/32 audited T1–T4 Lean meta-theory theorems, 9/9 failing negative controls, and 42/42 zero-axiom per-kernel certificates across 23 real sm_89 kernels, 6 async templates, and 13 adversarial bug classes (100% catch rate, TP=14, FP=0, TN=28, FN=0).
+3-Stage Proof-Carrying Warp-Specialized & Async GPU Kernel Verifier (strictly 0 B GPU) combining a zero-dependency Go (CGO_ENABLED=0) incremental DRed-HB happens-before engine (v1.1.0 flat noscan bitsets + opt-in AVX-512 SIMD hitting 70.0× 16-stage / 53.7× 24-stage at 0 B/op, 0 allocs/op, 0 ghost edges), parametric Z3 SMT oracle, standalone zero-axiom Pure-Init Lean 4.37.0 certificate emitter, and 1-line Python/NVRTC drop-in compile gate. Ships 32/32 audited T1–T4 Lean meta-theory theorems, 9/9 failing negative controls, and 42/42 zero-axiom per-kernel certificates across 23 real sm_89 kernels, 6 async templates, and 13 adversarial bug classes (100% catch rate, TP=14, FP=0, TN=28, FN=0).
 
 - **Epistemic Tiers:** `LEAN_KERNEL, Z3_SMT, EMPIRICAL_BENCH`
 - **Primary Verification:** `CGO_ENABLED=0 go -C go test -v ./... && CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python -m pytest -v`
 - **Related:** [`dred-egglog`](https://github.com/inSeas0n/dred-egglog), [`bpfcert-frontier`](https://github.com/inSeas0n/bpfcert-frontier), [`SphereLUT`](https://github.com/inSeas0n/SphereLUT), [`Cone-RaBitQ`](https://github.com/inSeas0n/Cone-RaBitQ)
 
 <details>
-<summary>BibTeX (kernelguard-frontier v1.0.0)</summary>
+<summary>BibTeX (kernelguard-frontier v1.1.0)</summary>
 
 ```bibtex
 @software{endres2026kernelguard,
@@ -745,27 +745,27 @@ Zero-dependency Go implementation of Proof-Carrying Decremental Egglog (DRed-CC 
   title        = {KernelGuard: Proof-Carrying Warp-Specialized \\& Async GPU Kernel Verifier (Go DRed-HB + Z3 + Pure-Init Lean 4.37.0)},
   year         = {2026},
   month        = dec,
-  version      = {1.0.0},
+  version      = {1.1.0},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.25271728},
-  url          = {https://doi.org/10.5281/zenodo.25271728}
+  doi          = {10.5281/zenodo.25316898},
+  url          = {https://doi.org/10.5281/zenodo.25316898}
 }
 ```
 
 </details>
 
-### [bpfcert-frontier](https://github.com/inSeas0n/bpfcert-frontier) (`v1.0.0` · `2026-12-16` · `systems-hardware-verifiers` · Flagship)
+### [bpfcert-frontier](https://github.com/inSeas0n/bpfcert-frontier) (`v1.1.0` · `2026-12-17` · `systems-hardware-verifiers` · Flagship)
 
-**Version DOI:** [`10.5281/zenodo.25272505`](https://doi.org/10.5281/zenodo.25272505) · **Concept DOI:** [`10.5281/zenodo.25272504`](https://doi.org/10.5281/zenodo.25272504) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#bpfcert](https://jordanendres.com/systems#bpfcert) · **Preprint:** [9 pp PDF](https://jordanendres.com/papers/bpfcert-frontier.pdf)
+**Version DOI:** [`10.5281/zenodo.25316889`](https://doi.org/10.5281/zenodo.25316889) · **Concept DOI:** [`10.5281/zenodo.25272504`](https://doi.org/10.5281/zenodo.25272504) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#bpfcert](https://jordanendres.com/systems#bpfcert) · **Preprint:** [9 pp PDF](https://jordanendres.com/papers/bpfcert-frontier.pdf)
 
-3-Stage Proof-Carrying Linux eBPF Abstract Interpreter (strictly 0 B GPU) combining header-only C++20 AVX-512 ZMM16 16-lane tnum_step32 & exact 3-slab 5-domain emptiness kernels (30.43× p50 speedup, 0/120,015 cross-engine bit mismatches), zero-dep Go (CGO_ENABLED=0) CFG/EqSat-AI verifier and zero-axiom Pure-Init Lean 4.37.0 certificate emitter, and Z3 QF_BV(64) CVE oracle. Ships 46/46 audited T1–T4 meta-theory theorems (9 empty-axiom), 9/9 failing negative controls, 14/14 zero-axiom XDP/Cilium certs eliminating 8/8 false rejections (51.2% dead-path reduction), 8/8 historical Linux eBPF CVE exploit-and-cure proofs (CVE-2020-8835 through CVE-2024-41009), and 16/16 adversarial attacks caught (0 FN).
+3-Stage Proof-Carrying Linux eBPF Abstract Interpreter (strictly 0 B GPU) combining header-only C++20 AVX-512 ZMM16 16-lane tnum_step32 & exact 3-slab 5-domain emptiness kernels (30.43× p50 speedup, 0/120,015 cross-engine bit mismatches), zero-dep Go (CGO_ENABLED=0) CFG/EqSat-AI verifier (v1.1.0 persistent CoW noscan RelEGraph + slab statePool + opt-in AVX-512 SIMD hitting 5.58× on branch-heavy XDP with −99.5% allocs) and zero-axiom Pure-Init Lean 4.37.0 certificate emitter, and Z3 QF_BV(64) CVE oracle. Ships 46/46 audited T1–T4 meta-theory theorems (9 empty-axiom), 9/9 failing negative controls, 14/14 zero-axiom XDP/Cilium certs eliminating 8/8 false rejections, 8/8 historical Linux eBPF CVE proofs, and 16/16 adversarial attacks caught (0 FN).
 
 - **Epistemic Tiers:** `LEAN_KERNEL, Z3_SMT, EMPIRICAL_BENCH`
 - **Primary Verification:** `CGO_ENABLED=0 go -C go test -v ./... && CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python -m pytest -v`
 - **Related:** [`kernelguard-frontier`](https://github.com/inSeas0n/kernelguard-frontier), [`dred-egglog`](https://github.com/inSeas0n/dred-egglog), [`lattice-simd`](https://github.com/inSeas0n/lattice-simd)
 
 <details>
-<summary>BibTeX (bpfcert-frontier v1.0.0)</summary>
+<summary>BibTeX (bpfcert-frontier v1.1.0)</summary>
 
 ```bibtex
 @software{endres2026bpfcert,
@@ -773,10 +773,10 @@ Zero-dependency Go implementation of Proof-Carrying Decremental Egglog (DRed-CC 
   title        = {BPFCert: Proof-Carrying Linux eBPF Abstract Interpreter (tnum\\_step + Exact 3-Slab 5-Domain + EqSat-AI + Pure-Init Lean 4.37.0 + C++20 AVX-512 + Zero-Dep Go)},
   year         = {2026},
   month        = dec,
-  version      = {1.0.0},
+  version      = {1.1.0},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.25272505},
-  url          = {https://doi.org/10.5281/zenodo.25272505}
+  doi          = {10.5281/zenodo.25316889},
+  url          = {https://doi.org/10.5281/zenodo.25316889}
 }
 ```
 
@@ -894,18 +894,18 @@ Proof-carrying Quantum LDPC circuit-distance verifier, Proxima/Cutwidth syndrome
 
 </details>
 
-### [ckks-slot-compiler](https://github.com/inSeas0n/ckks-slot-compiler) (`v1.0.0` · `2026-12-16` · `math-crypto-numeric` · Flagship)
+### [ckks-slot-compiler](https://github.com/inSeas0n/ckks-slot-compiler) (`v1.1.0` · `2026-12-17` · `math-crypto-numeric` · Flagship)
 
-**Version DOI:** [`10.5281/zenodo.25276496`](https://doi.org/10.5281/zenodo.25276496) · **Concept DOI:** [`10.5281/zenodo.25276495`](https://doi.org/10.5281/zenodo.25276495) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#slotgraph](https://jordanendres.com/systems#slotgraph) · **Preprint:** [6 pp PDF](https://jordanendres.com/papers/ckks-slot-compiler.pdf)
+**Version DOI:** [`10.5281/zenodo.25316901`](https://doi.org/10.5281/zenodo.25316901) · **Concept DOI:** [`10.5281/zenodo.25276495`](https://doi.org/10.5281/zenodo.25276495) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#slotgraph](https://jordanendres.com/systems#slotgraph) · **Preprint:** [6 pp PDF](https://jordanendres.com/papers/ckks-slot-compiler.pdf)
 
-Proof-carrying four-layer cross-layer CKKS complex-slot compiler and real 128-bit RLWE execution engine (strictly 0 B GPU). Unifies complex-plaintext linear matrix fusion, zero-level cyclotomic phase monomial rewriting (M = X^(N/4)), exact 1-HMult dual-lane squaring (DSq) and CrossProd identities, and 2D/3D Triple-Hoisted BSGS schedules inside a zero-dependency Go DRed-CC v2 e-graph (1.27–6.79× faster incremental retraction) with paired HiGHS and CP-SAT exact extraction (0.0 optimality gap parity), a Pure-Init Lean 4.37.0 proof tower (51 audited public theorems, 7/7 failing negative controls), a header-only C++20 50-bit AVX-512IFMA real RNS-CKKS engine (1.75× 1T INTT speedup, 0/10,000 scalar limb mismatches, 19.5–30.4 bits precision), and 21 zero-#include sm_89 CUDA NVRTC kernels. Hits 1.902× on BERT-base Q/K, 1.844× on two-image AESPA ResNet-20, and 1.356×–1.533× (1.990×–2.044× vs unhoisted) on real-weight Qwen2.5 SwiGLU with honest neutral boundaries on narrow n=4 (0.987×) and unshared-Conj EvalMod (1.010×).
+Proof-carrying four-layer cross-layer CKKS complex-slot compiler and real 128-bit RLWE execution engine (strictly 0 B GPU). Unifies complex-plaintext linear matrix fusion, zero-level cyclotomic phase monomial rewriting (M = X^(N/4)), exact 1-HMult dual-lane squaring (DSq) and CrossProd identities, and 2D/3D Triple-Hoisted BSGS schedules inside a zero-dependency Go DRed-CC v2 e-graph (v1.1.0 noscan arena/WCOJ/AVX-512 engine hitting 3.76× ComplexFusion, 3.70× CyclicRotationRing, and 3.03× SwiGLU48 with −96.5% allocs) with paired HiGHS and CP-SAT exact extraction (0.0 optimality gap parity), a Pure-Init Lean 4.37.0 proof tower (51 audited public theorems, 7/7 failing negative controls), a header-only C++20 50-bit AVX-512IFMA real RNS-CKKS engine (1.75× 1T INTT speedup, 0/10,000 scalar limb mismatches), and 21 zero-#include sm_89 CUDA NVRTC kernels.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, Z3_SMT, EMPIRICAL_BENCH`
 - **Primary Verification:** `CGO_ENABLED=0 go -C go test -v ./... && CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python -m pytest -v`
 - **Related:** [`dred-egglog`](https://github.com/inSeas0n/dred-egglog), [`kernelguard-frontier`](https://github.com/inSeas0n/kernelguard-frontier), [`bpfcert-frontier`](https://github.com/inSeas0n/bpfcert-frontier), [`zklut-frontier`](https://github.com/inSeas0n/zklut-frontier)
 
 <details>
-<summary>BibTeX (ckks-slot-compiler v1.0.0)</summary>
+<summary>BibTeX (ckks-slot-compiler v1.1.0)</summary>
 
 ```bibtex
 @software{endres2026slotgraph,
@@ -913,10 +913,10 @@ Proof-carrying four-layer cross-layer CKKS complex-slot compiler and real 128-bi
   title        = {SlotGraph: Proof-Carrying Cross-Layer CKKS Complex-Slot and Matrix Packing Compilation via DRed-CC v2 E-Graphs, Exact ILP/CP-SAT, and Bare-Metal AVX-512IFMA RNS-CKKS},
   year         = {2026},
   month        = dec,
-  version      = {1.0.0},
+  version      = {1.1.0},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.25276496},
-  url          = {https://doi.org/10.5281/zenodo.25276496}
+  doi          = {10.5281/zenodo.25316901},
+  url          = {https://doi.org/10.5281/zenodo.25316901}
 }
 ```
 

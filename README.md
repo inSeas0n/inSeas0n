@@ -62,10 +62,10 @@ Browse all **40** repositories, DOIs, verification commands, and BibTeX in [docs
 | Flagship Repo | Verified Result |
 |---|---|
 | [MathAbstract](https://github.com/inSeas0n/MathAbstract) [v2.0.0](https://doi.org/10.5281/zenodo.25062816) | 423 Lean thms · 34 Mathlib4 families · +30 CG |
-| [dred-egglog](https://github.com/inSeas0n/dred-egglog) [v1.0.0](https://doi.org/10.5281/zenodo.25168015) | 5,251x leaf speedup · 11 0-axiom Lean + Z3 |
-| [kernelguard-frontier](https://github.com/inSeas0n/kernelguard-frontier) [v1.0.0](https://doi.org/10.5281/zenodo.25271728) | 32 Lean + 42 0-axiom certs · 32.8x DRed-HB · 0 FN |
-| [bpfcert-frontier](https://github.com/inSeas0n/bpfcert-frontier) [v1.0.0](https://doi.org/10.5281/zenodo.25272505) | 46 Lean · 8/8 CVEs cured · 30.43x AVX-512 |
-| [ckks-slot-compiler](https://github.com/inSeas0n/ckks-slot-compiler) [v1.0.0](https://doi.org/10.5281/zenodo.25276496) | 51 Lean 4.37 + 7 neg · DRed-CC v2 + HiGHS==CP-SAT · 21 sm_89 |
+| [dred-egglog](https://github.com/inSeas0n/dred-egglog) [v1.1.0](https://doi.org/10.5281/zenodo.25316871) | 5,251x leaf speedup · 11 0-axiom Lean + Z3 |
+| [kernelguard-frontier](https://github.com/inSeas0n/kernelguard-frontier) [v1.1.0](https://doi.org/10.5281/zenodo.25316898) | 32 Lean + 42 0-axiom certs · 32.8x DRed-HB · 0 FN |
+| [bpfcert-frontier](https://github.com/inSeas0n/bpfcert-frontier) [v1.1.0](https://doi.org/10.5281/zenodo.25316889) | 46 Lean · 8/8 CVEs cured · 30.43x AVX-512 |
+| [ckks-slot-compiler](https://github.com/inSeas0n/ckks-slot-compiler) [v1.1.0](https://doi.org/10.5281/zenodo.25316901) | 51 Lean 4.37 + 7 neg · DRed-CC v2 + HiGHS==CP-SAT · 21 sm_89 |
 
 ## Stack & Licenses
 
