@@ -14,7 +14,7 @@
     "orcid_url": "https://orcid.org/0009-0007-1081-324X"
   },
   "aiDisclosure": "Research tooling, formalization scripts, and manuscript drafts are developed with AI assistance (Gemini 4 Neon xHigh); all mathematical statements, Lean 4 / Z3 proofs, and empirical benchmarks are independently machine-verified and human-reviewed.",
-  "affiliationDisclaimer": "This work is independent research by Jordan D. Endres and is not affiliated with, endorsed by, sponsored by, or officially connected to Google LLC, Google DeepMind, or Alphabet Inc. Any references to Gemini or Google products denote third-party tools used or evaluated; all trademarks belong to their respective owners.",
+  "affiliationDisclaimer": "This work is independent research by Jordan D. Endres and is not affiliated with, endorsed by, sponsored by, or officially connected to Google LLC, Google DeepMind, Alphabet Inc., or Springer Nature / Nature Portfolio. Preprints are self-published independent technical reports; any references to Gemini or Google products denote third-party tools used or evaluated, and all trademarks belong to their respective owners.",
   "uxBudgets": {
     "profile_readme_max_bytes": 8192,
     "profile_readme_max_badges": 12,
@@ -126,9 +126,19 @@
       "label": "decremental e-graphs -> EqSat-AI eBPF verifier"
     },
     {
+      "from": "dred-egglog",
+      "to": "ckks-slot-compiler",
+      "label": "DRed-CC v2 e-graphs -> proof-carrying CKKS slot compiler"
+    },
+    {
       "from": "safebarrier-av",
       "to": "reltaylor-fp",
       "label": "Clarabel exact-Q certs -> Farkas Taylor-model FP repair"
+    },
+    {
+      "from": "high-d-spherical-coverings",
+      "to": "cover-ttc",
+      "label": "S^3-S^5 certified templates -> Q-Cover-TTC test-time compute"
     }
   ],
   "repos": [
@@ -266,7 +276,7 @@
       "conceptDoi": "10.5281/zenodo.25109000",
       "preprint": {
         "slug": "lattice-covering-records",
-        "pages": 8,
+        "pages": 6,
         "page_url": "https://jordanendres.com/papers/lattice-covering-records",
         "pdf_url": "https://jordanendres.com/papers/lattice-covering-records.pdf"
       },
@@ -375,7 +385,7 @@
       "conceptDoi": "10.5281/zenodo.25025975",
       "preprint": {
         "slug": "lattice-quantizer-records",
-        "pages": 14,
+        "pages": 11,
         "page_url": "https://jordanendres.com/papers/lattice-quantizer-records",
         "pdf_url": "https://jordanendres.com/papers/lattice-quantizer-records.pdf"
       },
@@ -436,7 +446,7 @@
       "conceptDoi": "10.5281/zenodo.25193545",
       "preprint": {
         "slug": "deletion-labs-frontier",
-        "pages": 15,
+        "pages": 12,
         "page_url": "https://jordanendres.com/papers/deletion-labs-frontier",
         "pdf_url": "https://jordanendres.com/papers/deletion-labs-frontier.pdf"
       },
@@ -496,7 +506,7 @@
       "conceptDoi": "10.5281/zenodo.25201450",
       "preprint": {
         "slug": "erasure-frames-frontier",
-        "pages": 10,
+        "pages": 8,
         "page_url": "https://jordanendres.com/papers/erasure-frames-frontier",
         "pdf_url": "https://jordanendres.com/papers/erasure-frames-frontier.pdf"
       },
@@ -557,7 +567,7 @@
       "conceptDoi": "10.5281/zenodo.25240562",
       "preprint": {
         "slug": "complex-projective-frontier",
-        "pages": 9,
+        "pages": 8,
         "page_url": "https://jordanendres.com/papers/complex-projective-frontier",
         "pdf_url": "https://jordanendres.com/papers/complex-projective-frontier.pdf"
       },
@@ -617,7 +627,7 @@
       "conceptDoi": "10.5281/zenodo.25265043",
       "preprint": {
         "slug": "probe-codebook-frontier",
-        "pages": 8,
+        "pages": 6,
         "page_url": "https://jordanendres.com/papers/probe-codebook-frontier",
         "pdf_url": "https://jordanendres.com/papers/probe-codebook-frontier.pdf"
       },
@@ -676,7 +686,7 @@
       "conceptDoi": "10.5281/zenodo.24975817",
       "preprint": {
         "slug": "cone-rabitq",
-        "pages": 18,
+        "pages": 14,
         "page_url": "https://jordanendres.com/papers/cone-rabitq",
         "pdf_url": "https://jordanendres.com/papers/cone-rabitq.pdf"
       },
@@ -737,7 +747,7 @@
       "conceptDoi": "10.5281/zenodo.25025977",
       "preprint": {
         "slug": "lattice-simd",
-        "pages": 6,
+        "pages": 5,
         "page_url": "https://jordanendres.com/papers/lattice-simd",
         "pdf_url": "https://jordanendres.com/papers/lattice-simd.pdf"
       },
@@ -798,7 +808,7 @@
       "conceptDoi": "10.5281/zenodo.25168960",
       "preprint": {
         "slug": "spherelut",
-        "pages": 9,
+        "pages": 7,
         "page_url": "https://jordanendres.com/papers/spherelut",
         "pdf_url": "https://jordanendres.com/papers/spherelut.pdf"
       },
@@ -859,7 +869,7 @@
       "conceptDoi": "10.5281/zenodo.25262446",
       "preprint": {
         "slug": "relu-cone-packing",
-        "pages": 12,
+        "pages": 10,
         "page_url": "https://jordanendres.com/papers/relu-cone-packing",
         "pdf_url": "https://jordanendres.com/papers/relu-cone-packing.pdf"
       },
@@ -920,7 +930,7 @@
       "conceptDoi": "10.5281/zenodo.25270857",
       "preprint": {
         "slug": "ez-lattice",
-        "pages": 13,
+        "pages": 11,
         "page_url": "https://jordanendres.com/papers/ez-lattice",
         "pdf_url": "https://jordanendres.com/papers/ez-lattice.pdf"
       },
@@ -973,14 +983,20 @@
       "headlineMetric": "112 Lean 4.37 (0 choice) · -68.7%..-87.1% LoRA interf · 2.000 bpd SafeKV (+36.1 dB)",
       "licenses": [
         "MIT",
-        "CC0-1.0"
+        "CC0-1.0",
+        "CC-BY-4.0"
       ],
       "repoUrl": "https://github.com/inSeas0n/grassmann-lora",
       "releaseUrl": "https://github.com/inSeas0n/grassmann-lora/releases/tag/v1.0.0",
       "homepageUrl": "https://jordanendres.com/systems#grassmann-lora",
       "versionDoi": "10.5281/zenodo.25275842",
       "conceptDoi": "10.5281/zenodo.25275841",
-      "preprint": null,
+      "preprint": {
+        "slug": "grassmann-lora",
+        "pages": 8,
+        "page_url": "https://jordanendres.com/papers/grassmann-lora",
+        "pdf_url": "https://jordanendres.com/papers/grassmann-lora.pdf"
+      },
       "hfUrl": null,
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python -m pytest -v",
@@ -1011,6 +1027,63 @@
         "lean/",
         "proofs/symbolic/verify_grassmann_z3.py",
         "data/packings/"
+      ]
+    },
+    {
+      "repo": "cover-ttc",
+      "registryId": "cover-ttc",
+      "title": "Cover-TTC: Quality-Weighted Sequential Covering-Radius Packing for Test-Time Compute, Evolutionary Search & Blind-Spot Auditing",
+      "pillar": "silicon",
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "Z3_SMT",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-16",
+      "tagline": "Quality-weighted sequential covering-radius packing (Q-Cover-TTC) for test-time compute, prefix pruning & blind-spot auditing (0 B GPU)",
+      "headlineMetric": "21 Lean 4.37 · 49.43x AVX-512 CELF · Qwen-0.5B GSM8K +17.2 pp",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/cover-ttc",
+      "releaseUrl": "https://github.com/inSeas0n/cover-ttc/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#cover-ttc",
+      "versionDoi": "10.5281/zenodo.25280144",
+      "conceptDoi": "10.5281/zenodo.25280143",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python -m pytest -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "relatedRepos": [
+        "high-d-spherical-coverings",
+        "relu-cone-packing",
+        "grassmann-lora",
+        "SphereLUT"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-silicon",
+        "lean4-verified",
+        "formal-verification",
+        "test-time-compute",
+        "covering-radius",
+        "spherical-coverings",
+        "prefix-pruning",
+        "benchmark-auditing",
+        "avx512",
+        "lean4",
+        "z3"
+      ],
+      "keyPaths": [
+        "include/cover_ttc/",
+        "src/cover_ttc/shim.py",
+        "src/cover_ttc/cli.py",
+        "lean/",
+        "docs/BENCHMARKS.md"
       ]
     },
     {
@@ -1092,7 +1165,7 @@
       "conceptDoi": "10.5281/zenodo.25168014",
       "preprint": {
         "slug": "dred-egglog",
-        "pages": 7,
+        "pages": 6,
         "page_url": "https://jordanendres.com/papers/dred-egglog",
         "pdf_url": "https://jordanendres.com/papers/dred-egglog.pdf"
       },
@@ -1141,14 +1214,20 @@
       "headlineMetric": "32 Lean + 42 0-axiom certs · 32.8x DRed-HB · 0 FN",
       "licenses": [
         "MIT",
-        "CC0-1.0"
+        "CC0-1.0",
+        "CC-BY-4.0"
       ],
       "repoUrl": "https://github.com/inSeas0n/kernelguard-frontier",
       "releaseUrl": "https://github.com/inSeas0n/kernelguard-frontier/releases/tag/v1.0.0",
       "homepageUrl": "https://jordanendres.com/systems#kernelguard",
       "versionDoi": "10.5281/zenodo.25271728",
       "conceptDoi": "10.5281/zenodo.25271727",
-      "preprint": null,
+      "preprint": {
+        "slug": "kernelguard-frontier",
+        "pages": 9,
+        "page_url": "https://jordanendres.com/papers/kernelguard-frontier",
+        "pdf_url": "https://jordanendres.com/papers/kernelguard-frontier.pdf"
+      },
       "hfUrl": null,
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CGO_ENABLED=0 go -C go test -v ./... && CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python -m pytest -v",
@@ -1197,14 +1276,20 @@
       "headlineMetric": "46 Lean · 8/8 CVEs cured · 30.43x AVX-512",
       "licenses": [
         "MIT",
-        "CC0-1.0"
+        "CC0-1.0",
+        "CC-BY-4.0"
       ],
       "repoUrl": "https://github.com/inSeas0n/bpfcert-frontier",
       "releaseUrl": "https://github.com/inSeas0n/bpfcert-frontier/releases/tag/v1.0.0",
       "homepageUrl": "https://jordanendres.com/systems#bpfcert",
       "versionDoi": "10.5281/zenodo.25272505",
       "conceptDoi": "10.5281/zenodo.25272504",
-      "preprint": null,
+      "preprint": {
+        "slug": "bpfcert-frontier",
+        "pages": 9,
+        "page_url": "https://jordanendres.com/papers/bpfcert-frontier",
+        "pdf_url": "https://jordanendres.com/papers/bpfcert-frontier.pdf"
+      },
       "hfUrl": null,
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CGO_ENABLED=0 go -C go test -v ./... && CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python -m pytest -v",
@@ -1253,14 +1338,20 @@
       "headlineMetric": "26 Lean + 4 certs · 0.525 us p95 (819x) · 100% DAE",
       "licenses": [
         "MIT",
-        "CC0-1.0"
+        "CC0-1.0",
+        "CC-BY-4.0"
       ],
       "repoUrl": "https://github.com/inSeas0n/safebarrier-av",
       "releaseUrl": "https://github.com/inSeas0n/safebarrier-av/releases/tag/v1.0.0",
       "homepageUrl": "https://jordanendres.com/systems#safebarrier",
       "versionDoi": "10.5281/zenodo.25273171",
       "conceptDoi": "10.5281/zenodo.25273170",
-      "preprint": null,
+      "preprint": {
+        "slug": "safebarrier-av",
+        "pages": 9,
+        "page_url": "https://jordanendres.com/papers/safebarrier-av",
+        "pdf_url": "https://jordanendres.com/papers/safebarrier-av.pdf"
+      },
       "hfUrl": null,
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python -m pytest -v",
@@ -1309,14 +1400,20 @@
       "headlineMetric": "104.5-bit PQ · 3.92x Sable-Fp8 · 24 Lean + 3 certs",
       "licenses": [
         "MIT",
-        "CC0-1.0"
+        "CC0-1.0",
+        "CC-BY-4.0"
       ],
       "repoUrl": "https://github.com/inSeas0n/zklut-frontier",
       "releaseUrl": "https://github.com/inSeas0n/zklut-frontier/releases/tag/v1.0.0",
       "homepageUrl": "https://jordanendres.com/systems#zklut",
       "versionDoi": "10.5281/zenodo.25274222",
       "conceptDoi": "10.5281/zenodo.25274221",
-      "preprint": null,
+      "preprint": {
+        "slug": "zklut-frontier",
+        "pages": 9,
+        "page_url": "https://jordanendres.com/papers/zklut-frontier",
+        "pdf_url": "https://jordanendres.com/papers/zklut-frontier.pdf"
+      },
       "hfUrl": null,
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python -m pytest -v",
@@ -1423,14 +1520,20 @@
       "headlineMetric": "17 Lean + 14 certs · 4,284 Stim parity · ZMM16",
       "licenses": [
         "MIT",
-        "CC0-1.0"
+        "CC0-1.0",
+        "CC-BY-4.0"
       ],
       "repoUrl": "https://github.com/inSeas0n/qldpc-frontier",
       "releaseUrl": "https://github.com/inSeas0n/qldpc-frontier/releases/tag/v1.0.0",
       "homepageUrl": "https://jordanendres.com/systems#qldpc",
       "versionDoi": "10.5281/zenodo.25275054",
       "conceptDoi": "10.5281/zenodo.25275053",
-      "preprint": null,
+      "preprint": {
+        "slug": "qldpc-frontier",
+        "pages": 9,
+        "page_url": "https://jordanendres.com/papers/qldpc-frontier",
+        "pdf_url": "https://jordanendres.com/papers/qldpc-frontier.pdf"
+      },
       "hfUrl": null,
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python -m pytest -v",
@@ -1460,6 +1563,69 @@
         "lean/VerifyAxioms.lean",
         "lean/certs/",
         "bench/phase1_benchmark_report.md"
+      ]
+    },
+    {
+      "repo": "ckks-slot-compiler",
+      "registryId": "slotgraph",
+      "title": "SlotGraph: Proof-Carrying Cross-Layer CKKS Complex-Slot and Matrix Packing Compilation via DRed-CC v2 E-Graphs, Exact ILP/CP-SAT, and Bare-Metal AVX-512IFMA RNS-CKKS",
+      "pillar": "formal",
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "Z3_SMT",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-16",
+      "tagline": "Proof-carrying CKKS complex-slot & matrix compiler: DRed-CC v2, HiGHS==CP-SAT, AVX-512IFMA & 21 sm_89 kernels",
+      "headlineMetric": "51 Lean 4.37 + 7 neg · DRed-CC v2 + HiGHS==CP-SAT · 21 sm_89",
+      "licenses": [
+        "MIT",
+        "CC0-1.0",
+        "CC-BY-4.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/ckks-slot-compiler",
+      "releaseUrl": "https://github.com/inSeas0n/ckks-slot-compiler/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#slotgraph",
+      "versionDoi": "10.5281/zenodo.25276496",
+      "conceptDoi": "10.5281/zenodo.25276495",
+      "preprint": {
+        "slug": "ckks-slot-compiler",
+        "pages": 6,
+        "page_url": "https://jordanendres.com/papers/ckks-slot-compiler",
+        "pdf_url": "https://jordanendres.com/papers/ckks-slot-compiler.pdf"
+      },
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CGO_ENABLED=0 go -C go test -v ./... && CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python -m pytest -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "relatedRepos": [
+        "dred-egglog",
+        "kernelguard-frontier",
+        "bpfcert-frontier",
+        "zklut-frontier"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "ckks",
+        "homomorphic-encryption",
+        "fhe-compiler",
+        "e-graphs",
+        "avx512",
+        "cuda",
+        "lean4"
+      ],
+      "keyPaths": [
+        "go/cmd/slotgraph/main.go",
+        "include/slotgraph/",
+        "src/slotgraph/shim.py",
+        "lean/VerifyAxioms.lean",
+        "paper/slotgraph_frontier.tex"
       ]
     },
     {
@@ -1512,7 +1678,7 @@
       ]
     }
   ],
-  "preprintCount": 12,
+  "preprintCount": 19,
   "siteRegistryJson": "https://jordanendres.com/registry.json",
   "factsJson": "https://raw.githubusercontent.com/inSeas0n/inSeas0n/main/facts.json",
   "theoremsJson": "https://raw.githubusercontent.com/inSeas0n/inSeas0n/main/theorems.json",

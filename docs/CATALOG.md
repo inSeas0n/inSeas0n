@@ -1,4 +1,4 @@
-# @inSeas0n Full Research Catalog (24 Archived Repositories)
+# @inSeas0n Full Research Catalog (26 Archived Repositories)
 
 Offloaded L2 reference companion to [`../README.md`](../README.md). Machine-readable graph: [`../catalog.json`](../catalog.json) · [`../llms.txt`](../llms.txt).
 
@@ -18,7 +18,9 @@ Offloaded L2 reference companion to [`../README.md`](../README.md). Machine-read
 - **`SphereLUT`** -> **`zklut-frontier`**: Dual-Bent K(4) FWHT16 -> PQ lookup-native zkML
 - **`dred-egglog`** -> **`kernelguard-frontier`**: DRed-CC incremental DAG -> DRed-HB GPU kernel verifier
 - **`dred-egglog`** -> **`bpfcert-frontier`**: decremental e-graphs -> EqSat-AI eBPF verifier
+- **`dred-egglog`** -> **`ckks-slot-compiler`**: DRed-CC v2 e-graphs -> proof-carrying CKKS slot compiler
 - **`safebarrier-av`** -> **`reltaylor-fp`**: Clarabel exact-Q certs -> Farkas Taylor-model FP repair
+- **`high-d-spherical-coverings`** -> **`cover-ttc`**: S^3-S^5 certified templates -> Q-Cover-TTC test-time compute
 
 ---
 
@@ -84,7 +86,7 @@ KKT-optimal real Grassmannian line packings across 9 dimensions plus 13 pure-Nat
 
 ### [lattice-covering-records](https://github.com/inSeas0n/lattice-covering-records) (`v1.0.0` · `2026-12-12`)
 
-**Version DOI:** [`10.5281/zenodo.25109001`](https://doi.org/10.5281/zenodo.25109001) · **Concept DOI:** [`10.5281/zenodo.25109000`](https://doi.org/10.5281/zenodo.25109000) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/records#lattice-coverings](https://jordanendres.com/records#lattice-coverings) · **Preprint:** [8 pp PDF](https://jordanendres.com/papers/lattice-covering-records.pdf)
+**Version DOI:** [`10.5281/zenodo.25109001`](https://doi.org/10.5281/zenodo.25109001) · **Concept DOI:** [`10.5281/zenodo.25109000`](https://doi.org/10.5281/zenodo.25109000) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/records#lattice-coverings](https://jordanendres.com/records#lattice-coverings) · **Preprint:** [6 pp PDF](https://jordanendres.com/papers/lattice-covering-records.pdf)
 
 Eight machine-checked open world records for lattice covering thickness (Θ₁₃, Θ₁₅, Θ₂₁) and packing-covering constant (γ₁₃, γ₁₅, γ₁₈, γ₁₉, γ₂₁) plus an L₁₂,₅(79/100) ground-truth control, certified with zero floating-point arithmetic over 12,979 exact rational McCormick/FBBT/Neumaier–Shcherbina B&B leaves, 168-job pure-Init Lean 4.36.0 kernel certificates, and 47 Mathlib4 theorems closing both EuclideanSpace.volume_ball and [L_{n,m} : ℤⁿ] = m.
 
@@ -140,7 +142,7 @@ Eight machine-checked open world records for lattice covering thickness (Θ₁�
 
 ### [lattice-quantizer-records](https://github.com/inSeas0n/lattice-quantizer-records) (`v1.2.1` · `2026-12-11`)
 
-**Version DOI:** [`10.5281/zenodo.25100226`](https://doi.org/10.5281/zenodo.25100226) · **Concept DOI:** [`10.5281/zenodo.25025975`](https://doi.org/10.5281/zenodo.25025975) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/records#lattice-quantizers](https://jordanendres.com/records#lattice-quantizers) · **Preprint:** [14 pp PDF](https://jordanendres.com/papers/lattice-quantizer-records.pdf)
+**Version DOI:** [`10.5281/zenodo.25100226`](https://doi.org/10.5281/zenodo.25100226) · **Concept DOI:** [`10.5281/zenodo.25025975`](https://doi.org/10.5281/zenodo.25025975) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/records#lattice-quantizers](https://jordanendres.com/records#lattice-quantizers) · **Preprint:** [11 pp PDF](https://jordanendres.com/papers/lattice-quantizer-records.pdf)
 
 Three-pillar release with strict epistemic separation between zero-Monte-Carlo mathematical proofs and unbiased FP64 Monte Carlo records: (1) Single-lattice n = 17..23 frontier (Steiner S(5,8,24) parametric Λ₁₇*..Λ₁₉* with 268.4M n=17 certification matching Erik Agrell at z = -0.88 + rigid duals Λ₂₀*..Λ₂₃*); (2) Track 1A Lean 4.36.0 + 400-bit/160-bit Arb Multi-Shell Deeb strict local-optimality proofs for Λ₂₂ (>=+3.14%), Λ₂₃* (>=+1.54%), and Λ₂₂* (>=+0.73%) plus documented Stab(z)-anisotropy obstruction on Λ₂₁*/Λ₂₀*; (3) Track 1B multi-coset periodic non-lattice quantizers beating single-lattice SOTA in 10 dimensions n = 7, 9..17 (8 new in n = 10..17), crowned by a zero-MC, zero-quadrature computer-assisted proof (400-bit Arb + exhaustive __int128 over 17,179,869,184 boxes + Lean 4.36.0) certifying G(NR₁₆) <= 0.068106535 < 0.068124209 <= G(BW₁₆) plus exact covering thickness Θ(NR₁₆) = 2π⁸/315, and a 100% pure-Lean 4.36.0 + Mathlib closed-form proof (zero Arb/C++/discretization; 19 Mathlib + 22 zero-Classical.choice Init theorems) certifying G(D₇⁺) = 178,751/2,457,600 < 72,747,945,969/10¹² < G(E₇*), with arXiv-ready LaTeX preprint.
 
@@ -168,7 +170,7 @@ Three-pillar release with strict epistemic separation between zero-Monte-Carlo m
 
 ### [deletion-labs-frontier](https://github.com/inSeas0n/deletion-labs-frontier) (`v1.0.0` · `2026-12-14`)
 
-**Version DOI:** [`10.5281/zenodo.25193546`](https://doi.org/10.5281/zenodo.25193546) · **Concept DOI:** [`10.5281/zenodo.25193545`](https://doi.org/10.5281/zenodo.25193545) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/records#deletion-labs](https://jordanendres.com/records#deletion-labs) · **Preprint:** [15 pp PDF](https://jordanendres.com/papers/deletion-labs-frontier.pdf)
+**Version DOI:** [`10.5281/zenodo.25193546`](https://doi.org/10.5281/zenodo.25193546) · **Concept DOI:** [`10.5281/zenodo.25193545`](https://doi.org/10.5281/zenodo.25193545) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/records#deletion-labs](https://jordanendres.com/records#deletion-labs) · **Preprint:** [12 pp PDF](https://jordanendres.com/papers/deletion-labs-frontier.pdf)
 
 Formal, analytic, and computational foundation for minimax single- and multi-deletion Low-Autocorrelation Binary Sequences (Deletion-LABS, MinMax Arena P102): (1) 26 zero-sorry Init-only Lean 4.36.0 theorems + 3 failing negative controls certifying Z₂×Z₂ symmetry collapse, 2- and 3-block Cross-Cut Decompositions, Universal Cross-Cut Parseval, t-deletion mod-4 parity, Mertens pruning, GPU Gray updates, and exact integer/Z[√71] Legendre ceiling certificates; (2) Mixed Weil–Perel'muter cross-shift lemma and exact fixed-t Rotated Legendre ceilings 12/7 (t=1) and globally Bernstein-certified (326328−852√71)/244349 ≈ 1.3061 across 13 chambers (t=2), plus unimodular and M-harmonic Fresnel chirp universal ζ(5) floor (2.9411) and Diophantine (1,-3;3,3) resonance verified through n=262,144; (3) Zero-spill sm_89 SWAR+dp4a exact certification of n=40..47 (1,192/1,192 audited SHA-256 shards, 4.19M CPU leaf replays, 190.25 Gseq/s) and blind L₄-Tabu discovery breaking F_del = 3.0188 at n = 200.
 
@@ -196,7 +198,7 @@ Formal, analytic, and computational foundation for minimax single- and multi-del
 
 ### [erasure-frames-frontier](https://github.com/inSeas0n/erasure-frames-frontier) (`v1.0.0` · `2026-12-14`)
 
-**Version DOI:** [`10.5281/zenodo.25201451`](https://doi.org/10.5281/zenodo.25201451) · **Concept DOI:** [`10.5281/zenodo.25201450`](https://doi.org/10.5281/zenodo.25201450) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/records#erasure-frames](https://jordanendres.com/records#erasure-frames) · **Preprint:** [10 pp PDF](https://jordanendres.com/papers/erasure-frames-frontier.pdf)
+**Version DOI:** [`10.5281/zenodo.25201451`](https://doi.org/10.5281/zenodo.25201451) · **Concept DOI:** [`10.5281/zenodo.25201450`](https://doi.org/10.5281/zenodo.25201450) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/records#erasure-frames](https://jordanendres.com/records#erasure-frames) · **Preprint:** [8 pp PDF](https://jordanendres.com/papers/erasure-frames-frontier.pdf)
 
 Formal, analytic, algebraic, and empirical study of extremal volume-robust measurement frames V_min(d,n) (MinMax Arena P65): (1) Universal Grassmannian Volume-Ratio Monotonicity Tower globally solving (d,d+2) for all d>=2 and proving (3,6) icosahedron optimality with zero enumeration, John/Forster weighted-tightness KKT and weighted Naimark self-duality criterion, bi-Lipschitz Heilbronn (d-1)-simplex equivalence, and the Petersen (5,10) ETF catastrophe (90/252 zero 5-minors); (2) 29 zero-sorry Init-only Lean 4.36.0 theorems + 6 failing negative controls including all 70 minors of the (4,8) Clifford FUNTF and exact certificates for (5,12) and (4,14); (3) Brand-new closed-form algebraic constructions for open (5,12) and (4,14), 240-digit continuous (3,8), a +1.602% live MinMax Arena P65 world record on (5,14) (588,357,657,666,677 via [4,4,4,1,1] projective C4 + 2 poles), a 20-instance sm_89 CUDA + Clarabel SQP tightness-breaking map (14/20 non-tight, up to +24.56%), and a real 768-dim embeddinggemma-2 LS/MMSE quantized erasure phase diagram.
 
@@ -224,7 +226,7 @@ Formal, analytic, algebraic, and empirical study of extremal volume-robust measu
 
 ### [complex-projective-frontier](https://github.com/inSeas0n/complex-projective-frontier) (`v1.0.0` · `2026-12-15`)
 
-**Version DOI:** [`10.5281/zenodo.25240563`](https://doi.org/10.5281/zenodo.25240563) · **Concept DOI:** [`10.5281/zenodo.25240562`](https://doi.org/10.5281/zenodo.25240562) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/records#complex-projective](https://jordanendres.com/records#complex-projective) · **Preprint:** [9 pp PDF](https://jordanendres.com/papers/complex-projective-frontier.pdf)
+**Version DOI:** [`10.5281/zenodo.25240563`](https://doi.org/10.5281/zenodo.25240563) · **Concept DOI:** [`10.5281/zenodo.25240562`](https://doi.org/10.5281/zenodo.25240562) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/records#complex-projective](https://jordanendres.com/records#complex-projective) · **Preprint:** [8 pp PDF](https://jordanendres.com/papers/complex-projective-frontier.pdf)
 
 Formally audited study of optimal line packings in complex projective space CP^{d-1} covering 100% of all 178 open d=3..7 (n<=49) Game of Sloanes cells and all 25 MinMax Arena P61 cells: (1) 186 pure Init-only Lean 4.36.0 public theorems across 20 modules + 7 failing negative controls (zero Mathlib, sorryAx, Classical.choice, native_decide, grind), including four flagship exact algebraic certificates—exact F_7 Gauss-sum 8-basis (6,48) AMUB in Z[zeta_42] (mu=sqrt(7)/6), zero-axiom explicit tight (3,15) coordinate proof, zero-axiom closed-form (4,9) Heron existence proof in Z[sqrt(29)], and equiangular cubic (4,12) resultant—plus 7 BigInt GoS certs (n<=24), 7 IVT minpoly certs, and 45 degree-<=8 rational Delsarte-Jacobi lower-bound sharpenings (up to +0.0711 on (3,39)); (2) Zero-header sm_89 CUDA NVRTC adaptive L-BFGS + CPU Elser RRR + Clarabel SOCP Farkas KKT engine locking 168/178 cells, beating 43 live merged GameofSloanes main (e43ad02a) records (7/7 OpenAI), of which 7 strictly beat all 21 pending May-Dec 2026 open PRs (#11-#31) and 17 independently tie within 1e-8 (incl. (6,48) tying PR #31), plus 4 newly isolated 200-digit PSLQ minimal polynomials; (3) Strictly CPU-only (0 B GPU) MIMO, Conic-Weighted QST (exposing a 2.6x phase reversal between d=3 and (4,32)), and OMP/BPDN sparse recovery benchmarks (all 3 degenerate-cone controls p=0.0002).
 
@@ -252,7 +254,7 @@ Formally audited study of optimal line packings in complex projective space CP^{
 
 ### [probe-codebook-frontier](https://github.com/inSeas0n/probe-codebook-frontier) (`v1.0.0` · `2026-12-15`)
 
-**Version DOI:** [`10.5281/zenodo.25265044`](https://doi.org/10.5281/zenodo.25265044) · **Concept DOI:** [`10.5281/zenodo.25265043`](https://doi.org/10.5281/zenodo.25265043) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/records#probe-codebook](https://jordanendres.com/records#probe-codebook) · **Preprint:** [8 pp PDF](https://jordanendres.com/papers/probe-codebook-frontier.pdf)
+**Version DOI:** [`10.5281/zenodo.25265044`](https://doi.org/10.5281/zenodo.25265044) · **Concept DOI:** [`10.5281/zenodo.25265043`](https://doi.org/10.5281/zenodo.25265043) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/records#probe-codebook](https://jordanendres.com/records#probe-codebook) · **Preprint:** [6 pp PDF](https://jordanendres.com/papers/probe-codebook-frontier.pdf)
 
 Formally audited algebraic, computational, and physical-benchmark study of four-phase (QPSK, Z[i]) K=5 MIMO radar probe codebooks across all 9 live MinMax Arena Problem P70 instances (N in {9, 13, 17, 21, 25, 29, 33, 37, 73}): (1) 224 pure Init-only Lean 4.36.0 public theorems across 12 modules + 6 failing negative controls (zero Mathlib, sorryAx, Classical.choice, native_decide, grind), proving the Complementary-Set Parseval Energy Identity, odd-K/odd-N complementary-set non-existence, sharp parity energy floor E >= 10 N^2 + (N - 1)/2, Gaussian-norm mod-4 and S2S peak obstructions, 1,920x canonical symmetry invariance, rational Welch-Levenshtein peak lower bounds for all 9 lengths, independent N=9 optimality (M <= 9 UNSAT across 1,342 orbits), and 9/9 exact-integer record certificates; (2) Zero-header, zero-float sm_89 CUDA SMEM int16 Gibbs Parallel Tempering engine (~350M steps/s, 0/10,000 mismatches vs. pure-Python BigInt), strictly improving 4/7 open live MinMax Arena P70 records (N=21: 26·7·4672; N=25: 34·10·6504; N=29: 40·5·9070; N=37: 52·7·14334) and matching exact peak M on 8/9 instances; (3) Strictly CPU-only (0 B GPU, n_boot=5,000, 500 clusters) physical benchmarks showing 2.6x–8.9x higher weak-target MIMO detection Pd (p=0.0002), honest Range-Doppler PSLR erosion (+3.45 to +4.16 dB over nu*N in [0, 0.30]), and -22.2% asynchronous 5-user multipath pilot LS MSE at N=33 (exact 0.00 dB PAPR; all degenerate controls p=0.0002).
 
@@ -286,7 +288,7 @@ Algebraic geometry compiled into AVX-512+GFNI and sm_89 CUDA kernels for vector 
 
 ### [Cone-RaBitQ](https://github.com/inSeas0n/Cone-RaBitQ) (`v3.0.0` · `2026-12-14`)
 
-**Version DOI:** [`10.5281/zenodo.25184750`](https://doi.org/10.5281/zenodo.25184750) · **Concept DOI:** [`10.5281/zenodo.24975817`](https://doi.org/10.5281/zenodo.24975817) · **Licenses:** `MIT` / `CC-BY-4.0` · **Showcase:** [/cone-rabitq](https://jordanendres.com/cone-rabitq) · **Preprint:** [18 pp PDF](https://jordanendres.com/papers/cone-rabitq.pdf)
+**Version DOI:** [`10.5281/zenodo.25184750`](https://doi.org/10.5281/zenodo.25184750) · **Concept DOI:** [`10.5281/zenodo.24975817`](https://doi.org/10.5281/zenodo.24975817) · **Licenses:** `MIT` / `CC-BY-4.0` · **Showcase:** [/cone-rabitq](https://jordanendres.com/cone-rabitq) · **Preprint:** [14 pp PDF](https://jordanendres.com/papers/cone-rabitq.pdf)
 
 Header-only C++20 AVX-512+GFNI+VBMI / AVX2 / Python nanobind / WASM SIMD128 / zero-SDK sm_89 CUDA lop3.b32 quantization library with 61 machine-checked Lean 4.36.0 kernel proofs (+ 3 failing negative gates), factored Z3 QF_NRA certificates, codebook-free algebraic 24D GFNI-Golay/Leech & Progressive Split-Slab 2xGolay codecs, SphereScan-0.5b, and zero-padding Kronecker–Hadamard rotators.
 
@@ -314,7 +316,7 @@ Header-only C++20 AVX-512+GFNI+VBMI / AVX2 / Python nanobind / WASM SIMD128 / ze
 
 ### [lattice-simd](https://github.com/inSeas0n/lattice-simd) (`v1.0.1` · `2026-12-09`)
 
-**Version DOI:** [`10.5281/zenodo.25025978`](https://doi.org/10.5281/zenodo.25025978) · **Concept DOI:** [`10.5281/zenodo.25025977`](https://doi.org/10.5281/zenodo.25025977) · **Licenses:** `MIT OR Apache-2.0` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#lattice-simd](https://jordanendres.com/systems#lattice-simd) · **Preprint:** [6 pp PDF](https://jordanendres.com/papers/lattice-simd.pdf)
+**Version DOI:** [`10.5281/zenodo.25025978`](https://doi.org/10.5281/zenodo.25025978) · **Concept DOI:** [`10.5281/zenodo.25025977`](https://doi.org/10.5281/zenodo.25025977) · **Licenses:** `MIT OR Apache-2.0` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#lattice-simd](https://jordanendres.com/systems#lattice-simd) · **Preprint:** [5 pp PDF](https://jordanendres.com/papers/lattice-simd.pdf)
 
 Unified norm-2 Gaussian similarity S_d for exact-integer half-integer Nested Voronoi quantization (E₈, BW₁₆, Λ₂₄ within 0.84 dB of Shannon), Z3-unsat superoptimized lop3/GFNI Golay & Leech circuits, 14.03 Bv/s RTX 4070 Ti SUPER Cold-L2 GPU FastScan, 7-for-7 Pareto dominance over E8Q-FS, and Stage 4 SphereLUT + honest Stage 2 PTQ audit.
 
@@ -342,7 +344,7 @@ Unified norm-2 Gaussian similarity S_d for exact-integer half-integer Nested Vor
 
 ### [SphereLUT](https://github.com/inSeas0n/SphereLUT) (`v2.0.0` · `2026-12-15`)
 
-**Version DOI:** [`10.5281/zenodo.25228920`](https://doi.org/10.5281/zenodo.25228920) · **Concept DOI:** [`10.5281/zenodo.25168960`](https://doi.org/10.5281/zenodo.25168960) · **Licenses:** `MIT OR Apache-2.0` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/spherelut](https://jordanendres.com/spherelut) · **Preprint:** [9 pp PDF](https://jordanendres.com/papers/spherelut.pdf) · **HuggingFace:** [Checkpoints](https://huggingface.co/jdendres93/SphereLUT-Qwen2.5)
+**Version DOI:** [`10.5281/zenodo.25228920`](https://doi.org/10.5281/zenodo.25228920) · **Concept DOI:** [`10.5281/zenodo.25168960`](https://doi.org/10.5281/zenodo.25168960) · **Licenses:** `MIT OR Apache-2.0` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/spherelut](https://jordanendres.com/spherelut) · **Preprint:** [7 pp PDF](https://jordanendres.com/papers/spherelut.pdf) · **HuggingFace:** [Checkpoints](https://huggingface.co/jdendres93/SphereLUT-Qwen2.5)
 
 Dequantization-free lattice-native LLM architecture, LDLQ-anchored Sparse-Logit Group STE QAT (4.19M zero-leakage tokens), and standalone zero-Python, zero-dependency C++20 runtime (dynamic NVRTC sm_89 CUDA LUT decode + fused WMMA prefill + 16-split kvhist20 FlashDecoding + Zen 5 AVX-512 + built-in Qwen2.5 BPE/ChatML/OpenAI HTTP server + x86 SHA-NI). Following honest KG0 falsification of truncated self-speculation (0.720x), v2.0.0 SpecGrammarLUT pairs Qwen2.5-7B 5x K(4) with a distilled 0.6977 GiB Qwen2.5-0.5B 8x K(4) draft (3.85 GiB VRAM), Canonical-BPE Byte-DFA, deterministic |M(s)|=1 Jump-Forward Fused F+D, and CRANE phased reasoning: 236.82 tok/s free-text (1.503x v1.1), 260.83 tok/s structured JSON (3.12x–3.64x llama.cpp --json-schema), 50/50 valid JSON (0 non-canonical BPE), +90.62 pp CRANE recovery (N=64), 4/4 TRUSTED live Z3 MicroOre v2 HTTP verification, 20 pure Init/Std Lean 4.36.0 theorems + 4 failing negative controls, and 6 Apache-2.0 HF .slm checkpoints.
 
@@ -370,7 +372,7 @@ Dequantization-free lattice-native LLM architecture, LDLQ-anchored Sparse-Logit 
 
 ### [relu-cone-packing](https://github.com/inSeas0n/relu-cone-packing) (`v1.0.0` · `2026-12-15`)
 
-**Version DOI:** [`10.5281/zenodo.25262447`](https://doi.org/10.5281/zenodo.25262447) · **Concept DOI:** [`10.5281/zenodo.25262446`](https://doi.org/10.5281/zenodo.25262446) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#relu-cone](https://jordanendres.com/systems#relu-cone) · **Preprint:** [12 pp PDF](https://jordanendres.com/papers/relu-cone-packing.pdf)
+**Version DOI:** [`10.5281/zenodo.25262447`](https://doi.org/10.5281/zenodo.25262447) · **Concept DOI:** [`10.5281/zenodo.25262446`](https://doi.org/10.5281/zenodo.25262446) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#relu-cone](https://jordanendres.com/systems#relu-cone) · **Preprint:** [10 pp PDF](https://jordanendres.com/papers/relu-cone-packing.pdf)
 
 Closes the gap between symmetric Welch/Gerzon line packing and asymmetric one-sided / (a,b)-avoiding spherical packing (arXiv:2611.08709) for non-negative sparse neural layers (JumpReLU/BatchTopK SAEs & overcomplete Top-k MoE routers): (1) 36 pure Init-only Lean 4.37.0 theorems across 4 modules + 6/6 failing negative controls (0 Mathlib, 0 sorryAx), Z3/SymPy LP verifier reproducing 47104/11178/2025 with 2.00×–5.55× headroom, and 6 zero-axiom finite (a,b)-avoiding codes beating symmetric LP by 1.20×–2.00×; (2) header-only C++20 AVX-512/AVX2/scalar engine + nanobind (4.79× Gram repulsion, 3.60× JumpReLU on Ryzen 7 9800X3D) and zero-header sm_89 CUDA NVRTC kernels (0.0 max error vs. Scalar, 0/100k support mismatches, 128× VRAM cut at N=32,768); (3) sealed blind-holdout benchmarks showing +15.5–25.3 pp k=3 exact recovery, 16× Qwen2.5-1.5B SAE stabilization (FVU 0.4183 vs. 1.5328 Random, 0 duplicates vs. 180,612 DataSample, p=0.0002), 12.7×–32.8× JumpReLU dead-latent suppression, and 2.0×–2.65× lower MoE peak load via SigmaCone Sinkhorn/bias calibration.
 
@@ -398,7 +400,7 @@ Closes the gap between symmetric Welch/Gerzon line packing and asymmetric one-si
 
 ### [ez-lattice](https://github.com/inSeas0n/ez-lattice) (`v1.0.0` · `2026-12-15`)
 
-**Version DOI:** [`10.5281/zenodo.25270858`](https://doi.org/10.5281/zenodo.25270858) · **Concept DOI:** [`10.5281/zenodo.25270857`](https://doi.org/10.5281/zenodo.25270857) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/ez-lattice](https://jordanendres.com/ez-lattice) · **Preprint:** [13 pp PDF](https://jordanendres.com/papers/ez-lattice.pdf)
+**Version DOI:** [`10.5281/zenodo.25270858`](https://doi.org/10.5281/zenodo.25270858) · **Concept DOI:** [`10.5281/zenodo.25270857`](https://doi.org/10.5281/zenodo.25270857) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/ez-lattice](https://jordanendres.com/ez-lattice) · **Preprint:** [11 pp PDF](https://jordanendres.com/papers/ez-lattice.pdf)
 
 Preserves spectral anisotropy in neural embeddings and LLM KV caches with 0 B learned codebook RAM: (1) 29 pure Init-only Lean 4.37.0 theorems + 9/9 failing negative controls and Z3 QF_NRA/SymPy certificates; (2) Ledoit-Wolf SVD + metadata-exact Extended-Zador (EZ) mixed-lattice DP (E₈/BW₁₆/NR₁₆/𝒢₂₄/Λ₂₄) with zero-padding WHT/DCT-II band equalizers (+4.84 to +32.97 dB SQNR on blind holdouts, <=0.0047 dB drift on N(0,I)); (3) bare-metal C++20 AVX-512+GFNI+VBMI Split-Slab scanner, SiftMax, and CapCover (0/100,003 cross-ISA mismatches; 3,081.5 QPS GIST-1M 2.95×, 99.93% S1 prune, 40× OpenAI SW FPR cut) + zero-#include CUDA sm_89 NVRTC kernels (3.31 Bv/s 1M ANNS 3.16×; compile-time-specialized GQA-fused KV decode beating PyTorch BF16 SDPA up to 1.64× at 11.91× compression; live 1.40× Qwen2.5-3B & 853 tok/s @ B=16 where BF16 OOMs); (4) cross-architecture Suite B on Qwen2.5-7B-Instruct (67.5 B < 68 B: beats TurboQuant/E8-KV/KIVI on 5/5 PPLs, 100% 32K NIAH, 89% ARC-C, 78.1% GSM8K +12.5..+21.9 pp, -59.4% OOD KL p=0.0004, 0/256 T3b violations) and SmolLM2-1.7B (llama 0-bias, 34.7 B < 36 B: beats 5/5 baselines on 5/5 PPLs, 0.9855 refusal cosine).
 
@@ -426,7 +428,7 @@ Preserves spectral anisotropy in neural embeddings and LLM KV caches with 0 B le
 
 ### [grassmann-lora](https://github.com/inSeas0n/grassmann-lora) (`v1.0.0` · `2026-12-16`)
 
-**Version DOI:** [`10.5281/zenodo.25275842`](https://doi.org/10.5281/zenodo.25275842) · **Concept DOI:** [`10.5281/zenodo.25275841`](https://doi.org/10.5281/zenodo.25275841) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#grassmann-lora](https://jordanendres.com/systems#grassmann-lora)
+**Version DOI:** [`10.5281/zenodo.25275842`](https://doi.org/10.5281/zenodo.25275842) · **Concept DOI:** [`10.5281/zenodo.25275841`](https://doi.org/10.5281/zenodo.25275841) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#grassmann-lora](https://jordanendres.com/systems#grassmann-lora) · **Preprint:** [8 pp PDF](https://jordanendres.com/papers/grassmann-lora.pdf)
 
 Overcomplete Grassmannian subspace packing framework for multi-LoRA continual learning and merging strictly inside the orthogonal complement of a contrastive safety subspace, paired with byte-exact 2.000 bpd Fiber-SafeKV and Hybrid SafeKV+EZ KV-cache protection (strictly 0 B GPU): (1) 4-module Pure-Init Lean 4.37.0 proof tower with 112 theorems (27 audited #print axioms <= {propext, Quot.sound}, zero Classical.choice, zero Mathlib, zero sorryAx, zero native_decide, including a pure-Nat kernel certificate for the Gr(2,16) N=49 Kronecker GQA lift to Gr(16,128) max_spec < 0.4622) plus 8/8 failing negative controls (rc=1); (2) 23/23 SymPy and Z3 QF_NRA checks with anti-vacuity gates and 6 bundled CC0-1.0 seed packings attributed to inSeas0n/grassmannian-records (DOI 10.5281/zenodo.25024246); (3) sealed CPU benchmarks showing -68.7% to -87.1% multi-LoRA interference energy cuts across 1x–8x overcompleteness with 0 dead tasks (vs 105 O-LoRA/OSF), ~1e-16 safety-nullspace leakage, byte-exact 2.000 bpd (32 B/vec) Hybrid SafeKV+EZ achieving +7.66 dB bulk / +36.06 dB safety SQNR, 1.000 refusal retention, 0.000 benign FPR, and standalone PEFT & EZ-Lattice SafeKV adapters.
 
@@ -447,6 +449,34 @@ Overcomplete Grassmannian subspace packing framework for multi-LoRA continual le
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.25275842},
   url          = {https://doi.org/10.5281/zenodo.25275842}
+}
+```
+
+</details>
+
+### [cover-ttc](https://github.com/inSeas0n/cover-ttc) (`v1.0.0` · `2026-12-16`)
+
+**Version DOI:** [`10.5281/zenodo.25280144`](https://doi.org/10.5281/zenodo.25280144) · **Concept DOI:** [`10.5281/zenodo.25280143`](https://doi.org/10.5281/zenodo.25280143) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#cover-ttc](https://jordanendres.com/systems#cover-ttc)
+
+Quality-weighted sequential covering-radius packing framework (Q-Cover-TTC) resolving mode collapse in Best-of-N / Top-PRM selection and outlier waste in unweighted farthest-point sampling (strictly 0 B GPU): (1) 21 Pure-Init Lean 4.37.0 theorems (T1–T4; 0 Mathlib, 0 sorryAx, 0 native_decide, 0 Classical.choice) + 7/7 failing negative controls (rc=1) + 5/5 Z3/SymPy proofs + 10 vendored CC0-1.0 certified S³/S⁴/S⁵ spherical templates attributed to inSeas0n/high-d-spherical-coverings (DOI 10.5281/zenodo.25108994); (2) zero-dependency header-only C++20 AVX-512/POSIX engine with ctypes bridge (0/100,000 index mismatches vs scalar, 49.43× CELF speedup vs naive C++ = 55.1 ms vs 2,722.5 ms) plus fail-closed Python shim & cover-ttc CLI; (3) sealed 0 B-GPU holdouts (n_boot=5,000) achieving 100.0% Suite A Pass@k (+58.0 pp vs iid_bon, 0.0% trash), 4.00/4 unique evo basins + 100% certified PACE top-1, 35.1°/44.8° stereological Voronoi blind-spot discovery (p<=0.0004), and real Qwen2.5-0.5B-Instruct CPU 48-token prefix pruning on GSM8K (+17.2 pp at k=2, 67.3% tokens saved, p=0.0072) alongside an honest IFEval raw-logprob boundary.
+
+- **Epistemic Tiers:** `LEAN_KERNEL, Z3_SMT, EMPIRICAL_BENCH`
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python -m pytest -v`
+- **Related:** [`high-d-spherical-coverings`](https://github.com/inSeas0n/high-d-spherical-coverings), [`relu-cone-packing`](https://github.com/inSeas0n/relu-cone-packing), [`grassmann-lora`](https://github.com/inSeas0n/grassmann-lora), [`SphereLUT`](https://github.com/inSeas0n/SphereLUT)
+
+<details>
+<summary>BibTeX (cover-ttc v1.0.0)</summary>
+
+```bibtex
+@software{endres2026coverttc,
+  author       = {Jordan D. Endres},
+  title        = {Cover-TTC: Quality-Weighted Sequential Covering-Radius Packing for Test-Time Compute, Evolutionary Search, and Stereological Blind-Spot Auditing},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25280144},
+  url          = {https://doi.org/10.5281/zenodo.25280144}
 }
 ```
 
@@ -488,7 +518,7 @@ Track-1 Formal Concept Analysis over 13,242 live Mathlib4 v4.36.0 declarations p
 
 ### [dred-egglog](https://github.com/inSeas0n/dred-egglog) (`v1.0.0` · `2026-12-11`)
 
-**Version DOI:** [`10.5281/zenodo.25168015`](https://doi.org/10.5281/zenodo.25168015) · **Concept DOI:** [`10.5281/zenodo.25168014`](https://doi.org/10.5281/zenodo.25168014) · **Licenses:** `MIT` / `CC-BY-4.0` · **Showcase:** [/systems#dred-egglog](https://jordanendres.com/systems#dred-egglog) · **Preprint:** [7 pp PDF](https://jordanendres.com/papers/dred-egglog.pdf)
+**Version DOI:** [`10.5281/zenodo.25168015`](https://doi.org/10.5281/zenodo.25168015) · **Concept DOI:** [`10.5281/zenodo.25168014`](https://doi.org/10.5281/zenodo.25168014) · **Licenses:** `MIT` / `CC-BY-4.0` · **Showcase:** [/systems#dred-egglog](https://jordanendres.com/systems#dred-egglog) · **Preprint:** [6 pp PDF](https://jordanendres.com/papers/dred-egglog.pdf)
 
 Zero-dependency Go implementation of Proof-Carrying Decremental Egglog (DRed-CC v2) combining adaptive two-tier Minimum-Rank Spanning Forest (Rank-MSF: Tier-S array forest + Tier-L Sleator–Tarjan Link-Cut Trees and Treap Euler-Tour Trees), rank-stratified well-founded Delete-and-Rederive over congruence closure and bounded lattices, zero-ghost proof DAG extraction (ExplainDAG), and standalone pure Init-only Lean 4.36.0 certificate emission (EmitLeanProof). Verified by 11 zero-axiom Lean 4.36.0 theorems (T1–T4) + 3 failing negative controls and a Z3 5.4.1 suite (5 UNSAT + 5 SAT counterexamples), achieving up to 5,250.7× speedups on 1,500-file leaf edits.
 
@@ -516,7 +546,7 @@ Zero-dependency Go implementation of Proof-Carrying Decremental Egglog (DRed-CC 
 
 ### [kernelguard-frontier](https://github.com/inSeas0n/kernelguard-frontier) (`v1.0.0` · `2026-12-15`)
 
-**Version DOI:** [`10.5281/zenodo.25271728`](https://doi.org/10.5281/zenodo.25271728) · **Concept DOI:** [`10.5281/zenodo.25271727`](https://doi.org/10.5281/zenodo.25271727) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#kernelguard](https://jordanendres.com/systems#kernelguard)
+**Version DOI:** [`10.5281/zenodo.25271728`](https://doi.org/10.5281/zenodo.25271728) · **Concept DOI:** [`10.5281/zenodo.25271727`](https://doi.org/10.5281/zenodo.25271727) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#kernelguard](https://jordanendres.com/systems#kernelguard) · **Preprint:** [9 pp PDF](https://jordanendres.com/papers/kernelguard-frontier.pdf)
 
 3-Stage Proof-Carrying Warp-Specialized & Async GPU Kernel Verifier (strictly 0 B GPU) combining a zero-dependency Go (CGO_ENABLED=0) incremental DRed-HB happens-before engine (32.8× p50 / 262.6× p95 speedup, 0 ghost edges), parametric Z3 SMT oracle, standalone zero-axiom Pure-Init Lean 4.37.0 certificate emitter, and 1-line Python/NVRTC drop-in compile gate. Ships 32/32 audited T1–T4 Lean meta-theory theorems, 9/9 failing negative controls, and 42/42 zero-axiom per-kernel certificates across 23 real sm_89 kernels, 6 async templates, and 13 adversarial bug classes (100% catch rate, TP=14, FP=0, TN=28, FN=0).
 
@@ -544,7 +574,7 @@ Zero-dependency Go implementation of Proof-Carrying Decremental Egglog (DRed-CC 
 
 ### [bpfcert-frontier](https://github.com/inSeas0n/bpfcert-frontier) (`v1.0.0` · `2026-12-16`)
 
-**Version DOI:** [`10.5281/zenodo.25272505`](https://doi.org/10.5281/zenodo.25272505) · **Concept DOI:** [`10.5281/zenodo.25272504`](https://doi.org/10.5281/zenodo.25272504) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#bpfcert](https://jordanendres.com/systems#bpfcert)
+**Version DOI:** [`10.5281/zenodo.25272505`](https://doi.org/10.5281/zenodo.25272505) · **Concept DOI:** [`10.5281/zenodo.25272504`](https://doi.org/10.5281/zenodo.25272504) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#bpfcert](https://jordanendres.com/systems#bpfcert) · **Preprint:** [9 pp PDF](https://jordanendres.com/papers/bpfcert-frontier.pdf)
 
 3-Stage Proof-Carrying Linux eBPF Abstract Interpreter (strictly 0 B GPU) combining header-only C++20 AVX-512 ZMM16 16-lane tnum_step32 & exact 3-slab 5-domain emptiness kernels (30.43× p50 speedup, 0/120,015 cross-engine bit mismatches), zero-dep Go (CGO_ENABLED=0) CFG/EqSat-AI verifier and zero-axiom Pure-Init Lean 4.37.0 certificate emitter, and Z3 QF_BV(64) CVE oracle. Ships 46/46 audited T1–T4 meta-theory theorems (9 empty-axiom), 9/9 failing negative controls, 14/14 zero-axiom XDP/Cilium certs eliminating 8/8 false rejections (51.2% dead-path reduction), 8/8 historical Linux eBPF CVE exploit-and-cure proofs (CVE-2020-8835 through CVE-2024-41009), and 16/16 adversarial attacks caught (0 FN).
 
@@ -572,7 +602,7 @@ Zero-dependency Go implementation of Proof-Carrying Decremental Egglog (DRed-CC 
 
 ### [safebarrier-av](https://github.com/inSeas0n/safebarrier-av) (`v1.0.0` · `2026-12-16`)
 
-**Version DOI:** [`10.5281/zenodo.25273171`](https://doi.org/10.5281/zenodo.25273171) · **Concept DOI:** [`10.5281/zenodo.25273170`](https://doi.org/10.5281/zenodo.25273170) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#safebarrier](https://jordanendres.com/systems#safebarrier)
+**Version DOI:** [`10.5281/zenodo.25273171`](https://doi.org/10.5281/zenodo.25273171) · **Concept DOI:** [`10.5281/zenodo.25273170`](https://doi.org/10.5281/zenodo.25273170) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#safebarrier](https://jordanendres.com/systems#safebarrier) · **Preprint:** [9 pp PDF](https://jordanendres.com/papers/safebarrier-av.pdf)
 
 Proof-Carrying Anytime-Valid Hybrid Control Barrier Shield (strictly 0 B GPU) fusing Pure-Init Lean 4.37.0 meta-theory (26/26 audited T1–T4 theorems, 4 empty-axiom, 8/8 failing negative controls), zero-trust Clarabel conic SDP to exact-rational LDL^T to standalone Lean 4.37.0 certificate emission (4/4 verified certs, 0 polynomial residual), Z3 parametric checks, and header-only C++20 AVX-512/AVX2/scalar Dual E-Process + Spectral-MCBF QP kernels. Achieves 0.525 μs p95 fused shield latency at 64×8 (819.0× faster than 0.43 ms), 0.00% valid-null Type-I error vs 29.33% CUSUM breach (99.2% shift detection), 46.8× Spectral-MCBF speedup over Clarabel SDP, 100.0% Index-1 Power DAE safety vs 4.0% naive ODE-CBF, 0.0% unsafe VLA exits (81.7% task completion), and 10/10 red-team attacks caught.
 
@@ -600,7 +630,7 @@ Proof-Carrying Anytime-Valid Hybrid Control Barrier Shield (strictly 0 B GPU) fu
 
 ### [zklut-frontier](https://github.com/inSeas0n/zklut-frontier) (`v1.0.0` · `2026-12-16`)
 
-**Version DOI:** [`10.5281/zenodo.25274222`](https://doi.org/10.5281/zenodo.25274222) · **Concept DOI:** [`10.5281/zenodo.25274221`](https://doi.org/10.5281/zenodo.25274221) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#zklut](https://jordanendres.com/systems#zklut)
+**Version DOI:** [`10.5281/zenodo.25274222`](https://doi.org/10.5281/zenodo.25274222) · **Concept DOI:** [`10.5281/zenodo.25274221`](https://doi.org/10.5281/zenodo.25274221) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#zklut](https://jordanendres.com/systems#zklut) · **Preprint:** [9 pp PDF](https://jordanendres.com/papers/zklut-frontier.pdf)
 
 Proof-Carrying Post-Quantum Lookup-Native zkML engine (strictly 0 B GPU) fusing Kerdock K(4) 8× sign-twisted FWHT16 lookup linear layers, stage-collapsed Weighted-Histogram LogUp-GKR, dual-mode (open_weight and zk_blinded) KoalaBear F_{p^4} Affine-Combiner BaseFold PCS (104.48-bit PQ soundness at ρ=1/2 q=162 with 30-bit PoW vs -57.52-bit broken scalar F_{p^4}), header-only C++20 AVX-512/AVX2/scalar kernels (0 mod-p drift, bit-exact BLAKE3), Z3/SymPy 9/9 checks, 10/10 cryptographic red-team rejections, ZK KS p=0.7246 audit, and Pure-Init Lean 4.37.0 verification (24/24 T1–T4 theorems, 8/8 neg controls, 3/3 Qwen2.5 layer certs). Reaches up to 3.92× speedup vs Sable-Fp8, 2.01× vs Sable-Fp4-Affine, 16× weight-commit reduction, proves a 4,902.7× GF(2^128) carry tax, and certifies Qwen2.5-0.5B (93.65% greedy match) and Qwen2.5-7B (0.998642 cosine).
 
@@ -656,7 +686,7 @@ Proof-carrying IEEE-754 floating-point roundoff verifier and automated numerical
 
 ### [qldpc-frontier](https://github.com/inSeas0n/qldpc-frontier) (`v1.0.0` · `2026-12-16`)
 
-**Version DOI:** [`10.5281/zenodo.25275054`](https://doi.org/10.5281/zenodo.25275054) · **Concept DOI:** [`10.5281/zenodo.25275053`](https://doi.org/10.5281/zenodo.25275053) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#qldpc](https://jordanendres.com/systems#qldpc)
+**Version DOI:** [`10.5281/zenodo.25275054`](https://doi.org/10.5281/zenodo.25275054) · **Concept DOI:** [`10.5281/zenodo.25275053`](https://doi.org/10.5281/zenodo.25275053) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#qldpc](https://jordanendres.com/systems#qldpc) · **Preprint:** [9 pp PDF](https://jordanendres.com/papers/qldpc-frontier.pdf)
 
 Proof-carrying Quantum LDPC circuit-distance verifier, Proxima/Cutwidth syndrome-extraction-circuit (SEC) co-design compiler, and zero-dependency header-only C++20 AVX-512/AVX2/scalar ZMM16 Guided-Frontier & Sliding-Window decoder (strictly 0 B GPU). Combines a Pure-Init Lean 4.37.0 T1–T4 tower (17/17 audited theorems, 8/8 failing neg controls) with 14 standalone code/schedule certificates across BB72–BB288 and non-abelian Mitten [[300,60,14]] over C₁₀ × S₃; triple-solver exact distance parity (HiGHS, CP-SAT, Z3); Pauli-tableau Heisenberg SEC crosstalk verification catching 36/36 bad entanglements fail-closed; 4,284/4,284 exact Stim DEM mechanism parity; 100k-step bit-exact f32/f64 ZMM16 XOR-convolution parity (0.00e+00 drift); and sealed B=1 circuit-level LER benchmarks (0/160 Gross144 Y-bias fails vs 4/160 Relay-BP and 1/160 BP+OSD0) with transparent exact-DP vs heuristic latency trade-offs.
 
@@ -677,6 +707,34 @@ Proof-carrying Quantum LDPC circuit-distance verifier, Proxima/Cutwidth syndrome
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.25275054},
   url          = {https://doi.org/10.5281/zenodo.25275054}
+}
+```
+
+</details>
+
+### [ckks-slot-compiler](https://github.com/inSeas0n/ckks-slot-compiler) (`v1.0.0` · `2026-12-16`)
+
+**Version DOI:** [`10.5281/zenodo.25276496`](https://doi.org/10.5281/zenodo.25276496) · **Concept DOI:** [`10.5281/zenodo.25276495`](https://doi.org/10.5281/zenodo.25276495) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#slotgraph](https://jordanendres.com/systems#slotgraph) · **Preprint:** [6 pp PDF](https://jordanendres.com/papers/ckks-slot-compiler.pdf)
+
+Proof-carrying four-layer cross-layer CKKS complex-slot compiler and real 128-bit RLWE execution engine (strictly 0 B GPU). Unifies complex-plaintext linear matrix fusion, zero-level cyclotomic phase monomial rewriting (M = X^(N/4)), exact 1-HMult dual-lane squaring (DSq) and CrossProd identities, and 2D/3D Triple-Hoisted BSGS schedules inside a zero-dependency Go DRed-CC v2 e-graph (1.27–6.79× faster incremental retraction) with paired HiGHS and CP-SAT exact extraction (0.0 optimality gap parity), a Pure-Init Lean 4.37.0 proof tower (51 audited public theorems, 7/7 failing negative controls), a header-only C++20 50-bit AVX-512IFMA real RNS-CKKS engine (1.75× 1T INTT speedup, 0/10,000 scalar limb mismatches, 19.5–30.4 bits precision), and 21 zero-#include sm_89 CUDA NVRTC kernels. Hits 1.902× on BERT-base Q/K, 1.844× on two-image AESPA ResNet-20, and 1.356×–1.533× (1.990×–2.044× vs unhoisted) on real-weight Qwen2.5 SwiGLU with honest neutral boundaries on narrow n=4 (0.987×) and unshared-Conj EvalMod (1.010×).
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, Z3_SMT, EMPIRICAL_BENCH`
+- **Primary Verification:** `CGO_ENABLED=0 go -C go test -v ./... && CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python -m pytest -v`
+- **Related:** [`dred-egglog`](https://github.com/inSeas0n/dred-egglog), [`kernelguard-frontier`](https://github.com/inSeas0n/kernelguard-frontier), [`bpfcert-frontier`](https://github.com/inSeas0n/bpfcert-frontier), [`zklut-frontier`](https://github.com/inSeas0n/zklut-frontier)
+
+<details>
+<summary>BibTeX (ckks-slot-compiler v1.0.0)</summary>
+
+```bibtex
+@software{endres2026slotgraph,
+  author       = {Jordan D. Endres},
+  title        = {SlotGraph: Proof-Carrying Cross-Layer CKKS Complex-Slot and Matrix Packing Compilation via DRed-CC v2 E-Graphs, Exact ILP/CP-SAT, and Bare-Metal AVX-512IFMA RNS-CKKS},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25276496},
+  url          = {https://doi.org/10.5281/zenodo.25276496}
 }
 ```
 
@@ -716,4 +774,4 @@ Minimalist floating-rail scratchpad (368×640 px) with zero in-window LLM, priva
 
 *Research tooling, formalization scripts, and manuscript drafts are developed with AI assistance (Gemini 4 Neon xHigh); all mathematical statements, Lean 4 / Z3 proofs, and empirical benchmarks are independently machine-verified and human-reviewed.*
 
-*Affiliation Disclaimer: This work is independent research by Jordan D. Endres and is not affiliated with, endorsed by, sponsored by, or officially connected to Google LLC, Google DeepMind, or Alphabet Inc. Any references to Gemini or Google products denote third-party tools used or evaluated; all trademarks belong to their respective owners.*
+*Affiliation Disclaimer: This work is independent research by Jordan D. Endres and is not affiliated with, endorsed by, sponsored by, or officially connected to Google LLC, Google DeepMind, Alphabet Inc., or Springer Nature / Nature Portfolio. Preprints are self-published independent technical reports; any references to Gemini or Google products denote third-party tools used or evaluated, and all trademarks belong to their respective owners.*

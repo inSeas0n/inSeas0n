@@ -6,9 +6,9 @@
 # Site Registry JSON: https://jordanendres.com/registry.json
 # Licenses: CC0-1.0 (data/witnesses), MIT / Apache-2.0 (code), CC-BY-4.0 (preprints)
 # AI Disclosure: Research tooling, formalization scripts, and manuscript drafts are developed with AI assistance (Gemini 4 Neon xHigh); all mathematical statements, Lean 4 / Z3 proofs, and empirical benchmarks are independently machine-verified and human-reviewed.
-# Affiliation Disclaimer: This work is independent research by Jordan D. Endres and is not affiliated with, endorsed by, sponsored by, or officially connected to Google LLC, Google DeepMind, or Alphabet Inc. Any references to Gemini or Google products denote third-party tools used or evaluated; all trademarks belong to their respective owners.
+# Affiliation Disclaimer: This work is independent research by Jordan D. Endres and is not affiliated with, endorsed by, sponsored by, or officially connected to Google LLC, Google DeepMind, Alphabet Inc., or Springer Nature / Nature Portfolio. Preprints are self-published independent technical reports; any references to Gemini or Google products denote third-party tools used or evaluated, and all trademarks belong to their respective owners.
 
-## Repositories (24 Zenodo-Archived; format: repo | ver | pillar | tiers | DOI | headline; run `atlas/inseason_atlas.py verify-cmd <repo>` for verify commands)
+## Repositories (26 Zenodo-Archived; format: repo | ver | pillar | tiers | DOI | headline; run `atlas/inseason_atlas.py verify-cmd <repo>` for verify commands)
 - grassmannian-records | v3.0.0 | geometry | [LEAN_KERNEL,EXACT_RATIONAL] | doi:10.5281/zenodo.25024246 | 124 MIT [22] + 10 P64 · 272 Lean proofs
 - spherical-codes-records | v1.2.0 | geometry | [LEAN_KERNEL,EXACT_RATIONAL] | doi:10.5281/zenodo.25193555 | 105 KKT codes (17 dims) · 210 Lean proofs
 - lattice-covering-records | v1.0.0 | geometry | [LEAN_KERNEL,MATHLIB4,EXACT_RATIONAL] | doi:10.5281/zenodo.25109001 | 8 open Θ/γ records · 168 Init + 47 Mathlib4
@@ -24,6 +24,7 @@
 - relu-cone-packing | v1.0.0 | silicon | [LEAN_KERNEL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25262447 | 36 Lean 4.37 · 4.79x AVX-512 · 16x SAE stab
 - ez-lattice | v1.0.0 | silicon | [LEAN_KERNEL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25270858 | 3,081 QPS · 1.64× SDPA · 29 Lean 4.37
 - grassmann-lora | v1.0.0 | silicon | [LEAN_KERNEL,EXACT_RATIONAL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25275842 | 112 Lean 4.37 (0 choice) · -68.7%..-87.1% LoRA interf · 2.000 bpd SafeKV (+36.1 dB)
+- cover-ttc | v1.0.0 | silicon | [LEAN_KERNEL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25280144 | 21 Lean 4.37 · 49.43x AVX-512 CELF · Qwen-0.5B GSM8K +17.2 pp
 - MathAbstract | v2.0.0 | formal | [LEAN_KERNEL,MATHLIB4,EMPIRICAL_SYNTHESIS] | doi:10.5281/zenodo.25062816 | 423 Lean thms · 34 Mathlib4 families · +30 CG
 - dred-egglog | v1.0.0 | formal | [LEAN_KERNEL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25168015 | 5,251x leaf speedup · 11 0-axiom Lean + Z3
 - kernelguard-frontier | v1.0.0 | formal | [LEAN_KERNEL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25271728 | 32 Lean + 42 0-axiom certs · 32.8x DRed-HB · 0 FN
@@ -32,6 +33,7 @@
 - zklut-frontier | v1.0.0 | formal | [LEAN_KERNEL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25274222 | 104.5-bit PQ · 3.92x Sable-Fp8 · 24 Lean + 3 certs
 - reltaylor-fp | v1.0.0 | formal | [LEAN_KERNEL,EXACT_RATIONAL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25274884 | 43 Lean + 44 certs · 7.61x FP64 · 2,237x repair
 - qldpc-frontier | v1.0.0 | formal | [LEAN_KERNEL,EXACT_INTEGER,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25275054 | 17 Lean + 14 certs · 4,284 Stim parity · ZMM16
+- ckks-slot-compiler | v1.0.0 | formal | [LEAN_KERNEL,EXACT_INTEGER,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25276496 | 51 Lean 4.37 + 7 neg · DRed-CC v2 + HiGHS==CP-SAT · 21 sm_89
 - Engram | v1.0.1 | formal | [SYSTEM_SOFTWARE] | doi:10.5281/zenodo.25025933 | Tauri v2 · SQLite FTS5 · Wall-5 Rust MCP
 
 ## Cross-Repo Lineage
@@ -49,9 +51,11 @@
 - SphereLUT -> zklut-frontier: Dual-Bent K(4) FWHT16 -> PQ lookup-native zkML
 - dred-egglog -> kernelguard-frontier: DRed-CC incremental DAG -> DRed-HB GPU kernel verifier
 - dred-egglog -> bpfcert-frontier: decremental e-graphs -> EqSat-AI eBPF verifier
+- dred-egglog -> ckks-slot-compiler: DRed-CC v2 e-graphs -> proof-carrying CKKS slot compiler
 - safebarrier-av -> reltaylor-fp: Clarabel exact-Q certs -> Farkas Taylor-model FP repair
+- high-d-spherical-coverings -> cover-ttc: S^3-S^5 certified templates -> Q-Cover-TTC test-time compute
 
 ## Deep Reference
 - Full GitHub Catalog & BibTeX: https://github.com/inSeas0n/inSeas0n/blob/main/docs/CATALOG.md
-- Open-Access Preprints (12 PDFs): https://jordanendres.com/papers
+- Open-Access Preprints (19 PDFs): https://jordanendres.com/papers
 - Honest Kills & Negative Results: https://jordanendres.com/notes
