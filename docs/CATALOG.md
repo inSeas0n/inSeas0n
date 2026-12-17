@@ -610,7 +610,7 @@ Proof-carrying BPE tokenization and grammar-aligned constrained-decoding certifi
 
 ### [vistacert-frontier](https://github.com/inSeas0n/vistacert-frontier) (`v1.0.0` · `2026-12-16` · `simd-cuda-search`)
 
-**Version DOI:** [`10.5281/zenodo.25315662`](https://doi.org/10.5281/zenodo.25315662) · **Concept DOI:** [`10.5281/zenodo.25315661`](https://doi.org/10.5281/zenodo.25315661) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#vistacert](https://jordanendres.com/systems#vistacert)
+**Version DOI:** [`10.5281/zenodo.25315662`](https://doi.org/10.5281/zenodo.25315662) · **Concept DOI:** [`10.5281/zenodo.25315661`](https://doi.org/10.5281/zenodo.25315661) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#vistacert](https://jordanendres.com/systems#vistacert) · **Preprint:** [7 pp PDF](https://jordanendres.com/papers/vistacert-frontier.pdf)
 
 Proof-carrying verifiable Random Projection Forest (RPF) ANN index synthesis with folded-PCA adjoints, KoalaBear prime-field multiset record conservation, certified top-k candidate dominance, and 40-byte overflow-safe online max-shifted softmax semantic-facet RAG aggregation backed by 86 Pure-Init Lean 4.37.0 theorems (0 Classical.choice, 10 failing negative controls) and 15/15 Z3 checks. Delivers 24/24 4-way parity, 24/24 (100%) Hippo facet recall at 0.0 max error (vs. 9/24 global top-k), 2,144.5× AVX-512F L2 top-k / 1,628.0× RPF / 1,301.0× O(1) facet maintenance, and 12/12 red-team defenses strictly at 0 B GPU.
 
@@ -638,7 +638,7 @@ Proof-carrying verifiable Random Projection Forest (RPF) ANN index synthesis wit
 
 ### [simdcert-frontier](https://github.com/inSeas0n/simdcert-frontier) (`v1.0.0` · `2026-12-16` · `simd-cuda-search`)
 
-**Version DOI:** [`10.5281/zenodo.25315668`](https://doi.org/10.5281/zenodo.25315668) · **Concept DOI:** [`10.5281/zenodo.25315667`](https://doi.org/10.5281/zenodo.25315667) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#simdcert](https://jordanendres.com/systems#simdcert)
+**Version DOI:** [`10.5281/zenodo.25315668`](https://doi.org/10.5281/zenodo.25315668) · **Concept DOI:** [`10.5281/zenodo.25315667`](https://doi.org/10.5281/zenodo.25315667) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#simdcert](https://jordanendres.com/systems#simdcert) · **Preprint:** [7 pp PDF](https://jordanendres.com/papers/simdcert-frontier.pdf)
 
 Proof-carrying cross-ISA SIMD translation, Zen 5 GFNI / Fixsliced AES-128 cryptographic MIR, and MLIR CPU nano-kernel certifier backed by 78 Pure-Init Lean 4.37.0 theorems (0 Classical.choice, 10 failing negative controls) and 23/23 Z3 QF_BV/QF_FP/QF_LIA checks. Delivers 26/26 4-way parity, 38.61 GiB/s GFNI affine throughput, 2.75 GiB/s constant-time ZMM GFNI AES-128 passing 2/2 FIPS-197 KATs, 33.39 GFLOPS zero-FMA GEMM, read-only audits of 2,613 lattice-simd intrinsics and hippo_premise_simd.wasm, and 12/12 red-team blocks strictly at 0 B GPU.
 
@@ -1120,7 +1120,7 @@ Proof-carrying flow-sensitive abstract-interpretation equality saturation and lo
 
 ### [typeconfguard-frontier](https://github.com/inSeas0n/typeconfguard-frontier) (`v1.0.0` · `2026-12-16` · `systems-hardware-verifiers`)
 
-**Version DOI:** [`10.5281/zenodo.25315660`](https://doi.org/10.5281/zenodo.25315660) · **Concept DOI:** [`10.5281/zenodo.25315659`](https://doi.org/10.5281/zenodo.25315659) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#typeconfguard](https://jordanendres.com/systems#typeconfguard)
+**Version DOI:** [`10.5281/zenodo.25315660`](https://doi.org/10.5281/zenodo.25315660) · **Concept DOI:** [`10.5281/zenodo.25315659`](https://doi.org/10.5281/zenodo.25315659) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#typeconfguard](https://jordanendres.com/systems#typeconfguard) · **Preprint:** [8 pp PDF](https://jordanendres.com/papers/typeconfguard-frontier.pdf)
 
 Proof-carrying real-ideal type-confusion security verifier for MCP tool boundaries and smart contracts unified with flexibly graded effect trees over typed partially ordered monoids, backed by 78 Pure-Init Lean 4.37.0 theorems (0 Classical.choice, 10 failing negative controls) and 5/5 Z3 algebraic laws + 6/6 witnesses. Delivers 28/28 4-way bit-exact parity, read-only audit of 100/100 live MCP schemas, 991.47 Mchecks/s (128.14×) AVX-512F boundary checking, and 12/12 fail-closed red-team defenses strictly at 0 B GPU.
 
@@ -1148,7 +1148,7 @@ Proof-carrying real-ideal type-confusion security verifier for MCP tool boundari
 
 ### [chopcert-frontier](https://github.com/inSeas0n/chopcert-frontier) (`v1.0.0` · `2026-12-16` · `egraphs-data-prob-tools`)
 
-**Version DOI:** [`10.5281/zenodo.25315670`](https://doi.org/10.5281/zenodo.25315670) · **Concept DOI:** [`10.5281/zenodo.25315669`](https://doi.org/10.5281/zenodo.25315669) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#chopcert](https://jordanendres.com/systems#chopcert)
+**Version DOI:** [`10.5281/zenodo.25315670`](https://doi.org/10.5281/zenodo.25315670) · **Concept DOI:** [`10.5281/zenodo.25315669`](https://doi.org/10.5281/zenodo.25315669) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#chopcert](https://jordanendres.com/systems#chopcert) · **Preprint:** [7 pp PDF](https://jordanendres.com/papers/chopcert-frontier.pdf)
 
 Proof-carrying certifier for trigger-aware transaction chopping, selfish-model query containment under integrity constraints, and induction-reduction Lipton mover linearizability, backed by 79 Pure-Init Lean 4.37.0 theorems (0 Classical.choice, 10 failing negative controls) and 5/5 Z3 checks. Delivers 19/19 4-way bit-exact parity, 24/24 OLTP/IR workload certifications, read-only audit of 25/25 local SQLite databases, up to 111.04× AVX-512F bitmatrix SC-cycle speedup, and 12/12 fail-closed red-team defenses strictly at 0 B GPU.
 

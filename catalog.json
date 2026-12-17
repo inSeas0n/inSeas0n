@@ -2529,14 +2529,20 @@
       "headlineMetric": "86 Lean 4.37 · 2,144.5× L2 / 1,628× RPF · 24/24 RAG",
       "licenses": [
         "MIT",
-        "CC0-1.0"
+        "CC0-1.0",
+        "CC-BY-4.0"
       ],
       "repoUrl": "https://github.com/inSeas0n/vistacert-frontier",
       "releaseUrl": "https://github.com/inSeas0n/vistacert-frontier/releases/tag/v1.0.0",
       "homepageUrl": "https://jordanendres.com/systems#vistacert",
       "versionDoi": "10.5281/zenodo.25315662",
       "conceptDoi": "10.5281/zenodo.25315661",
-      "preprint": null,
+      "preprint": {
+        "slug": "vistacert-frontier",
+        "pages": 7,
+        "page_url": "https://jordanendres.com/papers/vistacert-frontier",
+        "pdf_url": "https://jordanendres.com/papers/vistacert-frontier.pdf"
+      },
       "hfUrl": null,
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
@@ -2587,14 +2593,20 @@
       "headlineMetric": "78 Lean 4.37 · 38.61 GiB/s GFNI · 2.75 GiB/s AES-128",
       "licenses": [
         "MIT",
-        "CC0-1.0"
+        "CC0-1.0",
+        "CC-BY-4.0"
       ],
       "repoUrl": "https://github.com/inSeas0n/simdcert-frontier",
       "releaseUrl": "https://github.com/inSeas0n/simdcert-frontier/releases/tag/v1.0.0",
       "homepageUrl": "https://jordanendres.com/systems#simdcert",
       "versionDoi": "10.5281/zenodo.25315668",
       "conceptDoi": "10.5281/zenodo.25315667",
-      "preprint": null,
+      "preprint": {
+        "slug": "simdcert-frontier",
+        "pages": 7,
+        "page_url": "https://jordanendres.com/papers/simdcert-frontier",
+        "pdf_url": "https://jordanendres.com/papers/simdcert-frontier.pdf"
+      },
       "hfUrl": null,
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
@@ -2645,14 +2657,20 @@
       "headlineMetric": "78 Lean 4.37 · 991.47 Mchecks/s (128.1×) · 100 MCP",
       "licenses": [
         "MIT",
-        "CC0-1.0"
+        "CC0-1.0",
+        "CC-BY-4.0"
       ],
       "repoUrl": "https://github.com/inSeas0n/typeconfguard-frontier",
       "releaseUrl": "https://github.com/inSeas0n/typeconfguard-frontier/releases/tag/v1.0.0",
       "homepageUrl": "https://jordanendres.com/systems#typeconfguard",
       "versionDoi": "10.5281/zenodo.25315660",
       "conceptDoi": "10.5281/zenodo.25315659",
-      "preprint": null,
+      "preprint": {
+        "slug": "typeconfguard-frontier",
+        "pages": 8,
+        "page_url": "https://jordanendres.com/papers/typeconfguard-frontier",
+        "pdf_url": "https://jordanendres.com/papers/typeconfguard-frontier.pdf"
+      },
       "hfUrl": null,
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
@@ -2703,14 +2721,20 @@
       "headlineMetric": "79 Lean 4.37 · 111.04× AVX-512F · 25 SQLite DBs",
       "licenses": [
         "MIT",
-        "CC0-1.0"
+        "CC0-1.0",
+        "CC-BY-4.0"
       ],
       "repoUrl": "https://github.com/inSeas0n/chopcert-frontier",
       "releaseUrl": "https://github.com/inSeas0n/chopcert-frontier/releases/tag/v1.0.0",
       "homepageUrl": "https://jordanendres.com/systems#chopcert",
       "versionDoi": "10.5281/zenodo.25315670",
       "conceptDoi": "10.5281/zenodo.25315669",
-      "preprint": null,
+      "preprint": {
+        "slug": "chopcert-frontier",
+        "pages": 7,
+        "page_url": "https://jordanendres.com/papers/chopcert-frontier",
+        "pdf_url": "https://jordanendres.com/papers/chopcert-frontier.pdf"
+      },
       "hfUrl": null,
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
@@ -2742,7 +2766,7 @@
       ]
     }
   ],
-  "preprintCount": 35,
+  "preprintCount": 39,
   "siteRegistryJson": "https://jordanendres.com/registry.json",
   "llmsFullTxt": "https://raw.githubusercontent.com/inSeas0n/inSeas0n/main/llms-full.txt",
   "factsJson": "https://raw.githubusercontent.com/inSeas0n/inSeas0n/main/facts.json",

@@ -11,7 +11,7 @@ description: >-
 
 # @inSeas0n Research Constellation (`inseason-atlas`)
 
-Read-only zero-dependency interface to **40 Zenodo-archived repositories** and **35 open-access preprints** spanning Discrete Geometry, Bare-Metal SIMD/CUDA & LLM Runtimes, and Formal Synthesis (`0 sorryAx`, `0 native_decide`).
+Read-only zero-dependency interface to **40 Zenodo-archived repositories** and **39 open-access preprints** spanning Discrete Geometry, Bare-Metal SIMD/CUDA & LLM Runtimes, and Formal Synthesis (`0 sorryAx`, `0 native_decide`).
 
 ## Decision Tree
 
