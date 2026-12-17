@@ -50,7 +50,7 @@ Browse all **36** repositories, DOIs, verification commands, and BibTeX in [docs
 | Flagship Repo | Verified Result |
 |---|---|
 | [Cone-RaBitQ](https://github.com/inSeas0n/Cone-RaBitQ) [v3.0.0](https://doi.org/10.5281/zenodo.25184750) | 1,887 QPS GIST-1M · 8.49 Bv/s · 61 Lean |
-| [SphereLUT](https://github.com/inSeas0n/SphereLUT) [v2.1.0](https://doi.org/10.5281/zenodo.25228920) · [HF](https://huggingface.co/jdendres93/SphereLUT-Qwen2.5) | 304.9 tok/s 7B · 260.8 JSON (3.64x) · 20 Lean |
+| [SphereLUT](https://github.com/inSeas0n/SphereLUT) [v2.1.0](https://doi.org/10.5281/zenodo.25315005) · [HF](https://huggingface.co/jdendres93/SphereLUT-Qwen2.5-Instruct) | 384.7 tok/s Tools (3.13x) · 28.8x TTFT · 26 Lean |
 | [relu-cone-packing](https://github.com/inSeas0n/relu-cone-packing) [v1.0.0](https://doi.org/10.5281/zenodo.25262447) | 36 Lean 4.37 · 4.79x AVX-512 · 16x SAE stab |
 | [ez-lattice](https://github.com/inSeas0n/ez-lattice) [v1.0.0](https://doi.org/10.5281/zenodo.25270858) | 3,081 QPS · 1.64× SDPA · 29 Lean 4.37 |
 | [grassmann-lora](https://github.com/inSeas0n/grassmann-lora) [v1.0.0](https://doi.org/10.5281/zenodo.25275842) | 112 Lean 4.37 (0 choice) · -68.7%..-87.1% LoRA interf · 2.000 bpd SafeKV (+36.1 dB) |

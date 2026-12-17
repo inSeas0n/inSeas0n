@@ -354,7 +354,7 @@ Unified norm-2 Gaussian similarity S_d for exact-integer half-integer Nested Vor
 
 ### [SphereLUT](https://github.com/inSeas0n/SphereLUT) (`v2.1.0` · `2026-12-16` · `llm-runtime-inference` · Flagship)
 
-**Version DOI:** [`10.5281/zenodo.25228920`](https://doi.org/10.5281/zenodo.25228920) · **Concept DOI:** [`10.5281/zenodo.25168960`](https://doi.org/10.5281/zenodo.25168960) · **Licenses:** `MIT OR Apache-2.0` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/spherelut](https://jordanendres.com/spherelut) · **Preprint:** [7 pp PDF](https://jordanendres.com/papers/spherelut.pdf) · **HuggingFace:** [Checkpoints](https://huggingface.co/jdendres93/SphereLUT-Qwen2.5)
+**Version DOI:** [`10.5281/zenodo.25315005`](https://doi.org/10.5281/zenodo.25315005) · **Concept DOI:** [`10.5281/zenodo.25168960`](https://doi.org/10.5281/zenodo.25168960) · **Licenses:** `MIT OR Apache-2.0` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/spherelut](https://jordanendres.com/spherelut) · **Preprint:** [8 pp PDF](https://jordanendres.com/papers/spherelut.pdf) · **HuggingFace:** [Instruct](https://huggingface.co/jdendres93/SphereLUT-Qwen2.5-Instruct) · [Base](https://huggingface.co/jdendres93/SphereLUT-Qwen2.5)
 
 Dequantization-free lattice-native LLM architecture, LDLQ-anchored Sparse-Logit Group STE QAT, and standalone zero-Python, zero-dependency C++20 runtime (dynamic NVRTC sm_89 CUDA LUT decode + fused WMMA prefill + 16-split kvhist20 FlashDecoding + Zen 5 AVX-512 + built-in Qwen2.5 BPE/ChatML/OpenAI HTTP server + x86 SHA-NI). Extending v2.0.0 SpecGrammarLUT (260.83 tok/s base JSON, 3.12x–3.64x llama.cpp) to instruction-following agents, v2.1.0 pairs Qwen2.5-7B-Instruct 5x K(4) (2.56 bpd, 0-mul) with a distilled 0.6977 GiB Qwen2.5-0.5B-Instruct 8x K(4) draft (<=4.50 GiB VRAM), OpenAI tools/tool_choice/parallel_tool_calls, multi-turn role:tool, --stop sequences, opt-in zero-VRAM single-slot LCP --prefix-cache (28.78x TTFT reduction, 1,907.8 ms -> 66.3 ms across 2,771 reused tokens), exact O(log10) integer-range DFAs with 16-digit RFC 8259 cap, and Natural-EOS CRANE cutoff: 384.71 tok/s tool-calling (2.562x plain 7B, 2.05x–3.13x standalone llama.cpp), 248.98 tok/s JSON+CRANE, 213.22 tok/s free ChatML (0 greedy mismatches), 100% tool schema compliance, 93.75% exact tool accuracy (beating BF16 92.19% and all llama.cpp quants), 83.93% GSM8K (+7.36 pp over IQ2_XS), +96.88 pp CRANE recovery (N=64), 50/50 valid JSON (BF16 39/50), 4/4 TRUSTED live Z3 MicroOre v2 + 9/9 agentic gates, and 26 pure Init/Std Lean 4.36.0 theorems (T1–T5b) + 5 failing negative controls.
 
@@ -373,8 +373,8 @@ Dequantization-free lattice-native LLM architecture, LDLQ-anchored Sparse-Logit 
   month        = dec,
   version      = {2.1.0},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.25228920},
-  url          = {https://doi.org/10.5281/zenodo.25228920}
+  doi          = {10.5281/zenodo.25315005},
+  url          = {https://doi.org/10.5281/zenodo.25315005}
 }
 ```
 

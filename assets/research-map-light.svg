@@ -118,7 +118,7 @@
     <rect x="0" y="0" width="400" height="66" rx="11" fill="#FFFFFF" stroke="#E3E7EE" stroke-width="1"/>
     <rect x="10" y="12" width="4" height="42" rx="2" fill="#3085FF"/>
     <text x="24" y="27" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#181A1D">SphereLUT</text>
-    <text x="24" y="49" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.2" font-weight="500" fill="#47505E">v2.0.0 · 260.8 JSON · 20 Lean</text>
+    <text x="24" y="49" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.2" font-weight="500" fill="#47505E">v2.1.0 · 384.7 Tools · 26 Lean</text>
   </g>
   <g transform="translate(456,584)">
     <rect x="0" y="0" width="400" height="66" rx="11" fill="#FFFFFF" stroke="#E3E7EE" stroke-width="1"/>
