@@ -1,6 +1,6 @@
 {
   "schema": "inseason-github-constellation-v1",
-  "generated": "2026-12-17",
+  "generated": "2026-12-19",
   "owner": "inSeas0n",
   "author": {
     "name": "Jordan D. Endres",
@@ -27,14 +27,14 @@
     "profile_llms_txt_max_bytes": 8192
   },
   "palomarSummary": {
-    "palomarReadyRepos": 43,
-    "leanRepos": 44,
-    "totalRepos": 46,
-    "fiveKernelRepos": 42,
+    "palomarReadyRepos": 44,
+    "leanRepos": 45,
+    "totalRepos": 47,
+    "fiveKernelRepos": 43,
     "mathlibChallengeRepos": 1,
-    "challengeTheoremsPinned": 1269,
+    "challengeTheoremsPinned": 1300,
     "zeroAxiomPins": 346,
-    "zeroChoicePins": 910,
+    "zeroChoicePins": 941,
     "kernels": [
       "lean-kernel-challenge",
       "leanchecker-paranoid",
@@ -290,6 +290,11 @@
       "from": "dred-egglog",
       "to": "flagspeccert-frontier",
       "label": "e-graph connectivity -> Ramanujan 2-lift & spectral cut-Rayleigh checks"
+    },
+    {
+      "from": "statcert-frontier",
+      "to": "fdrcert-frontier",
+      "label": "study-design e-values & holdouts -> weighted BH, compound SL, ordered fallback, p-carving & TV-RIPr"
     }
   ],
   "repos": [
@@ -4096,9 +4101,96 @@
         "proofs/symbolic/verify_flagspec_z3.py",
         "SHA256SUMS.txt"
       ]
+    },
+    {
+      "repo": "fdrcert-frontier",
+      "registryId": "fdrcert",
+      "title": "FDRCert: Proof-Carrying Weighted Benjamini–Hochberg, Compound Local FDR, Ordered Fallback, P-Carving Selection, and TV-Ball RIPr Certification",
+      "pillar": "formal",
+      "subtrack": "egraphs-data-prob-tools",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_RATIONAL",
+        "Z3_SMT",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-19",
+      "tagline": "Proof-carrying weighted BH, compound Su-Liang, ordered fallback, conditional p-carving & TV-ball RIPr e-value certifier",
+      "headlineMetric": "199 Lean 4.37 (191 pub, 0 Choice) · 11.37× AVX-512F · 50/50 4-way · 30/30 Z3",
+      "licenses": [
+        "MIT",
+        "CC0-1.0",
+        "CC-BY-4.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/fdrcert-frontier",
+      "releaseUrl": "https://github.com/inSeas0n/fdrcert-frontier/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#fdrcert",
+      "versionDoi": "10.5281/zenodo.25407629",
+      "conceptDoi": "10.5281/zenodo.25407628",
+      "preprint": {
+        "slug": "fdrcert-frontier",
+        "pages": 6,
+        "page_url": "https://jordanendres.com/papers/fdrcert-frontier",
+        "pdf_url": "https://jordanendres.com/papers/fdrcert-frontier.pdf"
+      },
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "78080f2ceebb766d96fff0129d5fd5480a3cae9cf8fbdc8f216ecceec663aeab",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "lean/Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/fdrcert-frontier/blob/main/lean/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/fdrcert-frontier/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/fdrcert-frontier/blob/main/formalization.yaml",
+        "challengeTheoremCount": 31,
+        "zeroAxiomCount": 0,
+        "zeroChoiceCount": 31,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
+      "relatedRepos": [
+        "statcert-frontier",
+        "probcert-frontier",
+        "sqlcert-frontier",
+        "typeconfguard-frontier"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "fdr-control",
+        "multiple-testing",
+        "e-values",
+        "selective-inference",
+        "avx512",
+        "z3",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/VerifyAxioms.lean",
+        "lean/Challenge.lean",
+        "src/fdrcert/",
+        "c/fdrcert_avx512.c",
+        "proofs/symbolic/verify_fdrcert_z3.py",
+        "SHA256SUMS.txt"
+      ]
     }
   ],
-  "preprintCount": 45,
+  "preprintCount": 46,
   "siteRegistryJson": "https://jordanendres.com/registry.json",
   "llmsFullTxt": "https://raw.githubusercontent.com/inSeas0n/inSeas0n/main/llms-full.txt",
   "factsJson": "https://raw.githubusercontent.com/inSeas0n/inSeas0n/main/facts.json",

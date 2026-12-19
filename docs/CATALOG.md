@@ -1,8 +1,8 @@
-# @inSeas0n Full Research Catalog (46 Archived Repositories)
+# @inSeas0n Full Research Catalog (47 Archived Repositories)
 
 Offloaded L2 reference companion to [`../README.md`](../README.md). Machine-readable index: [`../llms.txt`](../llms.txt) · [`../llms-full.txt`](../llms-full.txt) · [`../catalog.json`](../catalog.json).
 
-> **Palomar Multi-Kernel Audit Rollup:** **43/44** Lean repos (`42 × 5/5` paranoid kernels + `1` Mathlib4 challenge) · **1,269** axiom-pinned `Challenge.lean` theorems (`346` zero-axiom, `910` zero-choice).
+> **Palomar Multi-Kernel Audit Rollup:** **44/45** Lean repos (`43 × 5/5` paranoid kernels + `1` Mathlib4 challenge) · **1,300** axiom-pinned `Challenge.lean` theorems (`346` zero-axiom, `941` zero-choice).
 
 ## Cross-Repo Lineage
 
@@ -42,6 +42,7 @@ Offloaded L2 reference companion to [`../README.md`](../README.md). Machine-read
 - **`spherical-codes-records`** -> **`flagspeccert-frontier`**: KKT spherical contact graphs -> exact-Q Lovasz-Theta & tau-Cheeger audits
 - **`qldpc-frontier`** -> **`flagspeccert-frontier`**: BB72/BB144 Tanner graphs -> bipartite tau=1 & Lovasz-Theta certification
 - **`dred-egglog`** -> **`flagspeccert-frontier`**: e-graph connectivity -> Ramanujan 2-lift & spectral cut-Rayleigh checks
+- **`statcert-frontier`** -> **`fdrcert-frontier`**: study-design e-values & holdouts -> weighted BH, compound SL, ordered fallback, p-carving & TV-RIPr
 
 ---
 
@@ -1387,6 +1388,35 @@ Strictly 0 B GPU proof-carrying information-flow certifier uniting five formal l
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.25327594},
   url          = {https://doi.org/10.5281/zenodo.25327594}
+}
+```
+
+</details>
+
+### [fdrcert-frontier](https://github.com/inSeas0n/fdrcert-frontier) (`v1.0.0` · `2026-12-19` · `egraphs-data-prob-tools`)
+
+**Version DOI:** [`10.5281/zenodo.25407629`](https://doi.org/10.5281/zenodo.25407629) · **Concept DOI:** [`10.5281/zenodo.25407628`](https://doi.org/10.5281/zenodo.25407628) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#fdrcert](https://jordanendres.com/systems#fdrcert) · **Preprint:** [6 pp PDF](https://jordanendres.com/papers/fdrcert-frontier.pdf)
+
+Strictly 0 B GPU, zero-float-TCB proof-carrying multiple-testing certifier unifying five finite-rational laws inside a seven-module Pure-Init Lean 4.37.0 constructive tower: two-branch weighted Benjamini–Hochberg and weight-budget checks (FD1), compound Su–Liang e-budget and peeled Bayesian local FDR bounds (FD2), ordered rejection-count monotonicity and arbitrary-dependence harmonic fallback penalties (FD3), randomized conditional p-carving post-selection thresholding (FD4), and total-variation ball reverse information projection (RIPr) KKT optimality and composite e-value normalization (FD5). Verified across 199 positive / 191 public theorems (71 VerifyAxioms, 31 Challenge.lean pins, 0 Classical.choice, 5/5 Palomar + paranoid kernels, 10/10 failing neg controls), 30/30 Z3 QF_LRA/QF_NRA checks (0 unknown), 50/50 bit-exact 4-way golden parity, a zero-FMA C11/AVX-512F engine delivering 11.37× (FD3), 4.57× (FD1), 3.16× (FD2), and 2.07× (FD5) speedups at 0.0-ULP parity (p < 0.0002), strictly read-only Channel-1 audits yielding a 5.26× file-drawer threshold tightening (ξ = 19/2000 vs. 0.05), and 16/16 fail-closed red-team blocks.
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_RATIONAL, Z3_SMT, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `31` axiom-pinned theorems (`31` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/fdrcert-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/fdrcert-frontier/blob/main/comparator.json)
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v`
+- **Related:** [`statcert-frontier`](https://github.com/inSeas0n/statcert-frontier), [`probcert-frontier`](https://github.com/inSeas0n/probcert-frontier), [`sqlcert-frontier`](https://github.com/inSeas0n/sqlcert-frontier), [`typeconfguard-frontier`](https://github.com/inSeas0n/typeconfguard-frontier)
+
+<details>
+<summary>BibTeX (fdrcert-frontier v1.0.0)</summary>
+
+```bibtex
+@software{endres2026fdrcert,
+  author       = {Jordan D. Endres},
+  title        = {FDRCert: Proof-Carrying Weighted Benjamini--Hochberg, Compound Local FDR, Ordered Fallback, P-Carving Selection, and TV-Ball RIPr Certification},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25407629},
+  url          = {https://doi.org/10.5281/zenodo.25407629}
 }
 ```
 

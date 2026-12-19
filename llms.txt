@@ -1,16 +1,16 @@
 # Jordan D. Endres (@inSeas0n) — GitHub Research Constellation Tier-0 Router (llms.txt)
 # Site: https://jordanendres.com | Explorer: https://jordanendres.com/constellation | GitHub: https://github.com/inSeas0n | HF: https://huggingface.co/jdendres93 | ORCID: https://orcid.org/0009-0007-1081-324X
-# Full N/N Index (46 Repos): https://raw.githubusercontent.com/inSeas0n/inSeas0n/main/llms-full.txt
+# Full N/N Index (47 Repos): https://raw.githubusercontent.com/inSeas0n/inSeas0n/main/llms-full.txt
 # Tier-1 JSON: https://raw.githubusercontent.com/inSeas0n/inSeas0n/main/catalog.json | https://raw.githubusercontent.com/inSeas0n/inSeas0n/main/facts.json
 # Tier-2 Lazy Lean Index: https://raw.githubusercontent.com/inSeas0n/inSeas0n/main/theorems.json
 # Agent Skill & Zero-Dep CLI/MCP: https://raw.githubusercontent.com/inSeas0n/inSeas0n/main/SKILL.md | atlas/inseason_atlas.py
 # Site Registry JSON: https://jordanendres.com/registry.json
 # Licenses: CC0-1.0 (data/witnesses), MIT / Apache-2.0 (code), CC-BY-4.0 (preprints)
-# Palomar Audits: 43/44 Lean repos (42x 5/5 kernels, 1,269 Challenge.lean pins, 910 zero-choice)
+# Palomar Audits: 44/45 Lean repos (43x 5/5 kernels, 1,300 Challenge.lean pins, 941 zero-choice)
 # AI Disclosure: Research tooling, formalization scripts, and manuscript drafts are developed with AI assistance (Gemini 4 Neon xHigh); all mathematical statements, Lean 4 / Z3 proofs, and empirical benchmarks are independently machine-verified and human-reviewed.
 # Affiliation Disclaimer: This work is independent research by Jordan D. Endres and is not affiliated with, endorsed by, sponsored by, or officially connected to Google LLC, Google DeepMind, Alphabet Inc., or Springer Nature / Nature Portfolio. Preprints are self-published independent technical reports; any references to Gemini or Google products denote third-party tools used or evaluated, and all trademarks belong to their respective owners.
 
-## Pillar & Sub-Track Rollup (46/46 Zenodo-Archived; full N/N details in llms-full.txt & catalog.json)
+## Pillar & Sub-Track Rollup (47/47 Zenodo-Archived; full N/N details in llms-full.txt & catalog.json)
 - Pillar I (geometry, 10 repos):
   - packing-codes (6): grassmannian-records, spherical-codes-records, erasure-frames-frontier, complex-projective-frontier, probe-codebook-frontier, flagspeccert-frontier
   - coverings-quantizers (4): lattice-covering-records, high-d-spherical-coverings, lattice-quantizer-records, deletion-labs-frontier
@@ -18,12 +18,12 @@
   - simd-cuda-search (5): Cone-RaBitQ, lattice-simd, ez-lattice, vistacert-frontier, simdcert-frontier
   - llm-runtime-inference (4): SphereLUT, grassmann-lora, cover-ttc, tokencert-frontier
   - neural-tensor-compilers (5): relu-cone-packing, codeccert-frontier, einsumcert-frontier, certflow-frontier, fusecert-frontier
-- Pillar III (formal, 22 repos):
+- Pillar III (formal, 23 repos):
   - systems-hardware-verifiers (8): kernelguard-frontier, bpfcert-frontier, safebarrier-av, weakmemcert-frontier, costcert-frontier, typeconfguard-frontier, safefficert-frontier, infoflowcert-frontier
   - math-crypto-numeric (6): MathAbstract, zklut-frontier, reltaylor-fp, qldpc-frontier, ckks-slot-compiler, proofindexcert-frontier
-  - egraphs-data-prob-tools (8): dred-egglog, Engram, datalog-guard-frontier, sqlcert-frontier, probcert-frontier, eqabscert-frontier, chopcert-frontier, statcert-frontier
+  - egraphs-data-prob-tools (9): dred-egglog, Engram, datalog-guard-frontier, sqlcert-frontier, probcert-frontier, eqabscert-frontier, chopcert-frontier, statcert-frontier, fdrcert-frontier
 
-## Flagship Repositories (16 of 46; format: repo | ver | pillar/subtrack | tiers | DOI | headline)
+## Flagship Repositories (16 of 47; format: repo | ver | pillar/subtrack | tiers | DOI | headline)
 - grassmannian-records | v3.0.0 | geometry/packing-codes | [LEAN_KERNEL,EXACT_RATIONAL] | doi:10.5281/zenodo.25024246 | 124 MIT [22] + 10 P64 · 272 Lean proofs
 - spherical-codes-records | v1.2.0 | geometry/packing-codes | [LEAN_KERNEL,EXACT_RATIONAL] | doi:10.5281/zenodo.25193555 | 105 KKT codes (17 dims) · 210 Lean proofs
 - lattice-covering-records | v1.0.0 | geometry/coverings-quantizers | [LEAN_KERNEL,MATHLIB4,EXACT_RATIONAL] | doi:10.5281/zenodo.25109001 | 8 open Θ/γ records · 168 Init + 47 Mathlib4
@@ -42,7 +42,7 @@
 - flagspeccert-frontier | v1.0.0 | geometry/packing-codes | [LEAN_KERNEL,EXACT_RATIONAL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25338354 | 188 Lean 4.37 (0 Choice) · 6.7× Exact-ℚ LDLᵀ · 46/46 3-way parity · 40/40 Z3
 
 ## Deep Reference
-- Full N/N Machine Card (46 Repos): https://raw.githubusercontent.com/inSeas0n/inSeas0n/main/llms-full.txt
+- Full N/N Machine Card (47 Repos): https://raw.githubusercontent.com/inSeas0n/inSeas0n/main/llms-full.txt
 - Full GitHub Catalog & BibTeX: https://github.com/inSeas0n/inSeas0n/blob/main/docs/CATALOG.md
-- Open-Access Preprints (45 PDFs): https://jordanendres.com/papers
+- Open-Access Preprints (46 PDFs): https://jordanendres.com/papers
 - Honest Kills & Negative Results: https://jordanendres.com/notes
