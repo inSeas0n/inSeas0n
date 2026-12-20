@@ -6,11 +6,11 @@
 # Agent Skill & Zero-Dep CLI/MCP: https://raw.githubusercontent.com/inSeas0n/inSeas0n/main/SKILL.md | atlas/inseason_atlas.py
 # Site Registry JSON: https://jordanendres.com/registry.json
 # Licenses: CC0-1.0 (data/witnesses), MIT / Apache-2.0 (code), CC-BY-4.0 (preprints)
-# Palomar Audits: 47/48 Lean repos (46x 5/5 kernels, 1,389 Challenge.lean pins, 996 zero-choice)
+# Palomar Audits: 49/50 Lean repos (48x 5/5 kernels, 1,456 Challenge.lean pins, 1,043 zero-choice)
 # AI Disclosure: Research tooling, formalization scripts, and manuscript drafts are developed with AI assistance (Gemini 4 Neon xHigh); all mathematical statements, Lean 4 / Z3 proofs, and empirical benchmarks are independently machine-verified and human-reviewed.
 # Affiliation Disclaimer: This work is independent research by Jordan D. Endres and is not affiliated with, endorsed by, sponsored by, or officially connected to Google LLC, Google DeepMind, Alphabet Inc., or Springer Nature / Nature Portfolio. Preprints are self-published independent technical reports; any references to Gemini or Google products denote third-party tools used or evaluated, and all trademarks belong to their respective owners.
 
-## All Repositories (50/50 Zenodo-Archived; format: repo | ver | pillar/subtrack | flagship | tiers | DOI | headline)
+## All Repositories (52/52 Zenodo-Archived; format: repo | ver | pillar/subtrack | flagship | tiers | DOI | headline)
 - grassmannian-records | v3.0.0 | geometry/packing-codes | flagship | [LEAN_KERNEL,EXACT_RATIONAL] | doi:10.5281/zenodo.25024246 | 124 MIT [22] + 10 P64 · 272 Lean proofs
 - spherical-codes-records | v1.2.0 | geometry/packing-codes | flagship | [LEAN_KERNEL,EXACT_RATIONAL] | doi:10.5281/zenodo.25193555 | 105 KKT codes (17 dims) · 210 Lean proofs
 - lattice-covering-records | v1.0.0 | geometry/coverings-quantizers | flagship | [LEAN_KERNEL,MATHLIB4,EXACT_RATIONAL] | doi:10.5281/zenodo.25109001 | 8 open Θ/γ records · 168 Init + 47 Mathlib4
@@ -61,6 +61,8 @@
 - entanglecert-frontier | v1.0.0 | formal/math-crypto-numeric | track | [LEAN_KERNEL,EXACT_RATIONAL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25338157 | 187 Lean 4.37 (87 audited, 0 Choice) · 44/44 3-way · 96/96 GKSL · 37/37 Z3
 - finiteinfocert-frontier | v1.0.0 | geometry/packing-codes | track | [LEAN_KERNEL,EXACT_RATIONAL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25445362 | 162 Lean 4.37 (0 Choice) · 4.21× AVX-512F · 69/69 4-way · 34/34 Z3
 - libcrux-codecert | v1.0.0 | formal/math-crypto-numeric | flagship | [LEAN_KERNEL,EXACT_INTEGER,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25445364 | 60 Lean 4.37 (36 Palomar, 5/5 kernels) · 9/9 BugInjection · 3.42% TCB
+- wasmtime-codecert | v1.0.0 | formal/systems-hardware-verifiers | flagship | [LEAN_KERNEL,EXACT_INTEGER,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25448868 | 46 Lean 4.37 (37 Palomar, 5/5 kernels) · 9/9 BugInjection · 1.38% TCB
+- constellation-core | v1.0.0 | formal/egraphs-data-prob-tools | flagship | [LEAN_KERNEL,EXACT_RATIONAL,EXACT_INTEGER,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25448873 | 83 Lean 4.37 (0 Choice, 5/5 kernels) · 87.84% LOC cut · 165k-decl hypergraph
 
 ## Cross-Repo Lineage
 - spherical-codes-records -> lattice-quantizer-records: packing geometry -> Voronoi quantizers

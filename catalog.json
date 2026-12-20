@@ -27,14 +27,14 @@
     "profile_llms_txt_max_bytes": 8192
   },
   "palomarSummary": {
-    "palomarReadyRepos": 47,
-    "leanRepos": 48,
-    "totalRepos": 50,
-    "fiveKernelRepos": 46,
+    "palomarReadyRepos": 49,
+    "leanRepos": 50,
+    "totalRepos": 52,
+    "fiveKernelRepos": 48,
     "mathlibChallengeRepos": 1,
-    "challengeTheoremsPinned": 1389,
-    "zeroAxiomPins": 353,
-    "zeroChoicePins": 996,
+    "challengeTheoremsPinned": 1456,
+    "zeroAxiomPins": 379,
+    "zeroChoicePins": 1043,
     "kernels": [
       "lean-kernel-challenge",
       "leanchecker-paranoid",
@@ -4452,6 +4452,164 @@
         "BugInjection/Proofs/",
         "harness/tests/differential_and_bugs.rs",
         "SECURITY.md",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "wasmtime-codecert",
+      "registryId": "wasmtime-codecert",
+      "title": "WasmtimeCodeCert: Real-Code Formal Verification & Bug-Injection Disproof Suite for bytecodealliance/wasmtime (Cranelift)",
+      "pillar": "formal",
+      "subtrack": "systems-hardware-verifiers",
+      "flagship": true,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-20",
+      "tagline": "Real-code Pure-Init Lean 4.37 formal verification & 9/9 BugInjection disproof suite for deployed bytecodealliance/wasmtime Cranelift",
+      "headlineMetric": "46 Lean 4.37 (37 Palomar, 5/5 kernels) · 9/9 BugInjection · 1.38% TCB",
+      "licenses": [
+        "MIT"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/wasmtime-codecert",
+      "releaseUrl": "https://github.com/inSeas0n/wasmtime-codecert/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#wasmtime-codecert",
+      "versionDoi": "10.5281/zenodo.25448868",
+      "conceptDoi": "10.5281/zenodo.25448867",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 pytest tests/test_wasmtime_codecert.py -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "5d66d973c3c118abc61adb897177ccfa5ca70ac6c030312434628965369d134c",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "lean/Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/wasmtime-codecert/blob/main/lean/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/wasmtime-codecert/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/wasmtime-codecert/blob/main/formalization.yaml",
+        "challengeTheoremCount": 37,
+        "zeroAxiomCount": 13,
+        "zeroChoiceCount": 17,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
+      "relatedRepos": [
+        "libcrux-codecert",
+        "bpfcert-frontier",
+        "constellation-core",
+        "safefficert-frontier"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "wasmtime",
+        "cranelift",
+        "webassembly",
+        "rust",
+        "bug-injection",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/Spec/SecuritySpec.lean",
+        "lean/BugInjection/",
+        "harness/tests/bug_injection_witnesses.rs",
+        "scripts/trust_audit.py",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "constellation-core",
+      "registryId": "constellation-core",
+      "title": "ConstellationCore: 50-Repo Pure-Init Lean 4.37.0 Shared Proof Canon, Offline Amalgamation & Binder-Modulo Proof Hypergraph",
+      "pillar": "formal",
+      "subtrack": "egraphs-data-prob-tools",
+      "flagship": true,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_RATIONAL",
+        "EXACT_INTEGER",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-20",
+      "tagline": "50-repo Pure-Init Lean 4.37 shared proof canon (0 Classical.choice), offline single-file amalgamation & binder-modulo proof hypergraph",
+      "headlineMetric": "83 Lean 4.37 (0 Choice, 5/5 kernels) · 87.84% LOC cut · 165k-decl hypergraph",
+      "licenses": [
+        "MIT"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/constellation-core",
+      "releaseUrl": "https://github.com/inSeas0n/constellation-core/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#constellation-core",
+      "versionDoi": "10.5281/zenodo.25448873",
+      "conceptDoi": "10.5281/zenodo.25448872",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": null,
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run python -m pytest tests/test_constellation_core.py -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "2c35414748a61b543e1c4ecb2b4846c8278875e47514ce0d3ef0f5d7a215dcbf",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "lean/Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/constellation-core/blob/main/lean/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/constellation-core/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/constellation-core/blob/main/formalization.yaml",
+        "challengeTheoremCount": 30,
+        "zeroAxiomCount": 13,
+        "zeroChoiceCount": 30,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
+      "relatedRepos": [
+        "proofindexcert-frontier",
+        "libcrux-codecert",
+        "wasmtime-codecert",
+        "MathAbstract"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "pure-init",
+        "proof-hypergraph",
+        "theorem-proving",
+        "sha256",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/ConstellationCore/",
+        "dist/ConstellationCoreSingle.lean",
+        "scripts/mine_constellation_canon.py",
+        "tests/test_constellation_core.py",
         "SHA256SUMS.txt"
       ]
     }

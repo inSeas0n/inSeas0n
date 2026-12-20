@@ -1,8 +1,8 @@
-# @inSeas0n Full Research Catalog (50 Archived Repositories)
+# @inSeas0n Full Research Catalog (52 Archived Repositories)
 
 Offloaded L2 reference companion to [`../README.md`](../README.md). Machine-readable index: [`../llms.txt`](../llms.txt) · [`../llms-full.txt`](../llms-full.txt) · [`../catalog.json`](../catalog.json).
 
-> **Palomar Multi-Kernel Audit Rollup:** **47/48** Lean repos (`46 × 5/5` paranoid kernels + `1` Mathlib4 challenge) · **1,389** axiom-pinned `Challenge.lean` theorems (`353` zero-axiom, `996` zero-choice).
+> **Palomar Multi-Kernel Audit Rollup:** **49/50** Lean repos (`48 × 5/5` paranoid kernels + `1` Mathlib4 challenge) · **1,456** axiom-pinned `Challenge.lean` theorems (`379` zero-axiom, `1,043` zero-choice).
 
 ## Cross-Repo Lineage
 
@@ -1508,6 +1508,64 @@ Real-code Pure-Init Lean 4.37.0 formal verification and BugInjection non-vacuity
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.25445364},
   url          = {https://doi.org/10.5281/zenodo.25445364}
+}
+```
+
+</details>
+
+### [wasmtime-codecert](https://github.com/inSeas0n/wasmtime-codecert) (`v1.0.0` · `2026-12-20` · `systems-hardware-verifiers` · Flagship)
+
+**Version DOI:** [`10.5281/zenodo.25448868`](https://doi.org/10.5281/zenodo.25448868) · **Concept DOI:** [`10.5281/zenodo.25448867`](https://doi.org/10.5281/zenodo.25448867) · **Licenses:** `MIT` · **Showcase:** [/systems#wasmtime-codecert](https://jordanendres.com/systems#wasmtime-codecert)
+
+Real-code Pure-Init Lean 4.37.0 formal verification and BugInjection non-vacuity disproof suite targeting the deployed Rust Cranelift compiler sandbox core in bytecodealliance/wasmtime (cranelift-codegen + cranelift-entity, main@150776ea0b, post-v51.0.2 security baseline). Formalizes 5 Cranelift sandbox-isolation pillars across 46 positive Pure-Init Lean modules (46 audited public theorems, 37 curated Challenge.lean theorems passing 5/5 Palomar kernels), paired with 9/9 BugInjection disproofs (6 Historical CVEs H1–H6 + 3 Mutants M1–M3, 9/9 PASS_BUG_CAUGHT in isolated TempDir Rust runs), 57/57 zero-unsafe Rust golden-vector parity tests (17/17 pass), 10/10 failing neg controls, and a 1.38% Tier-1 human-audit trust boundary (0 unpatched exploitable live defects).
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `37` axiom-pinned theorems (`17` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/wasmtime-codecert/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/wasmtime-codecert/blob/main/comparator.json)
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 pytest tests/test_wasmtime_codecert.py -v`
+- **Related:** [`libcrux-codecert`](https://github.com/inSeas0n/libcrux-codecert), [`bpfcert-frontier`](https://github.com/inSeas0n/bpfcert-frontier), [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`safefficert-frontier`](https://github.com/inSeas0n/safefficert-frontier)
+
+<details>
+<summary>BibTeX (wasmtime-codecert v1.0.0)</summary>
+
+```bibtex
+@software{endres2026wasmtimecodecert,
+  author       = {Jordan D. Endres},
+  title        = {WasmtimeCodeCert: Real-Code Formal Verification \\& Bug-Injection Disproof Suite for bytecodealliance/wasmtime (Cranelift)},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25448868},
+  url          = {https://doi.org/10.5281/zenodo.25448868}
+}
+```
+
+</details>
+
+### [constellation-core](https://github.com/inSeas0n/constellation-core) (`v1.0.0` · `2026-12-20` · `egraphs-data-prob-tools` · Flagship)
+
+**Version DOI:** [`10.5281/zenodo.25448873`](https://doi.org/10.5281/zenodo.25448873) · **Concept DOI:** [`10.5281/zenodo.25448872`](https://doi.org/10.5281/zenodo.25448872) · **Licenses:** `MIT` · **Showcase:** [/systems#constellation-core](https://jordanendres.com/systems#constellation-core)
+
+50-repo Pure-Init Lean 4.37.0 shared proof canon unifying ordered rationals (RatQ), finite linear algebra (LinAlg), certificate combinators (CertComb), protocol/finite-info laws (Protocol), and executable NIST FIPS 180-4 SHA-256 primitives (CryptoPrim) across 83 audited public theorems with strictly zero Classical.choice and zero Mathlib (5/5 Palomar kernels across 30 Challenge.lean pins and all 83 standalone amalgamation theorems). Ships a deterministic zero-network 1,984-LOC single-file drop-in (87.84% ReplayBench LOC reduction across 5 consumer tasks), bit-exact differential golden vectors, 8/8 failing Lean negative controls, and a 50-repo binder-modulo proof hypergraph (165,360 declarations, 58,581 edges, 254 equivalence classes, 120 taint-free canon mappings, clean_taint_leaks == 0).
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_RATIONAL, EXACT_INTEGER, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `30` axiom-pinned theorems (`30` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/constellation-core/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/constellation-core/blob/main/comparator.json)
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run python -m pytest tests/test_constellation_core.py -v`
+- **Related:** [`proofindexcert-frontier`](https://github.com/inSeas0n/proofindexcert-frontier), [`libcrux-codecert`](https://github.com/inSeas0n/libcrux-codecert), [`wasmtime-codecert`](https://github.com/inSeas0n/wasmtime-codecert), [`MathAbstract`](https://github.com/inSeas0n/MathAbstract)
+
+<details>
+<summary>BibTeX (constellation-core v1.0.0)</summary>
+
+```bibtex
+@software{endres2026constellationcore,
+  author       = {Jordan D. Endres},
+  title        = {ConstellationCore: 50-Repo Pure-Init Lean 4.37.0 Shared Proof Canon, Offline Amalgamation \\& Binder-Modulo Proof Hypergraph},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25448873},
+  url          = {https://doi.org/10.5281/zenodo.25448873}
 }
 ```
 
