@@ -1,8 +1,8 @@
-# @inSeas0n Full Research Catalog (47 Archived Repositories)
+# @inSeas0n Full Research Catalog (50 Archived Repositories)
 
 Offloaded L2 reference companion to [`../README.md`](../README.md). Machine-readable index: [`../llms.txt`](../llms.txt) · [`../llms-full.txt`](../llms-full.txt) · [`../catalog.json`](../catalog.json).
 
-> **Palomar Multi-Kernel Audit Rollup:** **44/45** Lean repos (`43 × 5/5` paranoid kernels + `1` Mathlib4 challenge) · **1,300** axiom-pinned `Challenge.lean` theorems (`346` zero-axiom, `941` zero-choice).
+> **Palomar Multi-Kernel Audit Rollup:** **47/48** Lean repos (`46 × 5/5` paranoid kernels + `1` Mathlib4 challenge) · **1,389** axiom-pinned `Challenge.lean` theorems (`353` zero-axiom, `996` zero-choice).
 
 ## Cross-Repo Lineage
 
@@ -43,6 +43,10 @@ Offloaded L2 reference companion to [`../README.md`](../README.md). Machine-read
 - **`qldpc-frontier`** -> **`flagspeccert-frontier`**: BB72/BB144 Tanner graphs -> bipartite tau=1 & Lovasz-Theta certification
 - **`dred-egglog`** -> **`flagspeccert-frontier`**: e-graph connectivity -> Ramanujan 2-lift & spectral cut-Rayleigh checks
 - **`statcert-frontier`** -> **`fdrcert-frontier`**: study-design e-values & holdouts -> weighted BH, compound SL, ordered fallback, p-carving & TV-RIPr
+- **`qldpc-frontier`** -> **`entanglecert-frontier`**: quantum circuits & exact-Q certificates -> PPT-squared toroidal cores, NPT bound entanglement, NPA & GKSL
+- **`spherical-codes-records`** -> **`finiteinfocert-frontier`**: spherical packing geometry -> VURC Gaussian-MAC concentric shells, ORBGRAND & tensor Reed-Muller
+- **`zklut-frontier`** -> **`libcrux-codecert`**: post-quantum lattice crypto proofs -> real-code cryspen/libcrux ML-KEM verification & BugInjection disproofs
+- **`bpfcert-frontier`** -> **`libcrux-codecert`**: real-CVE formal audit & Palomar kernels -> 9/9 TempDir CVE-reintroduction & 3.42% trust boundary
 
 ---
 
@@ -334,6 +338,35 @@ Strictly 0 B GPU, zero-float-TCB proof-carrying certifier unifying five extremal
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.25338354},
   url          = {https://doi.org/10.5281/zenodo.25338354}
+}
+```
+
+</details>
+
+### [finiteinfocert-frontier](https://github.com/inSeas0n/finiteinfocert-frontier) (`v1.0.0` · `2026-12-20` · `packing-codes`)
+
+**Version DOI:** [`10.5281/zenodo.25445362`](https://doi.org/10.5281/zenodo.25445362) · **Concept DOI:** [`10.5281/zenodo.25445361`](https://doi.org/10.5281/zenodo.25445361) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#finiteinfocert](https://jordanendres.com/systems#finiteinfocert)
+
+Strictly 0 B GPU, zero-float-TCB exact-ℚ coding and information-theory certifier unifying five finite-blocklength laws in Pure-Init Lean 4.37.0, zero-dependency C++20/AVX-512F (portable scalar fallback), Z3, and Python: meta-converse LP weak duality & BEC VLF stopping (FI1), ORBGRAND finite-n U-statistic decoding & expectation barrier (FI2), q-deformed Edgeworth skewness absorption (FI3), VURC concentric multi-shell Gaussian-MAC sphere-packing & SIC SINR (FI4), and blocked/tensor Reed-Muller capacity & adversarial decoding radius (FI5). Verified across 162 positive theorems (75 VerifyAxioms, 28 Challenge.lean pins, 0 Classical.choice, 5/5 Palomar kernels, 10/10 failing neg controls), 34/34 Z3 checks, 69/69 4-way bit-exact parity, up to 4.21× AVX-512F speedups, and 12/12 red-team blocks.
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_RATIONAL, Z3_SMT, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `28` axiom-pinned theorems (`28` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/finiteinfocert-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/finiteinfocert-frontier/blob/main/comparator.json)
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v`
+- **Related:** [`spherical-codes-records`](https://github.com/inSeas0n/spherical-codes-records), [`lattice-quantizer-records`](https://github.com/inSeas0n/lattice-quantizer-records), [`probe-codebook-frontier`](https://github.com/inSeas0n/probe-codebook-frontier), [`fdrcert-frontier`](https://github.com/inSeas0n/fdrcert-frontier)
+
+<details>
+<summary>BibTeX (finiteinfocert-frontier v1.0.0)</summary>
+
+```bibtex
+@software{endres2026finiteinfocert,
+  author       = {Jordan D. Endres},
+  title        = {FiniteInfoCert: Proof-Carrying Finite-Blocklength Meta-Converse, ORBGRAND, q-Edgeworth, VURC-MAC, and Tensor Reed-Muller Certifier},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25445362},
+  url          = {https://doi.org/10.5281/zenodo.25445362}
 }
 ```
 
@@ -1417,6 +1450,64 @@ Strictly 0 B GPU, zero-float-TCB proof-carrying multiple-testing certifier unify
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.25407629},
   url          = {https://doi.org/10.5281/zenodo.25407629}
+}
+```
+
+</details>
+
+### [entanglecert-frontier](https://github.com/inSeas0n/entanglecert-frontier) (`v1.0.0` · `2026-12-17` · `math-crypto-numeric`)
+
+**Version DOI:** [`10.5281/zenodo.25338157`](https://doi.org/10.5281/zenodo.25338157) · **Concept DOI:** [`10.5281/zenodo.25338155`](https://doi.org/10.5281/zenodo.25338155) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#entanglecert](https://jordanendres.com/systems#entanglecert) · **Preprint:** [7 pp PDF](https://jordanendres.com/papers/entanglecert-frontier.pdf)
+
+Strictly 0 B GPU, zero-float-TCB exact-ℚ/ℚ[i] quantum entanglement certifier unifying five laws inside an 11-file Pure-Init Lean 4.37.0 constructive tower: toroidal-core PPT-squared composition for DOC channels (EN1), NPT bound entanglement witnesses across every dimension d ≥ 3 (EN2), PPT entanglement-cost trace monotonicity and three-qubit 2-extendibility monogamy F ≤ 3/4 (EN3), pure-ℚ level-1 NPA Tsirelson SOS B² ≤ 8 and threshold-mixing equivalence (EN4), and non-Markovianity plus GKSL Kossakowski physicality repair (EN5). Backed by 187 positive / 87 audited theorems (25 Challenge.lean pins, 0 Classical.choice, 5/5 Palomar kernels, 10/10 failing neg controls), 37/37 Z3 checks, 44/44 3-way golden parity, 0.2335 ms exact-ℚ verification vs 0.4135 ms Clarabel discovery, 96/96 GKSL repairs, 2/2 −1e-10 boundary cliffs caught, and 12/12 red-team blocks.
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_RATIONAL, Z3_SMT, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `25` axiom-pinned theorems (`25` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/entanglecert-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/entanglecert-frontier/blob/main/comparator.json)
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v`
+- **Related:** [`qldpc-frontier`](https://github.com/inSeas0n/qldpc-frontier), [`flagspeccert-frontier`](https://github.com/inSeas0n/flagspeccert-frontier), [`safebarrier-av`](https://github.com/inSeas0n/safebarrier-av), [`reltaylor-fp`](https://github.com/inSeas0n/reltaylor-fp)
+
+<details>
+<summary>BibTeX (entanglecert-frontier v1.0.0)</summary>
+
+```bibtex
+@software{endres2026entanglecert,
+  author       = {Jordan D. Endres},
+  title        = {EntangleCert: Proof-Carrying Quantum Entanglement, PPT-Squared Toroidal Cores, NPT Bound Entanglement in Every Dimension d >= 3, Extendibility Monogamy, Synchronous NPA Nonlocality, and GKSL Kossakowski Physicality},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25338157},
+  url          = {https://doi.org/10.5281/zenodo.25338157}
+}
+```
+
+</details>
+
+### [libcrux-codecert](https://github.com/inSeas0n/libcrux-codecert) (`v1.0.0` · `2026-12-20` · `math-crypto-numeric` · Flagship)
+
+**Version DOI:** [`10.5281/zenodo.25445364`](https://doi.org/10.5281/zenodo.25445364) · **Concept DOI:** [`10.5281/zenodo.25445363`](https://doi.org/10.5281/zenodo.25445363) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#libcrux-codecert](https://jordanendres.com/systems#libcrux-codecert)
+
+Real-code Pure-Init Lean 4.37.0 formal verification and BugInjection non-vacuity disproof suite targeting the deployed Rust post-quantum cryptography library cryspen/libcrux (libcrux-ml-kem v0.0.13, commit ba253df469, FIPS 203). Proves 38 positive soundness, bounds, and LWE noise-margin theorems (Barrett ±31625/±31626 overflow cliff, Montgomery exact identity, rational-sandwich constant-time Compress_d/Decompress_d, 128 ZETAS_TIMES_MONTGOMERY_R entries, 7-layer NTT bounds, 12-bit serialization bijection, FO constant-time selection, and incremental guards) alongside 9 BugInjection vulnerabilities with 13 machine-checked 0-sorry Lean disproofs (3 historical upstream reverts + 6 cryptographic/bounds mutants), 5 failing neg controls, 11/11 zero-unsafe Rust differential tests, 9/9 isolated TempDir CVE-reintroduction checks, 5/5 Palomar kernels across 36 Challenge.lean theorems, and a 3.42% Tier-1 human-audit trust boundary (0 unpatched live vulnerabilities).
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `36` axiom-pinned theorems (`2` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/libcrux-codecert/blob/main/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/libcrux-codecert/blob/main/comparator.json)
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 pytest tests/test_libcrux_codecert.py -v`
+- **Related:** [`zklut-frontier`](https://github.com/inSeas0n/zklut-frontier), [`bpfcert-frontier`](https://github.com/inSeas0n/bpfcert-frontier), [`ckks-slot-compiler`](https://github.com/inSeas0n/ckks-slot-compiler), [`simdcert-frontier`](https://github.com/inSeas0n/simdcert-frontier)
+
+<details>
+<summary>BibTeX (libcrux-codecert v1.0.0)</summary>
+
+```bibtex
+@software{endres2026libcruxcodecert,
+  author       = {Jordan D. Endres},
+  title        = {LibcruxCodeCert: Real-Code Formal Verification \\& Bug-Injection Disproof Suite for cryspen/libcrux ML-KEM},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25445364},
+  url          = {https://doi.org/10.5281/zenodo.25445364}
 }
 ```
 

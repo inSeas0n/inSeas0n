@@ -1,6 +1,6 @@
 {
   "schema": "inseason-github-constellation-v1",
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "owner": "inSeas0n",
   "author": {
     "name": "Jordan D. Endres",
@@ -27,14 +27,14 @@
     "profile_llms_txt_max_bytes": 8192
   },
   "palomarSummary": {
-    "palomarReadyRepos": 44,
-    "leanRepos": 45,
-    "totalRepos": 47,
-    "fiveKernelRepos": 43,
+    "palomarReadyRepos": 47,
+    "leanRepos": 48,
+    "totalRepos": 50,
+    "fiveKernelRepos": 46,
     "mathlibChallengeRepos": 1,
-    "challengeTheoremsPinned": 1300,
-    "zeroAxiomPins": 346,
-    "zeroChoicePins": 941,
+    "challengeTheoremsPinned": 1389,
+    "zeroAxiomPins": 353,
+    "zeroChoicePins": 996,
     "kernels": [
       "lean-kernel-challenge",
       "leanchecker-paranoid",
@@ -295,6 +295,26 @@
       "from": "statcert-frontier",
       "to": "fdrcert-frontier",
       "label": "study-design e-values & holdouts -> weighted BH, compound SL, ordered fallback, p-carving & TV-RIPr"
+    },
+    {
+      "from": "qldpc-frontier",
+      "to": "entanglecert-frontier",
+      "label": "quantum circuits & exact-Q certificates -> PPT-squared toroidal cores, NPT bound entanglement, NPA & GKSL"
+    },
+    {
+      "from": "spherical-codes-records",
+      "to": "finiteinfocert-frontier",
+      "label": "spherical packing geometry -> VURC Gaussian-MAC concentric shells, ORBGRAND & tensor Reed-Muller"
+    },
+    {
+      "from": "zklut-frontier",
+      "to": "libcrux-codecert",
+      "label": "post-quantum lattice crypto proofs -> real-code cryspen/libcrux ML-KEM verification & BugInjection disproofs"
+    },
+    {
+      "from": "bpfcert-frontier",
+      "to": "libcrux-codecert",
+      "label": "real-CVE formal audit & Palomar kernels -> 9/9 TempDir CVE-reintroduction & 3.42% trust boundary"
     }
   ],
   "repos": [
@@ -4188,9 +4208,255 @@
         "proofs/symbolic/verify_fdrcert_z3.py",
         "SHA256SUMS.txt"
       ]
+    },
+    {
+      "repo": "entanglecert-frontier",
+      "registryId": "entanglecert",
+      "title": "EntangleCert: Proof-Carrying Quantum Entanglement, PPT-Squared Toroidal Cores, NPT Bound Entanglement, Extendibility Monogamy, Synchronous NPA & GKSL Physicality",
+      "pillar": "formal",
+      "subtrack": "math-crypto-numeric",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_RATIONAL",
+        "Z3_SMT",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-17",
+      "tagline": "Proof-carrying quantum entanglement, PPT-squared toroidal cores, NPT bound entanglement, synchronous NPA & GKSL physicality certifier",
+      "headlineMetric": "187 Lean 4.37 (87 audited, 0 Choice) · 44/44 3-way · 96/96 GKSL · 37/37 Z3",
+      "licenses": [
+        "MIT",
+        "CC0-1.0",
+        "CC-BY-4.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/entanglecert-frontier",
+      "releaseUrl": "https://github.com/inSeas0n/entanglecert-frontier/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#entanglecert",
+      "versionDoi": "10.5281/zenodo.25338157",
+      "conceptDoi": "10.5281/zenodo.25338155",
+      "preprint": {
+        "slug": "entanglecert-frontier",
+        "pages": 7,
+        "page_url": "https://jordanendres.com/papers/entanglecert-frontier",
+        "pdf_url": "https://jordanendres.com/papers/entanglecert-frontier.pdf"
+      },
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "412e0f3d233459a30fcedaeca444c4938bc0eb98e5c11e0ec538ccf2295e03bc",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "lean/Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/entanglecert-frontier/blob/main/lean/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/entanglecert-frontier/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/entanglecert-frontier/blob/main/formalization.yaml",
+        "challengeTheoremCount": 25,
+        "zeroAxiomCount": 0,
+        "zeroChoiceCount": 25,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
+      "relatedRepos": [
+        "qldpc-frontier",
+        "flagspeccert-frontier",
+        "safebarrier-av",
+        "reltaylor-fp"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "quantum-entanglement",
+        "bound-entanglement",
+        "npa-hierarchy",
+        "gksl",
+        "z3",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/VerifyAxioms.lean",
+        "lean/Challenge.lean",
+        "src/entanglecert/",
+        "proofs/symbolic/verify_entangle_z3.py",
+        "paper/main.tex",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "finiteinfocert-frontier",
+      "registryId": "finiteinfocert",
+      "title": "FiniteInfoCert: Proof-Carrying Finite-Blocklength Meta-Converse, ORBGRAND, q-Edgeworth, VURC-MAC, and Tensor Reed-Muller Certifier",
+      "pillar": "geometry",
+      "subtrack": "packing-codes",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_RATIONAL",
+        "Z3_SMT",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-20",
+      "tagline": "Proof-carrying finite-blocklength meta-converse LP, ORBGRAND, q-Edgeworth, VURC Gaussian-MAC sphere-packing & tensor Reed-Muller certifier",
+      "headlineMetric": "162 Lean 4.37 (0 Choice) · 4.21× AVX-512F · 69/69 4-way · 34/34 Z3",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/finiteinfocert-frontier",
+      "releaseUrl": "https://github.com/inSeas0n/finiteinfocert-frontier/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#finiteinfocert",
+      "versionDoi": "10.5281/zenodo.25445362",
+      "conceptDoi": "10.5281/zenodo.25445361",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "5b196197afda23bc7edf498a51d9a1bac6049e858bb67af4459aa653aff932a9",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "lean/Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/finiteinfocert-frontier/blob/main/lean/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/finiteinfocert-frontier/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/finiteinfocert-frontier/blob/main/formalization.yaml",
+        "challengeTheoremCount": 28,
+        "zeroAxiomCount": 5,
+        "zeroChoiceCount": 28,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
+      "relatedRepos": [
+        "spherical-codes-records",
+        "lattice-quantizer-records",
+        "probe-codebook-frontier",
+        "fdrcert-frontier"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-geometry",
+        "lean4-verified",
+        "formal-verification",
+        "information-theory",
+        "orbgrand",
+        "reed-muller",
+        "sphere-packing",
+        "avx512",
+        "z3",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/VerifyAxioms.lean",
+        "lean/Challenge.lean",
+        "src/finiteinfocert/",
+        "csrc/",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "libcrux-codecert",
+      "registryId": "libcrux-codecert",
+      "title": "LibcruxCodeCert: Real-Code Formal Verification & Bug-Injection Disproof Suite for cryspen/libcrux ML-KEM",
+      "pillar": "formal",
+      "subtrack": "math-crypto-numeric",
+      "flagship": true,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-20",
+      "tagline": "Real-code Pure-Init Lean 4 formal verification & BugInjection disproof suite for deployed cryspen/libcrux ML-KEM (FIPS 203)",
+      "headlineMetric": "60 Lean 4.37 (36 Palomar, 5/5 kernels) · 9/9 BugInjection · 3.42% TCB",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/libcrux-codecert",
+      "releaseUrl": "https://github.com/inSeas0n/libcrux-codecert/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#libcrux-codecert",
+      "versionDoi": "10.5281/zenodo.25445364",
+      "conceptDoi": "10.5281/zenodo.25445363",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": null,
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 pytest tests/test_libcrux_codecert.py -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "e4d71bf18a918733bfb185db4c0739035273dbea4297c1540b76b3e01a2c9e81",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/libcrux-codecert/blob/main/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/libcrux-codecert/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/libcrux-codecert/blob/main/formalization.yaml",
+        "challengeTheoremCount": 36,
+        "zeroAxiomCount": 2,
+        "zeroChoiceCount": 2,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
+      "relatedRepos": [
+        "zklut-frontier",
+        "bpfcert-frontier",
+        "ckks-slot-compiler",
+        "simdcert-frontier"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "ml-kem",
+        "fips-203",
+        "post-quantum-cryptography",
+        "libcrux",
+        "rust",
+        "bug-injection",
+        "lean4"
+      ],
+      "keyPaths": [
+        "Challenge.lean",
+        "LibcruxCodeCert/Spec/SecuritySpec.lean",
+        "BugInjection/Proofs/",
+        "harness/tests/differential_and_bugs.rs",
+        "SECURITY.md",
+        "SHA256SUMS.txt"
+      ]
     }
   ],
-  "preprintCount": 46,
+  "preprintCount": 47,
   "siteRegistryJson": "https://jordanendres.com/registry.json",
   "llmsFullTxt": "https://raw.githubusercontent.com/inSeas0n/inSeas0n/main/llms-full.txt",
   "factsJson": "https://raw.githubusercontent.com/inSeas0n/inSeas0n/main/facts.json",
