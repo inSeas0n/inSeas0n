@@ -27,14 +27,14 @@
     "profile_llms_txt_max_bytes": 8192
   },
   "palomarSummary": {
-    "palomarReadyRepos": 49,
-    "leanRepos": 50,
-    "totalRepos": 52,
-    "fiveKernelRepos": 48,
+    "palomarReadyRepos": 52,
+    "leanRepos": 53,
+    "totalRepos": 55,
+    "fiveKernelRepos": 51,
     "mathlibChallengeRepos": 1,
-    "challengeTheoremsPinned": 1456,
-    "zeroAxiomPins": 379,
-    "zeroChoicePins": 1043,
+    "challengeTheoremsPinned": 1592,
+    "zeroAxiomPins": 483,
+    "zeroChoicePins": 1177,
     "kernels": [
       "lean-kernel-challenge",
       "leanchecker-paranoid",
@@ -4610,6 +4610,241 @@
         "dist/ConstellationCoreSingle.lean",
         "scripts/mine_constellation_canon.py",
         "tests/test_constellation_core.py",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "rustls-codecert",
+      "registryId": "rustls-codecert",
+      "title": "RustlsCodeCert: Real-Code Formal Verification & Bug-Injection Disproof Suite for rustls/rustls (v/0.23.49, RFC 9846 TLS 1.3)",
+      "pillar": "formal",
+      "subtrack": "systems-hardware-verifiers",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-20",
+      "tagline": "Pure-Init Lean 4.37 formal verification & 9-bug TLS 1.3 CVE/mutant disproof suite for rustls (0.62% Tier-1 TCB, 5/5 Palomar)",
+      "headlineMetric": "145 public Lean 4.37 (40 Palomar, 5/5 kernels) · 9/9 BugInjection · 0.62% TCB",
+      "licenses": [
+        "MIT"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/rustls-codecert",
+      "releaseUrl": "https://github.com/inSeas0n/rustls-codecert/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#rustls-codecert",
+      "versionDoi": "10.5281/zenodo.25451905",
+      "conceptDoi": "10.5281/zenodo.25451904",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 pytest tests/test_rustls_codecert.py -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "1a615ebd334caaab35e7ccf4989d2652f79b8f5e684b985f645627f426a011e4",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "lean/Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/rustls-codecert/blob/main/lean/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/rustls-codecert/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/rustls-codecert/blob/main/formalization.yaml",
+        "challengeTheoremCount": 40,
+        "zeroAxiomCount": 32,
+        "zeroChoiceCount": 38,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
+      "relatedRepos": [
+        "constellation-core",
+        "libcrux-codecert",
+        "wasmtime-codecert",
+        "hickory-codecert"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "rustls",
+        "tls13",
+        "rfc9846",
+        "rust",
+        "bug-injection",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/VerifyAxioms.lean",
+        "lean/BugInjection/",
+        "harness/Cargo.toml",
+        "scripts/trust_audit.py",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "hickory-codecert",
+      "registryId": "hickory-codecert",
+      "title": "HickoryCodeCert: Real-Code Formal Verification & Bug-Injection Disproof Suite for hickory-dns/hickory-dns (v0.26.4)",
+      "pillar": "formal",
+      "subtrack": "systems-hardware-verifiers",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-20",
+      "tagline": "Pure-Init Lean 4.37 formal verification & 9-bug DNS/DNSSEC CVE/mutant disproof suite for hickory-dns (3.84% Tier-1 TCB, 5/5 Palomar)",
+      "headlineMetric": "162 public Lean 4.37 (40 Palomar, 0 Choice, 5/5 kernels) · 9/9 BugInjection · 3.84% TCB",
+      "licenses": [
+        "MIT"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/hickory-codecert",
+      "releaseUrl": "https://github.com/inSeas0n/hickory-codecert/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#hickory-codecert",
+      "versionDoi": "10.5281/zenodo.25451907",
+      "conceptDoi": "10.5281/zenodo.25451906",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": null,
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 pytest tests/test_hickory_codecert.py -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "83472ed13df4a9dfb3b621a6b73789c1b65ef518b2b80b068961a4ff7589814b",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "lean/Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/hickory-codecert/blob/main/lean/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/hickory-codecert/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/hickory-codecert/blob/main/formalization.yaml",
+        "challengeTheoremCount": 40,
+        "zeroAxiomCount": 26,
+        "zeroChoiceCount": 40,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
+      "relatedRepos": [
+        "constellation-core",
+        "rustls-codecert",
+        "wasmtime-codecert",
+        "libp2p-codecert"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "hickory-dns",
+        "dns",
+        "dnssec",
+        "rust",
+        "bug-injection",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/BugInjection/",
+        "rust_harness/Cargo.toml",
+        "scripts/trust_audit.py",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "libp2p-codecert",
+      "registryId": "libp2p-codecert",
+      "title": "Libp2pCodeCert: Real-Code Formal Verification & Bug-Injection Disproof Suite for libp2p/rust-libp2p",
+      "pillar": "formal",
+      "subtrack": "systems-hardware-verifiers",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-20",
+      "tagline": "Pure-Init Lean 4.37 formal verification (0 Classical.choice) & 9-bug GossipSub/Rendezvous/QUIC disproof suite for rust-libp2p (5/5 Palomar)",
+      "headlineMetric": "186 public Lean 4.37 (56 Palomar, 0 Choice, 5/5 kernels) · 9/9 BugInjection · 1.22% TCB",
+      "licenses": [
+        "MIT"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/libp2p-codecert",
+      "releaseUrl": "https://github.com/inSeas0n/libp2p-codecert/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#libp2p-codecert",
+      "versionDoi": "10.5281/zenodo.25451911",
+      "conceptDoi": "10.5281/zenodo.25451910",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": null,
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 pytest tests/test_libp2p_codecert.py -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "58aef705b31538afe8369b9fdbddece6638e28c6a33e543b8df1c7ea9d272d2d",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "lean/Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/libp2p-codecert/blob/main/lean/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/libp2p-codecert/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/libp2p-codecert/blob/main/formalization.yaml",
+        "challengeTheoremCount": 56,
+        "zeroAxiomCount": 46,
+        "zeroChoiceCount": 56,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
+      "relatedRepos": [
+        "constellation-core",
+        "rustls-codecert",
+        "hickory-codecert",
+        "wasmtime-codecert"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "libp2p",
+        "gossipsub",
+        "quic",
+        "rust",
+        "bug-injection",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/BugInjection/",
+        "harness/Cargo.toml",
+        "scripts/trust_audit.py",
         "SHA256SUMS.txt"
       ]
     }

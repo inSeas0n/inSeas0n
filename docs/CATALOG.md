@@ -1,8 +1,8 @@
-# @inSeas0n Full Research Catalog (52 Archived Repositories)
+# @inSeas0n Full Research Catalog (55 Archived Repositories)
 
 Offloaded L2 reference companion to [`../README.md`](../README.md). Machine-readable index: [`../llms.txt`](../llms.txt) · [`../llms-full.txt`](../llms-full.txt) · [`../catalog.json`](../catalog.json).
 
-> **Palomar Multi-Kernel Audit Rollup:** **49/50** Lean repos (`48 × 5/5` paranoid kernels + `1` Mathlib4 challenge) · **1,456** axiom-pinned `Challenge.lean` theorems (`379` zero-axiom, `1,043` zero-choice).
+> **Palomar Multi-Kernel Audit Rollup:** **52/53** Lean repos (`51 × 5/5` paranoid kernels + `1` Mathlib4 challenge) · **1,592** axiom-pinned `Challenge.lean` theorems (`483` zero-axiom, `1,177` zero-choice).
 
 ## Cross-Repo Lineage
 
@@ -1566,6 +1566,93 @@ Real-code Pure-Init Lean 4.37.0 formal verification and BugInjection non-vacuity
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.25448873},
   url          = {https://doi.org/10.5281/zenodo.25448873}
+}
+```
+
+</details>
+
+### [rustls-codecert](https://github.com/inSeas0n/rustls-codecert) (`v1.0.0` · `2026-12-20` · `systems-hardware-verifiers`)
+
+**Version DOI:** [`10.5281/zenodo.25451905`](https://doi.org/10.5281/zenodo.25451905) · **Concept DOI:** [`10.5281/zenodo.25451904`](https://doi.org/10.5281/zenodo.25451904) · **Licenses:** `MIT` · **Showcase:** [/systems#rustls-codecert](https://jordanendres.com/systems#rustls-codecert)
+
+Real-code Pure-Init Lean 4.37.0 formal verification and BugInjection non-vacuity disproof suite targeting deployed rustls/rustls (v/0.23.49, RFC 9846 TLS 1.3). First production consumer of bit-exact vendored ConstellationCoreSingle.lean, formalizing 5 RFC 9846 pillars (record epoch monotonicity, PQ hybrid kx_hint & ECH rejection isolation, pre-auth Brotli window cap & complete_io termination, session-secret Debug non-interference, and AEAD sequence pre-checks + post-HRR / 0-RTT guards) across 47 Pure-Init Lean modules (145 public / 166 positive theorems, 40 curated Challenge.lean pins passing 5/5 Palomar kernels), paired with 9/9 BugInjection disproofs (H1–H6 historical GHSAs + M1–M3 mutants, 9/9 PASS_BUG_CAUGHT in isolated TempDir Rust runs), 64/64 zero-unsafe Rust golden vectors, 10/10 failing neg controls, and a 0.6176% project-owned Tier-1 TCB (0 unpatched live defects).
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `40` axiom-pinned theorems (`38` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/rustls-codecert/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/rustls-codecert/blob/main/comparator.json)
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 pytest tests/test_rustls_codecert.py -v`
+- **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`libcrux-codecert`](https://github.com/inSeas0n/libcrux-codecert), [`wasmtime-codecert`](https://github.com/inSeas0n/wasmtime-codecert), [`hickory-codecert`](https://github.com/inSeas0n/hickory-codecert)
+
+<details>
+<summary>BibTeX (rustls-codecert v1.0.0)</summary>
+
+```bibtex
+@software{endres2026rustlscodecert,
+  author       = {Jordan D. Endres},
+  title        = {RustlsCodeCert: Real-Code Formal Verification \\& Bug-Injection Disproof Suite for rustls/rustls (v/0.23.49, RFC 9846 TLS 1.3)},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25451905},
+  url          = {https://doi.org/10.5281/zenodo.25451905}
+}
+```
+
+</details>
+
+### [hickory-codecert](https://github.com/inSeas0n/hickory-codecert) (`v1.0.0` · `2026-12-20` · `systems-hardware-verifiers`)
+
+**Version DOI:** [`10.5281/zenodo.25451907`](https://doi.org/10.5281/zenodo.25451907) · **Concept DOI:** [`10.5281/zenodo.25451906`](https://doi.org/10.5281/zenodo.25451906) · **Licenses:** `MIT` · **Showcase:** [/systems#hickory-codecert](https://jordanendres.com/systems#hickory-codecert)
+
+Constructive Pure-Init Lean 4.37.0 (0 Classical.choice) real-code formal verification and BugInjection non-vacuity disproof suite targeting deployed hickory-dns/hickory-dns (v0.26.4 across hickory-proto, hickory-net, and hickory-resolver). Vendors bit-exact ConstellationCoreSingle.lean to formalize 9 DNS/DNSSEC security invariants (RFC 1035/4035/6891/9460 compression-pointer termination, TSIG/SVCB bounds, bailiwick & cache poisoning guards, and DNSSEC validation cache) across 17 Pure-Init Lean modules (162 public / 188 positive theorems, 40 curated Challenge.lean pins strictly <= {propext} passing 5/5 Palomar kernels), paired with 9/9 BugInjection disproofs (H1–H6 2026 GHSAs + M1–M3 mutants, 9/9 PASS_BUG_CAUGHT in isolated TempDir Rust runs), 48/48 zero-unsafe Rust golden vectors, 10/10 failing neg controls, and a 3.8373% project-owned Tier-1 TCB (0 unpatched live defects).
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `40` axiom-pinned theorems (`40` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/hickory-codecert/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/hickory-codecert/blob/main/comparator.json)
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 pytest tests/test_hickory_codecert.py -v`
+- **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`rustls-codecert`](https://github.com/inSeas0n/rustls-codecert), [`wasmtime-codecert`](https://github.com/inSeas0n/wasmtime-codecert), [`libp2p-codecert`](https://github.com/inSeas0n/libp2p-codecert)
+
+<details>
+<summary>BibTeX (hickory-codecert v1.0.0)</summary>
+
+```bibtex
+@software{endres2026hickorycodecert,
+  author       = {Jordan D. Endres},
+  title        = {HickoryCodeCert: Real-Code Formal Verification \\& Bug-Injection Disproof Suite for hickory-dns/hickory-dns (v0.26.4)},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25451907},
+  url          = {https://doi.org/10.5281/zenodo.25451907}
+}
+```
+
+</details>
+
+### [libp2p-codecert](https://github.com/inSeas0n/libp2p-codecert) (`v1.0.0` · `2026-12-20` · `systems-hardware-verifiers`)
+
+**Version DOI:** [`10.5281/zenodo.25451911`](https://doi.org/10.5281/zenodo.25451911) · **Concept DOI:** [`10.5281/zenodo.25451910`](https://doi.org/10.5281/zenodo.25451910) · **Licenses:** `MIT` · **Showcase:** [/systems#libp2p-codecert](https://jordanendres.com/systems#libp2p-codecert)
+
+Constructive Pure-Init Lean 4.37.0 (0 Classical.choice, axioms <= {propext}) real-code formal verification and BugInjection non-vacuity disproof suite targeting deployed libp2p/rust-libp2p (libp2p-gossipsub v0.51.0 + libp2p-rendezvous v0.19.0 + libp2p-quic v0.15.0 / libp2p-tls v0.8.0). Vendors bit-exact ConstellationCoreSingle.lean to formalize 9 P2P networking invariants across 22 positive Lean modules (186 public / 200 positive theorems, 56 curated Challenge.lean pins passing 5/5 Palomar kernels), paired with 9/9 BugInjection disproofs (L1–L7 2026 HIGH GHSAs + M1–M2 late-2026 fixes, 9/9 PASS_BUG_CAUGHT in isolated TempDir Rust runs), 105,000/105,000 zero-unsafe Rust-vs-Lean differential vectors (0 mismatches), 12/12 failing neg controls, and a 1.2241% project-owned Tier-1 TCB (0 unpatched live defects).
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `56` axiom-pinned theorems (`56` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/libp2p-codecert/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/libp2p-codecert/blob/main/comparator.json)
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 pytest tests/test_libp2p_codecert.py -v`
+- **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`rustls-codecert`](https://github.com/inSeas0n/rustls-codecert), [`hickory-codecert`](https://github.com/inSeas0n/hickory-codecert), [`wasmtime-codecert`](https://github.com/inSeas0n/wasmtime-codecert)
+
+<details>
+<summary>BibTeX (libp2p-codecert v1.0.0)</summary>
+
+```bibtex
+@software{endres2026libp2pcodecert,
+  author       = {Jordan D. Endres},
+  title        = {Libp2pCodeCert: Real-Code Formal Verification \\& Bug-Injection Disproof Suite for libp2p/rust-libp2p},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25451911},
+  url          = {https://doi.org/10.5281/zenodo.25451911}
 }
 ```
 
