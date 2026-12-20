@@ -4,12 +4,10 @@
   <defs>
     <linearGradient id="prof-hero-dark-crown" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#4C96FF"/>
-      <stop offset="20%" stop-color="#A8A7FF"/>
-      <stop offset="44%" stop-color="#FF62A1"/>
-      <stop offset="58%" stop-color="#FF595E"/>
-      <stop offset="76%" stop-color="#FFD22E"/>
-      <stop offset="90%" stop-color="#1CD173"/>
-      <stop offset="100%" stop-color="#79C7FF"/>
+      <stop offset="34%" stop-color="#19C375"/>
+      <stop offset="64%" stop-color="#FFD74D"/>
+      <stop offset="84%" stop-color="#FA4D40"/>
+      <stop offset="100%" stop-color="#8B7BFF"/>
     </linearGradient>
     <clipPath id="prof-hero-dark-card-clip">
       <rect x="8" y="8" width="884" height="480" rx="20"/>
@@ -22,45 +20,74 @@
     <clipPath id="prof-hero-dark-emb-disc">
       <circle cx="512" cy="512" r="510"/>
     </clipPath>
-    <radialGradient id="prof-hero-dark-emb-je-av-bg" cx="38%" cy="32%" r="72%">
-      <stop offset="0%" stop-color="#15263E"/>
-      <stop offset="58%" stop-color="#0B1424"/>
-      <stop offset="100%" stop-color="#060A12"/>
+    <radialGradient id="prof-hero-dark-emb-gh-av-vault" cx="34%" cy="26%" r="76%">
+      <stop offset="0%" stop-color="#1E2536"/>
+      <stop offset="44%" stop-color="#11151F"/>
+      <stop offset="80%" stop-color="#0A0D14"/>
+      <stop offset="100%" stop-color="#05070C"/>
     </radialGradient>
-    <radialGradient id="prof-hero-dark-emb-je-av-sphere" cx="35%" cy="28%" r="72%">
-      <stop offset="0%" stop-color="#3085FF" stop-opacity="0.16"/>
-      <stop offset="56%" stop-color="#0F1C33" stop-opacity="0.24"/>
-      <stop offset="100%" stop-color="#060A12" stop-opacity="0.44"/>
+    <radialGradient id="prof-hero-dark-emb-gh-av-sheen" cx="28%" cy="18%" r="58%">
+      <stop offset="0%" stop-color="#4285F4" stop-opacity="0.14"/>
+      <stop offset="56%" stop-color="#2980FF" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#2980FF" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="prof-hero-dark-emb-je-av-cone-body" x1="512.0" y1="512.0" x2="709.7" y2="334.0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#1CD173" stop-opacity="0.44"/>
-      <stop offset="48%" stop-color="#3085FF" stop-opacity="0.38"/>
-      <stop offset="100%" stop-color="#7472FE" stop-opacity="0.30"/>
+    <linearGradient id="prof-hero-dark-emb-gh-av-rim" x1="120" y1="60" x2="900" y2="960" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E4EEFF" stop-opacity="0.54"/>
+      <stop offset="34%" stop-color="#82B2FF" stop-opacity="0.30"/>
+      <stop offset="68%" stop-color="#4A6696" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#9A72EC" stop-opacity="0.38"/>
     </linearGradient>
-    <linearGradient id="prof-hero-dark-emb-je-av-cap-fill" x1="611.5" y1="243.8" x2="789.1" y2="441.1" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#6FE8B0" stop-opacity="0.42"/>
-      <stop offset="52%" stop-color="#4C96FF" stop-opacity="0.30"/>
-      <stop offset="100%" stop-color="#A8A7FF" stop-opacity="0.28"/>
+    <linearGradient id="prof-hero-dark-emb-gh-av-guide" x1="140" y1="880" x2="880" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#17C376" stop-opacity="0.14"/>
+      <stop offset="48%" stop-color="#4285F4" stop-opacity="0.10"/>
+      <stop offset="80%" stop-color="#FBBC04" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FA4D40" stop-opacity="0.15"/>
     </linearGradient>
-    <linearGradient id="prof-hero-dark-emb-je-av-gen" x1="512.0" y1="512.0" x2="709.7" y2="334.0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#6FE8B0"/>
-      <stop offset="55%" stop-color="#79C7FF"/>
-      <stop offset="100%" stop-color="#A8A7FF"/>
+    <clipPath id="prof-hero-dark-emb-gh-av-mark-clip">
+      <path d="M 24.5 74.5 C 19.6 82.8 21.0 104.5 32.4 126.4 C 46.4 153.4 77.2 167.2 111.2 163.0 C 135.2 160.1 154.6 146.8 160.8 134.8 C 164.4 127.6 156.2 119.6 146.2 125.0 C 132.4 132.5 116.5 141.2 99.0 140.1 C 73.6 138.6 54.2 120.8 47.6 96.8 C 44.7 86.2 44.0 75.4 37.3 70.8 C 32.4 67.5 27.3 69.8 24.5 74.5 Z"/>
+      <path d="M 71.5 104.8 C 66.8 99.0 75.2 76.6 92.8 50.4 C 106.5 29.8 126.8 20.0 142.8 24.8 C 157.8 29.3 161.4 46.8 150.2 65.8 C 137.6 87.4 111.4 101.8 89.2 107.4 C 78.8 110.0 74.4 108.2 71.5 104.8 Z"/>
+    </clipPath>
+    <linearGradient id="prof-hero-dark-emb-gh-av-mark-blue" x1="82" y1="98" x2="170" y2="164" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2980FF"/>
+      <stop offset="52%" stop-color="#338FFF"/>
+      <stop offset="100%" stop-color="#42A5FF"/>
     </linearGradient>
-    <linearGradient id="prof-hero-dark-emb-je-av-cap-rim" x1="611.5" y1="243.8" x2="789.1" y2="441.1" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#6FE8B0"/>
-      <stop offset="50%" stop-color="#79C7FF"/>
-      <stop offset="100%" stop-color="#A8A7FF"/>
-    </linearGradient>
-    <linearGradient id="prof-hero-dark-emb-je-av-ray-back" x1="512.0" y1="512.0" x2="250.4" y2="747.5" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#79C7FF" stop-opacity="0.88"/>
-      <stop offset="100%" stop-color="#A8A7FF" stop-opacity="0.92"/>
-    </linearGradient>
-    <linearGradient id="prof-hero-dark-emb-je-av-ray-fwd" x1="709.7" y1="334.0" x2="804.8" y2="248.4" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="45%" stop-color="#FFE074"/>
-      <stop offset="100%" stop-color="#FFD22E"/>
-    </linearGradient>
+    <radialGradient id="prof-hero-dark-emb-gh-av-mark-green" cx="26" cy="136" r="65" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#17C376" stop-opacity="1"/>
+      <stop offset="38%" stop-color="#1AC284" stop-opacity="0.98"/>
+      <stop offset="60%" stop-color="#1FBCA8" stop-opacity="0.80"/>
+      <stop offset="78%" stop-color="#22B0DA" stop-opacity="0.44"/>
+      <stop offset="91%" stop-color="#289BF4" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#2980FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="prof-hero-dark-emb-gh-av-mark-red" cx="132" cy="22" r="76" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FA4D40" stop-opacity="1"/>
+      <stop offset="38%" stop-color="#F8544E" stop-opacity="0.97"/>
+      <stop offset="60%" stop-color="#EB5776" stop-opacity="0.78"/>
+      <stop offset="78%" stop-color="#9A72EC" stop-opacity="0.42"/>
+      <stop offset="91%" stop-color="#5882FC" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#338FFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="prof-hero-dark-emb-gh-av-mark-lime" cx="27" cy="84" r="39" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#69C82E" stop-opacity="1"/>
+      <stop offset="44%" stop-color="#4BC342" stop-opacity="0.96"/>
+      <stop offset="68%" stop-color="#28BE62" stop-opacity="0.68"/>
+      <stop offset="86%" stop-color="#19BE78" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#17C376" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="prof-hero-dark-emb-gh-av-mark-gold" cx="105" cy="34" r="27" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F4AE10" stop-opacity="1"/>
+      <stop offset="38%" stop-color="#F39A16" stop-opacity="0.94"/>
+      <stop offset="64%" stop-color="#F37E20" stop-opacity="0.60"/>
+      <stop offset="84%" stop-color="#F5622E" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FA4D40" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="prof-hero-dark-emb-gh-av-mark-boost" cx="128" cy="134" r="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2980FF" stop-opacity="0.96"/>
+      <stop offset="44%" stop-color="#2F88FF" stop-opacity="0.72"/>
+      <stop offset="74%" stop-color="#338FFF" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#338FFF" stop-opacity="0"/>
+    </radialGradient>
   </defs>
   <rect x="8" y="8" width="884" height="480" rx="20" fill="#141619" stroke="#2C313C" stroke-width="1.2"/>
   <g clip-path="url(#prof-hero-dark-card-clip)">
@@ -69,67 +96,21 @@
   </g>
   <g transform="translate(38.0,44.0) scale(0.12891)">
     <g clip-path="url(#prof-hero-dark-emb-disc)">
-  <rect width="1024" height="1024" fill="#060A12"/>
-  <circle cx="512.0" cy="512.0" r="502.0" fill="url(#prof-hero-dark-emb-je-av-bg)" stroke="#2E5A88" stroke-width="16"/>
-  <circle cx="512.0" cy="512.0" r="438.0" fill="none" stroke="#8EBCFF" stroke-width="5.5" stroke-dasharray="22 16" opacity="0.34"/>
-  <circle cx="512.0" cy="512.0" r="352.0" fill="url(#prof-hero-dark-emb-je-av-sphere)" stroke="#6E94CC" stroke-width="8.0" opacity="0.54"/>
-  <ellipse cx="512.0" cy="512.0" rx="352.0" ry="105.6" transform="rotate(-16 512.0 512.0)" fill="none" stroke="#79C7FF" stroke-width="6.0" opacity="0.34"/>
-  <ellipse cx="512.0" cy="512.0" rx="109.1" ry="352.0" transform="rotate(-18 512.0 512.0)" fill="none" stroke="#79C7FF" stroke-width="5.5" opacity="0.28"/>
-  <ellipse cx="512.0" cy="512.0" rx="352.0" ry="119.7" transform="rotate(30 512.0 512.0)" fill="none" stroke="#6FE8B0" stroke-width="5.0" stroke-dasharray="16 12" opacity="0.30"/>
-  <polygon points="341.3,610.6 177.3,595.5 225.4,332.9" fill="#1CD173" fill-opacity="0.08" stroke="#6FE8B0" stroke-width="4.0" stroke-opacity="0.32"/>
-  <line x1="825.3" y1="638.6" x2="652.3" y2="827.1" stroke="#4C96FF" stroke-width="5.0" opacity="0.34"/>
-  <line x1="652.3" y1="827.1" x2="385.4" y2="825.3" stroke="#4C96FF" stroke-width="5.0" opacity="0.34"/>
-  <line x1="385.4" y1="825.3" x2="177.3" y2="595.5" stroke="#4C96FF" stroke-width="5.0" opacity="0.34"/>
-  <line x1="177.3" y1="595.5" x2="225.4" y2="332.9" stroke="#4C96FF" stroke-width="5.0" opacity="0.34"/>
-  <line x1="225.4" y1="332.9" x2="428.5" y2="177.3" stroke="#4C96FF" stroke-width="5.0" opacity="0.34"/>
-  <line x1="341.3" y1="610.6" x2="385.4" y2="825.3" stroke="#79C7FF" stroke-width="4.2" opacity="0.28"/>
-  <line x1="341.3" y1="610.6" x2="177.3" y2="595.5" stroke="#79C7FF" stroke-width="4.2" opacity="0.28"/>
-  <line x1="341.3" y1="610.6" x2="225.4" y2="332.9" stroke="#79C7FF" stroke-width="4.2" opacity="0.28"/>
-  <line x1="400.3" y1="358.2" x2="225.4" y2="332.9" stroke="#79C7FF" stroke-width="4.2" opacity="0.28"/>
-  <line x1="400.3" y1="358.2" x2="428.5" y2="177.3" stroke="#79C7FF" stroke-width="4.2" opacity="0.28"/>
-  <line x1="564.4" y1="694.7" x2="825.3" y2="638.6" stroke="#79C7FF" stroke-width="4.2" opacity="0.28"/>
-  <line x1="564.4" y1="694.7" x2="652.3" y2="827.1" stroke="#79C7FF" stroke-width="4.2" opacity="0.28"/>
-  <line x1="564.4" y1="694.7" x2="385.4" y2="825.3" stroke="#79C7FF" stroke-width="4.2" opacity="0.28"/>
-  <line x1="341.3" y1="610.6" x2="400.3" y2="358.2" stroke="#79C7FF" stroke-width="4.2" opacity="0.28"/>
-  <line x1="341.3" y1="610.6" x2="564.4" y2="694.7" stroke="#79C7FF" stroke-width="4.2" opacity="0.28"/>
-  <line x1="512.0" y1="512.0" x2="341.3" y2="610.6" stroke="#1CD173" stroke-width="3.6" stroke-dasharray="12 10" opacity="0.26"/>
-  <line x1="512.0" y1="512.0" x2="400.3" y2="358.2" stroke="#79C7FF" stroke-width="3.6" stroke-dasharray="12 10" opacity="0.26"/>
-  <line x1="512.0" y1="512.0" x2="564.4" y2="694.7" stroke="#A8A7FF" stroke-width="3.6" stroke-dasharray="12 10" opacity="0.26"/>
-  <line x1="250.4" y1="747.5" x2="512.0" y2="512.0" stroke="url(#prof-hero-dark-emb-je-av-ray-back)" stroke-width="10.0" stroke-linecap="round"/>
-  <circle cx="250.4" cy="747.5" r="30.0" fill="#A8A7FF" fill-opacity="0.16" stroke="#A8A7FF" stroke-width="3.2" stroke-opacity="0.55"/>
-  <circle cx="250.4" cy="747.5" r="14.5" fill="#A8A7FF"/>
-  <path d="M 512.00 512.00 L 611.47 243.84 A 58.00 136.00 -42.00 1 1 789.09 441.11 Z" fill="url(#prof-hero-dark-emb-je-av-cone-body)"/>
-  <line x1="512.0" y1="512.0" x2="709.7" y2="334.0" stroke="#FFFFFF" stroke-width="8.0" stroke-linecap="round" opacity="0.88"/>
-  <ellipse cx="709.68" cy="334.01" rx="58.00" ry="136.00" transform="rotate(-42.00 709.68 334.01)" fill="url(#prof-hero-dark-emb-je-av-cap-fill)" stroke="url(#prof-hero-dark-emb-je-av-cap-rim)" stroke-width="10.0"/>
-  <line x1="512.00" y1="512.00" x2="611.47" y2="243.84" stroke="url(#prof-hero-dark-emb-je-av-gen)" stroke-width="10.0" stroke-linecap="round"/>
-  <line x1="512.00" y1="512.00" x2="789.09" y2="441.11" stroke="url(#prof-hero-dark-emb-je-av-gen)" stroke-width="10.0" stroke-linecap="round"/>
-  <path d="M 563.47 373.24 A 148.00 148.00 0 0 1 655.38 475.32" fill="none" stroke="#1CD173" stroke-width="10.5" stroke-linecap="round"/>
-  <circle cx="621.99" cy="412.97" r="16.5" fill="#1CD173"/>
-  <circle cx="621.99" cy="412.97" r="7.5" fill="#FFFFFF"/>
-  <line x1="709.7" y1="334.0" x2="804.8" y2="248.4" stroke="url(#prof-hero-dark-emb-je-av-ray-fwd)" stroke-width="11.5" stroke-linecap="round"/>
-  <circle cx="709.7" cy="334.0" r="18.0" fill="#FFD22E" stroke="#FFFFFF" stroke-width="6.0"/>
-  <circle cx="804.8" cy="248.4" r="30.0" fill="#FFD22E" fill-opacity="0.18" stroke="#FFD22E" stroke-width="3.2" stroke-opacity="0.58"/>
-  <circle cx="804.8" cy="248.4" r="15.0" fill="#FFD22E"/>
-  <circle cx="825.3" cy="638.6" r="31.2" fill="#1CD173" fill-opacity="0.14" stroke="#1CD173" stroke-width="3.0" stroke-opacity="0.45"/>
-  <circle cx="825.3" cy="638.6" r="14.5" fill="#1CD173"/>
-  <circle cx="652.3" cy="827.1" r="27.9" fill="#79C7FF" fill-opacity="0.14" stroke="#79C7FF" stroke-width="3.0" stroke-opacity="0.45"/>
-  <circle cx="652.3" cy="827.1" r="13.0" fill="#79C7FF"/>
-  <circle cx="385.4" cy="825.3" r="30.1" fill="#FFD22E" fill-opacity="0.14" stroke="#FFD22E" stroke-width="3.0" stroke-opacity="0.45"/>
-  <circle cx="385.4" cy="825.3" r="14.0" fill="#FFD22E"/>
-  <circle cx="177.3" cy="595.5" r="29.0" fill="#79C7FF" fill-opacity="0.14" stroke="#79C7FF" stroke-width="3.0" stroke-opacity="0.45"/>
-  <circle cx="177.3" cy="595.5" r="13.5" fill="#79C7FF"/>
-  <circle cx="225.4" cy="332.9" r="31.2" fill="#1CD173" fill-opacity="0.14" stroke="#1CD173" stroke-width="3.0" stroke-opacity="0.45"/>
-  <circle cx="225.4" cy="332.9" r="14.5" fill="#1CD173"/>
-  <circle cx="428.5" cy="177.3" r="29.0" fill="#A8A7FF" fill-opacity="0.14" stroke="#A8A7FF" stroke-width="3.0" stroke-opacity="0.45"/>
-  <circle cx="428.5" cy="177.3" r="13.5" fill="#A8A7FF"/>
-  <circle cx="341.3" cy="610.6" r="24.7" fill="#1CD173" fill-opacity="0.14" stroke="#1CD173" stroke-width="3.0" stroke-opacity="0.45"/>
-  <circle cx="341.3" cy="610.6" r="11.5" fill="#1CD173"/>
-  <circle cx="400.3" cy="358.2" r="24.7" fill="#79C7FF" fill-opacity="0.14" stroke="#79C7FF" stroke-width="3.0" stroke-opacity="0.45"/>
-  <circle cx="400.3" cy="358.2" r="11.5" fill="#79C7FF"/>
-  <circle cx="564.4" cy="694.7" r="23.6" fill="#A8A7FF" fill-opacity="0.14" stroke="#A8A7FF" stroke-width="3.0" stroke-opacity="0.45"/>
-  <circle cx="564.4" cy="694.7" r="11.0" fill="#A8A7FF"/>
-  <circle cx="512.0" cy="512.0" r="36.0" fill="#1CD173" fill-opacity="0.20" stroke="#6FE8B0" stroke-width="4.0" stroke-opacity="0.65"/>
-  <circle cx="512.0" cy="512.0" r="20.0" fill="#FFFFFF"/>
+  <rect width="1024" height="1024" fill="#06080D"/>
+  <circle cx="512" cy="512" r="512" fill="url(#prof-hero-dark-emb-gh-av-vault)"/>
+  <circle cx="512" cy="512" r="512" fill="url(#prof-hero-dark-emb-gh-av-sheen)"/>
+  <circle cx="512" cy="512" r="426" fill="none" stroke="url(#prof-hero-dark-emb-gh-av-guide)" stroke-width="3"/>
+  <circle cx="512" cy="512" r="505" fill="none" stroke="url(#prof-hero-dark-emb-gh-av-rim)" stroke-width="11"/>
+  <g transform="translate(512 512) scale(4.86) translate(-92.0 -93.0)">
+    <g clip-path="url(#prof-hero-dark-emb-gh-av-mark-clip)">
+      <rect x="0" y="0" width="192" height="192" fill="url(#prof-hero-dark-emb-gh-av-mark-blue)"/>
+      <rect x="0" y="0" width="192" height="192" fill="url(#prof-hero-dark-emb-gh-av-mark-green)"/>
+      <rect x="0" y="0" width="192" height="192" fill="url(#prof-hero-dark-emb-gh-av-mark-red)"/>
+      <rect x="0" y="0" width="192" height="192" fill="url(#prof-hero-dark-emb-gh-av-mark-lime)"/>
+      <rect x="0" y="0" width="192" height="192" fill="url(#prof-hero-dark-emb-gh-av-mark-gold)"/>
+      <rect x="0" y="0" width="192" height="192" fill="url(#prof-hero-dark-emb-gh-av-mark-boost)"/>
+    </g>
+  </g>
     </g>
   </g>
   <g transform="translate(208.0,50.0)">
