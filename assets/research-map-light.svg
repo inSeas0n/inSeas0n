@@ -3,13 +3,11 @@
   <desc id="prof-map-light-d">Three-pillar Flagship and 8-Sub-Track rollup lineage map linking 52 public repositories across Discrete Geometry, Bare-Metal SIMD/CUDA &amp; ML Systems, and Formal Verification, Synthesis &amp; Local Tools.</desc>
   <defs>
     <linearGradient id="prof-map-light-crown" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#3085FF"/>
-      <stop offset="20%" stop-color="#81A2FD"/>
-      <stop offset="44%" stop-color="#FE53A0"/>
-      <stop offset="58%" stop-color="#FC413F"/>
-      <stop offset="76%" stop-color="#FDC701"/>
-      <stop offset="90%" stop-color="#01AD57"/>
-      <stop offset="100%" stop-color="#3CC5E9"/>
+      <stop offset="0%" stop-color="#2980FF"/>
+      <stop offset="34%" stop-color="#17C376"/>
+      <stop offset="64%" stop-color="#FBBC04"/>
+      <stop offset="84%" stop-color="#FA4D40"/>
+      <stop offset="100%" stop-color="#9A72EC"/>
     </linearGradient>
     <clipPath id="prof-map-light-card-clip">
       <rect x="8" y="8" width="884" height="1104" rx="20"/>
@@ -118,7 +116,7 @@
     <rect x="0" y="0" width="400" height="66" rx="11" fill="#FFFFFF" stroke="#E3E7EE" stroke-width="1"/>
     <rect x="10" y="12" width="4" height="42" rx="2" fill="#3085FF"/>
     <text x="24" y="27" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#181A1D">SphereLUT</text>
-    <text x="24" y="49" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.2" font-weight="500" fill="#47505E">v2.1.0 · 384.7 Tools · 26 Lean</text>
+    <text x="24" y="49" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.2" font-weight="500" fill="#47505E">v2.2.0 · 14B/7B Tools · 32 Lean</text>
   </g>
   <g transform="translate(456,584)">
     <rect x="0" y="0" width="400" height="66" rx="11" fill="#FFFFFF" stroke="#E3E7EE" stroke-width="1"/>

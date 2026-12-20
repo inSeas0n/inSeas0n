@@ -436,30 +436,30 @@ Unified norm-2 Gaussian similarity S_d for exact-integer Nested Voronoi quantiza
 
 </details>
 
-### [SphereLUT](https://github.com/inSeas0n/SphereLUT) (`v2.1.0` · `2026-12-16` · `llm-runtime-inference` · Flagship)
+### [SphereLUT](https://github.com/inSeas0n/SphereLUT) (`v2.2.0` · `2026-12-20` · `llm-runtime-inference` · Flagship)
 
-**Version DOI:** [`10.5281/zenodo.25315005`](https://doi.org/10.5281/zenodo.25315005) · **Concept DOI:** [`10.5281/zenodo.25168960`](https://doi.org/10.5281/zenodo.25168960) · **Licenses:** `MIT OR Apache-2.0` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/spherelut](https://jordanendres.com/spherelut) · **Preprint:** [8 pp PDF](https://jordanendres.com/papers/spherelut.pdf) · **HuggingFace:** [Checkpoints](https://huggingface.co/jdendres93/SphereLUT-Qwen2.5-Instruct)
+**Version DOI:** [`10.5281/zenodo.25451108`](https://doi.org/10.5281/zenodo.25451108) · **Concept DOI:** [`10.5281/zenodo.25168960`](https://doi.org/10.5281/zenodo.25168960) · **Licenses:** `MIT OR Apache-2.0` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/spherelut](https://jordanendres.com/spherelut) · **Preprint:** [10 pp PDF](https://jordanendres.com/papers/spherelut.pdf) · **HuggingFace:** [Checkpoints](https://huggingface.co/jdendres93/SphereLUT-Qwen3)
 
-Dequantization-free lattice-native LLM architecture, LDLQ-anchored Sparse-Logit Group STE QAT, and standalone zero-Python, zero-dependency C++20 runtime (dynamic NVRTC sm_89 CUDA LUT decode + fused WMMA prefill + 16-split kvhist20 FlashDecoding + Zen 5 AVX-512 + built-in Qwen2.5 BPE/ChatML/OpenAI HTTP server + x86 SHA-NI). Extending v2.0.0 SpecGrammarLUT (260.83 tok/s base JSON, 3.12x–3.64x llama.cpp) to instruction-following agents, v2.1.0 pairs Qwen2.5-7B-Instruct 5x K(4) (2.56 bpd, 0-mul) with a distilled 0.6977 GiB Qwen2.5-0.5B-Instruct 8x K(4) draft (<=4.50 GiB VRAM), OpenAI tools/tool_choice/parallel_tool_calls, multi-turn role:tool, --stop sequences, opt-in zero-VRAM single-slot LCP --prefix-cache (28.78x TTFT reduction, 1,907.8 ms -> 66.3 ms across 2,771 reused tokens), exact O(log10) integer-range DFAs with 16-digit RFC 8259 cap, and Natural-EOS CRANE cutoff: 384.71 tok/s tool-calling (2.562x plain 7B, 2.05x–3.13x standalone llama.cpp), 248.98 tok/s JSON+CRANE, 213.22 tok/s free ChatML (0 greedy mismatches), 100% tool schema compliance, 93.75% exact tool accuracy (beating BF16 92.19% and all llama.cpp quants), 83.93% GSM8K (+7.36 pp over IQ2_XS), +96.88 pp CRANE recovery (N=64), 50/50 valid JSON (BF16 39/50), 4/4 TRUSTED live Z3 MicroOre v2 + 9/9 agentic gates, and 26 pure Init/Std Lean 4.36.0 theorems (T1–T5b) + 5 failing negative controls.
+Dequantization-free lattice-native LLM architecture, LDLQ-anchored Sparse-Logit Group STE QAT, and standalone zero-Python, zero-dependency C++20 runtime (dynamic NVRTC sm_89 CUDA LUT decode + fused WMMA prefill + 16-split kvhist20 FlashDecoding + Zen 5 AVX-512 + built-in Qwen3/Qwen2.5 BPE/ChatML/OpenAI HTTP server + x86 SHA-NI). Extending v2.0.0 base SpecGrammarLUT (260.83 tok/s JSON) and v2.1.0 Qwen2.5-7B-Instruct (384.71 tok/s tool-calling, 28.78x TTFT, 93.75% exact tools), v2.2.0 adds full Qwen3 Dense support (fused per-head QK-RMSNorm + RoPE, decoupled q_dim != H, tied embeddings, native <think>/</think> CRANE Jump-Forward, OpenAI reasoning_content), anchored by Qwen3-14B 5x K(4) (2.5625 bpd body, 5.39 GiB GPU weights, 6.26 GiB standalone / 7.30 GiB paired active VRAM at 4K FP16-KV, 6.84 GiB disk) + Qwen3-0.6B 8x K(4) PTQ draft (0.81 GiB, mips10, K=2): 231.60 tok/s 14B tool-calling (alpha=100%, 2.68x–4.30x llama.cpp), 149.89 tok/s JSON+CRANE, 123.48 tok/s free ChatML (0/96 mismatches), 28.95x 4-turn --prefix-cache TTFT reduction, 100% tool schema / 93.75% exact tools (beating BF16 92.19%), 91.21% GSM8K (+1.36 pp vs IQ2_XS), 81.89% IFEval, 78.12% CRANE-64, 75.00% MATH-500 under deterministic max_think_tokens=3072 Jump-Forward (96.72% non-truncated, +13.00 pp vs BF16 on paired N=100, p=0.00235), MicroOre v2 Z3 --serve, and 32 audited pure Init/Std Lean 4.36.0 theorems (68 positive) + 7 failing negative controls (5-kernel Palomar verified).
 
 - **Epistemic Tiers:** `LEAN_KERNEL, Z3_SMT, EMPIRICAL_BENCH`
 - **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `32` axiom-pinned theorems (`14` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/SphereLUT/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/SphereLUT/blob/main/comparator.json)
-- **Primary Verification:** `cmake -S . -B build -DCMAKE_BUILD_TYPE=Release && cmake --build build -j && pytest tests/ -q`
+- **Primary Verification:** `cmake -S . -B build -DCMAKE_BUILD_TYPE=Release && cmake --build build --config Release -j && pytest tests/ -q`
 - **Related:** [`lattice-simd`](https://github.com/inSeas0n/lattice-simd), [`Cone-RaBitQ`](https://github.com/inSeas0n/Cone-RaBitQ), [`relu-cone-packing`](https://github.com/inSeas0n/relu-cone-packing)
 
 <details>
-<summary>BibTeX (SphereLUT v2.1.0)</summary>
+<summary>BibTeX (SphereLUT v2.2.0)</summary>
 
 ```bibtex
 @software{endres2026spherelut,
   author       = {Jordan D. Endres},
-  title        = {SphereLUT and SpecGrammarLUT: Zero-Mul K(4) Instruct LLM Runtime, Speculative Tool-Calling, Prefix-Cache, and Lean 4.36.0 Proofs},
+  title        = {SphereLUT and SpecGrammarLUT: Zero-Mul K(4) Lattice-Native LLM Runtime for Qwen3 & Qwen2.5, Speculative Tool-Calling, Native Thinking CRANE, and Lean 4.36.0 Proofs},
   year         = {2026},
   month        = dec,
-  version      = {2.1.0},
+  version      = {2.2.0},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.25315005},
-  url          = {https://doi.org/10.5281/zenodo.25315005}
+  doi          = {10.5281/zenodo.25451108},
+  url          = {https://doi.org/10.5281/zenodo.25451108}
 }
 ```
 

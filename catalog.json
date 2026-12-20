@@ -1211,7 +1211,7 @@
     {
       "repo": "SphereLUT",
       "registryId": "spherelut",
-      "title": "SphereLUT & SpecGrammarLUT: Zero-Mul K(4) Instruct LLM, Tool-Calling, Prefix-Cache & Lean 4",
+      "title": "SphereLUT & SpecGrammarLUT: Zero-Mul K(4) Qwen3-14B & Qwen2.5-7B Runtime, Native Thinking CRANE & Lean 4",
       "pillar": "silicon",
       "subtrack": "llm-runtime-inference",
       "flagship": true,
@@ -1221,29 +1221,29 @@
         "Z3_SMT",
         "EMPIRICAL_BENCH"
       ],
-      "version": "v2.1.0",
-      "date": "2026-12-16",
-      "tagline": "Zero-multiply K(4) lattice-native LLM runtime with speculative JSON-Schema & CRANE decoding",
-      "headlineMetric": "384.7 tok/s Tools (3.13x) · 28.8x TTFT · 26 Lean",
+      "version": "v2.2.0",
+      "date": "2026-12-20",
+      "tagline": "Zero-multiply K(4) lattice-native LLM runtime for Qwen3-14B & Qwen2.5-7B with speculative tools & native <think> CRANE",
+      "headlineMetric": "14B: 231.6 Tools (4.30x) · 75% MATH-500 · 7B: 384.7 Tools · 32 Lean",
       "licenses": [
         "MIT OR Apache-2.0",
         "CC0-1.0",
         "CC-BY-4.0"
       ],
       "repoUrl": "https://github.com/inSeas0n/SphereLUT",
-      "releaseUrl": "https://github.com/inSeas0n/SphereLUT/releases/tag/v2.1.0",
+      "releaseUrl": "https://github.com/inSeas0n/SphereLUT/releases/tag/v2.2.0",
       "homepageUrl": "https://jordanendres.com/spherelut",
-      "versionDoi": "10.5281/zenodo.25315005",
+      "versionDoi": "10.5281/zenodo.25451108",
       "conceptDoi": "10.5281/zenodo.25168960",
       "preprint": {
         "slug": "spherelut",
-        "pages": 8,
+        "pages": 10,
         "page_url": "https://jordanendres.com/papers/spherelut",
         "pdf_url": "https://jordanendres.com/papers/spherelut.pdf"
       },
-      "hfUrl": "https://huggingface.co/jdendres93/SphereLUT-Qwen2.5-Instruct",
+      "hfUrl": "https://huggingface.co/jdendres93/SphereLUT-Qwen3",
       "ciWorkflow": "ci.yml",
-      "verifyCmd": "cmake -S . -B build -DCMAKE_BUILD_TYPE=Release && cmake --build build -j && pytest tests/ -q",
+      "verifyCmd": "cmake -S . -B build -DCMAKE_BUILD_TYPE=Release && cmake --build build --config Release -j && pytest tests/ -q",
       "leanToolchain": "leanprover/lean4:v4.36.0",
       "palomar": {
         "palomarReady": true,

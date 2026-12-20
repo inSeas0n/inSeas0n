@@ -30,7 +30,7 @@
 - lattice-quantizer-records | v1.2.1 | geometry/coverings-quantizers | [LEAN_KERNEL,ARB_RIGOROUS,FP64_MC_FRONTIER] | doi:10.5281/zenodo.25100226 | 17 quantizer SOTA (MC) + 0-MC NR16 & D7+ proofs
 - complex-projective-frontier | v1.0.0 | geometry/packing-codes | [LEAN_KERNEL,EXACT_ALGEBRAIC,KKT_LOCKED,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25240563 | 186 Lean proofs · 43 GoS beats · 45 deg-8 LBs
 - Cone-RaBitQ | v3.0.0 | silicon/simd-cuda-search | [LEAN_KERNEL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25184750 | 1,887 QPS GIST-1M · 8.49 Bv/s · 61 Lean
-- SphereLUT | v2.1.0 | silicon/llm-runtime-inference | [LEAN_KERNEL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25315005 | 384.7 tok/s Tools (3.13x) · 28.8x TTFT · 26 Lean
+- SphereLUT | v2.2.0 | silicon/llm-runtime-inference | [LEAN_KERNEL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25451108 | 14B: 231.6 Tools (4.30x) · 75% MATH-500 · 7B: 384.7 Tools · 32 Lean
 - relu-cone-packing | v1.0.0 | silicon/neural-tensor-compilers | [LEAN_KERNEL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25262447 | 36 Lean 4.37 · 4.79x AVX-512 · 16x SAE stab
 - ez-lattice | v2.0.0 | silicon/simd-cuda-search | [LEAN_KERNEL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25325788 | 3,081 QPS · 8.00× sm_89 KV · 43 Lean 4.37
 - grassmann-lora | v1.0.0 | silicon/llm-runtime-inference | [LEAN_KERNEL,EXACT_RATIONAL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25275842 | 112 Lean 4.37 (0 choice) · -68.7%..-87.1% LoRA interf · 2.000 bpd SafeKV (+36.1 dB)
