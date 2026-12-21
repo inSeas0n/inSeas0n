@@ -1,8 +1,8 @@
-# @inSeas0n Full Research Catalog (55 Archived Repositories)
+# @inSeas0n Full Research Catalog (59 Archived Repositories)
 
 Offloaded L2 reference companion to [`../README.md`](../README.md). Machine-readable index: [`../llms.txt`](../llms.txt) · [`../llms-full.txt`](../llms-full.txt) · [`../catalog.json`](../catalog.json).
 
-> **Palomar Multi-Kernel Audit Rollup:** **52/53** Lean repos (`51 × 5/5` paranoid kernels + `1` Mathlib4 challenge) · **1,592** axiom-pinned `Challenge.lean` theorems (`483` zero-axiom, `1,177` zero-choice).
+> **Palomar Multi-Kernel Audit Rollup:** **56/57** Lean repos (`55 × 5/5` paranoid kernels + `1` Mathlib4 challenge) · **1,841** axiom-pinned `Challenge.lean` theorems (`639` zero-axiom, `1,406` zero-choice).
 
 ## Cross-Repo Lineage
 
@@ -1653,6 +1653,122 @@ Constructive Pure-Init Lean 4.37.0 (0 Classical.choice, axioms <= {propext}) rea
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.25451911},
   url          = {https://doi.org/10.5281/zenodo.25451911}
+}
+```
+
+</details>
+
+### [pingora-codecert](https://github.com/inSeas0n/pingora-codecert) (`v1.0.0` · `2026-12-20` · `systems-hardware-verifiers`)
+
+**Version DOI:** [`10.5281/zenodo.25470156`](https://doi.org/10.5281/zenodo.25470156) · **Concept DOI:** [`10.5281/zenodo.25470155`](https://doi.org/10.5281/zenodo.25470155) · **Licenses:** `MIT` · **Showcase:** [/systems#pingora-codecert](https://jordanendres.com/systems#pingora-codecert)
+
+Constructive Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound, axioms <= {propext}) real-code formal verification and BugInjection non-vacuity disproof suite targeting deployed cloudflare/pingora (v0.9.1, HTTP/1.x and HTTP/2 edge reverse proxy). Vendors bit-exact ConstellationCoreSingle.lean to formalize 9 proxy security invariants across 189 public / 208 positive theorems (69 curated Challenge.lean pins passing 5/5 Palomar kernels), paired with 9/9 BugInjection disproofs (all 8 published NVD CVEs P1–P8 + RFC 9110 §8.6 Content-Length reconciliation M1, 9/9 PASS_BUG_CAUGHT in isolated TempDir Rust runs), 108,000/108,000 zero-unsafe Rust-vs-Lean differential vectors (0 mismatches), 12/12 failing neg controls, and a 1.6086% project-owned Tier-1 TCB (0 unpatched live vulnerabilities).
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `69` axiom-pinned theorems (`69` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/pingora-codecert/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/pingora-codecert/blob/main/comparator.json)
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 pytest tests/test_pingora.py -v`
+- **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`rustls-codecert`](https://github.com/inSeas0n/rustls-codecert), [`caddy-codecert`](https://github.com/inSeas0n/caddy-codecert), [`libp2p-codecert`](https://github.com/inSeas0n/libp2p-codecert)
+
+<details>
+<summary>BibTeX (pingora-codecert v1.0.0)</summary>
+
+```bibtex
+@software{endres2026pingoracodecert,
+  author       = {Jordan D. Endres},
+  title        = {PingoraCodeCert: Real-Code Formal Verification \\& Bug-Injection Disproof Suite for cloudflare/pingora v0.9.1},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25470156},
+  url          = {https://doi.org/10.5281/zenodo.25470156}
+}
+```
+
+</details>
+
+### [iroh-codecert](https://github.com/inSeas0n/iroh-codecert) (`v1.0.0` · `2026-12-20` · `systems-hardware-verifiers`)
+
+**Version DOI:** [`10.5281/zenodo.25470159`](https://doi.org/10.5281/zenodo.25470159) · **Concept DOI:** [`10.5281/zenodo.25470158`](https://doi.org/10.5281/zenodo.25470158) · **Licenses:** `MIT` · **Showcase:** [/systems#iroh-codecert](https://jordanendres.com/systems#iroh-codecert)
+
+Pure-Init Lean 4.37.0 real-code formal verification and 10/10 GHSA BugInjection disproof suite targeting deployed n0-computer/iroh (v1.7.0 across iroh-base, iroh-relay, and iroh). Vendors bit-exact ConstellationCoreSingle.lean to formalize 10 P2P QUIC relay security invariants across 201 public / 215 positive theorems (89 curated Challenge.lean pins passing 5/5 Palomar kernels), paired with 10/10 2026 GHSA BugInjection disproofs (H1–H10, 10/10 PASS_BUG_CAUGHT in isolated TempDir Rust runs), 133/133 zero-unsafe live Rust-vs-Lean golden vectors (tls-ring-ml-kem), 8/8 failing neg controls, and a 0.8920% project-owned Tier-1 TCB (0 unpatched live vulnerabilities).
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `89` axiom-pinned theorems (`69` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/iroh-codecert/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/iroh-codecert/blob/main/comparator.json)
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 pytest tests/test_iroh.py -v`
+- **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`libp2p-codecert`](https://github.com/inSeas0n/libp2p-codecert), [`pingora-codecert`](https://github.com/inSeas0n/pingora-codecert), [`rustls-codecert`](https://github.com/inSeas0n/rustls-codecert)
+
+<details>
+<summary>BibTeX (iroh-codecert v1.0.0)</summary>
+
+```bibtex
+@software{endres2026irohcodecert,
+  author       = {Jordan D. Endres},
+  title        = {IrohCodeCert: Real-Code Formal Verification \\& 10/10 GHSA Bug-Injection Disproof Suite for n0-computer/iroh v1.7.0},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25470159},
+  url          = {https://doi.org/10.5281/zenodo.25470159}
+}
+```
+
+</details>
+
+### [caddy-codecert](https://github.com/inSeas0n/caddy-codecert) (`v1.0.0` · `2026-12-20` · `systems-hardware-verifiers`)
+
+**Version DOI:** [`10.5281/zenodo.25470163`](https://doi.org/10.5281/zenodo.25470163) · **Concept DOI:** [`10.5281/zenodo.25470162`](https://doi.org/10.5281/zenodo.25470162) · **Licenses:** `MIT` · **Showcase:** [/systems#caddy-codecert](https://jordanendres.com/systems#caddy-codecert)
+
+First Go-native T2 Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound, axioms <= {propext}) real-code formal verification and BugInjection disproof suite targeting deployed caddyserver/caddy (v2.11.9, CGO_ENABLED=0). Vendors bit-exact ConstellationCoreSingle.lean to formalize 10 HTTP/FastCGI/mTLS security invariants across 221 public / 244 positive theorems (66 curated Challenge.lean pins passing 5/5 Palomar kernels), paired with 10/10 2026 advisory BugInjection disproofs (C1–C10: all 8 HIGH + 2 MEDIUM CVEs, 10/10 PASS_BUG_CAUGHT in isolated TempDir Go runs), 128/128 live pure-Go differential golden vectors (r = 1.0000), 9/9 failing neg controls, and a 0.9432% project-owned Tier-1 TCB (0 unpatched live vulnerabilities).
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `66` axiom-pinned theorems (`66` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/caddy-codecert/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/caddy-codecert/blob/main/comparator.json)
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 pytest tests/test_caddy_codecert.py -v`
+- **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`pingora-codecert`](https://github.com/inSeas0n/pingora-codecert), [`nats-codecert`](https://github.com/inSeas0n/nats-codecert), [`rustls-codecert`](https://github.com/inSeas0n/rustls-codecert)
+
+<details>
+<summary>BibTeX (caddy-codecert v1.0.0)</summary>
+
+```bibtex
+@software{endres2026caddycodecert,
+  author       = {Jordan D. Endres},
+  title        = {CaddyCodeCert: First Go-Native T2 Real-Code Formal Verification \\& 10/10 Bug-Injection Suite for caddyserver/caddy v2.11.9},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25470163},
+  url          = {https://doi.org/10.5281/zenodo.25470163}
+}
+```
+
+</details>
+
+### [nats-codecert](https://github.com/inSeas0n/nats-codecert) (`v1.0.0` · `2026-12-20` · `systems-hardware-verifiers`)
+
+**Version DOI:** [`10.5281/zenodo.25470167`](https://doi.org/10.5281/zenodo.25470167) · **Concept DOI:** [`10.5281/zenodo.25470166`](https://doi.org/10.5281/zenodo.25470166) · **Licenses:** `MIT` · **Showcase:** [/systems#nats-codecert](https://jordanendres.com/systems#nats-codecert)
+
+Go-native Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound, axioms <= {propext}) real-code formal verification and 12/12 advisory BugInjection suite targeting deployed nats-io/nats-server (v2.15.4, CGO_ENABLED=0) across OCSP/TLS listener isolation, multi-tenant authorization callout, JetStream/Leafnode isolation, and non-pooled cluster routing. Vendors bit-exact ConstellationCoreSingle.lean across 170 public / 192 positive theorems (25 curated Challenge.lean pins passing 5/5 Palomar kernels), paired with 12/12 2026 advisory disproofs (N01–N12: 3/3 CVSS 9.1 CRITICAL + 9 HIGH, 12/12 PASS_BUG_CAUGHT in isolated TempDir Go runs), 144/144 live Go golden vectors (r = 1.0000), 12/12 failing neg controls, and a 0.9411% project-owned Tier-1 TCB (0 unpatched live vulnerabilities).
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `25` axiom-pinned theorems (`25` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/nats-codecert/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/nats-codecert/blob/main/comparator.json)
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 pytest tests/test_nats.py -v`
+- **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`caddy-codecert`](https://github.com/inSeas0n/caddy-codecert), [`iroh-codecert`](https://github.com/inSeas0n/iroh-codecert), [`pingora-codecert`](https://github.com/inSeas0n/pingora-codecert)
+
+<details>
+<summary>BibTeX (nats-codecert v1.0.0)</summary>
+
+```bibtex
+@software{endres2026natscodecert,
+  author       = {Jordan D. Endres},
+  title        = {NatsCodeCert: Pure-Init Lean 4.37.0 Real-Code Formal Verification of nats-io/nats-server v2.15.4},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25470167},
+  url          = {https://doi.org/10.5281/zenodo.25470167}
 }
 ```
 

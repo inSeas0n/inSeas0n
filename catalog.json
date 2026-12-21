@@ -27,14 +27,14 @@
     "profile_llms_txt_max_bytes": 8192
   },
   "palomarSummary": {
-    "palomarReadyRepos": 52,
-    "leanRepos": 53,
-    "totalRepos": 55,
-    "fiveKernelRepos": 51,
+    "palomarReadyRepos": 56,
+    "leanRepos": 57,
+    "totalRepos": 59,
+    "fiveKernelRepos": 55,
     "mathlibChallengeRepos": 1,
-    "challengeTheoremsPinned": 1592,
-    "zeroAxiomPins": 483,
-    "zeroChoicePins": 1177,
+    "challengeTheoremsPinned": 1841,
+    "zeroAxiomPins": 639,
+    "zeroChoicePins": 1406,
     "kernels": [
       "lean-kernel-challenge",
       "leanchecker-paranoid",
@@ -4844,6 +4844,318 @@
         "lean/Challenge.lean",
         "lean/BugInjection/",
         "harness/Cargo.toml",
+        "scripts/trust_audit.py",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "pingora-codecert",
+      "registryId": "pingora-codecert",
+      "title": "PingoraCodeCert: Real-Code Formal Verification & Bug-Injection Disproof Suite for cloudflare/pingora v0.9.1",
+      "pillar": "formal",
+      "subtrack": "systems-hardware-verifiers",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-20",
+      "tagline": "Pure-Init Lean 4.37 formal verification (0 Choice) & 9-bug HTTP/1.1–H2 edge-proxy disproof suite for cloudflare/pingora v0.9.1 (5/5 Palomar)",
+      "headlineMetric": "189 public Lean 4.37 (69 Palomar, 0 Choice, 5/5 kernels) · 9/9 BugInjection · 1.61% TCB",
+      "licenses": [
+        "MIT"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/pingora-codecert",
+      "releaseUrl": "https://github.com/inSeas0n/pingora-codecert/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#pingora-codecert",
+      "versionDoi": "10.5281/zenodo.25470156",
+      "conceptDoi": "10.5281/zenodo.25470155",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": null,
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 pytest tests/test_pingora.py -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "875cac02cc33e1ad84d877dbcd7f84b0523e053934a0f216bd872754e42caeeb",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "lean/Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/pingora-codecert/blob/main/lean/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/pingora-codecert/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/pingora-codecert/blob/main/formalization.yaml",
+        "challengeTheoremCount": 69,
+        "zeroAxiomCount": 58,
+        "zeroChoiceCount": 69,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
+      "relatedRepos": [
+        "constellation-core",
+        "rustls-codecert",
+        "caddy-codecert",
+        "libp2p-codecert"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "pingora",
+        "http2",
+        "reverse-proxy",
+        "rust",
+        "bug-injection",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/BugInjection/",
+        "comparator/Cargo.toml",
+        "cve-reintro/Cargo.toml",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "iroh-codecert",
+      "registryId": "iroh-codecert",
+      "title": "IrohCodeCert: Real-Code Formal Verification & 10/10 GHSA Bug-Injection Disproof Suite for n0-computer/iroh v1.7.0",
+      "pillar": "formal",
+      "subtrack": "systems-hardware-verifiers",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-20",
+      "tagline": "Pure-Init Lean 4.37 formal verification & 10/10 2026 GHSA P2P QUIC relay disproof suite for n0-computer/iroh v1.7.0 (5/5 Palomar)",
+      "headlineMetric": "201 public Lean 4.37 (89 Palomar, 5/5 kernels) · 10/10 GHSA BugInjection · 0.89% TCB",
+      "licenses": [
+        "MIT"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/iroh-codecert",
+      "releaseUrl": "https://github.com/inSeas0n/iroh-codecert/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#iroh-codecert",
+      "versionDoi": "10.5281/zenodo.25470159",
+      "conceptDoi": "10.5281/zenodo.25470158",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 pytest tests/test_iroh.py -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "dc4104cde949e6bae1ed7f3fec28e166bf8cb9ecb90e5eb53bbb711e8145fa10",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "lean/Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/iroh-codecert/blob/main/lean/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/iroh-codecert/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/iroh-codecert/blob/main/formalization.yaml",
+        "challengeTheoremCount": 89,
+        "zeroAxiomCount": 40,
+        "zeroChoiceCount": 69,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
+      "relatedRepos": [
+        "constellation-core",
+        "libp2p-codecert",
+        "pingora-codecert",
+        "rustls-codecert"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "iroh",
+        "quic",
+        "p2p",
+        "rust",
+        "bug-injection",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/BugInjection/",
+        "harness/Cargo.toml",
+        "scripts/trust_audit.py",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "caddy-codecert",
+      "registryId": "caddy-codecert",
+      "title": "CaddyCodeCert: First Go-Native T2 Real-Code Formal Verification & 10/10 Bug-Injection Suite for caddyserver/caddy v2.11.9",
+      "pillar": "formal",
+      "subtrack": "systems-hardware-verifiers",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-20",
+      "tagline": "First Go-native Pure-Init Lean 4.37 formal verification (0 Choice) & 10/10 advisory disproof suite for caddyserver/caddy v2.11.9 (5/5 Palomar)",
+      "headlineMetric": "221 public Lean 4.37 (66 Palomar, 0 Choice, 5/5 kernels) · 10/10 Go BugInjection · 0.94% TCB",
+      "licenses": [
+        "MIT"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/caddy-codecert",
+      "releaseUrl": "https://github.com/inSeas0n/caddy-codecert/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#caddy-codecert",
+      "versionDoi": "10.5281/zenodo.25470163",
+      "conceptDoi": "10.5281/zenodo.25470162",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": null,
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 pytest tests/test_caddy_codecert.py -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "5292057bb18cc1f058e7d52e449538d6b1dcd88d0fdfd870506cd835a7fdba95",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "lean/Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/caddy-codecert/blob/main/lean/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/caddy-codecert/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/caddy-codecert/blob/main/formalization.yaml",
+        "challengeTheoremCount": 66,
+        "zeroAxiomCount": 38,
+        "zeroChoiceCount": 66,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
+      "relatedRepos": [
+        "constellation-core",
+        "pingora-codecert",
+        "nats-codecert",
+        "rustls-codecert"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "caddy",
+        "reverse-proxy",
+        "golang",
+        "go",
+        "bug-injection",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/BugInjection/",
+        "harness/go.mod",
+        "scripts/trust_audit.py",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "nats-codecert",
+      "registryId": "nats-codecert",
+      "title": "NatsCodeCert: Pure-Init Lean 4.37.0 Real-Code Formal Verification of nats-io/nats-server v2.15.4",
+      "pillar": "formal",
+      "subtrack": "systems-hardware-verifiers",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-20",
+      "tagline": "Go-native Pure-Init Lean 4.37 formal verification (0 Choice) & 12/12 advisory disproof suite for nats-io/nats-server v2.15.4 (5/5 Palomar)",
+      "headlineMetric": "170 public Lean 4.37 (25 Palomar, 0 Choice, 5/5 kernels) · 12/12 Go BugInjection · 0.94% TCB",
+      "licenses": [
+        "MIT"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/nats-codecert",
+      "releaseUrl": "https://github.com/inSeas0n/nats-codecert/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#nats-codecert",
+      "versionDoi": "10.5281/zenodo.25470167",
+      "conceptDoi": "10.5281/zenodo.25470166",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 pytest tests/test_nats.py -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "8917c75cc5545388fde0606646c677a1d77e5dc90a5d79989968217400f6f942",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "lean/Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/nats-codecert/blob/main/lean/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/nats-codecert/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/nats-codecert/blob/main/formalization.yaml",
+        "challengeTheoremCount": 25,
+        "zeroAxiomCount": 20,
+        "zeroChoiceCount": 25,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
+      "relatedRepos": [
+        "constellation-core",
+        "caddy-codecert",
+        "iroh-codecert",
+        "pingora-codecert"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "nats",
+        "distributed-messaging",
+        "golang",
+        "go",
+        "bug-injection",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/BugInjection/",
+        "harness/go.mod",
         "scripts/trust_audit.py",
         "SHA256SUMS.txt"
       ]
