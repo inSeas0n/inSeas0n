@@ -1,6 +1,6 @@
 {
   "schema": "inseason-github-constellation-v1",
-  "generated": "2026-12-20",
+  "generated": "2026-12-21",
   "owner": "inSeas0n",
   "author": {
     "name": "Jordan D. Endres",
@@ -27,14 +27,14 @@
     "profile_llms_txt_max_bytes": 8192
   },
   "palomarSummary": {
-    "palomarReadyRepos": 56,
-    "leanRepos": 57,
-    "totalRepos": 59,
-    "fiveKernelRepos": 55,
+    "palomarReadyRepos": 59,
+    "leanRepos": 60,
+    "totalRepos": 62,
+    "fiveKernelRepos": 58,
     "mathlibChallengeRepos": 1,
-    "challengeTheoremsPinned": 1841,
-    "zeroAxiomPins": 639,
-    "zeroChoicePins": 1406,
+    "challengeTheoremsPinned": 1940,
+    "zeroAxiomPins": 717,
+    "zeroChoicePins": 1505,
     "kernels": [
       "lean-kernel-challenge",
       "leanchecker-paranoid",
@@ -5156,6 +5156,240 @@
         "lean/Challenge.lean",
         "lean/BugInjection/",
         "harness/go.mod",
+        "scripts/trust_audit.py",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "valkey-codecert",
+      "registryId": "valkey-codecert",
+      "title": "ValkeyCodeCert: First C11 T2 Real-Code Formal Verification & 12/12 Bug-Injection Suite for valkey-io/valkey 9.2.2",
+      "pillar": "formal",
+      "subtrack": "systems-hardware-verifiers",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-21",
+      "tagline": "First C11 Pure-Init Lean 4.37 formal verification (0 Choice) & 12/12 CVE disproof suite for valkey-io/valkey 9.2.2 (ASan/UBSan, 5/5 Palomar)",
+      "headlineMetric": "183 public Lean 4.37 (61 Palomar, 0 Choice, 5/5 kernels) · 12/12 C11 BugInjection · 1.06% TCB",
+      "licenses": [
+        "MIT"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/valkey-codecert",
+      "releaseUrl": "https://github.com/inSeas0n/valkey-codecert/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#valkey-codecert",
+      "versionDoi": "10.5281/zenodo.25482274",
+      "conceptDoi": "10.5281/zenodo.25482273",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 pytest tests/test_valkey.py -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "83b6b140e1cedf15f761e143dc3868a6ed58c4a55f481866521310ab6709f16f",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "lean/Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/valkey-codecert/blob/main/lean/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/valkey-codecert/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/valkey-codecert/blob/main/formalization.yaml",
+        "challengeTheoremCount": 61,
+        "zeroAxiomCount": 46,
+        "zeroChoiceCount": 61,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
+      "relatedRepos": [
+        "constellation-core",
+        "caddy-codecert",
+        "nats-codecert",
+        "traefik-codecert"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "valkey",
+        "c11",
+        "in-memory-datastore",
+        "asan",
+        "bug-injection",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/ValkeyCodeCert/BugInjection/",
+        "patches/valkey_codecert_whitebox.c",
+        "scripts/trust_audit.py",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "traefik-codecert",
+      "registryId": "traefik-codecert",
+      "title": "TraefikCodeCert: Pure-Init Lean 4.37.0 Real-Code Formal Verification of traefik/traefik v3.8.3",
+      "pillar": "formal",
+      "subtrack": "systems-hardware-verifiers",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-21",
+      "tagline": "Go-native Pure-Init Lean 4.37 formal verification (0 Choice) & 12/12 advisory disproof suite for traefik/traefik v3.8.3 (5/5 Palomar)",
+      "headlineMetric": "181 public Lean 4.37 (25 Palomar, 0 Choice, 5/5 kernels) · 12/12 Go BugInjection · 0.92% TCB",
+      "licenses": [
+        "MIT"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/traefik-codecert",
+      "releaseUrl": "https://github.com/inSeas0n/traefik-codecert/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#traefik-codecert",
+      "versionDoi": "10.5281/zenodo.25482585",
+      "conceptDoi": "10.5281/zenodo.25482584",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 pytest tests/test_traefik.py -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "bf14fb3521348a73ec074fc1ea9e6977fa53a3ca12d7364770f757675ea5a39f",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "lean/Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/traefik-codecert/blob/main/lean/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/traefik-codecert/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/traefik-codecert/blob/main/formalization.yaml",
+        "challengeTheoremCount": 25,
+        "zeroAxiomCount": 22,
+        "zeroChoiceCount": 25,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
+      "relatedRepos": [
+        "constellation-core",
+        "caddy-codecert",
+        "nats-codecert",
+        "pingora-codecert"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "traefik",
+        "reverse-proxy",
+        "golang",
+        "go",
+        "bug-injection",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/TraefikCodeCert/BugInjection/",
+        "harness/go.mod",
+        "scripts/trust_audit.py",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "urllib3-codecert",
+      "registryId": "urllib3-codecert",
+      "title": "Urllib3CodeCert: Pure-Init Lean 4.37.0 Real-Code Formal Verification of urllib3 2.8.1 HTTP Transport Invariants",
+      "pillar": "formal",
+      "subtrack": "systems-hardware-verifiers",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-21",
+      "tagline": "First Python Pure-Init Lean 4.37 formal verification (0 Choice) & 12/12 CVE disproof suite for urllib3/urllib3 2.8.1 (CPython 3.14, 5/5 Palomar)",
+      "headlineMetric": "136 public Lean 4.37 (13 Palomar, 0 Choice, 5/5 kernels) · 12/12 Python BugInjection · 1.75% TCB",
+      "licenses": [
+        "MIT"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/urllib3-codecert",
+      "releaseUrl": "https://github.com/inSeas0n/urllib3-codecert/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#urllib3-codecert",
+      "versionDoi": "10.5281/zenodo.25482278",
+      "conceptDoi": "10.5281/zenodo.25482277",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 pytest tests/test_urllib3_codecert.py -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "128d8245248d02173c4e1b5fecacd124cb00e03301778444f0cddcaae6887638",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "lean/Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/urllib3-codecert/blob/main/lean/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/urllib3-codecert/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/urllib3-codecert/blob/main/formalization.yaml",
+        "challengeTheoremCount": 13,
+        "zeroAxiomCount": 10,
+        "zeroChoiceCount": 13,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
+      "relatedRepos": [
+        "constellation-core",
+        "valkey-codecert",
+        "traefik-codecert",
+        "rustls-codecert"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "urllib3",
+        "http",
+        "python",
+        "cpython",
+        "bug-injection",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/Urllib3CodeCert/BugInjection/",
+        "harness/test_parity.py",
         "scripts/trust_audit.py",
         "SHA256SUMS.txt"
       ]

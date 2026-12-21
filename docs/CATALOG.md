@@ -1,8 +1,8 @@
-# @inSeas0n Full Research Catalog (59 Archived Repositories)
+# @inSeas0n Full Research Catalog (62 Archived Repositories)
 
 Offloaded L2 reference companion to [`../README.md`](../README.md). Machine-readable index: [`../llms.txt`](../llms.txt) · [`../llms-full.txt`](../llms-full.txt) · [`../catalog.json`](../catalog.json).
 
-> **Palomar Multi-Kernel Audit Rollup:** **56/57** Lean repos (`55 × 5/5` paranoid kernels + `1` Mathlib4 challenge) · **1,841** axiom-pinned `Challenge.lean` theorems (`639` zero-axiom, `1,406` zero-choice).
+> **Palomar Multi-Kernel Audit Rollup:** **59/60** Lean repos (`58 × 5/5` paranoid kernels + `1` Mathlib4 challenge) · **1,940** axiom-pinned `Challenge.lean` theorems (`717` zero-axiom, `1,505` zero-choice).
 
 ## Cross-Repo Lineage
 
@@ -1769,6 +1769,93 @@ Go-native Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound, axioms <= {pr
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.25470167},
   url          = {https://doi.org/10.5281/zenodo.25470167}
+}
+```
+
+</details>
+
+### [valkey-codecert](https://github.com/inSeas0n/valkey-codecert) (`v1.0.0` · `2026-12-21` · `systems-hardware-verifiers`)
+
+**Version DOI:** [`10.5281/zenodo.25482274`](https://doi.org/10.5281/zenodo.25482274) · **Concept DOI:** [`10.5281/zenodo.25482273`](https://doi.org/10.5281/zenodo.25482273) · **Licenses:** `MIT` · **Showcase:** [/systems#valkey-codecert](https://jordanendres.com/systems#valkey-codecert)
+
+First C11 T2 Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound, axioms <= {propext}) real-code formal verification and 12/12 CVE BugInjection suite targeting deployed valkey-io/valkey (9.2.2, BSD-3-Clause) across memory-bounds, protocol-firewall, lifetime/UAF, and cluster-bus security invariants. Vendors bit-exact ConstellationCoreSingle.lean across 183 public theorems (61 curated Challenge.lean pins passing 5/5 Palomar kernels), paired with 12/12 2025–2026 CVE disproofs (V01–V12, 12/12 PASS_BUG_CAUGHT in isolated TempDir C11+ASan/UBSan runs), 144/144 live Valkey golden vectors (r = 1.0000), 12/12 failing neg controls, and a 1.0633% project-owned Tier-1 TCB (0 unpatched live defects).
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `61` axiom-pinned theorems (`61` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/valkey-codecert/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/valkey-codecert/blob/main/comparator.json)
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 pytest tests/test_valkey.py -v`
+- **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`caddy-codecert`](https://github.com/inSeas0n/caddy-codecert), [`nats-codecert`](https://github.com/inSeas0n/nats-codecert), [`traefik-codecert`](https://github.com/inSeas0n/traefik-codecert)
+
+<details>
+<summary>BibTeX (valkey-codecert v1.0.0)</summary>
+
+```bibtex
+@software{endres2026valkeycodecert,
+  author       = {Jordan D. Endres},
+  title        = {ValkeyCodeCert: First C11 T2 Real-Code Formal Verification \\& 12/12 Bug-Injection Suite for valkey-io/valkey 9.2.2},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25482274},
+  url          = {https://doi.org/10.5281/zenodo.25482274}
+}
+```
+
+</details>
+
+### [traefik-codecert](https://github.com/inSeas0n/traefik-codecert) (`v1.0.0` · `2026-12-21` · `systems-hardware-verifiers`)
+
+**Version DOI:** [`10.5281/zenodo.25482585`](https://doi.org/10.5281/zenodo.25482585) · **Concept DOI:** [`10.5281/zenodo.25482584`](https://doi.org/10.5281/zenodo.25482584) · **Licenses:** `MIT` · **Showcase:** [/systems#traefik-codecert](https://jordanendres.com/systems#traefik-codecert)
+
+Go-native Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound, axioms <= {propext}) real-code formal verification and 12/12 advisory BugInjection suite targeting deployed traefik/traefik (v3.8.3, CGO_ENABLED=0) across TLS/mTLS isolation, HTTP trailer and Ingress-NGINX header firewalls, NTLM/Negotiate connection-pool isolation, and Compress/WASM os.Root/Kubernetes bounds. Vendors bit-exact ConstellationCoreSingle.lean across 181 public theorems (25 curated Challenge.lean pins passing 5/5 Palomar kernels), paired with 12/12 2026 advisory disproofs (T01–T12: 11 HIGH + 1 MEDIUM, 12/12 PASS_BUG_CAUGHT in isolated TempDir Go runs), 144/144 live white-box + 72/72 black-box Go golden vectors (r = 1.0000), 12/12 failing neg controls, and a 0.9183% project-owned Tier-1 TCB (0 unpatched live defects).
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `25` axiom-pinned theorems (`25` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/traefik-codecert/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/traefik-codecert/blob/main/comparator.json)
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 pytest tests/test_traefik.py -v`
+- **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`caddy-codecert`](https://github.com/inSeas0n/caddy-codecert), [`nats-codecert`](https://github.com/inSeas0n/nats-codecert), [`pingora-codecert`](https://github.com/inSeas0n/pingora-codecert)
+
+<details>
+<summary>BibTeX (traefik-codecert v1.0.0)</summary>
+
+```bibtex
+@software{endres2026traefikcodecert,
+  author       = {Jordan D. Endres},
+  title        = {TraefikCodeCert: Pure-Init Lean 4.37.0 Real-Code Formal Verification of traefik/traefik v3.8.3},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25482585},
+  url          = {https://doi.org/10.5281/zenodo.25482585}
+}
+```
+
+</details>
+
+### [urllib3-codecert](https://github.com/inSeas0n/urllib3-codecert) (`v1.0.0` · `2026-12-21` · `systems-hardware-verifiers`)
+
+**Version DOI:** [`10.5281/zenodo.25482278`](https://doi.org/10.5281/zenodo.25482278) · **Concept DOI:** [`10.5281/zenodo.25482277`](https://doi.org/10.5281/zenodo.25482277) · **Licenses:** `MIT` · **Showcase:** [/systems#urllib3-codecert](https://jordanendres.com/systems#urllib3-codecert)
+
+First Python T2 Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound, axioms <= {propext}) real-code formal verification and 12/12 CVE BugInjection suite targeting deployed urllib3/urllib3 (2.8.1, MIT) across redirect/proxy header isolation, decompression-bomb bounds, RFC 9112 chunked framing and encoding-chain termination, and HTTPS proxy TLS isolation. Vendors bit-exact ConstellationCoreSingle.lean across 136 public theorems (13 curated Challenge.lean pins passing 5/5 Palomar kernels), paired with 12/12 2025–2026 CVE disproofs (U01–U12: 10 HIGH + 2 MEDIUM, 12/12 PASS_BUG_CAUGHT in isolated TempDir CPython 3.14 runs), 144/144 offline CPython golden vectors (r = 1.0), 12/12 failing neg controls, and a 1.75% project-owned Tier-1 TCB (0 unpatched core defects).
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `13` axiom-pinned theorems (`13` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/urllib3-codecert/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/urllib3-codecert/blob/main/comparator.json)
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 pytest tests/test_urllib3_codecert.py -v`
+- **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`valkey-codecert`](https://github.com/inSeas0n/valkey-codecert), [`traefik-codecert`](https://github.com/inSeas0n/traefik-codecert), [`rustls-codecert`](https://github.com/inSeas0n/rustls-codecert)
+
+<details>
+<summary>BibTeX (urllib3-codecert v1.0.0)</summary>
+
+```bibtex
+@software{endres2026urllib3codecert,
+  author       = {Jordan D. Endres},
+  title        = {Urllib3CodeCert: Pure-Init Lean 4.37.0 Real-Code Formal Verification of urllib3 2.8.1 HTTP Transport Invariants},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25482278},
+  url          = {https://doi.org/10.5281/zenodo.25482278}
 }
 ```
 
