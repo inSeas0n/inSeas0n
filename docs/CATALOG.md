@@ -1,8 +1,8 @@
-# @inSeas0n Full Research Catalog (62 Archived Repositories)
+# @inSeas0n Full Research Catalog (63 Archived Repositories)
 
 Offloaded L2 reference companion to [`../README.md`](../README.md). Machine-readable index: [`../llms.txt`](../llms.txt) · [`../llms-full.txt`](../llms-full.txt) · [`../catalog.json`](../catalog.json).
 
-> **Palomar Multi-Kernel Audit Rollup:** **59/60** Lean repos (`58 × 5/5` paranoid kernels + `1` Mathlib4 challenge) · **1,940** axiom-pinned `Challenge.lean` theorems (`717` zero-axiom, `1,505` zero-choice).
+> **Palomar Multi-Kernel Audit Rollup:** **61/61** Lean repos (`60 × 5/5` paranoid kernels + `1` Mathlib4 challenge) · **1,991** axiom-pinned `Challenge.lean` theorems (`764` zero-axiom, `1,556` zero-choice).
 
 ## Cross-Repo Lineage
 
@@ -826,6 +826,7 @@ Track-1 Formal Concept Analysis over 13,242 live Mathlib4 v4.36.0 declarations p
 Zero-dependency Go implementation of Proof-Carrying Decremental Egglog (DRed-CC v2) combining adaptive two-tier Minimum-Rank Spanning Forest (Rank-MSF: Tier-S array forest + Tier-L Sleator–Tarjan Link-Cut Trees and Treap Euler-Tour Trees), rank-stratified well-founded Delete-and-Rederive over congruence closure and bounded lattices, zero-ghost proof DAG extraction (ExplainDAG), and standalone pure Init-only Lean 4.36.0 certificate emission (EmitLeanProof). v1.1.0 adds 29 reflection-asserted noscan arena/DLL pools, columnar WCOJ bitset e-matching (14.84× CyclicTriangleWCOJ, 3.36× TermArgDiamondJoin), and opt-in Go 1.27 AVX-512 SIMD kernels while preserving 11 zero-axiom Lean 4.36.0 theorems (T1–T4) + 3 failing negative controls and Z3 5 UNSAT + 5 SAT parity.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, Z3_SMT, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `19` axiom-pinned theorems (`19` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/dred-egglog/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/dred-egglog/blob/main/comparator.json)
 - **Primary Verification:** `go test -race ./... && lean -D warningAsError=true -D warn.sorry=true formal/DecrementalEgglog.lean`
 - **Related:** [`MathAbstract`](https://github.com/inSeas0n/MathAbstract), [`kernelguard-frontier`](https://github.com/inSeas0n/kernelguard-frontier), [`bpfcert-frontier`](https://github.com/inSeas0n/bpfcert-frontier)
 
@@ -1549,7 +1550,7 @@ Real-code Pure-Init Lean 4.37.0 formal verification and BugInjection non-vacuity
 50-repo Pure-Init Lean 4.37.0 shared proof canon unifying ordered rationals (RatQ), finite linear algebra (LinAlg), certificate combinators (CertComb), protocol/finite-info laws (Protocol), and executable NIST FIPS 180-4 SHA-256 primitives (CryptoPrim) across 83 audited public theorems with strictly zero Classical.choice and zero Mathlib (5/5 Palomar kernels across 30 Challenge.lean pins and all 83 standalone amalgamation theorems). Ships a deterministic zero-network 1,984-LOC single-file drop-in (87.84% ReplayBench LOC reduction across 5 consumer tasks), bit-exact differential golden vectors, 8/8 failing Lean negative controls, and a 50-repo binder-modulo proof hypergraph (165,360 declarations, 58,581 edges, 254 equivalence classes, 120 taint-free canon mappings, clean_taint_leaks == 0).
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_RATIONAL, EXACT_INTEGER, EMPIRICAL_BENCH`
-- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `30` axiom-pinned theorems (`30` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/constellation-core/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/constellation-core/blob/main/comparator.json)
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `36` axiom-pinned theorems (`36` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/constellation-core/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/constellation-core/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run python -m pytest tests/test_constellation_core.py -v`
 - **Related:** [`proofindexcert-frontier`](https://github.com/inSeas0n/proofindexcert-frontier), [`libcrux-codecert`](https://github.com/inSeas0n/libcrux-codecert), [`wasmtime-codecert`](https://github.com/inSeas0n/wasmtime-codecert), [`MathAbstract`](https://github.com/inSeas0n/MathAbstract)
 
@@ -1856,6 +1857,35 @@ First Python T2 Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound, axioms 
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.25482278},
   url          = {https://doi.org/10.5281/zenodo.25482278}
+}
+```
+
+</details>
+
+### [argocd-codecert](https://github.com/inSeas0n/argocd-codecert) (`v1.0.0` · `2026-12-21` · `systems-hardware-verifiers`)
+
+**Version DOI:** [`10.5281/zenodo.25489168`](https://doi.org/10.5281/zenodo.25489168) · **Concept DOI:** [`10.5281/zenodo.25489167`](https://doi.org/10.5281/zenodo.25489167) · **Licenses:** `MIT` · **Showcase:** [/systems#argocd-codecert](https://jordanendres.com/systems#argocd-codecert)
+
+Go-native Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound, axioms <= {propext}) real-code formal verification and 12/12 advisory BugInjection suite targeting deployed argoproj/argo-cd (v3.6.7, Apache-2.0, CGO_ENABLED=0) across Git/Jsonnet/SSH proxy confinement, tar/Helm release validation, multi-tenant AppProject/Repository/ApplicationSet RBAC, and extension headers, SVG badge escaping, and 256-stripe login rate limiting. First production consumer of ConstellationCoreSingle.lean v1.1.0 across 214 public theorems (112 project + 102 canon; 26 curated Challenge.lean pins passing 5/5 Palomar kernels), paired with 12/12 2026 advisory disproofs (A1–A12: 3 CRITICAL 9.9, 8 HIGH, 1 MEDIUM; 12/12 PASS_BUG_CAUGHT in isolated TempDir Go runs), 2,112/2,112 live white-box + 1,433/1,433 black-box Go golden vectors (r = 1.0), 12/12 failing neg controls, and a 0.6246% project-owned Tier-1 TCB (0 unpatched defects).
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `26` axiom-pinned theorems (`26` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/argocd-codecert/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/argocd-codecert/blob/main/comparator.json)
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 pytest tests/test_argocd.py -v`
+- **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`traefik-codecert`](https://github.com/inSeas0n/traefik-codecert), [`caddy-codecert`](https://github.com/inSeas0n/caddy-codecert), [`nats-codecert`](https://github.com/inSeas0n/nats-codecert)
+
+<details>
+<summary>BibTeX (argocd-codecert v1.0.0)</summary>
+
+```bibtex
+@software{endres2026argocdcodecert,
+  author       = {Jordan D. Endres},
+  title        = {ArgoCDCodeCert: Pure-Init Lean 4.37.0 Real-Code Formal Verification of argoproj/argo-cd v3.6.7},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25489168},
+  url          = {https://doi.org/10.5281/zenodo.25489168}
 }
 ```
 

@@ -27,14 +27,14 @@
     "profile_llms_txt_max_bytes": 8192
   },
   "palomarSummary": {
-    "palomarReadyRepos": 59,
-    "leanRepos": 60,
-    "totalRepos": 62,
-    "fiveKernelRepos": 58,
+    "palomarReadyRepos": 61,
+    "leanRepos": 61,
+    "totalRepos": 63,
+    "fiveKernelRepos": 60,
     "mathlibChallengeRepos": 1,
-    "challengeTheoremsPinned": 1940,
-    "zeroAxiomPins": 717,
-    "zeroChoicePins": 1505,
+    "challengeTheoremsPinned": 1991,
+    "zeroAxiomPins": 764,
+    "zeroChoicePins": 1556,
     "kernels": [
       "lean-kernel-challenge",
       "leanchecker-paranoid",
@@ -2085,7 +2085,27 @@
       "ciWorkflow": "ci.yml",
       "verifyCmd": "go test -race ./... && lean -D warningAsError=true -D warn.sorry=true formal/DecrementalEgglog.lean",
       "leanToolchain": "leanprover/lean4:v4.36.0",
-      "palomar": null,
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "5bf71578fa799303938428d49342e461a8804fc1632d570a7eafca2abf265a9d",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "lean/Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/dred-egglog/blob/main/lean/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/dred-egglog/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/dred-egglog/blob/main/formalization.yaml",
+        "challengeTheoremCount": 19,
+        "zeroAxiomCount": 19,
+        "zeroChoiceCount": 19,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
       "relatedRepos": [
         "MathAbstract",
         "kernelguard-frontier",
@@ -4567,7 +4587,7 @@
       "leanToolchain": "leanprover/lean4:v4.37.0",
       "palomar": {
         "palomarReady": true,
-        "comparatorHash": "2c35414748a61b543e1c4ecb2b4846c8278875e47514ce0d3ef0f5d7a215dcbf",
+        "comparatorHash": "fc5872d0f76023d7bca5c3ec01654d84694ebcb785c13a9d56d6a8713cbb59b6",
         "kernelCount": 5,
         "kernelsPassed": [
           "con-leche",
@@ -4580,9 +4600,9 @@
         "challengeUrl": "https://github.com/inSeas0n/constellation-core/blob/main/lean/Challenge.lean",
         "comparatorUrl": "https://github.com/inSeas0n/constellation-core/blob/main/comparator.json",
         "formalizationUrl": "https://github.com/inSeas0n/constellation-core/blob/main/formalization.yaml",
-        "challengeTheoremCount": 30,
-        "zeroAxiomCount": 13,
-        "zeroChoiceCount": 30,
+        "challengeTheoremCount": 36,
+        "zeroAxiomCount": 18,
+        "zeroChoiceCount": 36,
         "leanTier": "Init",
         "formalizationSchema": "v0.4"
       },
@@ -5390,6 +5410,84 @@
         "lean/Challenge.lean",
         "lean/Urllib3CodeCert/BugInjection/",
         "harness/test_parity.py",
+        "scripts/trust_audit.py",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "argocd-codecert",
+      "registryId": "argocd-codecert",
+      "title": "ArgoCDCodeCert: Pure-Init Lean 4.37.0 Real-Code Formal Verification of argoproj/argo-cd v3.6.7",
+      "pillar": "formal",
+      "subtrack": "systems-hardware-verifiers",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-21",
+      "tagline": "Go-native Pure-Init Lean 4.37 formal verification (0 Choice) & 12/12 advisory disproof suite for argoproj/argo-cd v3.6.7 (5/5 Palomar)",
+      "headlineMetric": "214 public Lean 4.37 (26 Palomar, 0 Choice, 5/5 kernels) · 12/12 Go BugInjection · 2,112 vecs · 0.62% TCB",
+      "licenses": [
+        "MIT"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/argocd-codecert",
+      "releaseUrl": "https://github.com/inSeas0n/argocd-codecert/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#argocd-codecert",
+      "versionDoi": "10.5281/zenodo.25489168",
+      "conceptDoi": "10.5281/zenodo.25489167",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 pytest tests/test_argocd.py -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "dd4f0f77f11e5282a3098470b3b4ce8df06591799cdbb026adbad0bd20b0ea91",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "lean/Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/argocd-codecert/blob/main/lean/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/argocd-codecert/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/argocd-codecert/blob/main/formalization.yaml",
+        "challengeTheoremCount": 26,
+        "zeroAxiomCount": 23,
+        "zeroChoiceCount": 26,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
+      "relatedRepos": [
+        "constellation-core",
+        "traefik-codecert",
+        "caddy-codecert",
+        "nats-codecert"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "argocd",
+        "kubernetes",
+        "gitops",
+        "go",
+        "security",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/ArgoCDCodeCert/BugInjection/",
+        "harness/go.mod",
         "scripts/trust_audit.py",
         "SHA256SUMS.txt"
       ]
