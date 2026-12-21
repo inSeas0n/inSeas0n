@@ -27,14 +27,14 @@
     "profile_llms_txt_max_bytes": 8192
   },
   "palomarSummary": {
-    "palomarReadyRepos": 61,
-    "leanRepos": 61,
-    "totalRepos": 63,
-    "fiveKernelRepos": 60,
+    "palomarReadyRepos": 65,
+    "leanRepos": 65,
+    "totalRepos": 67,
+    "fiveKernelRepos": 64,
     "mathlibChallengeRepos": 1,
-    "challengeTheoremsPinned": 1991,
-    "zeroAxiomPins": 764,
-    "zeroChoicePins": 1556,
+    "challengeTheoremsPinned": 2096,
+    "zeroAxiomPins": 830,
+    "zeroChoicePins": 1656,
     "kernels": [
       "lean-kernel-challenge",
       "leanchecker-paranoid",
@@ -315,6 +315,26 @@
       "from": "bpfcert-frontier",
       "to": "libcrux-codecert",
       "label": "real-CVE formal audit & Palomar kernels -> 9/9 TempDir CVE-reintroduction & 3.42% trust boundary"
+    },
+    {
+      "from": "lattice-quantizer-records",
+      "to": "polar-nest-quant",
+      "label": "E8 lattice quantizers -> dual-rail Polar & NestQuant 2E8 QA-LDLQ engine (155.7x sm_89)"
+    },
+    {
+      "from": "constellation-core",
+      "to": "CounterexampleEngine",
+      "label": "Pure-Init Lean 4.37 & sm_89/AVX-512 -> silicon-accelerated counterexample certification (0 phantoms)"
+    },
+    {
+      "from": "constellation-core",
+      "to": "coredns-codecert",
+      "label": "ConstellationCore v1.1.0 ByteSec canon -> Go-native CoreDNS v1.15.0 verification (40 0-axiom pins, 0.57% TCB)"
+    },
+    {
+      "from": "constellation-core",
+      "to": "aiohttp-codecert",
+      "label": "ConstellationCore v1.1.0 ByteSec canon -> async Python aiohttp v3.14.5 HTTP/WS verification (12/12 CVEs, 1.98% TCB)"
     }
   ],
   "repos": [
@@ -2062,18 +2082,18 @@
         "Z3_SMT",
         "EMPIRICAL_BENCH"
       ],
-      "version": "v1.1.0",
-      "date": "2026-12-17",
-      "tagline": "Zero-dep Go proof-carrying decremental egglog with Rank-MSF connectivity & 0-axiom Lean certs",
-      "headlineMetric": "5,251x leaf speedup · 11 0-axiom Lean + Z3",
+      "version": "v1.2.0",
+      "date": "2026-12-21",
+      "tagline": "Unified v1.2.0 Go proof-carrying decremental egglog, DRed-Extract (57.3x), cmd/dred-tms & 19 0-axiom Lean 4.37 Palomar 5/5 certs",
+      "headlineMetric": "5,251x leaf · 57.3x Extract · 19 0-axiom Lean 4.37 (5/5)",
       "licenses": [
         "MIT",
         "CC-BY-4.0"
       ],
       "repoUrl": "https://github.com/inSeas0n/dred-egglog",
-      "releaseUrl": "https://github.com/inSeas0n/dred-egglog/releases/tag/v1.1.0",
+      "releaseUrl": "https://github.com/inSeas0n/dred-egglog/releases/tag/v1.2.0",
       "homepageUrl": "https://jordanendres.com/systems#dred-egglog",
-      "versionDoi": "10.5281/zenodo.25316871",
+      "versionDoi": "10.5281/zenodo.25502075",
       "conceptDoi": "10.5281/zenodo.25168014",
       "preprint": {
         "slug": "dred-egglog",
@@ -2083,8 +2103,8 @@
       },
       "hfUrl": null,
       "ciWorkflow": "ci.yml",
-      "verifyCmd": "go test -race ./... && lean -D warningAsError=true -D warn.sorry=true formal/DecrementalEgglog.lean",
-      "leanToolchain": "leanprover/lean4:v4.36.0",
+      "verifyCmd": "go test -race ./... && (cd lean && lake build && lake env lean -D warningAsError=true -D warn.sorry=true Challenge.lean)",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
       "palomar": {
         "palomarReady": true,
         "comparatorHash": "5bf71578fa799303938428d49342e461a8804fc1632d570a7eafca2abf265a9d",
@@ -4557,7 +4577,7 @@
     {
       "repo": "constellation-core",
       "registryId": "constellation-core",
-      "title": "ConstellationCore: 50-Repo Pure-Init Lean 4.37.0 Shared Proof Canon, Offline Amalgamation & Binder-Modulo Proof Hypergraph",
+      "title": "ConstellationCore: 62-Repo Pure-Init Lean 4.37.0 Shared Proof Canon, ByteSec Pillar, Offline Amalgamation & Binder-Modulo Proof Hypergraph",
       "pillar": "formal",
       "subtrack": "egraphs-data-prob-tools",
       "flagship": true,
@@ -4568,17 +4588,17 @@
         "EXACT_INTEGER",
         "EMPIRICAL_BENCH"
       ],
-      "version": "v1.0.0",
-      "date": "2026-12-20",
-      "tagline": "50-repo Pure-Init Lean 4.37 shared proof canon (0 Classical.choice), offline single-file amalgamation & binder-modulo proof hypergraph",
-      "headlineMetric": "83 Lean 4.37 (0 Choice, 5/5 kernels) · 87.84% LOC cut · 165k-decl hypergraph",
+      "version": "v1.1.0",
+      "date": "2026-12-21",
+      "tagline": "6-pillar Pure-Init Lean 4.37 shared proof canon (ByteSec, 0 Classical.choice), offline amalgamation & binder-modulo proof hypergraph",
+      "headlineMetric": "102 Canon Lean (6 Pillars, 0 Choice, 5/5) · 88.6% LOC Cut",
       "licenses": [
         "MIT"
       ],
       "repoUrl": "https://github.com/inSeas0n/constellation-core",
-      "releaseUrl": "https://github.com/inSeas0n/constellation-core/releases/tag/v1.0.0",
+      "releaseUrl": "https://github.com/inSeas0n/constellation-core/releases/tag/v1.1.0",
       "homepageUrl": "https://jordanendres.com/systems#constellation-core",
-      "versionDoi": "10.5281/zenodo.25448873",
+      "versionDoi": "10.5281/zenodo.25484247",
       "conceptDoi": "10.5281/zenodo.25448872",
       "preprint": null,
       "hfUrl": null,
@@ -5488,6 +5508,320 @@
         "lean/Challenge.lean",
         "lean/ArgoCDCodeCert/BugInjection/",
         "harness/go.mod",
+        "scripts/trust_audit.py",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "CounterexampleEngine",
+      "registryId": "counterexample-engine",
+      "title": "CounterexampleEngine: Silicon-Accelerated Counterexample Discovery and Pure-Init Lean 4.37.0 Disproof Certification",
+      "pillar": "formal",
+      "subtrack": "egraphs-data-prob-tools",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_RATIONAL",
+        "Z3_SMT",
+        "GPU_DISCOVERY",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-21",
+      "tagline": "Silicon-accelerated counterexample discovery (sm_89 NVRTC + AVX-512) & Pure-Init Lean 4.37 disproof certification (5/5 Palomar)",
+      "headlineMetric": "80 Lean (20 Palomar, 5/5) · sm_89 + AVX-512 · 0 Phantoms",
+      "licenses": [
+        "MIT"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/CounterexampleEngine",
+      "releaseUrl": "https://github.com/inSeas0n/CounterexampleEngine/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#counterexample-engine",
+      "versionDoi": "10.5281/zenodo.25492833",
+      "conceptDoi": "10.5281/zenodo.25492832",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 pytest tests/ -q",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "1ecc56a168fd64f547fca43d30aa69e584e03e1a30da07bb1453c04c7f1863f3",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "lean/Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/CounterexampleEngine/blob/main/lean/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/CounterexampleEngine/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/CounterexampleEngine/blob/main/formalization.yaml",
+        "challengeTheoremCount": 20,
+        "zeroAxiomCount": 0,
+        "zeroChoiceCount": 15,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
+      "relatedRepos": [
+        "constellation-core",
+        "dred-egglog",
+        "flagspeccert-frontier",
+        "polar-nest-quant"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "counterexamples",
+        "falsification",
+        "cuda",
+        "avx512",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/SpectralCertLib.lean",
+        "lean/E8MotifBridge.lean",
+        "lean/SnapGateSoundness.lean",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "polar-nest-quant",
+      "registryId": "polar-nest-quant",
+      "title": "PolarNestQuant: Pure-Init Lean 4.37.0 Verification and Dual-Rail Silicon Engine for Polar Lattice Quantization Goodness and NestQuant Voronoi QA-LDLQ",
+      "pillar": "geometry",
+      "subtrack": "coverings-quantizers",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_RATIONAL",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-21",
+      "tagline": "Pure-Init Lean 4.37 verification & dual-rail AVX-512/sm_89 silicon engine for Polar lattices & NestQuant 2E8 Voronoi QA-LDLQ (5/5 Palomar)",
+      "headlineMetric": "186 Lean (20 Palomar, 0 Choice, 5/5) · 155.7x sm_89 · NSM 0.06374",
+      "licenses": [
+        "MIT"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/polar-nest-quant",
+      "releaseUrl": "https://github.com/inSeas0n/polar-nest-quant/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#polar-nest-quant",
+      "versionDoi": "10.5281/zenodo.25500836",
+      "conceptDoi": "10.5281/zenodo.25500835",
+      "preprint": null,
+      "hfUrl": "https://huggingface.co/datasets/jdendres93/certified-geometric-packings",
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 pytest tests/ -q",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "85e00523302600df4a693e0d7fabd8b3fa25783d74b22bc8c85881b2e864e62f",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "lean/Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/polar-nest-quant/blob/main/lean/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/polar-nest-quant/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/polar-nest-quant/blob/main/formalization.yaml",
+        "challengeTheoremCount": 20,
+        "zeroAxiomCount": 4,
+        "zeroChoiceCount": 20,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
+      "relatedRepos": [
+        "lattice-quantizer-records",
+        "lattice-simd",
+        "ez-lattice",
+        "constellation-core"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-geometry",
+        "lean4-verified",
+        "lattice-quantization",
+        "e8-lattice",
+        "polar-lattices",
+        "voronoi-codes",
+        "avx512",
+        "cuda",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/PolarNestQuant/",
+        "native/e8_voronoi_avx512.cpp",
+        "artifacts/benchmark_receipt.json",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "coredns-codecert",
+      "registryId": "coredns-codecert",
+      "title": "CoreDNSCodeCert: Pure-Init Lean 4.37.0 Real-Code Formal Verification of CoreDNS v1.15.0",
+      "pillar": "formal",
+      "subtrack": "systems-hardware-verifiers",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-21",
+      "tagline": "Go-native Pure-Init Lean 4.37 formal verification (0 Axioms) & 12/12 HIGH CVE disproof suite for CoreDNS v1.15.0 (5/5 Palomar)",
+      "headlineMetric": "177 Lean (40 0-Axiom Palomar, 5/5) · 12/12 Go · 0.57% TCB",
+      "licenses": [
+        "MIT"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/coredns-codecert",
+      "releaseUrl": "https://github.com/inSeas0n/coredns-codecert/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#coredns-codecert",
+      "versionDoi": "10.5281/zenodo.25501891",
+      "conceptDoi": "10.5281/zenodo.25501890",
+      "preprint": null,
+      "hfUrl": "https://huggingface.co/datasets/jdendres93/real-code-bug-injection-bench",
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 pytest tests/ -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "86b9a22b82b8ceccbc1904b67105f2fe90bb32977b5bfef58579f3d3c4971f45",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "lean/Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/coredns-codecert/blob/main/lean/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/coredns-codecert/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/coredns-codecert/blob/main/formalization.yaml",
+        "challengeTheoremCount": 40,
+        "zeroAxiomCount": 40,
+        "zeroChoiceCount": 40,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
+      "relatedRepos": [
+        "constellation-core",
+        "argocd-codecert",
+        "hickory-codecert",
+        "traefik-codecert"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "coredns",
+        "kubernetes",
+        "dns",
+        "golang",
+        "go",
+        "bug-injection",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/CoreDNSCodeCert/BugInjection/",
+        "harness/go.mod",
+        "scripts/trust_audit.py",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "aiohttp-codecert",
+      "registryId": "aiohttp-codecert",
+      "title": "AiohttpCodeCert: Pure-Init Lean 4.37.0 Real-Code Formal Verification of aiohttp v3.14.5 Async HTTP & WebSocket Invariants",
+      "pillar": "formal",
+      "subtrack": "systems-hardware-verifiers",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-21",
+      "tagline": "Async Python Pure-Init Lean 4.37 formal verification (0 Choice) & 12/12 HTTP/WebSocket CVE disproof suite for aiohttp v3.14.5 (5/5 Palomar)",
+      "headlineMetric": "139 Lean (25 Palomar, 0 Choice, 5/5) · 12/12 Python · 1.98% TCB",
+      "licenses": [
+        "MIT"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/aiohttp-codecert",
+      "releaseUrl": "https://github.com/inSeas0n/aiohttp-codecert/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#aiohttp-codecert",
+      "versionDoi": "10.5281/zenodo.25501956",
+      "conceptDoi": "10.5281/zenodo.25501955",
+      "preprint": null,
+      "hfUrl": "https://huggingface.co/datasets/jdendres93/real-code-bug-injection-bench",
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "AIOHTTP_NO_EXTENSIONS=1 pytest tests/ harness/test_parity.py -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "6d4aa2ef168a7ee26d9a75fa837275b15e62a0c2666b8b3e098ea62748ce9b80",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "lean/Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/aiohttp-codecert/blob/main/lean/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/aiohttp-codecert/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/aiohttp-codecert/blob/main/formalization.yaml",
+        "challengeTheoremCount": 25,
+        "zeroAxiomCount": 22,
+        "zeroChoiceCount": 25,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
+      "relatedRepos": [
+        "constellation-core",
+        "urllib3-codecert",
+        "coredns-codecert",
+        "argocd-codecert"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "aiohttp",
+        "python",
+        "websocket",
+        "http",
+        "bug-injection",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/AiohttpCodeCert/BugInjection/",
+        "harness/test_parity.py",
         "scripts/trust_audit.py",
         "SHA256SUMS.txt"
       ]

@@ -1,8 +1,8 @@
-# @inSeas0n Full Research Catalog (63 Archived Repositories)
+# @inSeas0n Full Research Catalog (67 Archived Repositories)
 
 Offloaded L2 reference companion to [`../README.md`](../README.md). Machine-readable index: [`../llms.txt`](../llms.txt) · [`../llms-full.txt`](../llms-full.txt) · [`../catalog.json`](../catalog.json).
 
-> **Palomar Multi-Kernel Audit Rollup:** **61/61** Lean repos (`60 × 5/5` paranoid kernels + `1` Mathlib4 challenge) · **1,991** axiom-pinned `Challenge.lean` theorems (`764` zero-axiom, `1,556` zero-choice).
+> **Palomar Multi-Kernel Audit Rollup:** **65/65** Lean repos (`64 × 5/5` paranoid kernels + `1` Mathlib4 challenge) · **2,096** axiom-pinned `Challenge.lean` theorems (`830` zero-axiom, `1,656` zero-choice).
 
 ## Cross-Repo Lineage
 
@@ -821,7 +821,7 @@ Track-1 Formal Concept Analysis over 13,242 live Mathlib4 v4.36.0 declarations p
 
 ### [dred-egglog](https://github.com/inSeas0n/dred-egglog) (`v1.1.0` · `2026-12-17` · `egraphs-data-prob-tools` · Flagship)
 
-**Version DOI:** [`10.5281/zenodo.25316871`](https://doi.org/10.5281/zenodo.25316871) · **Concept DOI:** [`10.5281/zenodo.25168014`](https://doi.org/10.5281/zenodo.25168014) · **Licenses:** `MIT` / `CC-BY-4.0` · **Showcase:** [/systems#dred-egglog](https://jordanendres.com/systems#dred-egglog) · **Preprint:** [6 pp PDF](https://jordanendres.com/papers/dred-egglog.pdf)
+**Version DOI:** [`10.5281/zenodo.25502075`](https://doi.org/10.5281/zenodo.25502075) · **Concept DOI:** [`10.5281/zenodo.25168014`](https://doi.org/10.5281/zenodo.25168014) · **Licenses:** `MIT` / `CC-BY-4.0` · **Showcase:** [/systems#dred-egglog](https://jordanendres.com/systems#dred-egglog) · **Preprint:** [6 pp PDF](https://jordanendres.com/papers/dred-egglog.pdf)
 
 Zero-dependency Go implementation of Proof-Carrying Decremental Egglog (DRed-CC v2) combining adaptive two-tier Minimum-Rank Spanning Forest (Rank-MSF: Tier-S array forest + Tier-L Sleator–Tarjan Link-Cut Trees and Treap Euler-Tour Trees), rank-stratified well-founded Delete-and-Rederive over congruence closure and bounded lattices, zero-ghost proof DAG extraction (ExplainDAG), and standalone pure Init-only Lean 4.36.0 certificate emission (EmitLeanProof). v1.1.0 adds 29 reflection-asserted noscan arena/DLL pools, columnar WCOJ bitset e-matching (14.84× CyclicTriangleWCOJ, 3.36× TermArgDiamondJoin), and opt-in Go 1.27 AVX-512 SIMD kernels while preserving 11 zero-axiom Lean 4.36.0 theorems (T1–T4) + 3 failing negative controls and Z3 5 UNSAT + 5 SAT parity.
 
@@ -841,8 +841,8 @@ Zero-dependency Go implementation of Proof-Carrying Decremental Egglog (DRed-CC 
   month        = dec,
   version      = {1.1.0},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.25316871},
-  url          = {https://doi.org/10.5281/zenodo.25316871}
+  doi          = {10.5281/zenodo.25502075},
+  url          = {https://doi.org/10.5281/zenodo.25502075}
 }
 ```
 
@@ -1545,7 +1545,7 @@ Real-code Pure-Init Lean 4.37.0 formal verification and BugInjection non-vacuity
 
 ### [constellation-core](https://github.com/inSeas0n/constellation-core) (`v1.0.0` · `2026-12-20` · `egraphs-data-prob-tools` · Flagship)
 
-**Version DOI:** [`10.5281/zenodo.25448873`](https://doi.org/10.5281/zenodo.25448873) · **Concept DOI:** [`10.5281/zenodo.25448872`](https://doi.org/10.5281/zenodo.25448872) · **Licenses:** `MIT` · **Showcase:** [/systems#constellation-core](https://jordanendres.com/systems#constellation-core)
+**Version DOI:** [`10.5281/zenodo.25484247`](https://doi.org/10.5281/zenodo.25484247) · **Concept DOI:** [`10.5281/zenodo.25448872`](https://doi.org/10.5281/zenodo.25448872) · **Licenses:** `MIT` · **Showcase:** [/systems#constellation-core](https://jordanendres.com/systems#constellation-core)
 
 50-repo Pure-Init Lean 4.37.0 shared proof canon unifying ordered rationals (RatQ), finite linear algebra (LinAlg), certificate combinators (CertComb), protocol/finite-info laws (Protocol), and executable NIST FIPS 180-4 SHA-256 primitives (CryptoPrim) across 83 audited public theorems with strictly zero Classical.choice and zero Mathlib (5/5 Palomar kernels across 30 Challenge.lean pins and all 83 standalone amalgamation theorems). Ships a deterministic zero-network 1,984-LOC single-file drop-in (87.84% ReplayBench LOC reduction across 5 consumer tasks), bit-exact differential golden vectors, 8/8 failing Lean negative controls, and a 50-repo binder-modulo proof hypergraph (165,360 declarations, 58,581 edges, 254 equivalence classes, 120 taint-free canon mappings, clean_taint_leaks == 0).
 
@@ -1565,8 +1565,8 @@ Real-code Pure-Init Lean 4.37.0 formal verification and BugInjection non-vacuity
   month        = dec,
   version      = {1.0.0},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.25448873},
-  url          = {https://doi.org/10.5281/zenodo.25448873}
+  doi          = {10.5281/zenodo.25484247},
+  url          = {https://doi.org/10.5281/zenodo.25484247}
 }
 ```
 
@@ -1898,3 +1898,41 @@ Go-native Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound, axioms <= {pr
 *Research tooling, formalization scripts, and manuscript drafts are developed with AI assistance (Gemini 4 Neon xHigh); all mathematical statements, Lean 4 / Z3 proofs, and empirical benchmarks are independently machine-verified and human-reviewed.*
 
 *Affiliation Disclaimer: This work is independent research by Jordan D. Endres and is not affiliated with, endorsed by, sponsored by, or officially connected to Google LLC, Google DeepMind, Alphabet Inc., or Springer Nature / Nature Portfolio. Preprints are self-published independent technical reports; any references to Gemini or Google products denote third-party tools used or evaluated, and all trademarks belong to their respective owners.*
+
+### Wave 30–31 Additions (`#64–#67` · 67/67 Archived)
+
+##### [CounterexampleEngine](https://github.com/inSeas0n/CounterexampleEngine) (`v1.0.0` · [DOI `10.5281/zenodo.25492833`](https://doi.org/10.5281/zenodo.25492833))
+
+- **Title:** CounterexampleEngine: Silicon-Accelerated Counterexample Discovery and Pure-Init Lean 4.37.0 Disproof Certification
+- **Summary:** Silicon-accelerated counterexample discovery (sm_89 NVRTC + AVX-512) & Pure-Init Lean 4.37 disproof certification (5/5 Palomar)
+- **Verified Headline:** 80 Lean (20 Palomar, 5/5) · sm_89 + AVX-512 · 0 Phantoms
+- **Palomar Audit:** `5/5` kernels (`20` pins, `0` zero-axiom, `15` zero-choice, `comparator_hash`: `1ecc56a168fd64f5...`)
+- **Concept DOI:** [`10.5281/zenodo.25492832`](https://doi.org/10.5281/zenodo.25492832) · **Hub:** [https://jordanendres.com/systems#counterexample-engine](https://jordanendres.com/systems#counterexample-engine) · **License:** MIT
+- **Verify:** `CUDA_VISIBLE_DEVICES=-1 pytest tests/ -q`
+
+##### [polar-nest-quant](https://github.com/inSeas0n/polar-nest-quant) (`v1.0.0` · [DOI `10.5281/zenodo.25500836`](https://doi.org/10.5281/zenodo.25500836))
+
+- **Title:** PolarNestQuant: Pure-Init Lean 4.37.0 Verification and Dual-Rail Silicon Engine for Polar Lattice Quantization Goodness and NestQuant Voronoi QA-LDLQ
+- **Summary:** Pure-Init Lean 4.37 verification & dual-rail AVX-512/sm_89 silicon engine for Polar lattices & NestQuant 2E8 Voronoi QA-LDLQ (5/5 Palomar)
+- **Verified Headline:** 186 Lean (20 Palomar, 0 Choice, 5/5) · 155.7x sm_89 · NSM 0.06374
+- **Palomar Audit:** `5/5` kernels (`20` pins, `4` zero-axiom, `20` zero-choice, `comparator_hash`: `85e00523302600df...`)
+- **Concept DOI:** [`10.5281/zenodo.25500835`](https://doi.org/10.5281/zenodo.25500835) · **Hub:** [https://jordanendres.com/systems#polar-nest-quant](https://jordanendres.com/systems#polar-nest-quant) · **License:** MIT
+- **Verify:** `CUDA_VISIBLE_DEVICES=-1 pytest tests/ -q`
+
+##### [coredns-codecert](https://github.com/inSeas0n/coredns-codecert) (`v1.0.0` · [DOI `10.5281/zenodo.25501891`](https://doi.org/10.5281/zenodo.25501891))
+
+- **Title:** CoreDNSCodeCert: Pure-Init Lean 4.37.0 Real-Code Formal Verification of CoreDNS v1.15.0
+- **Summary:** Go-native Pure-Init Lean 4.37 formal verification (0 Axioms) & 12/12 HIGH CVE disproof suite for CoreDNS v1.15.0 (5/5 Palomar)
+- **Verified Headline:** 177 Lean (40 0-Axiom Palomar, 5/5) · 12/12 Go · 0.57% TCB
+- **Palomar Audit:** `5/5` kernels (`40` pins, `40` zero-axiom, `40` zero-choice, `comparator_hash`: `86b9a22b82b8cecc...`)
+- **Concept DOI:** [`10.5281/zenodo.25501890`](https://doi.org/10.5281/zenodo.25501890) · **Hub:** [https://jordanendres.com/systems#coredns-codecert](https://jordanendres.com/systems#coredns-codecert) · **License:** MIT
+- **Verify:** `CUDA_VISIBLE_DEVICES=-1 pytest tests/ -v`
+
+##### [aiohttp-codecert](https://github.com/inSeas0n/aiohttp-codecert) (`v1.0.0` · [DOI `10.5281/zenodo.25501956`](https://doi.org/10.5281/zenodo.25501956))
+
+- **Title:** AiohttpCodeCert: Pure-Init Lean 4.37.0 Real-Code Formal Verification of aiohttp v3.14.5 Async HTTP & WebSocket Invariants
+- **Summary:** Async Python Pure-Init Lean 4.37 formal verification (0 Choice) & 12/12 HTTP/WebSocket CVE disproof suite for aiohttp v3.14.5 (5/5 Palomar)
+- **Verified Headline:** 139 Lean (25 Palomar, 0 Choice, 5/5) · 12/12 Python · 1.98% TCB
+- **Palomar Audit:** `5/5` kernels (`25` pins, `22` zero-axiom, `25` zero-choice, `comparator_hash`: `6d4aa2ef168a7ee2...`)
+- **Concept DOI:** [`10.5281/zenodo.25501955`](https://doi.org/10.5281/zenodo.25501955) · **Hub:** [https://jordanendres.com/systems#aiohttp-codecert](https://jordanendres.com/systems#aiohttp-codecert) · **License:** MIT
+- **Verify:** `AIOHTTP_NO_EXTENSIONS=1 pytest tests/ harness/test_parity.py -v`

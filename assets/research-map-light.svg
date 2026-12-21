@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1120" width="900" height="1120" role="img" aria-labelledby="prof-map-light-t prof-map-light-d">
   <title id="prof-map-light-t">Research Lineage Architecture Map</title>
-  <desc id="prof-map-light-d">Three-pillar Flagship and 8-Sub-Track rollup lineage map linking 63 public repositories across Discrete Geometry, Bare-Metal SIMD/CUDA &amp; ML Systems, and Formal Verification, Synthesis &amp; Local Tools.</desc>
+  <desc id="prof-map-light-d">Three-pillar Flagship and 8-Sub-Track rollup lineage map linking 67 public repositories across Discrete Geometry, Bare-Metal SIMD/CUDA &amp; ML Systems, and Formal Verification, Synthesis &amp; Local Tools.</desc>
   <defs>
     <linearGradient id="prof-map-light-crown" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#2980FF"/>
@@ -188,7 +188,7 @@
   <g transform="translate(456,1008)">
     <rect x="0" y="0" width="400" height="66" rx="11" fill="#F0F0FF" stroke="#C7C6FF" stroke-width="1"/>
     <rect x="10" y="12" width="4" height="42" rx="2" fill="#7472FE"/>
-    <text x="24" y="27" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15.2" font-weight="800" fill="#4D48D6">3 Sub-Tracks · +33 Track Repos</text>
-    <text x="24" y="49" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="600" fill="#47505E">Systems (20) · Math (8) · Data/Prob (10)</text>
+    <text x="24" y="27" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15.2" font-weight="800" fill="#4D48D6">3 Sub-Tracks · +36 Track Repos</text>
+    <text x="24" y="49" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="600" fill="#47505E">Systems (22) · Math (8) · Data/Prob (11)</text>
   </g>
 </svg>
