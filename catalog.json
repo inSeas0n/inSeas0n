@@ -824,8 +824,8 @@
         "EXACT_ALGEBRAIC",
         "EMPIRICAL_BENCH"
       ],
-      "version": "v1.0.0",
-      "date": "2026-12-14",
+      "version": "v1.1.0",
+      "date": "2026-12-21",
       "tagline": "Erasure-robust measurement frames (P65): exact (d,d+2), (5,12)/(4,14) & +1.60% (5,14) record",
       "headlineMetric": "+1.60% live P65 (5,14) · 29 Lean proofs",
       "licenses": [
@@ -834,13 +834,13 @@
         "CC-BY-4.0"
       ],
       "repoUrl": "https://github.com/inSeas0n/erasure-frames-frontier",
-      "releaseUrl": "https://github.com/inSeas0n/erasure-frames-frontier/releases/tag/v1.0.0",
+      "releaseUrl": "https://github.com/inSeas0n/erasure-frames-frontier/releases/tag/v1.1.0",
       "homepageUrl": "https://jordanendres.com/records#erasure-frames",
-      "versionDoi": "10.5281/zenodo.25201451",
+      "versionDoi": "10.5281/zenodo.25509356",
       "conceptDoi": "10.5281/zenodo.25201450",
       "preprint": {
         "slug": "erasure-frames-frontier",
-        "pages": 8,
+        "pages": 9,
         "page_url": "https://jordanendres.com/papers/erasure-frames-frontier",
         "pdf_url": "https://jordanendres.com/papers/erasure-frames-frontier.pdf"
       },

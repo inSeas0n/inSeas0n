@@ -227,9 +227,9 @@ Formal, analytic, and computational foundation for minimax single- and multi-del
 
 </details>
 
-### [erasure-frames-frontier](https://github.com/inSeas0n/erasure-frames-frontier) (`v1.0.0` · `2026-12-14` · `packing-codes`)
+### [erasure-frames-frontier](https://github.com/inSeas0n/erasure-frames-frontier) (`v1.1.0` · `2026-12-21` · `packing-codes`)
 
-**Version DOI:** [`10.5281/zenodo.25201451`](https://doi.org/10.5281/zenodo.25201451) · **Concept DOI:** [`10.5281/zenodo.25201450`](https://doi.org/10.5281/zenodo.25201450) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/records#erasure-frames](https://jordanendres.com/records#erasure-frames) · **Preprint:** [8 pp PDF](https://jordanendres.com/papers/erasure-frames-frontier.pdf)
+**Version DOI:** [`10.5281/zenodo.25509356`](https://doi.org/10.5281/zenodo.25509356) · **Concept DOI:** [`10.5281/zenodo.25201450`](https://doi.org/10.5281/zenodo.25201450) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/records#erasure-frames](https://jordanendres.com/records#erasure-frames) · **Preprint:** [9 pp PDF](https://jordanendres.com/papers/erasure-frames-frontier.pdf)
 
 Formal, analytic, algebraic, and empirical study of extremal volume-robust measurement frames V_min(d,n) (MinMax Arena P65): (1) Universal Grassmannian Volume-Ratio Monotonicity Tower globally solving (d,d+2) for all d>=2 and proving (3,6) icosahedron optimality with zero enumeration, John/Forster weighted-tightness KKT and weighted Naimark self-duality criterion, bi-Lipschitz Heilbronn (d-1)-simplex equivalence, and the Petersen (5,10) ETF catastrophe (90/252 zero 5-minors); (2) 29 zero-sorry Init-only Lean 4.36.0 theorems + 6 failing negative controls including all 70 minors of the (4,8) Clifford FUNTF and exact certificates for (5,12) and (4,14); (3) Brand-new closed-form algebraic constructions for open (5,12) and (4,14), 240-digit continuous (3,8), a +1.602% live MinMax Arena P65 world record on (5,14) (588,357,657,666,677 via [4,4,4,1,1] projective C4 + 2 poles), a 20-instance sm_89 CUDA + Clarabel SQP tightness-breaking map (14/20 non-tight, up to +24.56%), and a real 768-dim embeddinggemma-2 LS/MMSE quantized erasure phase diagram.
 
@@ -239,7 +239,7 @@ Formal, analytic, algebraic, and empirical study of extremal volume-robust measu
 - **Related:** [`grassmannian-records`](https://github.com/inSeas0n/grassmannian-records), [`complex-projective-frontier`](https://github.com/inSeas0n/complex-projective-frontier), [`probe-codebook-frontier`](https://github.com/inSeas0n/probe-codebook-frontier)
 
 <details>
-<summary>BibTeX (erasure-frames-frontier v1.0.0)</summary>
+<summary>BibTeX (erasure-frames-frontier v1.1.0)</summary>
 
 ```bibtex
 @software{endres2026erasureframes,
@@ -247,10 +247,10 @@ Formal, analytic, algebraic, and empirical study of extremal volume-robust measu
   title        = {Erasure-Robust Measurement Frames: Grassmannian Projection Ceilings, Tightness Breaking, Exact Algebraic Optima, Lean 4 Certificates, and Quantized Erasure Phase Diagrams},
   year         = {2026},
   month        = dec,
-  version      = {1.0.0},
+  version      = {1.1.0},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.25201451},
-  url          = {https://doi.org/10.5281/zenodo.25201451}
+  doi          = {10.5281/zenodo.25509356},
+  url          = {https://doi.org/10.5281/zenodo.25509356}
 }
 ```
 
