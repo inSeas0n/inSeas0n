@@ -3937,7 +3937,7 @@
     {
       "repo": "constellation-core",
       "registryId": "constellation-core",
-      "title": "ConstellationCore: 62-Repo Pure-Init Lean 4.37.0 Shared Proof Canon, ByteSec Pillar, Offline Amalgamation & Binder-Modulo Proof Hypergraph",
+      "title": "ConstellationCore: Pure-Init Lean 4.37.0 11-Pillar Shared Proof Canon, ByteSec, AbstractEqSat, MemLayout, Consensus, WireJson, PairwiseWitness, Offline Amalgamation & Binder-Modulo Proof Hypergraph",
       "pillar": "formal",
       "subtrack": "egraphs-data-prob-tools",
       "flagship": true,
@@ -3948,17 +3948,17 @@
         "EXACT_INTEGER",
         "EMPIRICAL_BENCH"
       ],
-      "version": "v1.1.0",
-      "date": "2026-12-21",
-      "tagline": "50-repo Pure-Init Lean 4.37 shared proof canon (0 Classical.choice), offline single-file amalgamation & binder-modulo proof hypergraph",
-      "headlineMetric": "83 Lean 4.37 (0 Choice, 5/5 kernels) · 87.84% LOC cut · 165k-decl hypergraph",
+      "version": "v1.5.0",
+      "date": "2026-12-23",
+      "tagline": "11-pillar Pure-Init Lean 4.37 shared proof canon (Consensus, WireJson, PairwiseWitness, 0 Choice), offline amalgamation & 73-repo proof hypergraph",
+      "headlineMetric": "254 Canon Lean (11 Pillars, 0 Choice, 5/5) · 88.90% LOC cut · 178k-decl hypergraph",
       "licenses": [
         "MIT"
       ],
       "repoUrl": "https://github.com/inSeas0n/constellation-core",
-      "releaseUrl": "https://github.com/inSeas0n/constellation-core/releases/tag/v1.1.0",
+      "releaseUrl": "https://github.com/inSeas0n/constellation-core/releases/tag/v1.5.0",
       "homepageUrl": "https://jordanendres.com/systems#constellation-core",
-      "versionDoi": "10.5281/zenodo.25484247",
+      "versionDoi": "10.5281/zenodo.25552927",
       "conceptDoi": "10.5281/zenodo.25448872",
       "preprint": null,
       "hfUrl": null,
@@ -3967,7 +3967,7 @@
       "leanToolchain": "leanprover/lean4:v4.37.0",
       "palomar": {
         "palomarReady": true,
-        "comparatorHash": "448cd1a36ae94c0c17607bf71f0bece00e8f1c1a60246342e8dc250455f5ffa6",
+        "comparatorHash": "b48eb65fbd0d8e2b2175d07a482bd783ab8b458e9cb7355d7e507176cc5a3dba",
         "kernelCount": 5,
         "kernelsPassed": [
           "con-leche",
@@ -3980,9 +3980,9 @@
         "challengeUrl": "https://github.com/inSeas0n/constellation-core/blob/main/lean/Challenge.lean",
         "comparatorUrl": "https://github.com/inSeas0n/constellation-core/blob/main/comparator.json",
         "formalizationUrl": "https://github.com/inSeas0n/constellation-core/blob/main/formalization.yaml",
-        "challengeTheoremCount": 48,
-        "zeroAxiomCount": 19,
-        "zeroChoiceCount": 48,
+        "challengeTheoremCount": 66,
+        "zeroAxiomCount": 36,
+        "zeroChoiceCount": 66,
         "leanTier": "Init",
         "formalizationSchema": "v0.4"
       },
@@ -4879,6 +4879,180 @@
       "keyPaths": [
         "lean/Challenge.lean",
         "lean/AiohttpCodeCert/BugInjection/",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "etcd-codecert",
+      "registryId": "etcd-codecert",
+      "title": "EtcdCodeCert: Pure-Init Lean 4.37.0 Real-Code Formal Verification of etcd v3.7.5 (ConstellationCore Pillar 9 Consensus)",
+      "pillar": "formal",
+      "subtrack": "systems-hardware-verifiers",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-23",
+      "tagline": "Go-native Pure-Init Lean 4.37 formal verification (0 Choice) & 12/12 Raft/MVCC/RBAC disproof suite for etcd v3.7.5 (5/5 Palomar)",
+      "headlineMetric": "87 Owned / 324 Lean (0 Choice, 5/5) · 12/12 Go BugInjection · 0.68% TCB",
+      "licenses": [
+        "MIT"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/etcd-codecert",
+      "releaseUrl": "https://github.com/inSeas0n/etcd-codecert/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#etcd-codecert",
+      "versionDoi": null,
+      "conceptDoi": null,
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-project --with pytest --with pyyaml pytest tests/ -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": null,
+      "relatedRepos": [
+        "constellation-core",
+        "containerd-codecert",
+        "coredns-codecert",
+        "argocd-codecert"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "etcd",
+        "raft",
+        "consensus",
+        "golang",
+        "bug-injection",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/EtcdCodeCert/BugInjection/",
+        "harness/",
+        "scripts/trust_audit.py",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "openssh-codecert",
+      "registryId": "openssh-codecert",
+      "title": "OpenSSHCodeCert: Pure-Init Lean 4.37.0 & C11 ASan/UBSan Real-Code Formal Verification Suite for openssh/openssh-portable (V_10_6_P2)",
+      "pillar": "formal",
+      "subtrack": "systems-hardware-verifiers",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-23",
+      "tagline": "C11 ASan+UBSan Pure-Init Lean 4.37 formal verification (0 Choice) & 12/12 CVE disproof suite for OpenSSH V_10_6_P2 (5/5 Palomar)",
+      "headlineMetric": "136 Owned / 329 Lean (0 Choice, 5/5) · 12/12 C11 ASan+UBSan · 1.61% TCB",
+      "licenses": [
+        "MIT"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/openssh-codecert",
+      "releaseUrl": "https://github.com/inSeas0n/openssh-codecert/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#openssh-codecert",
+      "versionDoi": null,
+      "conceptDoi": null,
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 python scripts/verify_all.py --strict",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": null,
+      "relatedRepos": [
+        "constellation-core",
+        "valkey-codecert",
+        "rustls-codecert",
+        "etcd-codecert"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "openssh",
+        "ssh",
+        "c11",
+        "asan",
+        "bug-injection",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/OpenSSHCodeCert/BugInjection/",
+        "harness/",
+        "scripts/trust_audit.py",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "containerd-codecert",
+      "registryId": "containerd-codecert",
+      "title": "ContainerdCodeCert: Pure-Init Lean 4.37.0 Real-Code Formal Verification of containerd v2.4.4",
+      "pillar": "formal",
+      "subtrack": "systems-hardware-verifiers",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-23",
+      "tagline": "Go-native Pure-Init Lean 4.37 formal verification (0 Choice) & 13/13 OCI runtime CVE disproof suite for containerd v2.4.4 (5/5 Palomar)",
+      "headlineMetric": "113 Owned / 352 Lean (0 Choice, 5/5) · 13/13 Go BugInjection · 0.72% TCB",
+      "licenses": [
+        "MIT"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/containerd-codecert",
+      "releaseUrl": "https://github.com/inSeas0n/containerd-codecert/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#containerd-codecert",
+      "versionDoi": null,
+      "conceptDoi": null,
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-project --with pytest --with pyyaml pytest tests/ -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": null,
+      "relatedRepos": [
+        "constellation-core",
+        "etcd-codecert",
+        "coredns-codecert",
+        "argocd-codecert"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "containerd",
+        "oci",
+        "kubernetes",
+        "golang",
+        "bug-injection",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/ContainerdCodeCert/BugInjection/",
+        "harness/",
+        "scripts/trust_audit.py",
         "SHA256SUMS.txt"
       ]
     }
