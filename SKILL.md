@@ -11,7 +11,7 @@ description: >-
 
 # @inSeas0n Research Constellation (`inseason-atlas`)
 
-Read-only zero-dependency interface to **67 Zenodo-archived repositories**, **47 open-access preprints**, and **20/65 Palomar multi-kernel Lean suites** (19×5/5 kernels, 622 `Challenge.lean` axiom pins) spanning Discrete Geometry, Bare-Metal SIMD/CUDA & LLM Runtimes, and Formal Synthesis (`0 sorryAx`, `0 native_decide`).
+Read-only zero-dependency interface to **67 Zenodo-archived repositories**, **47 open-access preprints**, and **20/65 Palomar multi-kernel Lean suites** (19×5/5 kernels, 632 `Challenge.lean` axiom pins) spanning Discrete Geometry, Bare-Metal SIMD/CUDA & LLM Runtimes, and Formal Synthesis (`0 sorryAx`, `0 native_decide`).
 
 ## Decision Tree
 

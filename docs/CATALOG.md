@@ -2,7 +2,7 @@
 
 Offloaded L2 reference companion to [`../README.md`](../README.md). Machine-readable index: [`../llms.txt`](../llms.txt) · [`../llms-full.txt`](../llms-full.txt) · [`../catalog.json`](../catalog.json).
 
-> **Palomar Multi-Kernel Audit Rollup:** **20/65** Lean repos (`19 × 5/5` paranoid kernels + `1` Mathlib4 challenge) · **622** axiom-pinned `Challenge.lean` theorems (`142` zero-axiom, `414` zero-choice).
+> **Palomar Multi-Kernel Audit Rollup:** **20/65** Lean repos (`19 × 5/5` paranoid kernels + `1` Mathlib4 challenge) · **632** axiom-pinned `Challenge.lean` theorems (`144` zero-axiom, `424` zero-choice).
 
 ## Cross-Repo Lineage
 
@@ -54,19 +54,19 @@ Offloaded L2 reference companion to [`../README.md`](../README.md). Machine-read
 
 Certified packings, coverings, vector quantizers, and combinatorial sequences backed by exact arithmetic and pure Init-only Lean 4 proofs.
 
-### [grassmannian-records](https://github.com/inSeas0n/grassmannian-records) (`v3.0.0` · `2026-12-09` · `packing-codes` · Flagship)
+### [grassmannian-records](https://github.com/inSeas0n/grassmannian-records) (`v3.1.0` · `2026-12-23` · `packing-codes` · Flagship)
 
-**Version DOI:** [`10.5281/zenodo.25024246`](https://doi.org/10.5281/zenodo.25024246) · **Concept DOI:** [`10.5281/zenodo.24975413`](https://doi.org/10.5281/zenodo.24975413) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/grassmannian-records](https://jordanendres.com/grassmannian-records) · **Preprint:** [8 pp PDF](https://jordanendres.com/papers/grassmannian-records.pdf)
+**Version DOI:** [`10.5281/zenodo.25559176`](https://doi.org/10.5281/zenodo.25559176) · **Concept DOI:** [`10.5281/zenodo.24975413`](https://doi.org/10.5281/zenodo.24975413) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/grassmannian-records](https://jordanendres.com/grassmannian-records) · **Preprint:** [8 pp PDF](https://jordanendres.com/papers/grassmannian-records.pdf)
 
-KKT-optimal real Grassmannian line packings across 9 dimensions plus 13 pure-Nat Lean-certified higher-rank subspace packings (124 total merged live into Henry Cohn's MIT table as ref [22]: 121 Gr(1,m) + Gr(4,8) N=34, 73 & Gr(4,11) N=56) and 10 accepted MinMax Arena P64 Gr(2,d) records.
+KKT-optimal real Grassmannian line packings across 9 dimensions plus 13 pure-Nat Lean-certified higher-rank subspace packings (124 merged live into Henry Cohn's MIT table as ref [22]: 121 Gr(1,m) + Gr(4,8) N=34, 73 & Gr(4,11) N=56) and 10 accepted MinMax Arena P64 Gr(2,d) records; v3.1.0 reclaims the Gr(4,11) N=56 world record at exact rational d_c^2 = 2.591475391287 (+2.64e-7 over B. Meadows' 2.5914751274, 1,513/1,513 KKT-stressed contacts, 0 rattlers) backed by 272 standalone Init-only Lean 4.36.0 proofs and 46 Palomar-verified 5-kernel Challenge theorems.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_RATIONAL`
-- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `36` axiom-pinned theorems (`36` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/grassmannian-records/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/grassmannian-records/blob/main/comparator.json)
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `46` axiom-pinned theorems (`46` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/grassmannian-records/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/grassmannian-records/blob/main/comparator.json)
 - **Primary Verification:** `python3 verify_submission.py --check-sha256 --check-consistency`
 - **Related:** [`spherical-codes-records`](https://github.com/inSeas0n/spherical-codes-records), [`complex-projective-frontier`](https://github.com/inSeas0n/complex-projective-frontier), [`erasure-frames-frontier`](https://github.com/inSeas0n/erasure-frames-frontier)
 
 <details>
-<summary>BibTeX (grassmannian-records v3.0.0)</summary>
+<summary>BibTeX (grassmannian-records v3.1.0)</summary>
 
 ```bibtex
 @dataset{endres2026grassmannian,
@@ -74,10 +74,10 @@ KKT-optimal real Grassmannian line packings across 9 dimensions plus 13 pure-Nat
   title        = {Real Grassmannian Line & Subspace Packing Records (121 Gr(1, m) + 13 Lean-Certified Gr(n >= 2, m) + 10 P64 Records) with 272 Lean 4.36.0 Kernel Certificates},
   year         = {2026},
   month        = dec,
-  version      = {3.0.0},
+  version      = {3.1.0},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.25024246},
-  url          = {https://doi.org/10.5281/zenodo.25024246}
+  doi          = {10.5281/zenodo.25559176},
+  url          = {https://doi.org/10.5281/zenodo.25559176}
 }
 ```
 

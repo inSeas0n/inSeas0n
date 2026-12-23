@@ -42,7 +42,7 @@
     <rect x="0" y="0" width="400" height="66" rx="11" fill="#FFFFFF" stroke="#E3E7EE" stroke-width="1"/>
     <rect x="10" y="12" width="4" height="42" rx="2" fill="#01AD57"/>
     <text x="24" y="27" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#181A1D">grassmannian-records</text>
-    <text x="24" y="49" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.2" font-weight="500" fill="#47505E">v3.0.0 · 144 rec · 272 Lean</text>
+    <text x="24" y="49" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.2" font-weight="500" fill="#47505E">v3.1.0 · 144 rec · 272 Lean</text>
   </g>
   <g transform="translate(456,160)">
     <rect x="0" y="0" width="400" height="66" rx="11" fill="#FFFFFF" stroke="#E3E7EE" stroke-width="1"/>

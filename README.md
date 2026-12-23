@@ -19,7 +19,7 @@
 
 > **Explorer & Full Index:** [Constellation (67 Repos)](https://jordanendres.com/constellation) · [Full Catalog](docs/CATALOG.md) · [SKILL.md](SKILL.md) · [inseason_atlas.py](atlas/inseason_atlas.py) · [llms.txt](llms.txt) · [llms-full.txt](llms-full.txt) · [catalog.json](catalog.json) · [facts.json](facts.json) · [theorems.json](theorems.json)
 
-> **Palomar Multi-Kernel Audit:** **20/65** Lean repos · **19 × 5/5** kernels (`lean`, `leanchecker`, `nanoda`, `con-leche`, `con-ron`) · **622** axiom-pinned `Challenge.lean` theorems (`414` zero-choice).
+> **Palomar Multi-Kernel Audit:** **20/65** Lean repos · **19 × 5/5** kernels (`lean`, `leanchecker`, `nanoda`, `con-leche`, `con-ron`) · **632** axiom-pinned `Challenge.lean` theorems (`424` zero-choice).
 
 <p align="center">
 <picture>
@@ -39,7 +39,7 @@ Browse all **67** repositories, DOIs, verification commands, and BibTeX in [docs
 
 | Flagship Repo | Verified Result |
 |---|---|
-| [grassmannian-records](https://github.com/inSeas0n/grassmannian-records) [v3.0.0](https://doi.org/10.5281/zenodo.25024246) | 124 MIT [22] + 10 P64 · 272 Lean proofs |
+| [grassmannian-records](https://github.com/inSeas0n/grassmannian-records) [v3.1.0](https://doi.org/10.5281/zenodo.25559176) | 124 MIT [22] + 10 P64 · Gr(4,11) N=56 WR · 272 Lean + 46 Palomar |
 | [spherical-codes-records](https://github.com/inSeas0n/spherical-codes-records) [v1.2.0](https://doi.org/10.5281/zenodo.25193555) | 105 KKT codes (17 dims) · 210 Lean proofs |
 | [lattice-covering-records](https://github.com/inSeas0n/lattice-covering-records) [v1.0.0](https://doi.org/10.5281/zenodo.25109001) | 8 open Θ/γ records · 168 Init + 47 Mathlib4 |
 | [lattice-quantizer-records](https://github.com/inSeas0n/lattice-quantizer-records) [v1.3.0](https://doi.org/10.5281/zenodo.25025975) | 17 quantizer SOTA (MC) + 0-MC NR16 & D7+ proofs |
