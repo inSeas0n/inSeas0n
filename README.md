@@ -42,7 +42,7 @@ Full 67-repo index, DOIs & BibTeX: [jordanendres.com/constellation](https://jord
 | [grassmannian-records](https://github.com/inSeas0n/grassmannian-records) [v3.0.0](https://doi.org/10.5281/zenodo.25024246) | 124 MIT [22] + 10 P64 · 272 Lean |
 | [spherical-codes-records](https://github.com/inSeas0n/spherical-codes-records) [v1.2.0](https://doi.org/10.5281/zenodo.25193555) | 105 KKT (17 dims) · 210 Lean |
 | [lattice-covering-records](https://github.com/inSeas0n/lattice-covering-records) [v1.0.0](https://doi.org/10.5281/zenodo.25109001) | 8 Θ/γ records · 168 Init + 47 Mathlib |
-| [lattice-quantizer-records](https://github.com/inSeas0n/lattice-quantizer-records) [v1.2.1](https://doi.org/10.5281/zenodo.25100226) | 17 SOTA + 0-MC NR16 & D7+ |
+| [lattice-quantizer-records](https://github.com/inSeas0n/lattice-quantizer-records) [v1.3.0](https://doi.org/10.5281/zenodo.25025975) | n=17..23 & 32D/64D SOTA + 0-MC NR16 & D7+ |
 | [complex-projective-frontier](https://github.com/inSeas0n/complex-projective-frontier) [v1.0.0](https://doi.org/10.5281/zenodo.25240563) | 186 Lean · 43 GoS · 45 deg-8 LBs |
 | [flagspeccert-frontier](https://github.com/inSeas0n/flagspeccert-frontier) [v1.0.0](https://doi.org/10.5281/zenodo.25338354) | 188 Lean · 6.7× ℚ-LDLᵀ · 40 Z3 |
 

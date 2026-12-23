@@ -169,11 +169,11 @@ Eight machine-checked open world records for lattice covering thickness (Θ₁�
 
 </details>
 
-### [lattice-quantizer-records](https://github.com/inSeas0n/lattice-quantizer-records) (`v1.2.1` · `2026-12-11` · `coverings-quantizers` · Flagship)
+### [lattice-quantizer-records](https://github.com/inSeas0n/lattice-quantizer-records) (`v1.3.0` · `2026-12-23` · `coverings-quantizers` · Flagship)
 
-**Version DOI:** [`10.5281/zenodo.25100226`](https://doi.org/10.5281/zenodo.25100226) · **Concept DOI:** [`10.5281/zenodo.25025975`](https://doi.org/10.5281/zenodo.25025975) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/records#lattice-quantizers](https://jordanendres.com/records#lattice-quantizers) · **Preprint:** [11 pp PDF](https://jordanendres.com/papers/lattice-quantizer-records.pdf)
+**Version DOI:** [`10.5281/zenodo.25025975`](https://doi.org/10.5281/zenodo.25025975) · **Concept DOI:** [`10.5281/zenodo.25025975`](https://doi.org/10.5281/zenodo.25025975) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/records#lattice-quantizers](https://jordanendres.com/records#lattice-quantizers) · **Preprint:** [13 pp PDF](https://jordanendres.com/papers/lattice-quantizer-records.pdf)
 
-Three-pillar release with strict epistemic separation between zero-Monte-Carlo mathematical proofs and unbiased FP64 Monte Carlo records: (1) Single-lattice n = 17..23 frontier (Steiner S(5,8,24) parametric Λ₁₇*..Λ₁₉* with 268.4M n=17 certification matching Erik Agrell at z = -0.88 + rigid duals Λ₂₀*..Λ₂₃*); (2) Track 1A Lean 4.36.0 + 400-bit/160-bit Arb Multi-Shell Deeb strict local-optimality proofs for Λ₂₂ (>=+3.14%), Λ₂₃* (>=+1.54%), and Λ₂₂* (>=+0.73%) plus documented Stab(z)-anisotropy obstruction on Λ₂₁*/Λ₂₀*; (3) Track 1B multi-coset periodic non-lattice quantizers beating single-lattice SOTA in 10 dimensions n = 7, 9..17 (8 new in n = 10..17), crowned by a zero-MC, zero-quadrature computer-assisted proof (400-bit Arb + exhaustive __int128 over 17,179,869,184 boxes + Lean 4.36.0) certifying G(NR₁₆) <= 0.068106535 < 0.068124209 <= G(BW₁₆) plus exact covering thickness Θ(NR₁₆) = 2π⁸/315, and a 100% pure-Lean 4.36.0 + Mathlib closed-form proof (zero Arb/C++/discretization; 19 Mathlib + 22 zero-Classical.choice Init theorems) certifying G(D₇⁺) = 178,751/2,457,600 < 72,747,945,969/10¹² < G(E₇*), with arXiv-ready LaTeX preprint.
+Three-pillar release with strict epistemic separation between zero-Monte-Carlo mathematical proofs and unbiased FP64 Monte Carlo records: (1) Single-lattice n = 17..23 frontier (Steiner S(5,8,24) parametric Λ₁₇*..Λ₁₉* sharpened via 6.44B/4.29B/10.87B zero-tree-search Rao-Blackwell benchmarks, Λ₁₉*(1.017814) = 0.067588466 ± 6.84e-8, exact Λ₁₇*(s) Voronoi phase-stability bracket √(7/6) < s*₁₇ < √(6/5), plus rigid duals Λ₂₀*..Λ₂₃*); (2) Track 1A Lean 4.36.0 + 400-bit/160-bit Arb Multi-Shell Deeb strict local-optimality proofs for Λ₂₂ (>=+3.14%), Λ₂₃* (>=+1.54%), and Λ₂₂* (>=+0.73%) plus documented Stab(z)-anisotropy obstruction on Λ₂₁*/Λ₂₀*; (3) Track 1B multi-coset periodic non-lattice quantizers beating single-lattice SOTA in n = 7, 9..17 (67.1M-pair NR₁₇ showdown, zero-MC proof G(NR₁₆) <= 0.068106535 < 0.068124209 <= G(BW₁₆), exact Θ(NR₁₆) = 2π⁸/315, pure-Lean G(D₇⁺) < G(E₇*)), plus new 32D/64D two-level Construction-C quantizers decoded via exact warp-shuffle RM(3,5)/RM(4,6) Viterbi DP (<= 7.1e-15 parity): 32D Schur d_H=12 ceiling proof, index-2 lattice BW32_idx2_d12 (0.0655205, +25.8σ < BW₃₂), strict non-lattices BCH32_K32 (0.0653361, +82.9σ < Torquato UB) and NR32_C_K8 (0.0653426, +42σ < identical-weight-enumerator BCH32_K8), and 64D Schur-closed RM(2,6) lattices reaching 0.0627132.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, ARB_RIGOROUS, FP64_MC_FRONTIER`
 - **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `3` axiom-pinned theorems (`0` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/lattice-quantizer-records/blob/main/multishell_deeb/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/lattice-quantizer-records/blob/main/comparator.json)
@@ -181,18 +181,18 @@ Three-pillar release with strict epistemic separation between zero-Monte-Carlo m
 - **Related:** [`lattice-simd`](https://github.com/inSeas0n/lattice-simd), [`spherical-codes-records`](https://github.com/inSeas0n/spherical-codes-records), [`lattice-covering-records`](https://github.com/inSeas0n/lattice-covering-records)
 
 <details>
-<summary>BibTeX (lattice-quantizer-records v1.2.1)</summary>
+<summary>BibTeX (lattice-quantizer-records v1.3.0)</summary>
 
 ```bibtex
 @dataset{endres2026latticequantizers,
   author       = {Jordan D. Endres},
-  title        = {High-Dimensional Lattice and Periodic Vector Quantizers: Leech-Section Anisotropy (n = 17..23), Formal Multi-Shell Deeb Proofs, and Zero-MC Proofs G(NR_16) < G(BW_16) and G(D_7^+) < G(E_7^*)},
+  title        = {High-Dimensional Lattice and Periodic Vector Quantizers: Leech-Section Anisotropy (n = 17..23), Formal Multi-Shell Deeb Proofs, Zero-MC Proofs G(NR_16) < G(BW_16) and G(D_7^+) < G(E_7^*), and 32D/64D Construction C},
   year         = {2026},
   month        = dec,
-  version      = {1.2.1},
+  version      = {1.3.0},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.25100226},
-  url          = {https://doi.org/10.5281/zenodo.25100226}
+  doi          = {10.5281/zenodo.25025975},
+  url          = {https://doi.org/10.5281/zenodo.25025975}
 }
 ```
 

@@ -66,7 +66,7 @@
     <rect x="0" y="0" width="400" height="66" rx="11" fill="#141619" stroke="#2C313C" stroke-width="1"/>
     <rect x="10" y="12" width="4" height="42" rx="2" fill="#FFD22E"/>
     <text x="24" y="27" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#F0F2F5">lattice-quantizer-records</text>
-    <text x="24" y="49" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.2" font-weight="500" fill="#C2C9D6">v1.2.1 · n=7, 9..23 + 0-MC</text>
+    <text x="24" y="49" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.2" font-weight="500" fill="#C2C9D6">v1.3.0 · n=7..23, 32/64 + 0-MC</text>
   </g>
   <g transform="translate(456,312)">
     <rect x="0" y="0" width="400" height="66" rx="11" fill="#112920" stroke="#245E46" stroke-width="1"/>

@@ -647,7 +647,7 @@
     {
       "repo": "lattice-quantizer-records",
       "registryId": "lattice-quantizer-records",
-      "title": "High-Dimensional Lattice & Periodic Quantizers: n = 17..23, Multi-Shell Deeb Proofs, Zero-MC G(NR₁₆) < G(BW₁₆) & Pure-Lean G(D₇⁺) < G(E₇*)",
+      "title": "High-Dimensional Lattice & Periodic Quantizers: n = 17..23, Multi-Shell Deeb Proofs, Zero-MC G(NR₁₆) < G(BW₁₆) & G(D₇⁺) < G(E₇*), and 32D/64D Construction C",
       "pillar": "geometry",
       "subtrack": "coverings-quantizers",
       "flagship": true,
@@ -657,23 +657,23 @@
         "ARB_RIGOROUS",
         "FP64_MC_FRONTIER"
       ],
-      "version": "v1.2.1",
-      "date": "2026-12-11",
-      "tagline": "High-D lattice (n=17..23) & periodic quantizers + zero-MC NR16<BW16 and D7+<E7* proofs",
-      "headlineMetric": "17 quantizer SOTA (MC) + 0-MC NR16 & D7+ proofs",
+      "version": "v1.3.0",
+      "date": "2026-12-23",
+      "tagline": "High-D lattice (n=17..23, 32, 64) & periodic quantizers + zero-MC NR16<BW16 and D7+<E7* proofs",
+      "headlineMetric": "n=17..23 & 32D/64D SOTA + 0-MC NR16 & D7+ proofs",
       "licenses": [
         "MIT",
         "CC0-1.0",
         "CC-BY-4.0"
       ],
       "repoUrl": "https://github.com/inSeas0n/lattice-quantizer-records",
-      "releaseUrl": "https://github.com/inSeas0n/lattice-quantizer-records/releases/tag/v1.2.1",
+      "releaseUrl": "https://github.com/inSeas0n/lattice-quantizer-records/releases/tag/v1.3.0",
       "homepageUrl": "https://jordanendres.com/records#lattice-quantizers",
-      "versionDoi": "10.5281/zenodo.25100226",
+      "versionDoi": "10.5281/zenodo.25025975",
       "conceptDoi": "10.5281/zenodo.25025975",
       "preprint": {
         "slug": "lattice-quantizer-records",
-        "pages": 11,
+        "pages": 13,
         "page_url": "https://jordanendres.com/papers/lattice-quantizer-records",
         "pdf_url": "https://jordanendres.com/papers/lattice-quantizer-records.pdf"
       },
