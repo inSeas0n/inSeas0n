@@ -1,6 +1,6 @@
 {
   "schema": "inseason-github-constellation-v1",
-  "generated": "2026-12-21",
+  "generated": "2026-12-23",
   "owner": "inSeas0n",
   "author": {
     "name": "Jordan D. Endres",
@@ -27,14 +27,14 @@
     "profile_llms_txt_max_bytes": 8192
   },
   "palomarSummary": {
-    "palomarReadyRepos": 65,
+    "palomarReadyRepos": 20,
     "leanRepos": 65,
     "totalRepos": 67,
-    "fiveKernelRepos": 64,
+    "fiveKernelRepos": 19,
     "mathlibChallengeRepos": 1,
-    "challengeTheoremsPinned": 2096,
-    "zeroAxiomPins": 830,
-    "zeroChoicePins": 1656,
+    "challengeTheoremsPinned": 622,
+    "zeroAxiomPins": 142,
+    "zeroChoicePins": 414,
     "kernels": [
       "lean-kernel-challenge",
       "leanchecker-paranoid",
@@ -315,26 +315,6 @@
       "from": "bpfcert-frontier",
       "to": "libcrux-codecert",
       "label": "real-CVE formal audit & Palomar kernels -> 9/9 TempDir CVE-reintroduction & 3.42% trust boundary"
-    },
-    {
-      "from": "lattice-quantizer-records",
-      "to": "polar-nest-quant",
-      "label": "E8 lattice quantizers -> dual-rail Polar & NestQuant 2E8 QA-LDLQ engine (155.7x sm_89)"
-    },
-    {
-      "from": "constellation-core",
-      "to": "CounterexampleEngine",
-      "label": "Pure-Init Lean 4.37 & sm_89/AVX-512 -> silicon-accelerated counterexample certification (0 phantoms)"
-    },
-    {
-      "from": "constellation-core",
-      "to": "coredns-codecert",
-      "label": "ConstellationCore v1.1.0 ByteSec canon -> Go-native CoreDNS v1.15.0 verification (40 0-axiom pins, 0.57% TCB)"
-    },
-    {
-      "from": "constellation-core",
-      "to": "aiohttp-codecert",
-      "label": "ConstellationCore v1.1.0 ByteSec canon -> async Python aiohttp v3.14.5 HTTP/WS verification (12/12 CVEs, 1.98% TCB)"
     }
   ],
   "repos": [
@@ -659,8 +639,8 @@
       ],
       "version": "v1.3.0",
       "date": "2026-12-23",
-      "tagline": "High-D lattice (n=17..23, 32, 64) & periodic quantizers + zero-MC NR16<BW16 and D7+<E7* proofs",
-      "headlineMetric": "n=17..23 & 32D/64D SOTA + 0-MC NR16 & D7+ proofs",
+      "tagline": "High-D lattice (n=17..23) & periodic quantizers + zero-MC NR16<BW16 and D7+<E7* proofs",
+      "headlineMetric": "17 quantizer SOTA (MC) + 0-MC NR16 & D7+ proofs",
       "licenses": [
         "MIT",
         "CC0-1.0",
@@ -765,27 +745,7 @@
       "ciWorkflow": "ci.yml",
       "verifyCmd": "python3 verify_all.py",
       "leanToolchain": "leanprover/lean4:v4.36.0",
-      "palomar": {
-        "palomarReady": true,
-        "comparatorHash": "4aa0aab94ccce45c650c3c09dbbd77d63917df9b955edd0c082a2f3e7d02136e",
-        "kernelCount": 5,
-        "kernelsPassed": [
-          "con-leche",
-          "con-ron",
-          "lean-kernel-challenge",
-          "leanchecker-paranoid",
-          "nanoda_bin"
-        ],
-        "challengePath": "lean/Challenge.lean",
-        "challengeUrl": "https://github.com/inSeas0n/deletion-labs-frontier/blob/main/lean/Challenge.lean",
-        "comparatorUrl": "https://github.com/inSeas0n/deletion-labs-frontier/blob/main/comparator.json",
-        "formalizationUrl": "https://github.com/inSeas0n/deletion-labs-frontier/blob/main/formalization.yaml",
-        "challengeTheoremCount": 26,
-        "zeroAxiomCount": 0,
-        "zeroChoiceCount": 26,
-        "leanTier": "Init",
-        "formalizationSchema": "v0.4"
-      },
+      "palomar": null,
       "relatedRepos": [
         "probe-codebook-frontier",
         "erasure-frames-frontier",
@@ -848,27 +808,7 @@
       "ciWorkflow": "ci.yml",
       "verifyCmd": "uv run --no-sync pytest -v tests/test_erasure_frames.py",
       "leanToolchain": "leanprover/lean4:v4.36.0",
-      "palomar": {
-        "palomarReady": true,
-        "comparatorHash": "2ee0aa3418f85516d135c76855e5ceeb657338129f824211a4d8534c71ed8e4f",
-        "kernelCount": 5,
-        "kernelsPassed": [
-          "con-leche",
-          "con-ron",
-          "lean-kernel-challenge",
-          "leanchecker-paranoid",
-          "nanoda_bin"
-        ],
-        "challengePath": "lean/Challenge.lean",
-        "challengeUrl": "https://github.com/inSeas0n/erasure-frames-frontier/blob/main/lean/Challenge.lean",
-        "comparatorUrl": "https://github.com/inSeas0n/erasure-frames-frontier/blob/main/comparator.json",
-        "formalizationUrl": "https://github.com/inSeas0n/erasure-frames-frontier/blob/main/formalization.yaml",
-        "challengeTheoremCount": 29,
-        "zeroAxiomCount": 15,
-        "zeroChoiceCount": 29,
-        "leanTier": "Init",
-        "formalizationSchema": "v0.4"
-      },
+      "palomar": null,
       "relatedRepos": [
         "grassmannian-records",
         "complex-projective-frontier",
@@ -1692,27 +1632,7 @@
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
       "leanToolchain": "leanprover/lean4:v4.37.0",
-      "palomar": {
-        "palomarReady": true,
-        "comparatorHash": "18f1e0084fc9e8fb0bd95fb86821c07630950372e6c69e2d7c3ec90b714438f6",
-        "kernelCount": 5,
-        "kernelsPassed": [
-          "con-leche",
-          "con-ron",
-          "lean-kernel-challenge",
-          "leanchecker-paranoid",
-          "nanoda_bin"
-        ],
-        "challengePath": "lean/Challenge.lean",
-        "challengeUrl": "https://github.com/inSeas0n/codeccert-frontier/blob/main/lean/Challenge.lean",
-        "comparatorUrl": "https://github.com/inSeas0n/codeccert-frontier/blob/main/comparator.json",
-        "formalizationUrl": "https://github.com/inSeas0n/codeccert-frontier/blob/main/formalization.yaml",
-        "challengeTheoremCount": 28,
-        "zeroAxiomCount": 4,
-        "zeroChoiceCount": 6,
-        "leanTier": "Init",
-        "formalizationSchema": "v0.4"
-      },
+      "palomar": null,
       "relatedRepos": [
         "SphereLUT",
         "ez-lattice",
@@ -1776,27 +1696,7 @@
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
       "leanToolchain": "leanprover/lean4:v4.37.0",
-      "palomar": {
-        "palomarReady": true,
-        "comparatorHash": "206c0033329169f17d8c62accd68d781e9db57e4258d0aa15eddccff03275995",
-        "kernelCount": 5,
-        "kernelsPassed": [
-          "con-leche",
-          "con-ron",
-          "lean-kernel-challenge",
-          "leanchecker-paranoid",
-          "nanoda_bin"
-        ],
-        "challengePath": "lean/Challenge.lean",
-        "challengeUrl": "https://github.com/inSeas0n/einsumcert-frontier/blob/main/lean/Challenge.lean",
-        "comparatorUrl": "https://github.com/inSeas0n/einsumcert-frontier/blob/main/comparator.json",
-        "formalizationUrl": "https://github.com/inSeas0n/einsumcert-frontier/blob/main/formalization.yaml",
-        "challengeTheoremCount": 28,
-        "zeroAxiomCount": 9,
-        "zeroChoiceCount": 28,
-        "leanTier": "Init",
-        "formalizationSchema": "v0.4"
-      },
+      "palomar": null,
       "relatedRepos": [
         "dred-egglog",
         "reltaylor-fp",
@@ -1861,27 +1761,7 @@
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
       "leanToolchain": "leanprover/lean4:v4.37.0",
-      "palomar": {
-        "palomarReady": true,
-        "comparatorHash": "2b0a1af438de4bc886c9a177e361405d984152d9e88caf3cc88ec9d26841c1cf",
-        "kernelCount": 5,
-        "kernelsPassed": [
-          "con-leche",
-          "con-ron",
-          "lean-kernel-challenge",
-          "leanchecker-paranoid",
-          "nanoda_bin"
-        ],
-        "challengePath": "lean/Challenge.lean",
-        "challengeUrl": "https://github.com/inSeas0n/certflow-frontier/blob/main/lean/Challenge.lean",
-        "comparatorUrl": "https://github.com/inSeas0n/certflow-frontier/blob/main/comparator.json",
-        "formalizationUrl": "https://github.com/inSeas0n/certflow-frontier/blob/main/formalization.yaml",
-        "challengeTheoremCount": 28,
-        "zeroAxiomCount": 3,
-        "zeroChoiceCount": 28,
-        "leanTier": "Init",
-        "formalizationSchema": "v0.4"
-      },
+      "palomar": null,
       "relatedRepos": [
         "reltaylor-fp",
         "codeccert-frontier",
@@ -1945,27 +1825,7 @@
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
       "leanToolchain": "leanprover/lean4:v4.37.0",
-      "palomar": {
-        "palomarReady": true,
-        "comparatorHash": "c4b957d541dc39722411bb0829c028b52f7f6015dfea934877d9337ef9de1c2f",
-        "kernelCount": 5,
-        "kernelsPassed": [
-          "con-leche",
-          "con-ron",
-          "lean-kernel-challenge",
-          "leanchecker-paranoid",
-          "nanoda_bin"
-        ],
-        "challengePath": "lean/Challenge.lean",
-        "challengeUrl": "https://github.com/inSeas0n/tokencert-frontier/blob/main/lean/Challenge.lean",
-        "comparatorUrl": "https://github.com/inSeas0n/tokencert-frontier/blob/main/comparator.json",
-        "formalizationUrl": "https://github.com/inSeas0n/tokencert-frontier/blob/main/formalization.yaml",
-        "challengeTheoremCount": 28,
-        "zeroAxiomCount": 4,
-        "zeroChoiceCount": 28,
-        "leanTier": "Init",
-        "formalizationSchema": "v0.4"
-      },
+      "palomar": null,
       "relatedRepos": [
         "SphereLUT",
         "cover-ttc",
@@ -2084,8 +1944,8 @@
       ],
       "version": "v1.2.0",
       "date": "2026-12-21",
-      "tagline": "Unified v1.2.0 Go proof-carrying decremental egglog, DRed-Extract (57.3x), cmd/dred-tms & 19 0-axiom Lean 4.37 Palomar 5/5 certs",
-      "headlineMetric": "5,251x leaf · 57.3x Extract · 19 0-axiom Lean 4.37 (5/5)",
+      "tagline": "Zero-dep Go proof-carrying decremental egglog with Rank-MSF connectivity & 0-axiom Lean certs",
+      "headlineMetric": "5,251x leaf speedup · 11 0-axiom Lean + Z3",
       "licenses": [
         "MIT",
         "CC-BY-4.0"
@@ -2103,8 +1963,8 @@
       },
       "hfUrl": null,
       "ciWorkflow": "ci.yml",
-      "verifyCmd": "go test -race ./... && (cd lean && lake build && lake env lean -D warningAsError=true -D warn.sorry=true Challenge.lean)",
-      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "verifyCmd": "go test -race ./... && lean -D warningAsError=true -D warn.sorry=true formal/DecrementalEgglog.lean",
+      "leanToolchain": "leanprover/lean4:v4.36.0",
       "palomar": {
         "palomarReady": true,
         "comparatorHash": "5bf71578fa799303938428d49342e461a8804fc1632d570a7eafca2abf265a9d",
@@ -2187,27 +2047,7 @@
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CGO_ENABLED=0 go -C go test -v ./... && CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python -m pytest -v",
       "leanToolchain": "leanprover/lean4:v4.37.0",
-      "palomar": {
-        "palomarReady": true,
-        "comparatorHash": "b003fa8582e31444766b9e8307f39fd348d3d7835584541a0943b7dd7317f830",
-        "kernelCount": 5,
-        "kernelsPassed": [
-          "con-leche",
-          "con-ron",
-          "lean-kernel-challenge",
-          "leanchecker-paranoid",
-          "nanoda_bin"
-        ],
-        "challengePath": "lean/Challenge.lean",
-        "challengeUrl": "https://github.com/inSeas0n/kernelguard-frontier/blob/main/lean/Challenge.lean",
-        "comparatorUrl": "https://github.com/inSeas0n/kernelguard-frontier/blob/main/comparator.json",
-        "formalizationUrl": "https://github.com/inSeas0n/kernelguard-frontier/blob/main/formalization.yaml",
-        "challengeTheoremCount": 32,
-        "zeroAxiomCount": 11,
-        "zeroChoiceCount": 16,
-        "leanTier": "Init",
-        "formalizationSchema": "v0.4"
-      },
+      "palomar": null,
       "relatedRepos": [
         "dred-egglog",
         "bpfcert-frontier",
@@ -2272,27 +2112,7 @@
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CGO_ENABLED=0 go -C go test -v ./... && CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python -m pytest -v",
       "leanToolchain": "leanprover/lean4:v4.37.0",
-      "palomar": {
-        "palomarReady": true,
-        "comparatorHash": "24412267f062bbc30fb92298e8b77a444ce25966d03a386e8b7eaf629300b05e",
-        "kernelCount": 5,
-        "kernelsPassed": [
-          "con-leche",
-          "con-ron",
-          "lean-kernel-challenge",
-          "leanchecker-paranoid",
-          "nanoda_bin"
-        ],
-        "challengePath": "lean/Challenge.lean",
-        "challengeUrl": "https://github.com/inSeas0n/bpfcert-frontier/blob/main/lean/Challenge.lean",
-        "comparatorUrl": "https://github.com/inSeas0n/bpfcert-frontier/blob/main/comparator.json",
-        "formalizationUrl": "https://github.com/inSeas0n/bpfcert-frontier/blob/main/formalization.yaml",
-        "challengeTheoremCount": 28,
-        "zeroAxiomCount": 4,
-        "zeroChoiceCount": 4,
-        "leanTier": "Init",
-        "formalizationSchema": "v0.4"
-      },
+      "palomar": null,
       "relatedRepos": [
         "kernelguard-frontier",
         "dred-egglog",
@@ -2442,27 +2262,7 @@
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python -m pytest -v",
       "leanToolchain": "leanprover/lean4:v4.37.0",
-      "palomar": {
-        "palomarReady": true,
-        "comparatorHash": "51cac11d4b2e5ae08bdab48da0206eeb0570f45503210c451d588c49a9c3543a",
-        "kernelCount": 5,
-        "kernelsPassed": [
-          "con-leche",
-          "con-ron",
-          "lean-kernel-challenge",
-          "leanchecker-paranoid",
-          "nanoda_bin"
-        ],
-        "challengePath": "lean/Challenge.lean",
-        "challengeUrl": "https://github.com/inSeas0n/zklut-frontier/blob/main/lean/Challenge.lean",
-        "comparatorUrl": "https://github.com/inSeas0n/zklut-frontier/blob/main/comparator.json",
-        "formalizationUrl": "https://github.com/inSeas0n/zklut-frontier/blob/main/formalization.yaml",
-        "challengeTheoremCount": 24,
-        "zeroAxiomCount": 8,
-        "zeroChoiceCount": 9,
-        "leanTier": "Init",
-        "formalizationSchema": "v0.4"
-      },
+      "palomar": null,
       "relatedRepos": [
         "SphereLUT",
         "kernelguard-frontier",
@@ -2614,27 +2414,7 @@
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python -m pytest -v",
       "leanToolchain": "leanprover/lean4:v4.37.0",
-      "palomar": {
-        "palomarReady": true,
-        "comparatorHash": "ea637f54078571a49519579741fbaf917fcb949745bcbe899f03a429466829c7",
-        "kernelCount": 5,
-        "kernelsPassed": [
-          "con-leche",
-          "con-ron",
-          "lean-kernel-challenge",
-          "leanchecker-paranoid",
-          "nanoda_bin"
-        ],
-        "challengePath": "lean/Challenge.lean",
-        "challengeUrl": "https://github.com/inSeas0n/qldpc-frontier/blob/main/lean/Challenge.lean",
-        "comparatorUrl": "https://github.com/inSeas0n/qldpc-frontier/blob/main/comparator.json",
-        "formalizationUrl": "https://github.com/inSeas0n/qldpc-frontier/blob/main/formalization.yaml",
-        "challengeTheoremCount": 33,
-        "zeroAxiomCount": 11,
-        "zeroChoiceCount": 33,
-        "leanTier": "Init",
-        "formalizationSchema": "v0.4"
-      },
+      "palomar": null,
       "relatedRepos": [
         "kernelguard-frontier",
         "bpfcert-frontier",
@@ -2838,27 +2618,7 @@
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
       "leanToolchain": "leanprover/lean4:v4.37.0",
-      "palomar": {
-        "palomarReady": true,
-        "comparatorHash": "8bc4643105510eb53c2c99162b7005384033e19c2d0812a78b07f8a406c57077",
-        "kernelCount": 5,
-        "kernelsPassed": [
-          "con-leche",
-          "con-ron",
-          "lean-kernel-challenge",
-          "leanchecker-paranoid",
-          "nanoda_bin"
-        ],
-        "challengePath": "lean/Challenge.lean",
-        "challengeUrl": "https://github.com/inSeas0n/datalog-guard-frontier/blob/main/lean/Challenge.lean",
-        "comparatorUrl": "https://github.com/inSeas0n/datalog-guard-frontier/blob/main/comparator.json",
-        "formalizationUrl": "https://github.com/inSeas0n/datalog-guard-frontier/blob/main/formalization.yaml",
-        "challengeTheoremCount": 28,
-        "zeroAxiomCount": 19,
-        "zeroChoiceCount": 28,
-        "leanTier": "Init",
-        "formalizationSchema": "v0.4"
-      },
+      "palomar": null,
       "relatedRepos": [
         "dred-egglog",
         "sqlcert-frontier",
@@ -2923,27 +2683,7 @@
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
       "leanToolchain": "leanprover/lean4:v4.37.0",
-      "palomar": {
-        "palomarReady": true,
-        "comparatorHash": "ce93216dca770a369f0ccaeddab3ad02b543c87c4f21c94a4fbe1c5e32868074",
-        "kernelCount": 5,
-        "kernelsPassed": [
-          "con-leche",
-          "con-ron",
-          "lean-kernel-challenge",
-          "leanchecker-paranoid",
-          "nanoda_bin"
-        ],
-        "challengePath": "lean/Challenge.lean",
-        "challengeUrl": "https://github.com/inSeas0n/sqlcert-frontier/blob/main/lean/Challenge.lean",
-        "comparatorUrl": "https://github.com/inSeas0n/sqlcert-frontier/blob/main/comparator.json",
-        "formalizationUrl": "https://github.com/inSeas0n/sqlcert-frontier/blob/main/formalization.yaml",
-        "challengeTheoremCount": 28,
-        "zeroAxiomCount": 11,
-        "zeroChoiceCount": 28,
-        "leanTier": "Init",
-        "formalizationSchema": "v0.4"
-      },
+      "palomar": null,
       "relatedRepos": [
         "datalog-guard-frontier",
         "dred-egglog",
@@ -3007,27 +2747,7 @@
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
       "leanToolchain": "leanprover/lean4:v4.37.0",
-      "palomar": {
-        "palomarReady": true,
-        "comparatorHash": "f68ccb73d86b777eaec4d915ea043e7b7f2d43e3756c333f938b12e371bd65c2",
-        "kernelCount": 5,
-        "kernelsPassed": [
-          "con-leche",
-          "con-ron",
-          "lean-kernel-challenge",
-          "leanchecker-paranoid",
-          "nanoda_bin"
-        ],
-        "challengePath": "lean/Challenge.lean",
-        "challengeUrl": "https://github.com/inSeas0n/weakmemcert-frontier/blob/main/lean/Challenge.lean",
-        "comparatorUrl": "https://github.com/inSeas0n/weakmemcert-frontier/blob/main/comparator.json",
-        "formalizationUrl": "https://github.com/inSeas0n/weakmemcert-frontier/blob/main/formalization.yaml",
-        "challengeTheoremCount": 28,
-        "zeroAxiomCount": 27,
-        "zeroChoiceCount": 28,
-        "leanTier": "Init",
-        "formalizationSchema": "v0.4"
-      },
+      "palomar": null,
       "relatedRepos": [
         "kernelguard-frontier",
         "bpfcert-frontier",
@@ -3092,27 +2812,7 @@
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
       "leanToolchain": "leanprover/lean4:v4.37.0",
-      "palomar": {
-        "palomarReady": true,
-        "comparatorHash": "3b6a54428b049ddf5ecdd8f48fd0b64c886e9260119864b06ebc3d65e63af155",
-        "kernelCount": 5,
-        "kernelsPassed": [
-          "con-leche",
-          "con-ron",
-          "lean-kernel-challenge",
-          "leanchecker-paranoid",
-          "nanoda_bin"
-        ],
-        "challengePath": "lean/Challenge.lean",
-        "challengeUrl": "https://github.com/inSeas0n/costcert-frontier/blob/main/lean/Challenge.lean",
-        "comparatorUrl": "https://github.com/inSeas0n/costcert-frontier/blob/main/comparator.json",
-        "formalizationUrl": "https://github.com/inSeas0n/costcert-frontier/blob/main/formalization.yaml",
-        "challengeTheoremCount": 28,
-        "zeroAxiomCount": 6,
-        "zeroChoiceCount": 10,
-        "leanTier": "Init",
-        "formalizationSchema": "v0.4"
-      },
+      "palomar": null,
       "relatedRepos": [
         "safebarrier-av",
         "weakmemcert-frontier",
@@ -3177,27 +2877,7 @@
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
       "leanToolchain": "leanprover/lean4:v4.37.0",
-      "palomar": {
-        "palomarReady": true,
-        "comparatorHash": "2a916e36ad841ac79e9602d78d6f600aa1b82538faffc18b07f69878a4d2d672",
-        "kernelCount": 5,
-        "kernelsPassed": [
-          "con-leche",
-          "con-ron",
-          "lean-kernel-challenge",
-          "leanchecker-paranoid",
-          "nanoda_bin"
-        ],
-        "challengePath": "lean/Challenge.lean",
-        "challengeUrl": "https://github.com/inSeas0n/probcert-frontier/blob/main/lean/Challenge.lean",
-        "comparatorUrl": "https://github.com/inSeas0n/probcert-frontier/blob/main/comparator.json",
-        "formalizationUrl": "https://github.com/inSeas0n/probcert-frontier/blob/main/formalization.yaml",
-        "challengeTheoremCount": 28,
-        "zeroAxiomCount": 1,
-        "zeroChoiceCount": 4,
-        "leanTier": "Init",
-        "formalizationSchema": "v0.4"
-      },
+      "palomar": null,
       "relatedRepos": [
         "safebarrier-av",
         "costcert-frontier",
@@ -3261,27 +2941,7 @@
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
       "leanToolchain": "leanprover/lean4:v4.37.0",
-      "palomar": {
-        "palomarReady": true,
-        "comparatorHash": "66e3a95173260c8d2c27938e81304119708880a1367683b6029bccfef17e9ed4",
-        "kernelCount": 5,
-        "kernelsPassed": [
-          "con-leche",
-          "con-ron",
-          "lean-kernel-challenge",
-          "leanchecker-paranoid",
-          "nanoda_bin"
-        ],
-        "challengePath": "lean/Challenge.lean",
-        "challengeUrl": "https://github.com/inSeas0n/eqabscert-frontier/blob/main/lean/Challenge.lean",
-        "comparatorUrl": "https://github.com/inSeas0n/eqabscert-frontier/blob/main/comparator.json",
-        "formalizationUrl": "https://github.com/inSeas0n/eqabscert-frontier/blob/main/formalization.yaml",
-        "challengeTheoremCount": 28,
-        "zeroAxiomCount": 10,
-        "zeroChoiceCount": 28,
-        "leanTier": "Init",
-        "formalizationSchema": "v0.4"
-      },
+      "palomar": null,
       "relatedRepos": [
         "dred-egglog",
         "bpfcert-frontier",
@@ -3346,27 +3006,7 @@
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
       "leanToolchain": "leanprover/lean4:v4.37.0",
-      "palomar": {
-        "palomarReady": true,
-        "comparatorHash": "fa58454456fd2d1654cbbad5eba6ae024e26582a2d62c83b97c078baaabc4641",
-        "kernelCount": 5,
-        "kernelsPassed": [
-          "con-leche",
-          "con-ron",
-          "lean-kernel-challenge",
-          "leanchecker-paranoid",
-          "nanoda_bin"
-        ],
-        "challengePath": "lean/Challenge.lean",
-        "challengeUrl": "https://github.com/inSeas0n/vistacert-frontier/blob/main/lean/Challenge.lean",
-        "comparatorUrl": "https://github.com/inSeas0n/vistacert-frontier/blob/main/comparator.json",
-        "formalizationUrl": "https://github.com/inSeas0n/vistacert-frontier/blob/main/formalization.yaml",
-        "challengeTheoremCount": 28,
-        "zeroAxiomCount": 7,
-        "zeroChoiceCount": 28,
-        "leanTier": "Init",
-        "formalizationSchema": "v0.4"
-      },
+      "palomar": null,
       "relatedRepos": [
         "Cone-RaBitQ",
         "ez-lattice",
@@ -3431,27 +3071,7 @@
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
       "leanToolchain": "leanprover/lean4:v4.37.0",
-      "palomar": {
-        "palomarReady": true,
-        "comparatorHash": "3015e8c5050754a4982fe35e6d13a09d65c8401f3d647b4c8c45c1608fe7af96",
-        "kernelCount": 5,
-        "kernelsPassed": [
-          "con-leche",
-          "con-ron",
-          "lean-kernel-challenge",
-          "leanchecker-paranoid",
-          "nanoda_bin"
-        ],
-        "challengePath": "lean/Challenge.lean",
-        "challengeUrl": "https://github.com/inSeas0n/simdcert-frontier/blob/main/lean/Challenge.lean",
-        "comparatorUrl": "https://github.com/inSeas0n/simdcert-frontier/blob/main/comparator.json",
-        "formalizationUrl": "https://github.com/inSeas0n/simdcert-frontier/blob/main/formalization.yaml",
-        "challengeTheoremCount": 28,
-        "zeroAxiomCount": 15,
-        "zeroChoiceCount": 28,
-        "leanTier": "Init",
-        "formalizationSchema": "v0.4"
-      },
+      "palomar": null,
       "relatedRepos": [
         "lattice-simd",
         "kernelguard-frontier",
@@ -3516,27 +3136,7 @@
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
       "leanToolchain": "leanprover/lean4:v4.37.0",
-      "palomar": {
-        "palomarReady": true,
-        "comparatorHash": "d66b08f8075ffcb9966ff0d3e5de7083abeefa7efac4d3e50224c16e497c4846",
-        "kernelCount": 5,
-        "kernelsPassed": [
-          "con-leche",
-          "con-ron",
-          "lean-kernel-challenge",
-          "leanchecker-paranoid",
-          "nanoda_bin"
-        ],
-        "challengePath": "lean/Challenge.lean",
-        "challengeUrl": "https://github.com/inSeas0n/typeconfguard-frontier/blob/main/lean/Challenge.lean",
-        "comparatorUrl": "https://github.com/inSeas0n/typeconfguard-frontier/blob/main/comparator.json",
-        "formalizationUrl": "https://github.com/inSeas0n/typeconfguard-frontier/blob/main/formalization.yaml",
-        "challengeTheoremCount": 28,
-        "zeroAxiomCount": 17,
-        "zeroChoiceCount": 28,
-        "leanTier": "Init",
-        "formalizationSchema": "v0.4"
-      },
+      "palomar": null,
       "relatedRepos": [
         "bpfcert-frontier",
         "kernelguard-frontier",
@@ -3601,27 +3201,7 @@
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
       "leanToolchain": "leanprover/lean4:v4.37.0",
-      "palomar": {
-        "palomarReady": true,
-        "comparatorHash": "632a6b4f3564d1d73e41d7b015c3e3225be67696c455971549a7be8090cefca4",
-        "kernelCount": 5,
-        "kernelsPassed": [
-          "con-leche",
-          "con-ron",
-          "lean-kernel-challenge",
-          "leanchecker-paranoid",
-          "nanoda_bin"
-        ],
-        "challengePath": "lean/Challenge.lean",
-        "challengeUrl": "https://github.com/inSeas0n/chopcert-frontier/blob/main/lean/Challenge.lean",
-        "comparatorUrl": "https://github.com/inSeas0n/chopcert-frontier/blob/main/comparator.json",
-        "formalizationUrl": "https://github.com/inSeas0n/chopcert-frontier/blob/main/formalization.yaml",
-        "challengeTheoremCount": 28,
-        "zeroAxiomCount": 8,
-        "zeroChoiceCount": 28,
-        "leanTier": "Init",
-        "formalizationSchema": "v0.4"
-      },
+      "palomar": null,
       "relatedRepos": [
         "sqlcert-frontier",
         "datalog-guard-frontier",
@@ -3686,27 +3266,7 @@
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
       "leanToolchain": "leanprover/lean4:v4.37.0",
-      "palomar": {
-        "palomarReady": true,
-        "comparatorHash": "76fdc00677c7c1fc605fcdd3b4d33725cea012b8cd13f07c5e8359f364587cd6",
-        "kernelCount": 5,
-        "kernelsPassed": [
-          "con-leche",
-          "con-ron",
-          "lean-kernel-challenge",
-          "leanchecker-paranoid",
-          "nanoda_bin"
-        ],
-        "challengePath": "lean/Challenge.lean",
-        "challengeUrl": "https://github.com/inSeas0n/statcert-frontier/blob/main/lean/Challenge.lean",
-        "comparatorUrl": "https://github.com/inSeas0n/statcert-frontier/blob/main/comparator.json",
-        "formalizationUrl": "https://github.com/inSeas0n/statcert-frontier/blob/main/formalization.yaml",
-        "challengeTheoremCount": 26,
-        "zeroAxiomCount": 15,
-        "zeroChoiceCount": 26,
-        "leanTier": "Init",
-        "formalizationSchema": "v0.4"
-      },
+      "palomar": null,
       "relatedRepos": [
         "probcert-frontier",
         "sqlcert-frontier",
@@ -3772,27 +3332,7 @@
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
       "leanToolchain": "leanprover/lean4:v4.37.0",
-      "palomar": {
-        "palomarReady": true,
-        "comparatorHash": "d2d784a7bb9bd1f43c2e933d649816530affb9fe05ded4c39434b53792e5bfb6",
-        "kernelCount": 5,
-        "kernelsPassed": [
-          "con-leche",
-          "con-ron",
-          "lean-kernel-challenge",
-          "leanchecker-paranoid",
-          "nanoda_bin"
-        ],
-        "challengePath": "lean/Challenge.lean",
-        "challengeUrl": "https://github.com/inSeas0n/fusecert-frontier/blob/main/lean/Challenge.lean",
-        "comparatorUrl": "https://github.com/inSeas0n/fusecert-frontier/blob/main/comparator.json",
-        "formalizationUrl": "https://github.com/inSeas0n/fusecert-frontier/blob/main/formalization.yaml",
-        "challengeTheoremCount": 32,
-        "zeroAxiomCount": 7,
-        "zeroChoiceCount": 17,
-        "leanTier": "Init",
-        "formalizationSchema": "v0.4"
-      },
+      "palomar": null,
       "relatedRepos": [
         "dred-egglog",
         "MathAbstract",
@@ -3857,27 +3397,7 @@
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
       "leanToolchain": "leanprover/lean4:v4.37.0",
-      "palomar": {
-        "palomarReady": true,
-        "comparatorHash": "55e55693c73c03875a7a35630eb37e9a29376079bb1e8d7574419a5c43ddfb09",
-        "kernelCount": 5,
-        "kernelsPassed": [
-          "con-leche",
-          "con-ron",
-          "lean-kernel-challenge",
-          "leanchecker-paranoid",
-          "nanoda_bin"
-        ],
-        "challengePath": "lean/Challenge.lean",
-        "challengeUrl": "https://github.com/inSeas0n/proofindexcert-frontier/blob/main/lean/Challenge.lean",
-        "comparatorUrl": "https://github.com/inSeas0n/proofindexcert-frontier/blob/main/comparator.json",
-        "formalizationUrl": "https://github.com/inSeas0n/proofindexcert-frontier/blob/main/formalization.yaml",
-        "challengeTheoremCount": 26,
-        "zeroAxiomCount": 16,
-        "zeroChoiceCount": 23,
-        "leanTier": "Init",
-        "formalizationSchema": "v0.4"
-      },
+      "palomar": null,
       "relatedRepos": [
         "MathAbstract",
         "dred-egglog",
@@ -3943,27 +3463,7 @@
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
       "leanToolchain": "leanprover/lean4:v4.37.0",
-      "palomar": {
-        "palomarReady": true,
-        "comparatorHash": "d45d47c65858a9fac673931642caa209e4926fad3750221e37476baebab602e4",
-        "kernelCount": 5,
-        "kernelsPassed": [
-          "con-leche",
-          "con-ron",
-          "lean-kernel-challenge",
-          "leanchecker-paranoid",
-          "nanoda_bin"
-        ],
-        "challengePath": "lean/Challenge.lean",
-        "challengeUrl": "https://github.com/inSeas0n/safefficert-frontier/blob/main/lean/Challenge.lean",
-        "comparatorUrl": "https://github.com/inSeas0n/safefficert-frontier/blob/main/comparator.json",
-        "formalizationUrl": "https://github.com/inSeas0n/safefficert-frontier/blob/main/formalization.yaml",
-        "challengeTheoremCount": 33,
-        "zeroAxiomCount": 8,
-        "zeroChoiceCount": 19,
-        "leanTier": "Init",
-        "formalizationSchema": "v0.4"
-      },
+      "palomar": null,
       "relatedRepos": [
         "kernelguard-frontier",
         "bpfcert-frontier",
@@ -4029,27 +3529,7 @@
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
       "leanToolchain": "leanprover/lean4:v4.37.0",
-      "palomar": {
-        "palomarReady": true,
-        "comparatorHash": "6936daec32fee9d399831d12725921a3193c0085a6a4cae6ec6caba9b29512fc",
-        "kernelCount": 5,
-        "kernelsPassed": [
-          "con-leche",
-          "con-ron",
-          "lean-kernel-challenge",
-          "leanchecker-paranoid",
-          "nanoda_bin"
-        ],
-        "challengePath": "lean/Challenge.lean",
-        "challengeUrl": "https://github.com/inSeas0n/infoflowcert-frontier/blob/main/lean/Challenge.lean",
-        "comparatorUrl": "https://github.com/inSeas0n/infoflowcert-frontier/blob/main/comparator.json",
-        "formalizationUrl": "https://github.com/inSeas0n/infoflowcert-frontier/blob/main/formalization.yaml",
-        "challengeTheoremCount": 24,
-        "zeroAxiomCount": 4,
-        "zeroChoiceCount": 24,
-        "leanTier": "Init",
-        "formalizationSchema": "v0.4"
-      },
+      "palomar": null,
       "relatedRepos": [
         "typeconfguard-frontier",
         "datalog-guard-frontier",
@@ -4115,27 +3595,7 @@
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
       "leanToolchain": "leanprover/lean4:v4.37.0",
-      "palomar": {
-        "palomarReady": true,
-        "comparatorHash": "3034f40646a8b33bb7b5ba02aad6f4f460127ffdc840b0a34a06d73a3abe5300",
-        "kernelCount": 5,
-        "kernelsPassed": [
-          "con-leche",
-          "con-ron",
-          "lean-kernel-challenge",
-          "leanchecker-paranoid",
-          "nanoda_bin"
-        ],
-        "challengePath": "lean/Challenge.lean",
-        "challengeUrl": "https://github.com/inSeas0n/flagspeccert-frontier/blob/main/lean/Challenge.lean",
-        "comparatorUrl": "https://github.com/inSeas0n/flagspeccert-frontier/blob/main/comparator.json",
-        "formalizationUrl": "https://github.com/inSeas0n/flagspeccert-frontier/blob/main/formalization.yaml",
-        "challengeTheoremCount": 29,
-        "zeroAxiomCount": 6,
-        "zeroChoiceCount": 29,
-        "leanTier": "Init",
-        "formalizationSchema": "v0.4"
-      },
+      "palomar": null,
       "relatedRepos": [
         "spherical-codes-records",
         "qldpc-frontier",
@@ -4200,27 +3660,7 @@
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
       "leanToolchain": "leanprover/lean4:v4.37.0",
-      "palomar": {
-        "palomarReady": true,
-        "comparatorHash": "78080f2ceebb766d96fff0129d5fd5480a3cae9cf8fbdc8f216ecceec663aeab",
-        "kernelCount": 5,
-        "kernelsPassed": [
-          "con-leche",
-          "con-ron",
-          "lean-kernel-challenge",
-          "leanchecker-paranoid",
-          "nanoda_bin"
-        ],
-        "challengePath": "lean/Challenge.lean",
-        "challengeUrl": "https://github.com/inSeas0n/fdrcert-frontier/blob/main/lean/Challenge.lean",
-        "comparatorUrl": "https://github.com/inSeas0n/fdrcert-frontier/blob/main/comparator.json",
-        "formalizationUrl": "https://github.com/inSeas0n/fdrcert-frontier/blob/main/formalization.yaml",
-        "challengeTheoremCount": 31,
-        "zeroAxiomCount": 0,
-        "zeroChoiceCount": 31,
-        "leanTier": "Init",
-        "formalizationSchema": "v0.4"
-      },
+      "palomar": null,
       "relatedRepos": [
         "statcert-frontier",
         "probcert-frontier",
@@ -4287,27 +3727,7 @@
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
       "leanToolchain": "leanprover/lean4:v4.37.0",
-      "palomar": {
-        "palomarReady": true,
-        "comparatorHash": "412e0f3d233459a30fcedaeca444c4938bc0eb98e5c11e0ec538ccf2295e03bc",
-        "kernelCount": 5,
-        "kernelsPassed": [
-          "con-leche",
-          "con-ron",
-          "lean-kernel-challenge",
-          "leanchecker-paranoid",
-          "nanoda_bin"
-        ],
-        "challengePath": "lean/Challenge.lean",
-        "challengeUrl": "https://github.com/inSeas0n/entanglecert-frontier/blob/main/lean/Challenge.lean",
-        "comparatorUrl": "https://github.com/inSeas0n/entanglecert-frontier/blob/main/comparator.json",
-        "formalizationUrl": "https://github.com/inSeas0n/entanglecert-frontier/blob/main/formalization.yaml",
-        "challengeTheoremCount": 25,
-        "zeroAxiomCount": 0,
-        "zeroChoiceCount": 25,
-        "leanTier": "Init",
-        "formalizationSchema": "v0.4"
-      },
+      "palomar": null,
       "relatedRepos": [
         "qldpc-frontier",
         "flagspeccert-frontier",
@@ -4367,27 +3787,7 @@
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v",
       "leanToolchain": "leanprover/lean4:v4.37.0",
-      "palomar": {
-        "palomarReady": true,
-        "comparatorHash": "5b196197afda23bc7edf498a51d9a1bac6049e858bb67af4459aa653aff932a9",
-        "kernelCount": 5,
-        "kernelsPassed": [
-          "con-leche",
-          "con-ron",
-          "lean-kernel-challenge",
-          "leanchecker-paranoid",
-          "nanoda_bin"
-        ],
-        "challengePath": "lean/Challenge.lean",
-        "challengeUrl": "https://github.com/inSeas0n/finiteinfocert-frontier/blob/main/lean/Challenge.lean",
-        "comparatorUrl": "https://github.com/inSeas0n/finiteinfocert-frontier/blob/main/comparator.json",
-        "formalizationUrl": "https://github.com/inSeas0n/finiteinfocert-frontier/blob/main/formalization.yaml",
-        "challengeTheoremCount": 28,
-        "zeroAxiomCount": 5,
-        "zeroChoiceCount": 28,
-        "leanTier": "Init",
-        "formalizationSchema": "v0.4"
-      },
+      "palomar": null,
       "relatedRepos": [
         "spherical-codes-records",
         "lattice-quantizer-records",
@@ -4446,27 +3846,7 @@
       "ciWorkflow": null,
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 pytest tests/test_libcrux_codecert.py -v",
       "leanToolchain": "leanprover/lean4:v4.37.0",
-      "palomar": {
-        "palomarReady": true,
-        "comparatorHash": "e4d71bf18a918733bfb185db4c0739035273dbea4297c1540b76b3e01a2c9e81",
-        "kernelCount": 5,
-        "kernelsPassed": [
-          "con-leche",
-          "con-ron",
-          "lean-kernel-challenge",
-          "leanchecker-paranoid",
-          "nanoda_bin"
-        ],
-        "challengePath": "Challenge.lean",
-        "challengeUrl": "https://github.com/inSeas0n/libcrux-codecert/blob/main/Challenge.lean",
-        "comparatorUrl": "https://github.com/inSeas0n/libcrux-codecert/blob/main/comparator.json",
-        "formalizationUrl": "https://github.com/inSeas0n/libcrux-codecert/blob/main/formalization.yaml",
-        "challengeTheoremCount": 36,
-        "zeroAxiomCount": 2,
-        "zeroChoiceCount": 2,
-        "leanTier": "Init",
-        "formalizationSchema": "v0.4"
-      },
+      "palomar": null,
       "relatedRepos": [
         "zklut-frontier",
         "bpfcert-frontier",
@@ -4525,27 +3905,7 @@
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 pytest tests/test_wasmtime_codecert.py -v",
       "leanToolchain": "leanprover/lean4:v4.37.0",
-      "palomar": {
-        "palomarReady": true,
-        "comparatorHash": "5d66d973c3c118abc61adb897177ccfa5ca70ac6c030312434628965369d134c",
-        "kernelCount": 5,
-        "kernelsPassed": [
-          "con-leche",
-          "con-ron",
-          "lean-kernel-challenge",
-          "leanchecker-paranoid",
-          "nanoda_bin"
-        ],
-        "challengePath": "lean/Challenge.lean",
-        "challengeUrl": "https://github.com/inSeas0n/wasmtime-codecert/blob/main/lean/Challenge.lean",
-        "comparatorUrl": "https://github.com/inSeas0n/wasmtime-codecert/blob/main/comparator.json",
-        "formalizationUrl": "https://github.com/inSeas0n/wasmtime-codecert/blob/main/formalization.yaml",
-        "challengeTheoremCount": 37,
-        "zeroAxiomCount": 13,
-        "zeroChoiceCount": 17,
-        "leanTier": "Init",
-        "formalizationSchema": "v0.4"
-      },
+      "palomar": null,
       "relatedRepos": [
         "libcrux-codecert",
         "bpfcert-frontier",
@@ -4590,8 +3950,8 @@
       ],
       "version": "v1.1.0",
       "date": "2026-12-21",
-      "tagline": "6-pillar Pure-Init Lean 4.37 shared proof canon (ByteSec, 0 Classical.choice), offline amalgamation & binder-modulo proof hypergraph",
-      "headlineMetric": "102 Canon Lean (6 Pillars, 0 Choice, 5/5) · 88.6% LOC Cut",
+      "tagline": "50-repo Pure-Init Lean 4.37 shared proof canon (0 Classical.choice), offline single-file amalgamation & binder-modulo proof hypergraph",
+      "headlineMetric": "83 Lean 4.37 (0 Choice, 5/5 kernels) · 87.84% LOC cut · 165k-decl hypergraph",
       "licenses": [
         "MIT"
       ],
@@ -4607,7 +3967,7 @@
       "leanToolchain": "leanprover/lean4:v4.37.0",
       "palomar": {
         "palomarReady": true,
-        "comparatorHash": "fc5872d0f76023d7bca5c3ec01654d84694ebcb785c13a9d56d6a8713cbb59b6",
+        "comparatorHash": "448cd1a36ae94c0c17607bf71f0bece00e8f1c1a60246342e8dc250455f5ffa6",
         "kernelCount": 5,
         "kernelsPassed": [
           "con-leche",
@@ -4620,9 +3980,9 @@
         "challengeUrl": "https://github.com/inSeas0n/constellation-core/blob/main/lean/Challenge.lean",
         "comparatorUrl": "https://github.com/inSeas0n/constellation-core/blob/main/comparator.json",
         "formalizationUrl": "https://github.com/inSeas0n/constellation-core/blob/main/formalization.yaml",
-        "challengeTheoremCount": 36,
-        "zeroAxiomCount": 18,
-        "zeroChoiceCount": 36,
+        "challengeTheoremCount": 48,
+        "zeroAxiomCount": 19,
+        "zeroChoiceCount": 48,
         "leanTier": "Init",
         "formalizationSchema": "v0.4"
       },
@@ -4683,27 +4043,7 @@
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 pytest tests/test_rustls_codecert.py -v",
       "leanToolchain": "leanprover/lean4:v4.37.0",
-      "palomar": {
-        "palomarReady": true,
-        "comparatorHash": "1a615ebd334caaab35e7ccf4989d2652f79b8f5e684b985f645627f426a011e4",
-        "kernelCount": 5,
-        "kernelsPassed": [
-          "con-leche",
-          "con-ron",
-          "lean-kernel-challenge",
-          "leanchecker-paranoid",
-          "nanoda_bin"
-        ],
-        "challengePath": "lean/Challenge.lean",
-        "challengeUrl": "https://github.com/inSeas0n/rustls-codecert/blob/main/lean/Challenge.lean",
-        "comparatorUrl": "https://github.com/inSeas0n/rustls-codecert/blob/main/comparator.json",
-        "formalizationUrl": "https://github.com/inSeas0n/rustls-codecert/blob/main/formalization.yaml",
-        "challengeTheoremCount": 40,
-        "zeroAxiomCount": 32,
-        "zeroChoiceCount": 38,
-        "leanTier": "Init",
-        "formalizationSchema": "v0.4"
-      },
+      "palomar": null,
       "relatedRepos": [
         "constellation-core",
         "libcrux-codecert",
@@ -4762,27 +4102,7 @@
       "ciWorkflow": null,
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 pytest tests/test_hickory_codecert.py -v",
       "leanToolchain": "leanprover/lean4:v4.37.0",
-      "palomar": {
-        "palomarReady": true,
-        "comparatorHash": "83472ed13df4a9dfb3b621a6b73789c1b65ef518b2b80b068961a4ff7589814b",
-        "kernelCount": 5,
-        "kernelsPassed": [
-          "con-leche",
-          "con-ron",
-          "lean-kernel-challenge",
-          "leanchecker-paranoid",
-          "nanoda_bin"
-        ],
-        "challengePath": "lean/Challenge.lean",
-        "challengeUrl": "https://github.com/inSeas0n/hickory-codecert/blob/main/lean/Challenge.lean",
-        "comparatorUrl": "https://github.com/inSeas0n/hickory-codecert/blob/main/comparator.json",
-        "formalizationUrl": "https://github.com/inSeas0n/hickory-codecert/blob/main/formalization.yaml",
-        "challengeTheoremCount": 40,
-        "zeroAxiomCount": 26,
-        "zeroChoiceCount": 40,
-        "leanTier": "Init",
-        "formalizationSchema": "v0.4"
-      },
+      "palomar": null,
       "relatedRepos": [
         "constellation-core",
         "rustls-codecert",
@@ -4840,27 +4160,7 @@
       "ciWorkflow": null,
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 pytest tests/test_libp2p_codecert.py -v",
       "leanToolchain": "leanprover/lean4:v4.37.0",
-      "palomar": {
-        "palomarReady": true,
-        "comparatorHash": "58aef705b31538afe8369b9fdbddece6638e28c6a33e543b8df1c7ea9d272d2d",
-        "kernelCount": 5,
-        "kernelsPassed": [
-          "con-leche",
-          "con-ron",
-          "lean-kernel-challenge",
-          "leanchecker-paranoid",
-          "nanoda_bin"
-        ],
-        "challengePath": "lean/Challenge.lean",
-        "challengeUrl": "https://github.com/inSeas0n/libp2p-codecert/blob/main/lean/Challenge.lean",
-        "comparatorUrl": "https://github.com/inSeas0n/libp2p-codecert/blob/main/comparator.json",
-        "formalizationUrl": "https://github.com/inSeas0n/libp2p-codecert/blob/main/formalization.yaml",
-        "challengeTheoremCount": 56,
-        "zeroAxiomCount": 46,
-        "zeroChoiceCount": 56,
-        "leanTier": "Init",
-        "formalizationSchema": "v0.4"
-      },
+      "palomar": null,
       "relatedRepos": [
         "constellation-core",
         "rustls-codecert",
@@ -4918,27 +4218,7 @@
       "ciWorkflow": null,
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 pytest tests/test_pingora.py -v",
       "leanToolchain": "leanprover/lean4:v4.37.0",
-      "palomar": {
-        "palomarReady": true,
-        "comparatorHash": "875cac02cc33e1ad84d877dbcd7f84b0523e053934a0f216bd872754e42caeeb",
-        "kernelCount": 5,
-        "kernelsPassed": [
-          "con-leche",
-          "con-ron",
-          "lean-kernel-challenge",
-          "leanchecker-paranoid",
-          "nanoda_bin"
-        ],
-        "challengePath": "lean/Challenge.lean",
-        "challengeUrl": "https://github.com/inSeas0n/pingora-codecert/blob/main/lean/Challenge.lean",
-        "comparatorUrl": "https://github.com/inSeas0n/pingora-codecert/blob/main/comparator.json",
-        "formalizationUrl": "https://github.com/inSeas0n/pingora-codecert/blob/main/formalization.yaml",
-        "challengeTheoremCount": 69,
-        "zeroAxiomCount": 58,
-        "zeroChoiceCount": 69,
-        "leanTier": "Init",
-        "formalizationSchema": "v0.4"
-      },
+      "palomar": null,
       "relatedRepos": [
         "constellation-core",
         "rustls-codecert",
@@ -4996,27 +4276,7 @@
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 pytest tests/test_iroh.py -v",
       "leanToolchain": "leanprover/lean4:v4.37.0",
-      "palomar": {
-        "palomarReady": true,
-        "comparatorHash": "dc4104cde949e6bae1ed7f3fec28e166bf8cb9ecb90e5eb53bbb711e8145fa10",
-        "kernelCount": 5,
-        "kernelsPassed": [
-          "con-leche",
-          "con-ron",
-          "lean-kernel-challenge",
-          "leanchecker-paranoid",
-          "nanoda_bin"
-        ],
-        "challengePath": "lean/Challenge.lean",
-        "challengeUrl": "https://github.com/inSeas0n/iroh-codecert/blob/main/lean/Challenge.lean",
-        "comparatorUrl": "https://github.com/inSeas0n/iroh-codecert/blob/main/comparator.json",
-        "formalizationUrl": "https://github.com/inSeas0n/iroh-codecert/blob/main/formalization.yaml",
-        "challengeTheoremCount": 89,
-        "zeroAxiomCount": 40,
-        "zeroChoiceCount": 69,
-        "leanTier": "Init",
-        "formalizationSchema": "v0.4"
-      },
+      "palomar": null,
       "relatedRepos": [
         "constellation-core",
         "libp2p-codecert",
@@ -5074,27 +4334,7 @@
       "ciWorkflow": null,
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 pytest tests/test_caddy_codecert.py -v",
       "leanToolchain": "leanprover/lean4:v4.37.0",
-      "palomar": {
-        "palomarReady": true,
-        "comparatorHash": "5292057bb18cc1f058e7d52e449538d6b1dcd88d0fdfd870506cd835a7fdba95",
-        "kernelCount": 5,
-        "kernelsPassed": [
-          "con-leche",
-          "con-ron",
-          "lean-kernel-challenge",
-          "leanchecker-paranoid",
-          "nanoda_bin"
-        ],
-        "challengePath": "lean/Challenge.lean",
-        "challengeUrl": "https://github.com/inSeas0n/caddy-codecert/blob/main/lean/Challenge.lean",
-        "comparatorUrl": "https://github.com/inSeas0n/caddy-codecert/blob/main/comparator.json",
-        "formalizationUrl": "https://github.com/inSeas0n/caddy-codecert/blob/main/formalization.yaml",
-        "challengeTheoremCount": 66,
-        "zeroAxiomCount": 38,
-        "zeroChoiceCount": 66,
-        "leanTier": "Init",
-        "formalizationSchema": "v0.4"
-      },
+      "palomar": null,
       "relatedRepos": [
         "constellation-core",
         "pingora-codecert",
@@ -5152,27 +4392,7 @@
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 pytest tests/test_nats.py -v",
       "leanToolchain": "leanprover/lean4:v4.37.0",
-      "palomar": {
-        "palomarReady": true,
-        "comparatorHash": "8917c75cc5545388fde0606646c677a1d77e5dc90a5d79989968217400f6f942",
-        "kernelCount": 5,
-        "kernelsPassed": [
-          "con-leche",
-          "con-ron",
-          "lean-kernel-challenge",
-          "leanchecker-paranoid",
-          "nanoda_bin"
-        ],
-        "challengePath": "lean/Challenge.lean",
-        "challengeUrl": "https://github.com/inSeas0n/nats-codecert/blob/main/lean/Challenge.lean",
-        "comparatorUrl": "https://github.com/inSeas0n/nats-codecert/blob/main/comparator.json",
-        "formalizationUrl": "https://github.com/inSeas0n/nats-codecert/blob/main/formalization.yaml",
-        "challengeTheoremCount": 25,
-        "zeroAxiomCount": 20,
-        "zeroChoiceCount": 25,
-        "leanTier": "Init",
-        "formalizationSchema": "v0.4"
-      },
+      "palomar": null,
       "relatedRepos": [
         "constellation-core",
         "caddy-codecert",
@@ -5230,27 +4450,7 @@
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 pytest tests/test_valkey.py -v",
       "leanToolchain": "leanprover/lean4:v4.37.0",
-      "palomar": {
-        "palomarReady": true,
-        "comparatorHash": "83b6b140e1cedf15f761e143dc3868a6ed58c4a55f481866521310ab6709f16f",
-        "kernelCount": 5,
-        "kernelsPassed": [
-          "con-leche",
-          "con-ron",
-          "lean-kernel-challenge",
-          "leanchecker-paranoid",
-          "nanoda_bin"
-        ],
-        "challengePath": "lean/Challenge.lean",
-        "challengeUrl": "https://github.com/inSeas0n/valkey-codecert/blob/main/lean/Challenge.lean",
-        "comparatorUrl": "https://github.com/inSeas0n/valkey-codecert/blob/main/comparator.json",
-        "formalizationUrl": "https://github.com/inSeas0n/valkey-codecert/blob/main/formalization.yaml",
-        "challengeTheoremCount": 61,
-        "zeroAxiomCount": 46,
-        "zeroChoiceCount": 61,
-        "leanTier": "Init",
-        "formalizationSchema": "v0.4"
-      },
+      "palomar": null,
       "relatedRepos": [
         "constellation-core",
         "caddy-codecert",
@@ -5308,27 +4508,7 @@
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 pytest tests/test_traefik.py -v",
       "leanToolchain": "leanprover/lean4:v4.37.0",
-      "palomar": {
-        "palomarReady": true,
-        "comparatorHash": "bf14fb3521348a73ec074fc1ea9e6977fa53a3ca12d7364770f757675ea5a39f",
-        "kernelCount": 5,
-        "kernelsPassed": [
-          "con-leche",
-          "con-ron",
-          "lean-kernel-challenge",
-          "leanchecker-paranoid",
-          "nanoda_bin"
-        ],
-        "challengePath": "lean/Challenge.lean",
-        "challengeUrl": "https://github.com/inSeas0n/traefik-codecert/blob/main/lean/Challenge.lean",
-        "comparatorUrl": "https://github.com/inSeas0n/traefik-codecert/blob/main/comparator.json",
-        "formalizationUrl": "https://github.com/inSeas0n/traefik-codecert/blob/main/formalization.yaml",
-        "challengeTheoremCount": 25,
-        "zeroAxiomCount": 22,
-        "zeroChoiceCount": 25,
-        "leanTier": "Init",
-        "formalizationSchema": "v0.4"
-      },
+      "palomar": null,
       "relatedRepos": [
         "constellation-core",
         "caddy-codecert",
@@ -5386,27 +4566,7 @@
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 pytest tests/test_urllib3_codecert.py -v",
       "leanToolchain": "leanprover/lean4:v4.37.0",
-      "palomar": {
-        "palomarReady": true,
-        "comparatorHash": "128d8245248d02173c4e1b5fecacd124cb00e03301778444f0cddcaae6887638",
-        "kernelCount": 5,
-        "kernelsPassed": [
-          "con-leche",
-          "con-ron",
-          "lean-kernel-challenge",
-          "leanchecker-paranoid",
-          "nanoda_bin"
-        ],
-        "challengePath": "lean/Challenge.lean",
-        "challengeUrl": "https://github.com/inSeas0n/urllib3-codecert/blob/main/lean/Challenge.lean",
-        "comparatorUrl": "https://github.com/inSeas0n/urllib3-codecert/blob/main/comparator.json",
-        "formalizationUrl": "https://github.com/inSeas0n/urllib3-codecert/blob/main/formalization.yaml",
-        "challengeTheoremCount": 13,
-        "zeroAxiomCount": 10,
-        "zeroChoiceCount": 13,
-        "leanTier": "Init",
-        "formalizationSchema": "v0.4"
-      },
+      "palomar": null,
       "relatedRepos": [
         "constellation-core",
         "valkey-codecert",
@@ -5464,27 +4624,7 @@
       "ciWorkflow": "ci.yml",
       "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 pytest tests/test_argocd.py -v",
       "leanToolchain": "leanprover/lean4:v4.37.0",
-      "palomar": {
-        "palomarReady": true,
-        "comparatorHash": "dd4f0f77f11e5282a3098470b3b4ce8df06591799cdbb026adbad0bd20b0ea91",
-        "kernelCount": 5,
-        "kernelsPassed": [
-          "con-leche",
-          "con-ron",
-          "lean-kernel-challenge",
-          "leanchecker-paranoid",
-          "nanoda_bin"
-        ],
-        "challengePath": "lean/Challenge.lean",
-        "challengeUrl": "https://github.com/inSeas0n/argocd-codecert/blob/main/lean/Challenge.lean",
-        "comparatorUrl": "https://github.com/inSeas0n/argocd-codecert/blob/main/comparator.json",
-        "formalizationUrl": "https://github.com/inSeas0n/argocd-codecert/blob/main/formalization.yaml",
-        "challengeTheoremCount": 26,
-        "zeroAxiomCount": 23,
-        "zeroChoiceCount": 26,
-        "leanTier": "Init",
-        "formalizationSchema": "v0.4"
-      },
+      "palomar": null,
       "relatedRepos": [
         "constellation-core",
         "traefik-codecert",
@@ -5522,15 +4662,12 @@
       "tier": "SYSTEM / PREPRINT",
       "epistemicTiers": [
         "LEAN_KERNEL",
-        "EXACT_RATIONAL",
-        "Z3_SMT",
-        "GPU_DISCOVERY",
-        "EMPIRICAL_BENCH"
+        "EXACT_INTEGER"
       ],
       "version": "v1.0.0",
       "date": "2026-12-21",
-      "tagline": "Silicon-accelerated counterexample discovery (sm_89 NVRTC + AVX-512) & Pure-Init Lean 4.37 disproof certification (5/5 Palomar)",
-      "headlineMetric": "80 Lean (20 Palomar, 5/5) · sm_89 + AVX-512 · 0 Phantoms",
+      "tagline": "Deterministic formal disproof & conjecture refutation engine with 80 Pure-Init Lean 4.37 theorems & 5/5 Palomar certification",
+      "headlineMetric": "80 Pure-Init Lean 4.37 (20 Palomar, 0 Choice, 5/5 kernels) · 10 negative controls",
       "licenses": [
         "MIT"
       ],
@@ -5542,52 +4679,24 @@
       "preprint": null,
       "hfUrl": null,
       "ciWorkflow": "ci.yml",
-      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 pytest tests/ -q",
+      "verifyCmd": "pytest -q",
       "leanToolchain": "leanprover/lean4:v4.37.0",
-      "palomar": {
-        "palomarReady": true,
-        "comparatorHash": "1ecc56a168fd64f547fca43d30aa69e584e03e1a30da07bb1453c04c7f1863f3",
-        "kernelCount": 5,
-        "kernelsPassed": [
-          "con-leche",
-          "con-ron",
-          "lean-kernel-challenge",
-          "leanchecker-paranoid",
-          "nanoda_bin"
-        ],
-        "challengePath": "lean/Challenge.lean",
-        "challengeUrl": "https://github.com/inSeas0n/CounterexampleEngine/blob/main/lean/Challenge.lean",
-        "comparatorUrl": "https://github.com/inSeas0n/CounterexampleEngine/blob/main/comparator.json",
-        "formalizationUrl": "https://github.com/inSeas0n/CounterexampleEngine/blob/main/formalization.yaml",
-        "challengeTheoremCount": 20,
-        "zeroAxiomCount": 0,
-        "zeroChoiceCount": 15,
-        "leanTier": "Init",
-        "formalizationSchema": "v0.4"
-      },
+      "palomar": null,
       "relatedRepos": [
         "constellation-core",
-        "dred-egglog",
-        "flagspeccert-frontier",
-        "polar-nest-quant"
+        "dred-egglog"
       ],
       "topics": [
         "inseason-constellation",
         "pillar-formal",
         "lean4-verified",
         "formal-verification",
-        "counterexamples",
-        "falsification",
-        "cuda",
-        "avx512",
+        "counterexample",
         "palomar",
         "lean4"
       ],
       "keyPaths": [
         "lean/Challenge.lean",
-        "lean/SpectralCertLib.lean",
-        "lean/E8MotifBridge.lean",
-        "lean/SnapGateSoundness.lean",
         "SHA256SUMS.txt"
       ]
     },
@@ -5606,8 +4715,8 @@
       ],
       "version": "v1.0.0",
       "date": "2026-12-21",
-      "tagline": "Pure-Init Lean 4.37 verification & dual-rail AVX-512/sm_89 silicon engine for Polar lattices & NestQuant 2E8 Voronoi QA-LDLQ (5/5 Palomar)",
-      "headlineMetric": "186 Lean (20 Palomar, 0 Choice, 5/5) · 155.7x sm_89 · NSM 0.06374",
+      "tagline": "Pure-Init Lean 4.37 Polar & NestQuant 2E_8 Voronoi lattice quantizers with 0-ULP sm_89 CUDA & AVX-512 kernels (5/5 Palomar)",
+      "headlineMetric": "186 Pure-Init Lean 4.37 (20 Palomar, 5/5 kernels) · 2E_8 NestQuant & Polar N=8..256",
       "licenses": [
         "MIT"
       ],
@@ -5617,9 +4726,9 @@
       "versionDoi": "10.5281/zenodo.25500836",
       "conceptDoi": "10.5281/zenodo.25500835",
       "preprint": null,
-      "hfUrl": "https://huggingface.co/datasets/jdendres93/certified-geometric-packings",
+      "hfUrl": null,
       "ciWorkflow": "ci.yml",
-      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 pytest tests/ -q",
+      "verifyCmd": "pytest -q",
       "leanToolchain": "leanprover/lean4:v4.37.0",
       "palomar": {
         "palomarReady": true,
@@ -5644,8 +4753,8 @@
       },
       "relatedRepos": [
         "lattice-quantizer-records",
+        "SphereLUT",
         "lattice-simd",
-        "ez-lattice",
         "constellation-core"
       ],
       "topics": [
@@ -5653,19 +4762,12 @@
         "pillar-geometry",
         "lean4-verified",
         "lattice-quantization",
-        "e8-lattice",
         "polar-lattices",
-        "voronoi-codes",
-        "avx512",
-        "cuda",
         "palomar",
         "lean4"
       ],
       "keyPaths": [
         "lean/Challenge.lean",
-        "lean/PolarNestQuant/",
-        "native/e8_voronoi_avx512.cpp",
-        "artifacts/benchmark_receipt.json",
         "SHA256SUMS.txt"
       ]
     },
@@ -5684,8 +4786,8 @@
       ],
       "version": "v1.0.0",
       "date": "2026-12-21",
-      "tagline": "Go-native Pure-Init Lean 4.37 formal verification (0 Axioms) & 12/12 HIGH CVE disproof suite for CoreDNS v1.15.0 (5/5 Palomar)",
-      "headlineMetric": "177 Lean (40 0-Axiom Palomar, 5/5) · 12/12 Go · 0.57% TCB",
+      "tagline": "Go-native Pure-Init Lean 4.37 formal verification (0 Choice) & 12/12 advisory disproof suite for coredns/coredns v1.15.0 (5/5 Palomar)",
+      "headlineMetric": "177 Pure-Init Lean 4.37 (40 Palomar, 0 Choice, 5/5 kernels) · 12/12 Go BugInjection",
       "licenses": [
         "MIT"
       ],
@@ -5695,35 +4797,15 @@
       "versionDoi": "10.5281/zenodo.25501891",
       "conceptDoi": "10.5281/zenodo.25501890",
       "preprint": null,
-      "hfUrl": "https://huggingface.co/datasets/jdendres93/real-code-bug-injection-bench",
+      "hfUrl": null,
       "ciWorkflow": "ci.yml",
-      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 pytest tests/ -v",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 pytest -q",
       "leanToolchain": "leanprover/lean4:v4.37.0",
-      "palomar": {
-        "palomarReady": true,
-        "comparatorHash": "86b9a22b82b8ceccbc1904b67105f2fe90bb32977b5bfef58579f3d3c4971f45",
-        "kernelCount": 5,
-        "kernelsPassed": [
-          "con-leche",
-          "con-ron",
-          "lean-kernel-challenge",
-          "leanchecker-paranoid",
-          "nanoda_bin"
-        ],
-        "challengePath": "lean/Challenge.lean",
-        "challengeUrl": "https://github.com/inSeas0n/coredns-codecert/blob/main/lean/Challenge.lean",
-        "comparatorUrl": "https://github.com/inSeas0n/coredns-codecert/blob/main/comparator.json",
-        "formalizationUrl": "https://github.com/inSeas0n/coredns-codecert/blob/main/formalization.yaml",
-        "challengeTheoremCount": 40,
-        "zeroAxiomCount": 40,
-        "zeroChoiceCount": 40,
-        "leanTier": "Init",
-        "formalizationSchema": "v0.4"
-      },
+      "palomar": null,
       "relatedRepos": [
         "constellation-core",
-        "argocd-codecert",
         "hickory-codecert",
+        "argocd-codecert",
         "traefik-codecert"
       ],
       "topics": [
@@ -5734,17 +4816,14 @@
         "coredns",
         "kubernetes",
         "dns",
-        "golang",
         "go",
-        "bug-injection",
+        "security",
         "palomar",
         "lean4"
       ],
       "keyPaths": [
         "lean/Challenge.lean",
         "lean/CoreDNSCodeCert/BugInjection/",
-        "harness/go.mod",
-        "scripts/trust_audit.py",
         "SHA256SUMS.txt"
       ]
     },
@@ -5763,8 +4842,8 @@
       ],
       "version": "v1.0.0",
       "date": "2026-12-21",
-      "tagline": "Async Python Pure-Init Lean 4.37 formal verification (0 Choice) & 12/12 HTTP/WebSocket CVE disproof suite for aiohttp v3.14.5 (5/5 Palomar)",
-      "headlineMetric": "139 Lean (25 Palomar, 0 Choice, 5/5) · 12/12 Python · 1.98% TCB",
+      "tagline": "Python Pure-Init Lean 4.37 formal verification (0 Choice) & 12/12 advisory disproof suite for aio-libs/aiohttp v3.14.5 (5/5 Palomar)",
+      "headlineMetric": "139 Pure-Init Lean 4.37 (25 Palomar, 0 Choice, 5/5 kernels) · 12/12 Python BugInjection",
       "licenses": [
         "MIT"
       ],
@@ -5774,36 +4853,16 @@
       "versionDoi": "10.5281/zenodo.25501956",
       "conceptDoi": "10.5281/zenodo.25501955",
       "preprint": null,
-      "hfUrl": "https://huggingface.co/datasets/jdendres93/real-code-bug-injection-bench",
+      "hfUrl": null,
       "ciWorkflow": "ci.yml",
-      "verifyCmd": "AIOHTTP_NO_EXTENSIONS=1 pytest tests/ harness/test_parity.py -v",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 pytest -q",
       "leanToolchain": "leanprover/lean4:v4.37.0",
-      "palomar": {
-        "palomarReady": true,
-        "comparatorHash": "6d4aa2ef168a7ee26d9a75fa837275b15e62a0c2666b8b3e098ea62748ce9b80",
-        "kernelCount": 5,
-        "kernelsPassed": [
-          "con-leche",
-          "con-ron",
-          "lean-kernel-challenge",
-          "leanchecker-paranoid",
-          "nanoda_bin"
-        ],
-        "challengePath": "lean/Challenge.lean",
-        "challengeUrl": "https://github.com/inSeas0n/aiohttp-codecert/blob/main/lean/Challenge.lean",
-        "comparatorUrl": "https://github.com/inSeas0n/aiohttp-codecert/blob/main/comparator.json",
-        "formalizationUrl": "https://github.com/inSeas0n/aiohttp-codecert/blob/main/formalization.yaml",
-        "challengeTheoremCount": 25,
-        "zeroAxiomCount": 22,
-        "zeroChoiceCount": 25,
-        "leanTier": "Init",
-        "formalizationSchema": "v0.4"
-      },
+      "palomar": null,
       "relatedRepos": [
         "constellation-core",
         "urllib3-codecert",
-        "coredns-codecert",
-        "argocd-codecert"
+        "pingora-codecert",
+        "traefik-codecert"
       ],
       "topics": [
         "inseason-constellation",
@@ -5811,18 +4870,15 @@
         "lean4-verified",
         "formal-verification",
         "aiohttp",
-        "python",
         "websocket",
-        "http",
-        "bug-injection",
+        "python",
+        "security",
         "palomar",
         "lean4"
       ],
       "keyPaths": [
         "lean/Challenge.lean",
         "lean/AiohttpCodeCert/BugInjection/",
-        "harness/test_parity.py",
-        "scripts/trust_audit.py",
         "SHA256SUMS.txt"
       ]
     }
