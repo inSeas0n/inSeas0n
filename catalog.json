@@ -5055,6 +5055,337 @@
         "scripts/trust_audit.py",
         "SHA256SUMS.txt"
       ]
+    },
+    {
+      "repo": "NeuralDecompile",
+      "registryId": "neural-decompile",
+      "title": "NeuralDecompile: Witness-First Neural-to-Lean-4 Decompilation, Preorder E-Graphs & Dual-Lane Pure-Init Lean 4.37.0 Palomar 5/5 Certificates",
+      "pillar": "silicon",
+      "subtrack": "neural-tensor-compilers",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "MATHLIB4",
+        "EXACT_RATIONAL",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-21",
+      "tagline": "Witness-first neural-to-Lean-4 decompiler with Rust preorder e-graphs & dual-lane Lean 4.37 Palomar 5/5 + Mathlib4 certificates",
+      "headlineMetric": "121 Init Lean (0 Choice, 5/5) + 36 Mathlib4 · 20/20 Rust E-Graph",
+      "licenses": [
+        "MIT"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/NeuralDecompile",
+      "releaseUrl": "https://github.com/inSeas0n/NeuralDecompile/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#neural-decompile",
+      "versionDoi": "10.5281/zenodo.25552907",
+      "conceptDoi": "10.5281/zenodo.25552906",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 uv run pytest -q",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": null,
+      "relatedRepos": [
+        "constellation-core",
+        "dred-egglog",
+        "MathAbstract",
+        "CounterexampleEngine"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-silicon",
+        "lean4-verified",
+        "formal-verification",
+        "neural-decompile",
+        "egraph",
+        "rust",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "formal/",
+        "rust/egg_simplifier/",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "vite-codecert",
+      "registryId": "vite-codecert",
+      "title": "ViteCodeCert: Pure-Init Lean 4.37.0 Real-Code Formal Verification of Vite v8.4.5 TypeScript Dev-Server Security Invariants",
+      "pillar": "formal",
+      "subtrack": "systems-hardware-verifiers",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-21",
+      "tagline": "First TypeScript Pure-Init Lean 4.37 formal verification (0 Axiom) & 12/12 dev-server CVE disproof suite for Vite v8.4.5 (5/5 Palomar)",
+      "headlineMetric": "195 Lean (25 0-Axiom Palomar, 5/5) · 12/12 TS · 144 Node Vec",
+      "licenses": [
+        "MIT"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/vite-codecert",
+      "releaseUrl": "https://github.com/inSeas0n/vite-codecert/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#vite-codecert",
+      "versionDoi": "10.5281/zenodo.25552910",
+      "conceptDoi": "10.5281/zenodo.25552909",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 pytest tests/ -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": null,
+      "relatedRepos": [
+        "constellation-core",
+        "urllib3-codecert",
+        "aiohttp-codecert",
+        "traefik-codecert"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "vite",
+        "typescript",
+        "security",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/ViteCodeCert/BugInjection/",
+        "harness/test_parity.ts",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "curl-codecert",
+      "registryId": "curl-codecert",
+      "title": "CurlCodeCert: Pure-Init Lean 4.37.0 & C11 ASan/UBSan Real-Code Formal Verification Suite for curl/curl (curl-8_24_0)",
+      "pillar": "formal",
+      "subtrack": "systems-hardware-verifiers",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-22",
+      "tagline": "C11 ASan+UBSan Pure-Init Lean 4.37 formal verification & 12/12 CVE disproof suite for curl/curl curl-8_24_0 (5/5 Palomar)",
+      "headlineMetric": "211 Lean (36 Palomar, 5/5) · 12/12 C11 ASan/UBSan · 144 Vec",
+      "licenses": [
+        "MIT"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/curl-codecert",
+      "releaseUrl": "https://github.com/inSeas0n/curl-codecert/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#curl-codecert",
+      "versionDoi": "10.5281/zenodo.25552916",
+      "conceptDoi": "10.5281/zenodo.25552915",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 pytest tests/ -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": null,
+      "relatedRepos": [
+        "constellation-core",
+        "valkey-codecert",
+        "openssl-codecert",
+        "urllib3-codecert"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "curl",
+        "c11",
+        "http",
+        "security",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/CurlCodeCert/BugInjection/",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "llama-cpp-codecert",
+      "registryId": "llama-cpp-codecert",
+      "title": "LlamaCppCodeCert: Pure-Init Lean 4.37.0 & C++20 ASan/UBSan Real-Code Formal Verification Suite for ggml-org/llama.cpp",
+      "pillar": "formal",
+      "subtrack": "systems-hardware-verifiers",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-22",
+      "tagline": "First C++20 Pure-Init Lean 4.37 formal verification & 12/12 GGUF/tensor/server CVE disproof suite for ggml-org/llama.cpp (5/5 Palomar)",
+      "headlineMetric": "219 Lean (39 Palomar, 5/5) · 12/12 C++20 ASan/UBSan · 144 Vec",
+      "licenses": [
+        "MIT"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/llama-cpp-codecert",
+      "releaseUrl": "https://github.com/inSeas0n/llama-cpp-codecert/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#llama-cpp-codecert",
+      "versionDoi": "10.5281/zenodo.25552920",
+      "conceptDoi": "10.5281/zenodo.25552919",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 pytest tests/ -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": null,
+      "relatedRepos": [
+        "constellation-core",
+        "SphereLUT",
+        "curl-codecert",
+        "sqlite-codecert"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "llama-cpp",
+        "gguf",
+        "cpp20",
+        "security",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/LlamaCppCodeCert/BugInjection/",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "openssl-codecert",
+      "registryId": "openssl-codecert",
+      "title": "OpenSSLCodeCert: Pure-Init Lean 4.37.0 & C11 ASan/UBSan Real-Code Formal Verification Suite for openssl/openssl (openssl-4.1.1)",
+      "pillar": "formal",
+      "subtrack": "systems-hardware-verifiers",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-22",
+      "tagline": "C11 ASan+UBSan Pure-Init Lean 4.37 formal verification & 12/12 X.509/TLS/CMS CVE disproof suite for OpenSSL 4.1.1 (5/5 Palomar)",
+      "headlineMetric": "103 Owned / 233 Lean (34 Palomar, 5/5) · 12/12 C11 · 1.22% TCB",
+      "licenses": [
+        "MIT"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/openssl-codecert",
+      "releaseUrl": "https://github.com/inSeas0n/openssl-codecert/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#openssl-codecert",
+      "versionDoi": "10.5281/zenodo.25552947",
+      "conceptDoi": "10.5281/zenodo.25552946",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 pytest tests/ -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": null,
+      "relatedRepos": [
+        "constellation-core",
+        "rustls-codecert",
+        "openssh-codecert",
+        "curl-codecert"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "openssl",
+        "tls",
+        "c11",
+        "security",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/OpenSSLCodeCert/BugInjection/",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "sqlite-codecert",
+      "registryId": "sqlite-codecert",
+      "title": "SQLiteCodeCert: Pure-Init Lean 4.37.0 & C11 ASan/UBSan Real-Code Formal Verification Suite for sqlite/sqlite (post-version-3.55.0)",
+      "pillar": "formal",
+      "subtrack": "systems-hardware-verifiers",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-22",
+      "tagline": "C11 ASan+UBSan Pure-Init Lean 4.37 formal verification (0 Choice, MemLayout) & 12/12 CVE disproof suite for SQLite 3.55+ (5/5 Palomar)",
+      "headlineMetric": "80 Owned / 243 Lean (39 Palomar, 0 Choice, 5/5) · 12/12 C11 · 1.19% TCB",
+      "licenses": [
+        "MIT"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/sqlite-codecert",
+      "releaseUrl": "https://github.com/inSeas0n/sqlite-codecert/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#sqlite-codecert",
+      "versionDoi": "10.5281/zenodo.25552956",
+      "conceptDoi": "10.5281/zenodo.25552955",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 pytest tests/ -v",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": null,
+      "relatedRepos": [
+        "constellation-core",
+        "sqlcert-frontier",
+        "valkey-codecert",
+        "curl-codecert"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "sqlite",
+        "c11",
+        "memlayout",
+        "security",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/SQLiteCodeCert/BugInjection/",
+        "SHA256SUMS.txt"
+      ]
     }
   ],
   "preprintCount": 47,

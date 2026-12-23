@@ -1,4 +1,4 @@
-# @inSeas0n Full Research Catalog (70 Repositories · 67 Zenodo DOIs)
+# @inSeas0n Full Research Catalog (76 Repositories · 73 Zenodo DOIs)
 
 Offloaded L2 reference companion to [`../README.md`](../README.md). Machine-readable index: [`../llms.txt`](../llms.txt) · [`../llms-full.txt`](../llms-full.txt) · [`../catalog.json`](../catalog.json).
 
@@ -1957,6 +1957,174 @@ Async Python T2 Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound, axioms 
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.25501956},
   url          = {https://doi.org/10.5281/zenodo.25501956}
+}
+```
+
+</details>
+
+### [NeuralDecompile](https://github.com/inSeas0n/NeuralDecompile) (`v1.0.0` · `2026-12-21` · `neural-tensor-compilers`)
+
+**Version DOI:** [`10.5281/zenodo.25552907`](https://doi.org/10.5281/zenodo.25552907) · **Concept DOI:** [`10.5281/zenodo.25552906`](https://doi.org/10.5281/zenodo.25552906) · **Licenses:** `MIT` · **Showcase:** [/systems#neural-decompile](https://jordanendres.com/systems#neural-decompile)
+
+Witness-first neural-to-Lean-4 decompiler combining FP64 differentiable PEP BMI / rational Lyapunov discovery, Clarabel SDP checks, dual-lane Lean certification (121 Pure-Init Lean 4.37.0 zero-Choice theorems passing 5/5 Palomar kernels + 36 Mathlib4 v4.36.0 theorems), and an offline Rust preorder e-graph verified across 20/20 golden vectors.
+
+- **Epistemic Tiers:** `LEAN_KERNEL, MATHLIB4, EXACT_RATIONAL, EMPIRICAL_BENCH`
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run pytest -q`
+- **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`dred-egglog`](https://github.com/inSeas0n/dred-egglog), [`MathAbstract`](https://github.com/inSeas0n/MathAbstract), [`CounterexampleEngine`](https://github.com/inSeas0n/CounterexampleEngine)
+
+<details>
+<summary>BibTeX (NeuralDecompile v1.0.0)</summary>
+
+```bibtex
+@software{endres2026neuraldecompile,
+  author       = {Jordan D. Endres},
+  title        = {NeuralDecompile: Witness-First Neural-to-Lean-4 Decompilation, Preorder E-Graphs \& Dual-Lane Pure-Init Lean 4.37.0 Palomar 5/5 Certificates},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25552907},
+  url          = {https://doi.org/10.5281/zenodo.25552907}
+}
+```
+
+</details>
+
+### [vite-codecert](https://github.com/inSeas0n/vite-codecert) (`v1.0.0` · `2026-12-21` · `systems-hardware-verifiers`)
+
+**Version DOI:** [`10.5281/zenodo.25552910`](https://doi.org/10.5281/zenodo.25552910) · **Concept DOI:** [`10.5281/zenodo.25552909`](https://doi.org/10.5281/zenodo.25552909) · **Licenses:** `MIT` · **Showcase:** [/systems#vite-codecert](https://jordanendres.com/systems#vite-codecert)
+
+First TypeScript T2 Pure-Init Lean 4.37.0 real-code formal verification and 12/12 CVE BugInjection suite for vitejs/vite v8.4.5: 195 public Lean theorems (25 zero-axiom Palomar 5/5 pins), 12/12 isolated TempDir CVE-reintroduction catches, and 144/144 Node 26 + esbuild golden parity vectors (r = 1.0).
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, EMPIRICAL_BENCH`
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 pytest tests/ -v`
+- **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`urllib3-codecert`](https://github.com/inSeas0n/urllib3-codecert), [`aiohttp-codecert`](https://github.com/inSeas0n/aiohttp-codecert), [`traefik-codecert`](https://github.com/inSeas0n/traefik-codecert)
+
+<details>
+<summary>BibTeX (vite-codecert v1.0.0)</summary>
+
+```bibtex
+@software{endres2026vitecodecert,
+  author       = {Jordan D. Endres},
+  title        = {ViteCodeCert: Pure-Init Lean 4.37.0 Real-Code Formal Verification of Vite v8.4.5 TypeScript Dev-Server Security Invariants},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25552910},
+  url          = {https://doi.org/10.5281/zenodo.25552910}
+}
+```
+
+</details>
+
+### [curl-codecert](https://github.com/inSeas0n/curl-codecert) (`v1.0.0` · `2026-12-22` · `systems-hardware-verifiers`)
+
+**Version DOI:** [`10.5281/zenodo.25552916`](https://doi.org/10.5281/zenodo.25552916) · **Concept DOI:** [`10.5281/zenodo.25552915`](https://doi.org/10.5281/zenodo.25552915) · **Licenses:** `MIT` · **Showcase:** [/systems#curl-codecert](https://jordanendres.com/systems#curl-codecert)
+
+C11 ASan+UBSan Pure-Init Lean 4.37.0 real-code formal verification and 12/12 CVE BugInjection suite for curl/curl (curl-8_24_0): 211 public Lean theorems (36 Palomar 5/5 pins), 12/12 isolated TempDir CVE-reintroduction catches, and 144/144 live libcurl golden parity vectors (r = 1.0).
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, EMPIRICAL_BENCH`
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 pytest tests/ -v`
+- **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`valkey-codecert`](https://github.com/inSeas0n/valkey-codecert), [`openssl-codecert`](https://github.com/inSeas0n/openssl-codecert), [`urllib3-codecert`](https://github.com/inSeas0n/urllib3-codecert)
+
+<details>
+<summary>BibTeX (curl-codecert v1.0.0)</summary>
+
+```bibtex
+@software{endres2026curlcodecert,
+  author       = {Jordan D. Endres},
+  title        = {CurlCodeCert: Pure-Init Lean 4.37.0 \& C11 ASan/UBSan Real-Code Formal Verification Suite for curl/curl (curl-8\_24\_0)},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25552916},
+  url          = {https://doi.org/10.5281/zenodo.25552916}
+}
+```
+
+</details>
+
+### [llama-cpp-codecert](https://github.com/inSeas0n/llama-cpp-codecert) (`v1.0.0` · `2026-12-22` · `systems-hardware-verifiers`)
+
+**Version DOI:** [`10.5281/zenodo.25552920`](https://doi.org/10.5281/zenodo.25552920) · **Concept DOI:** [`10.5281/zenodo.25552919`](https://doi.org/10.5281/zenodo.25552919) · **Licenses:** `MIT` · **Showcase:** [/systems#llama-cpp-codecert](https://jordanendres.com/systems#llama-cpp-codecert)
+
+First C++20 Hexa-Lingual T2 Pure-Init Lean 4.37.0 real-code formal verification and 12/12 CVE BugInjection suite for ggml-org/llama.cpp: 219 public Lean theorems (39 Palomar 5/5 pins), 12/12 isolated TempDir C++20 ASan+UBSan CVE-reintroduction catches, and 144/144 live golden parity vectors (r = 1.0).
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, EMPIRICAL_BENCH`
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 pytest tests/ -v`
+- **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`SphereLUT`](https://github.com/inSeas0n/SphereLUT), [`curl-codecert`](https://github.com/inSeas0n/curl-codecert), [`sqlite-codecert`](https://github.com/inSeas0n/sqlite-codecert)
+
+<details>
+<summary>BibTeX (llama-cpp-codecert v1.0.0)</summary>
+
+```bibtex
+@software{endres2026llamacppcodecert,
+  author       = {Jordan D. Endres},
+  title        = {LlamaCppCodeCert: Pure-Init Lean 4.37.0 \& C++20 ASan/UBSan Real-Code Formal Verification Suite for ggml-org/llama.cpp},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25552920},
+  url          = {https://doi.org/10.5281/zenodo.25552920}
+}
+```
+
+</details>
+
+### [openssl-codecert](https://github.com/inSeas0n/openssl-codecert) (`v1.0.0` · `2026-12-22` · `systems-hardware-verifiers`)
+
+**Version DOI:** [`10.5281/zenodo.25552947`](https://doi.org/10.5281/zenodo.25552947) · **Concept DOI:** [`10.5281/zenodo.25552946`](https://doi.org/10.5281/zenodo.25552946) · **Licenses:** `MIT` · **Showcase:** [/systems#openssl-codecert](https://jordanendres.com/systems#openssl-codecert)
+
+C11 ASan+UBSan Pure-Init Lean 4.37.0 real-code formal verification and 12/12 CVE BugInjection suite for openssl/openssl (openssl-4.1.1): 103 owned / 233 combined public theorems (34 Palomar 5/5 pins), 12/12 isolated TempDir CVE-reintroduction catches, 166/166 live golden parity vectors (r = 1.0), and 1.2202% Tier-1 TCB.
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, EMPIRICAL_BENCH`
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 pytest tests/ -v`
+- **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`rustls-codecert`](https://github.com/inSeas0n/rustls-codecert), [`openssh-codecert`](https://github.com/inSeas0n/openssh-codecert), [`curl-codecert`](https://github.com/inSeas0n/curl-codecert)
+
+<details>
+<summary>BibTeX (openssl-codecert v1.0.0)</summary>
+
+```bibtex
+@software{endres2026opensslcodecert,
+  author       = {Jordan D. Endres},
+  title        = {OpenSSLCodeCert: Pure-Init Lean 4.37.0 \& C11 ASan/UBSan Real-Code Formal Verification Suite for openssl/openssl (openssl-4.1.1)},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25552947},
+  url          = {https://doi.org/10.5281/zenodo.25552947}
+}
+```
+
+</details>
+
+### [sqlite-codecert](https://github.com/inSeas0n/sqlite-codecert) (`v1.0.0` · `2026-12-22` · `systems-hardware-verifiers`)
+
+**Version DOI:** [`10.5281/zenodo.25552956`](https://doi.org/10.5281/zenodo.25552956) · **Concept DOI:** [`10.5281/zenodo.25552955`](https://doi.org/10.5281/zenodo.25552955) · **Licenses:** `MIT` · **Showcase:** [/systems#sqlite-codecert](https://jordanendres.com/systems#sqlite-codecert)
+
+C11 ASan+UBSan Pure-Init Lean 4.37.0 (0 Choice, ConstellationCore v1.3.0 Pillar 8 MemLayout) real-code formal verification and 12/12 CVE BugInjection suite for sqlite/sqlite (post-version-3.55.0): 80 owned / 243 combined public theorems (39 Palomar 5/5 pins), 12/12 isolated TempDir CVE-reintroduction catches, 152/152 live libsqlite3.a vectors (r = 1.0), and 1.1865% Tier-1 TCB.
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, EMPIRICAL_BENCH`
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 pytest tests/ -v`
+- **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`sqlcert-frontier`](https://github.com/inSeas0n/sqlcert-frontier), [`valkey-codecert`](https://github.com/inSeas0n/valkey-codecert), [`curl-codecert`](https://github.com/inSeas0n/curl-codecert)
+
+<details>
+<summary>BibTeX (sqlite-codecert v1.0.0)</summary>
+
+```bibtex
+@software{endres2026sqlitecodecert,
+  author       = {Jordan D. Endres},
+  title        = {SQLiteCodeCert: Pure-Init Lean 4.37.0 \& C11 ASan/UBSan Real-Code Formal Verification Suite for sqlite/sqlite (post-version-3.55.0)},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25552956},
+  url          = {https://doi.org/10.5281/zenodo.25552956}
 }
 ```
 
