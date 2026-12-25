@@ -15,7 +15,7 @@
 - spherical-codes-records | v1.2.0 | geometry/packing-codes | flagship | [LEAN_KERNEL,EXACT_RATIONAL] | doi:10.5281/zenodo.25193555 | 105 KKT codes (17 dims) · 210 Lean proofs
 - lattice-covering-records | v1.0.0 | geometry/coverings-quantizers | flagship | [LEAN_KERNEL,MATHLIB4,EXACT_RATIONAL] | doi:10.5281/zenodo.25109001 | 8 open Θ/γ records · 168 Init + 47 Mathlib4
 - high-d-spherical-coverings | v1.0.0 | geometry/coverings-quantizers | track | [EXACT_RATIONAL] | doi:10.5281/zenodo.25108994 | 86 exact S3–S5 coverings · 12,385 simplices
-- lattice-quantizer-records | v1.3.0 | geometry/coverings-quantizers | flagship | [LEAN_KERNEL,ARB_RIGOROUS,FP64_MC_FRONTIER] | doi:10.5281/zenodo.25025975 | 17 quantizer SOTA (MC) + 0-MC NR16 & D7+ proofs
+- lattice-quantizer-records | v1.3.0 | geometry/coverings-quantizers | flagship | [LEAN_KERNEL,ARB_RIGOROUS,FP64_MC_FRONTIER] | doi:10.5281/zenodo.25552938 | 17 quantizer SOTA (MC) + 0-MC NR16 & D7+ proofs
 - deletion-labs-frontier | v1.0.0 | geometry/coverings-quantizers | track | [LEAN_KERNEL,EXACT_EXHAUSTIVE,GPU_DISCOVERY] | doi:10.5281/zenodo.25193546 | n=40..47 exact optima · F_del=3.0188 · 26 Lean
 - erasure-frames-frontier | v1.1.0 | geometry/packing-codes | track | [LEAN_KERNEL,EXACT_ALGEBRAIC,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25509356 | +1.60% live P65 (5,14) · 29 Lean proofs
 - complex-projective-frontier | v1.0.0 | geometry/packing-codes | flagship | [LEAN_KERNEL,EXACT_ALGEBRAIC,KKT_LOCKED,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25240563 | 186 Lean proofs · 43 GoS beats · 45 deg-8 LBs
