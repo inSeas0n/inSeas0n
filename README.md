@@ -2,7 +2,7 @@
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
 <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-<img alt="Jordan D. Endres (@inSeas0n) — 79 Repos" src="assets/hero-light.svg" width="100%">
+<img alt="Jordan D. Endres (@inSeas0n) — 83 Repos" src="assets/hero-light.svg" width="100%">
 </picture>
 </p>
 
@@ -15,23 +15,23 @@
 <a href="llms.txt"><img src="https://img.shields.io/badge/Agents-llms.txt-7472fe?style=flat-square" alt="Agent Index"></a>
 </p>
 
-**Independent Researcher & Systems Engineer** (`Madison, WI`) — Certified discrete geometry, AVX-512/`sm_89` CUDA codecs & LLMs, and Pure-`Init` Lean 4/Z3 verification (**79 repos · 79 DOIs**, `0 sorryAx`).
+**Independent Researcher & Systems Engineer** (`Madison, WI`) — Certified discrete geometry, AVX-512/`sm_89` CUDA codecs & LLMs, and Pure-`Init` Lean 4/Z3 verification (**83 Zenodo repos**, `0 sorryAx`).
 
-> **Explorer & Full Index:** [Constellation (79 Repos)](https://jordanendres.com/constellation) · [Full Catalog](docs/CATALOG.md) · [SKILL.md](SKILL.md) · [inseason_atlas.py](atlas/inseason_atlas.py) · [llms.txt](llms.txt) · [llms-full.txt](llms-full.txt) · [catalog.json](catalog.json) · [facts.json](facts.json) · [theorems.json](theorems.json)
+> **Explorer & Full Index:** [Constellation (83 Repos)](https://jordanendres.com/constellation) · [Full Catalog](docs/CATALOG.md) · [SKILL.md](SKILL.md) · [inseason_atlas.py](atlas/inseason_atlas.py) · [llms.txt](llms.txt) · [llms-full.txt](llms-full.txt) · [catalog.json](catalog.json) · [facts.json](facts.json) · [theorems.json](theorems.json)
 
-> **Palomar Multi-Kernel Audit:** **20/65** Lean repos · **19 × 5/5** kernels (`lean`, `leanchecker`, `nanoda`, `con-leche`, `con-ron`) · **632** axiom-pinned `Challenge.lean` theorems (`424` zero-choice).
+> **Palomar Multi-Kernel Audit:** **34/81** Lean repos · **33 × 5/5** kernels (`lean`, `leanchecker`, `nanoda`, `con-leche`, `con-ron`) · **1,262** axiom-pinned `Challenge.lean` theorems (`1,054` zero-choice).
 
 <p align="center">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/research-map-dark.svg">
 <source media="(prefers-color-scheme: light)" srcset="assets/research-map-light.svg">
-<img alt="Research Lineage Map (79 Repos)" src="assets/research-map-light.svg" width="100%">
+<img alt="Research Lineage Map (83 Repos)" src="assets/research-map-light.svg" width="100%">
 </picture>
 </p>
 
-## Flagship Showcase (19 Flagships · 79 Repos / 79 DOIs · 8 Sub-Tracks)
+## Flagship Showcase (19 Flagships · 83/83 Zenodo DOIs · 8 Sub-Tracks)
 
-Browse all **79** repositories, DOIs, verification commands, and BibTeX in [docs/CATALOG.md](docs/CATALOG.md), [llms-full.txt](llms-full.txt), or the interactive [Constellation Explorer](https://jordanendres.com/constellation).
+Browse all **83** repositories, DOIs, verification commands, and BibTeX in [docs/CATALOG.md](docs/CATALOG.md), [llms-full.txt](llms-full.txt), or the interactive [Constellation Explorer](https://jordanendres.com/constellation).
 
 ### Pillar I — [Discrete Geometry & Algebraic Frontiers](https://jordanendres.com/records) (12 Repos · 2 Sub-Tracks)
 
@@ -39,7 +39,7 @@ Browse all **79** repositories, DOIs, verification commands, and BibTeX in [docs
 
 | Flagship Repo | Verified Result |
 |---|---|
-| [grassmannian-records](https://github.com/inSeas0n/grassmannian-records) [v3.1.0](https://doi.org/10.5281/zenodo.25559176) | 124 MIT [22] + 10 P64 · Gr(4,11) N=56 WR · 272 Lean + 46 Palomar |
+| [grassmannian-records](https://github.com/inSeas0n/grassmannian-records) [v3.1.0](https://doi.org/10.5281/zenodo.25559176) | 124 MIT [22] + 10 P64 · 272 Lean proofs |
 | [spherical-codes-records](https://github.com/inSeas0n/spherical-codes-records) [v1.2.0](https://doi.org/10.5281/zenodo.25193555) | 105 KKT codes (17 dims) · 210 Lean proofs |
 | [lattice-covering-records](https://github.com/inSeas0n/lattice-covering-records) [v1.0.0](https://doi.org/10.5281/zenodo.25109001) | 8 open Θ/γ records · 168 Init + 47 Mathlib4 |
 | [lattice-quantizer-records](https://github.com/inSeas0n/lattice-quantizer-records) [v1.3.0](https://doi.org/10.5281/zenodo.25025975) | 17 quantizer SOTA (MC) + 0-MC NR16 & D7+ proofs |
@@ -58,9 +58,9 @@ Browse all **79** repositories, DOIs, verification commands, and BibTeX in [docs
 | [ez-lattice](https://github.com/inSeas0n/ez-lattice) [v2.0.0](https://doi.org/10.5281/zenodo.25325788) | 3,081 QPS · 8.00× sm_89 KV · 43 Lean 4.37 |
 | [grassmann-lora](https://github.com/inSeas0n/grassmann-lora) [v1.0.0](https://doi.org/10.5281/zenodo.25275842) | 112 Lean 4.37 (0 choice) · -68.7%..-87.1% LoRA interf · 2.000 bpd SafeKV (+36.1 dB) |
 
-### Pillar III — [Formal Verification, Synthesis & Tooling](https://jordanendres.com/systems#math-abstract) (52 Repos · 3 Sub-Tracks)
+### Pillar III — [Formal Verification, Synthesis & Tooling](https://jordanendres.com/systems#math-abstract) (56 Repos · 3 Sub-Tracks)
 
-**Sub-Tracks:** `Systems & Hardware Verifiers` (32) · `Math, Crypto & Numeric` (8) · `E-Graphs, Data, Prob & Tools` (12) — [All 52 in CATALOG](docs/CATALOG.md)
+**Sub-Tracks:** `Systems & Hardware Verifiers` (33) · `Math, Crypto & Numeric` (9) · `E-Graphs, Data, Prob & Tools` (14) — [All 56 in CATALOG](docs/CATALOG.md)
 
 | Flagship Repo | Verified Result |
 |---|---|
@@ -71,7 +71,7 @@ Browse all **79** repositories, DOIs, verification commands, and BibTeX in [docs
 | [ckks-slot-compiler](https://github.com/inSeas0n/ckks-slot-compiler) [v1.1.0](https://doi.org/10.5281/zenodo.25316901) | 51 Lean 4.37 + 7 neg · DRed-CC v2 + HiGHS==CP-SAT · 21 sm_89 |
 | [libcrux-codecert](https://github.com/inSeas0n/libcrux-codecert) [v1.0.0](https://doi.org/10.5281/zenodo.25445364) | 60 Lean 4.37 (36 Palomar, 5/5 kernels) · 9/9 BugInjection · 3.42% TCB |
 | [wasmtime-codecert](https://github.com/inSeas0n/wasmtime-codecert) [v1.0.0](https://doi.org/10.5281/zenodo.25448868) | 46 Lean 4.37 (37 Palomar, 5/5 kernels) · 9/9 BugInjection · 1.38% TCB |
-| [constellation-core](https://github.com/inSeas0n/constellation-core) [v1.5.0](https://doi.org/10.5281/zenodo.25631974) | 254 Lean (11 pillars, 0 Choice, 5/5) · 88.9% cut · 178k hypergraph |
+| [constellation-core](https://github.com/inSeas0n/constellation-core) [v1.5.0](https://doi.org/10.5281/zenodo.25631974) | 83 Lean 4.37 (0 Choice, 5/5 kernels) · 87.84% LOC cut · 165k-decl hypergraph |
 
 ## Stack & Licenses
 
