@@ -1573,7 +1573,7 @@ Real-code Pure-Init Lean 4.37.0 formal verification and BugInjection non-vacuity
 
 **Version DOI:** [`10.5281/zenodo.25638756`](https://doi.org/10.5281/zenodo.25638756) · **Concept DOI:** [`10.5281/zenodo.25448872`](https://doi.org/10.5281/zenodo.25448872) · **Licenses:** `MIT` · **Showcase:** [/systems#constellation-core](https://jordanendres.com/systems#constellation-core)
 
-11-pillar Pure-Init Lean 4.37.0 shared proof canon unifying RatQ, LinAlg, CertComb, Protocol, CryptoPrim, ByteSec, AbstractEqSat, MemLayout, Consensus (30/30 zero-axiom Raft/MVCC/Lease/RBAC), WireJson (big-endian BE16/32/64, hex & JSON escaping), and PairwiseWitness (upper-triangular pairwise & shifted-dot certificates) across 254 audited public theorems with strictly zero Classical.choice and zero Mathlib (66 Challenge.lean pins + 254 standalone theorems passing 5/5 Palomar kernels). Ships deterministic zero-network 11-module amalgamation (88.90% ReplayBench LOC cut across 11 consumer proofs), 59 golden parity vectors, 20/20 failing Lean negative controls, and a 73-repo binder-modulo proof hypergraph (178,685 declarations, 0 taint leaks).
+12-pillar Pure-Init Lean 4.37.0 shared proof canon unifying RatQ, LinAlg, CertComb, Protocol, CryptoPrim, ByteSec, AbstractEqSat, MemLayout, Consensus (30/30 zero-axiom Raft/MVCC/Lease/RBAC), WireJson (big-endian BE16/32/64, lower-hex, sha256Hex NIST bridge & JSON escaping), PairwiseWitness (upper-triangular pairwise & shifted-dot certificates), and BugCert (35/35 constructive disproof, non-vacuity, ClauseResult/SlotSummary & differential parity combinators) across 296 audited public theorems with strictly zero Classical.choice and zero Mathlib (72 Challenge.lean pins + 296 standalone theorems = 368 checks passing 5/5 Palomar kernels). Ships deterministic zero-network 12-module amalgamation (88.57% ReplayBench LOC cut across 12 consumer proofs), 65 golden parity vectors, 23/23 failing Lean negative controls, and an 83-repo binder-modulo proof hypergraph (185,899 declarations, 0 taint leaks).
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_RATIONAL, EXACT_INTEGER, EMPIRICAL_BENCH`
 - **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `72` axiom-pinned theorems (`72` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/constellation-core/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/constellation-core/blob/main/comparator.json)
@@ -1586,13 +1586,13 @@ Real-code Pure-Init Lean 4.37.0 formal verification and BugInjection non-vacuity
 ```bibtex
 @software{endres2026constellationcore,
   author       = {Jordan D. Endres},
-  title        = {ConstellationCore: Pure-Init Lean 4.37.0 11-Pillar Shared Proof Canon, ByteSec, AbstractEqSat, MemLayout, Consensus, WireJson, PairwiseWitness, Offline Amalgamation \\& Binder-Modulo Proof Hypergraph},
+  title        = {ConstellationCore: Pure-Init Lean 4.37.0 12-Pillar Shared Proof Canon, ByteSec, AbstractEqSat, MemLayout, Consensus, WireJson, PairwiseWitness, BugCert, Offline Amalgamation \\& Binder-Modulo Proof Hypergraph},
   year         = {2026},
   month        = dec,
-  version      = {1.5.0},
+  version      = {1.6.0},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.25631974},
-  url          = {https://doi.org/10.5281/zenodo.25631974}
+  doi          = {10.5281/zenodo.25638756},
+  url          = {https://doi.org/10.5281/zenodo.25638756}
 }
 ```
 
