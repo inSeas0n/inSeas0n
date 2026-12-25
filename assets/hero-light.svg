@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 496" width="900" height="496" role="img" aria-labelledby="prof-hero-light-t prof-hero-light-d">
   <title id="prof-hero-light-t">Jordan D. Endres (@inSeas0n) Research Profile</title>
-  <desc id="prof-hero-light-d">Profile hero summarizing 86 Zenodo-archived public repositories across discrete geometry, bare-metal SIMD/CUDA/ML runtimes, and 8,300+ Lean 4 Proofs.</desc>
+  <desc id="prof-hero-light-d">Profile hero summarizing 87 Zenodo-archived public repositories across discrete geometry, bare-metal SIMD/CUDA/ML runtimes, and 12,550+ Lean 4 Proofs.</desc>
   <defs>
     <linearGradient id="prof-hero-light-crown" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#2980FF"/>
@@ -127,13 +127,13 @@
   <g transform="translate(32.0,200.0)">
     <rect x="0" y="0" width="410" height="80" rx="14" fill="#F3F5F8" stroke="#9CE3C8" stroke-width="1.2"/>
     <rect x="14" y="15" width="5" height="50" rx="2.5" fill="#01AD57"/>
-    <text x="32" y="38" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22.5" font-weight="800" fill="#181A1D">86 Archived Repos</text>
-    <text x="32" y="63" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.8" font-weight="600" fill="#0A7740">86 Permanent Zenodo DOIs · 100% CI</text>
+    <text x="32" y="38" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22.5" font-weight="800" fill="#181A1D">87 Archived Repos</text>
+    <text x="32" y="63" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.8" font-weight="600" fill="#0A7740">87 Permanent Zenodo DOIs · 100% CI</text>
   </g>
   <g transform="translate(458.0,200.0)">
     <rect x="0" y="0" width="410" height="80" rx="14" fill="#F3F5F8" stroke="#9CE3C8" stroke-width="1.2"/>
     <rect x="14" y="15" width="5" height="50" rx="2.5" fill="#01AD57"/>
-    <text x="32" y="38" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22.5" font-weight="800" fill="#181A1D">8,300+ Lean 4 Proofs</text>
+    <text x="32" y="38" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22.5" font-weight="800" fill="#181A1D">12,550+ Lean 4 Proofs</text>
     <text x="32" y="63" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.8" font-weight="600" fill="#0A7740">0 sorryAx · 0 native_decide · Neg Gates</text>
   </g>
   <g transform="translate(32.0,294.0)">
@@ -157,7 +157,7 @@
   <g transform="translate(458.0,388.0)">
     <rect x="0" y="0" width="410" height="80" rx="14" fill="#F3F5F8" stroke="#FCDFA0" stroke-width="1.2"/>
     <rect x="14" y="15" width="5" height="50" rx="2.5" fill="#E5A000"/>
-    <text x="32" y="38" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22.5" font-weight="800" fill="#181A1D">Formal &amp; Tools (59)</text>
-    <text x="32" y="63" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.8" font-weight="600" fill="#945200">71 Lean 4.37 Repos · MathAbstract · DRed</text>
+    <text x="32" y="38" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22.5" font-weight="800" fill="#181A1D">Formal &amp; Tools (60)</text>
+    <text x="32" y="63" font-family="'Google Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.8" font-weight="600" fill="#945200">72 Lean 4.37 Repos · MathAbstract · DRed</text>
   </g>
 </svg>

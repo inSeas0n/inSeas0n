@@ -1,8 +1,8 @@
-# @inSeas0n Full Research Catalog (86 Archived Repositories)
+# @inSeas0n Full Research Catalog (87 Archived Repositories)
 
 Offloaded L2 reference companion to [`../README.md`](../README.md). Machine-readable index: [`../llms.txt`](../llms.txt) · [`../llms-full.txt`](../llms-full.txt) · [`../catalog.json`](../catalog.json).
 
-> **Palomar Multi-Kernel Audit Rollup:** **37/84** Lean repos (`36 × 5/5` paranoid kernels + `1` Mathlib4 challenge) · **1,417** axiom-pinned `Challenge.lean` theorems (`649` zero-axiom, `1,209` zero-choice).
+> **Palomar Multi-Kernel Audit Rollup:** **38/85** Lean repos (`37 × 5/5` paranoid kernels + `1` Mathlib4 challenge) · **1,453** axiom-pinned `Challenge.lean` theorems (`679` zero-axiom, `1,245` zero-choice).
 
 ## Cross-Repo Lineage
 
@@ -1569,9 +1569,9 @@ Real-code Pure-Init Lean 4.37.0 formal verification and BugInjection non-vacuity
 
 </details>
 
-### [constellation-core](https://github.com/inSeas0n/constellation-core) (`v1.5.0` · `2026-12-23` · `egraphs-data-prob-tools` · Flagship)
+### [constellation-core](https://github.com/inSeas0n/constellation-core) (`v1.6.0` · `2026-12-25` · `egraphs-data-prob-tools` · Flagship)
 
-**Version DOI:** [`10.5281/zenodo.25631974`](https://doi.org/10.5281/zenodo.25631974) · **Concept DOI:** [`10.5281/zenodo.25448872`](https://doi.org/10.5281/zenodo.25448872) · **Licenses:** `MIT` · **Showcase:** [/systems#constellation-core](https://jordanendres.com/systems#constellation-core)
+**Version DOI:** [`10.5281/zenodo.25638756`](https://doi.org/10.5281/zenodo.25638756) · **Concept DOI:** [`10.5281/zenodo.25448872`](https://doi.org/10.5281/zenodo.25448872) · **Licenses:** `MIT` · **Showcase:** [/systems#constellation-core](https://jordanendres.com/systems#constellation-core)
 
 11-pillar Pure-Init Lean 4.37.0 shared proof canon unifying RatQ, LinAlg, CertComb, Protocol, CryptoPrim, ByteSec, AbstractEqSat, MemLayout, Consensus (30/30 zero-axiom Raft/MVCC/Lease/RBAC), WireJson (big-endian BE16/32/64, hex & JSON escaping), and PairwiseWitness (upper-triangular pairwise & shifted-dot certificates) across 254 audited public theorems with strictly zero Classical.choice and zero Mathlib (66 Challenge.lean pins + 254 standalone theorems passing 5/5 Palomar kernels). Ships deterministic zero-network 11-module amalgamation (88.90% ReplayBench LOC cut across 11 consumer proofs), 59 golden parity vectors, 20/20 failing Lean negative controls, and a 73-repo binder-modulo proof hypergraph (178,685 declarations, 0 taint leaks).
 
@@ -1581,7 +1581,7 @@ Real-code Pure-Init Lean 4.37.0 formal verification and BugInjection non-vacuity
 - **Related:** [`proofindexcert-frontier`](https://github.com/inSeas0n/proofindexcert-frontier), [`libcrux-codecert`](https://github.com/inSeas0n/libcrux-codecert), [`wasmtime-codecert`](https://github.com/inSeas0n/wasmtime-codecert), [`MathAbstract`](https://github.com/inSeas0n/MathAbstract)
 
 <details>
-<summary>BibTeX (constellation-core v1.5.0)</summary>
+<summary>BibTeX (constellation-core v1.6.0)</summary>
 
 ```bibtex
 @software{endres2026constellationcore,
@@ -2506,6 +2506,35 @@ Safe Rust (#![forbid(unsafe_code)]) & Pure-Init Lean 4.37.0 (0 Classical.choice,
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.25638132},
   url          = {https://doi.org/10.5281/zenodo.25638132}
+}
+```
+
+</details>
+
+### [quiche-codecert](https://github.com/inSeas0n/quiche-codecert) (`v1.0.0` · `2026-12-25` · `systems-hardware-verifiers`)
+
+**Version DOI:** [`10.5281/zenodo.25638771`](https://doi.org/10.5281/zenodo.25638771) · **Concept DOI:** [`10.5281/zenodo.25638770`](https://doi.org/10.5281/zenodo.25638770) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#quiche-codecert](https://jordanendres.com/systems#quiche-codecert)
+
+Rust+C-FFI & Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound) real-code formal verification and 8/8 historical CVE/mutant BugInjection suite targeting cloudflare/quiche 0.30.2 across RETIRE_CONNECTION_ID loops, PathEvent queues, HTTP/3 datagram buffers, QPACK field budgets, optimistic-ACK recovery, and C-FFI ConnectionIdIter lifetimes. Consumes ConstellationCore v1.5.0 across 5 pillars with 98 audited project public theorems (90 zero-axiom + 8 propext-only; 36 Palomar 5/5 Challenge pins), 160/160 live Rust+C-FFI parity vectors (r = 1.0), 8/8 isolated TempDir CVE-reintroduction catches, 8/8 failing neg controls, and a 0.9524% project-owned Tier-1 Dual-TCB (CLEAR_PUBLIC_PATCHED_UPSTREAM).
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `36` axiom-pinned theorems (`36` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/quiche-codecert/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/quiche-codecert/blob/main/comparator.json)
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 python scripts/verify_all.py --strict`
+- **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`rustls-codecert`](https://github.com/inSeas0n/rustls-codecert), [`curl-codecert`](https://github.com/inSeas0n/curl-codecert), [`openssl-codecert`](https://github.com/inSeas0n/openssl-codecert), [`hyper-codecert`](https://github.com/inSeas0n/hyper-codecert)
+
+<details>
+<summary>BibTeX (quiche-codecert v1.0.0)</summary>
+
+```bibtex
+@software{endres2026quichecodecert,
+  author       = {Jordan D. Endres},
+  title        = {QuicheCodeCert: Pure-Init Lean 4.37.0 \\& Rust+C-FFI Real-Code Formal Verification Suite for cloudflare/quiche (0.30.2)},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25638771},
+  url          = {https://doi.org/10.5281/zenodo.25638771}
 }
 ```
 

@@ -27,14 +27,14 @@
     "profile_llms_txt_max_bytes": 8192
   },
   "palomarSummary": {
-    "palomarReadyRepos": 37,
-    "leanRepos": 84,
-    "totalRepos": 86,
-    "fiveKernelRepos": 36,
+    "palomarReadyRepos": 38,
+    "leanRepos": 85,
+    "totalRepos": 87,
+    "fiveKernelRepos": 37,
     "mathlibChallengeRepos": 1,
-    "challengeTheoremsPinned": 1417,
-    "zeroAxiomPins": 649,
-    "zeroChoicePins": 1209,
+    "challengeTheoremsPinned": 1453,
+    "zeroAxiomPins": 679,
+    "zeroChoicePins": 1245,
     "kernels": [
       "lean-kernel-challenge",
       "leanchecker-paranoid",
@@ -3937,7 +3937,7 @@
     {
       "repo": "constellation-core",
       "registryId": "constellation-core",
-      "title": "ConstellationCore: Pure-Init Lean 4.37.0 11-Pillar Shared Proof Canon, ByteSec, AbstractEqSat, MemLayout, Consensus, WireJson, PairwiseWitness, Offline Amalgamation & Binder-Modulo Proof Hypergraph",
+      "title": "ConstellationCore: Pure-Init Lean 4.37.0 12-Pillar Shared Proof Canon, ByteSec, AbstractEqSat, MemLayout, Consensus, WireJson, PairwiseWitness, BugCert, Offline Amalgamation & Binder-Modulo Proof Hypergraph",
       "pillar": "formal",
       "subtrack": "egraphs-data-prob-tools",
       "flagship": true,
@@ -3948,17 +3948,17 @@
         "EXACT_INTEGER",
         "EMPIRICAL_BENCH"
       ],
-      "version": "v1.5.0",
-      "date": "2026-12-23",
-      "tagline": "50-repo Pure-Init Lean 4.37 shared proof canon (0 Classical.choice), offline single-file amalgamation & binder-modulo proof hypergraph",
-      "headlineMetric": "83 Lean 4.37 (0 Choice, 5/5 kernels) · 87.84% LOC cut · 165k-decl hypergraph",
+      "version": "v1.6.0",
+      "date": "2026-12-25",
+      "tagline": "12-pillar Pure-Init Lean 4.37 shared proof canon (incl. BugCert 35/35 & WireJson.sha256Hex, 296 thms, 0 Choice), amalgamation & 83-repo hypergraph",
+      "headlineMetric": "296 Canon Lean (12 Pillars, 0 Choice, 5/5) · 368 Palomar · 0 Taint",
       "licenses": [
         "MIT"
       ],
       "repoUrl": "https://github.com/inSeas0n/constellation-core",
-      "releaseUrl": "https://github.com/inSeas0n/constellation-core/releases/tag/v1.5.0",
+      "releaseUrl": "https://github.com/inSeas0n/constellation-core/releases/tag/v1.6.0",
       "homepageUrl": "https://jordanendres.com/systems#constellation-core",
-      "versionDoi": "10.5281/zenodo.25631974",
+      "versionDoi": "10.5281/zenodo.25638756",
       "conceptDoi": "10.5281/zenodo.25448872",
       "preprint": null,
       "hfUrl": null,
@@ -6281,6 +6281,84 @@
       "keyPaths": [
         "lean/Challenge.lean",
         "lean/HyperCodeCert.lean",
+        "scripts/verify_all.py",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "quiche-codecert",
+      "registryId": "quiche-codecert",
+      "title": "QuicheCodeCert: Pure-Init Lean 4.37.0 & Rust+C-FFI Real-Code Formal Verification Suite for cloudflare/quiche (0.30.2)",
+      "pillar": "formal",
+      "subtrack": "systems-hardware-verifiers",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-25",
+      "tagline": "Rust+C-FFI & Pure-Init Lean 4.37 formal verification (0 Choice) & 8/8 QUIC/HTTP3 CVE BugInjection suite for cloudflare/quiche 0.30.2 (5/5 Palomar)",
+      "headlineMetric": "98 Public Lean (0 Choice, 5/5) · 8/8 Rust+FFI BugInjection · 0.95% TCB",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/quiche-codecert",
+      "releaseUrl": "https://github.com/inSeas0n/quiche-codecert/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#quiche-codecert",
+      "versionDoi": "10.5281/zenodo.25638771",
+      "conceptDoi": "10.5281/zenodo.25638770",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 python scripts/verify_all.py --strict",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "628bafb4a8b0592d85a7412cfb5db94fbc66d1336bcf67402db936972f631d1b",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "lean/Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/quiche-codecert/blob/main/lean/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/quiche-codecert/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/quiche-codecert/blob/main/formalization.yaml",
+        "challengeTheoremCount": 36,
+        "zeroAxiomCount": 30,
+        "zeroChoiceCount": 36,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
+      "relatedRepos": [
+        "constellation-core",
+        "rustls-codecert",
+        "curl-codecert",
+        "openssl-codecert",
+        "hyper-codecert"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "quic",
+        "http3",
+        "quiche",
+        "rust",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/QuicheCodeCert.lean",
         "scripts/verify_all.py",
         "SHA256SUMS.txt"
       ]
