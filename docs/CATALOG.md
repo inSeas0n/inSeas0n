@@ -1,8 +1,8 @@
-# @inSeas0n Full Research Catalog (87 Archived Repositories)
+# @inSeas0n Full Research Catalog (88 Archived Repositories)
 
 Offloaded L2 reference companion to [`../README.md`](../README.md). Machine-readable index: [`../llms.txt`](../llms.txt) · [`../llms-full.txt`](../llms-full.txt) · [`../catalog.json`](../catalog.json).
 
-> **Palomar Multi-Kernel Audit Rollup:** **38/85** Lean repos (`37 × 5/5` paranoid kernels + `1` Mathlib4 challenge) · **1,453** axiom-pinned `Challenge.lean` theorems (`679` zero-axiom, `1,245` zero-choice).
+> **Palomar Multi-Kernel Audit Rollup:** **39/86** Lean repos (`38 × 5/5` paranoid kernels + `1` Mathlib4 challenge) · **1,530** axiom-pinned `Challenge.lean` theorems (`737` zero-axiom, `1,322` zero-choice).
 
 ## Cross-Repo Lineage
 
@@ -1569,30 +1569,30 @@ Real-code Pure-Init Lean 4.37.0 formal verification and BugInjection non-vacuity
 
 </details>
 
-### [constellation-core](https://github.com/inSeas0n/constellation-core) (`v1.6.0` · `2026-12-25` · `egraphs-data-prob-tools` · Flagship)
+### [constellation-core](https://github.com/inSeas0n/constellation-core) (`v1.7.0` · `2026-12-25` · `egraphs-data-prob-tools` · Flagship)
 
-**Version DOI:** [`10.5281/zenodo.25638756`](https://doi.org/10.5281/zenodo.25638756) · **Concept DOI:** [`10.5281/zenodo.25448872`](https://doi.org/10.5281/zenodo.25448872) · **Licenses:** `MIT` · **Showcase:** [/systems#constellation-core](https://jordanendres.com/systems#constellation-core)
+**Version DOI:** [`10.5281/zenodo.25640207`](https://doi.org/10.5281/zenodo.25640207) · **Concept DOI:** [`10.5281/zenodo.25448872`](https://doi.org/10.5281/zenodo.25448872) · **Licenses:** `MIT` · **Showcase:** [/systems#constellation-core](https://jordanendres.com/systems#constellation-core)
 
-12-pillar Pure-Init Lean 4.37.0 shared proof canon unifying RatQ, LinAlg, CertComb, Protocol, CryptoPrim, ByteSec, AbstractEqSat, MemLayout, Consensus (30/30 zero-axiom Raft/MVCC/Lease/RBAC), WireJson (big-endian BE16/32/64, lower-hex, sha256Hex NIST bridge & JSON escaping), PairwiseWitness (upper-triangular pairwise & shifted-dot certificates), and BugCert (35/35 constructive disproof, non-vacuity, ClauseResult/SlotSummary & differential parity combinators) across 296 audited public theorems with strictly zero Classical.choice and zero Mathlib (72 Challenge.lean pins + 296 standalone theorems = 368 checks passing 5/5 Palomar kernels). Ships deterministic zero-network 12-module amalgamation (88.57% ReplayBench LOC cut across 12 consumer proofs), 65 golden parity vectors, 23/23 failing Lean negative controls, and an 83-repo binder-modulo proof hypergraph (185,899 declarations, 0 taint leaks).
+13-pillar Pure-Init Lean 4.37.0 shared proof canon unifying RatQ (incl. zero-axiom mkNorm & E8 canon bridges), LinAlg, CertComb, Protocol, CryptoPrim, ByteSec, AbstractEqSat, MemLayout, Consensus (30/30 zero-axiom Raft/MVCC/Lease/RBAC), WireJson (big-endian BE16/32/64, lower-hex, sha256Hex NIST bridge & JSON escaping), PairwiseWitness, BugCert (38/38 zero-axiom constructive disproof & parity combinators), and Pillar 13 RatInterval across 344 audited public theorems with strictly zero Classical.choice and zero Mathlib (78 Challenge.lean pins + 344 standalone theorems = 422 checks passing 5/5 Palomar kernels). Ships deterministic zero-network 13-module amalgamation (88.45% ReplayBench LOC cut across 13 consumer proofs), 71 golden parity vectors, 25/25 failing Lean negative controls, and an 87-repo binder-modulo proof hypergraph (189,153 declarations, 0 taint leaks).
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_RATIONAL, EXACT_INTEGER, EMPIRICAL_BENCH`
-- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `72` axiom-pinned theorems (`72` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/constellation-core/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/constellation-core/blob/main/comparator.json)
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `78` axiom-pinned theorems (`78` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/constellation-core/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/constellation-core/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run python -m pytest tests/test_constellation_core.py -v`
 - **Related:** [`proofindexcert-frontier`](https://github.com/inSeas0n/proofindexcert-frontier), [`libcrux-codecert`](https://github.com/inSeas0n/libcrux-codecert), [`wasmtime-codecert`](https://github.com/inSeas0n/wasmtime-codecert), [`MathAbstract`](https://github.com/inSeas0n/MathAbstract)
 
 <details>
-<summary>BibTeX (constellation-core v1.6.0)</summary>
+<summary>BibTeX (constellation-core v1.7.0)</summary>
 
 ```bibtex
 @software{endres2026constellationcore,
   author       = {Jordan D. Endres},
-  title        = {ConstellationCore: Pure-Init Lean 4.37.0 12-Pillar Shared Proof Canon, ByteSec, AbstractEqSat, MemLayout, Consensus, WireJson, PairwiseWitness, BugCert, Offline Amalgamation \\& Binder-Modulo Proof Hypergraph},
+  title        = {ConstellationCore: Pure-Init Lean 4.37.0 13-Pillar Shared Proof Canon, ByteSec, AbstractEqSat, MemLayout, Consensus, WireJson, PairwiseWitness, BugCert, RatInterval, Offline Amalgamation \\& Binder-Modulo Proof Hypergraph},
   year         = {2026},
   month        = dec,
-  version      = {1.6.0},
+  version      = {1.7.0},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.25638756},
-  url          = {https://doi.org/10.5281/zenodo.25638756}
+  doi          = {10.5281/zenodo.25640207},
+  url          = {https://doi.org/10.5281/zenodo.25640207}
 }
 ```
 
@@ -2535,6 +2535,35 @@ Rust+C-FFI & Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound) real-code 
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.25638771},
   url          = {https://doi.org/10.5281/zenodo.25638771}
+}
+```
+
+</details>
+
+### [postgres-codecert](https://github.com/inSeas0n/postgres-codecert) (`v1.0.0` · `2026-12-25` · `systems-hardware-verifiers`)
+
+**Version DOI:** [`10.5281/zenodo.25640240`](https://doi.org/10.5281/zenodo.25640240) · **Concept DOI:** [`10.5281/zenodo.25640239`](https://doi.org/10.5281/zenodo.25640239) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#postgres-codecert](https://jordanendres.com/systems#postgres-codecert)
+
+C11 ASan+UBSan & Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound) real-code formal verification and 10/10 historical CVE/mutant BugInjection suite targeting postgres/postgres REL_19_0 across libpq memory/quoting, psql variable/meta-command safety, pg_dump SQL injection guards, Row-Level Security bypass prevention, and backend protocol invariants. Consumes ConstellationCore v1.5.0 across 6 pillars with 91 audited project public theorems (78 zero-axiom + 13 propext-only; 71 Palomar 5/5 Challenge pins), 160/160 live clang 18.1.3 ASan+UBSan C11 parity vectors (r = 1.0), 10/10 isolated TempDir CVE-reintroduction catches, 10/10 failing neg controls, and a 0.3774% project-owned Tier-1 Dual-TCB (CLEAR_PUBLIC_PATCHED_UPSTREAM).
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `71` axiom-pinned theorems (`71` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/postgres-codecert/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/postgres-codecert/blob/main/comparator.json)
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 python scripts/verify_all.py --strict`
+- **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`sqlite-codecert`](https://github.com/inSeas0n/sqlite-codecert), [`valkey-codecert`](https://github.com/inSeas0n/valkey-codecert), [`openssl-codecert`](https://github.com/inSeas0n/openssl-codecert), [`curl-codecert`](https://github.com/inSeas0n/curl-codecert)
+
+<details>
+<summary>BibTeX (postgres-codecert v1.0.0)</summary>
+
+```bibtex
+@software{endres2026postgrescodecert,
+  author       = {Jordan D. Endres},
+  title        = {PostgresCodeCert: Pure-Init Lean 4.37.0 \\& C11 ASan/UBSan Real-Code Formal Verification Suite for postgres/postgres (REL_19_0)},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25640240},
+  url          = {https://doi.org/10.5281/zenodo.25640240}
 }
 ```
 

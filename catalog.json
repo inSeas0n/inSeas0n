@@ -27,14 +27,14 @@
     "profile_llms_txt_max_bytes": 8192
   },
   "palomarSummary": {
-    "palomarReadyRepos": 38,
-    "leanRepos": 85,
-    "totalRepos": 87,
-    "fiveKernelRepos": 37,
+    "palomarReadyRepos": 39,
+    "leanRepos": 86,
+    "totalRepos": 88,
+    "fiveKernelRepos": 38,
     "mathlibChallengeRepos": 1,
-    "challengeTheoremsPinned": 1453,
-    "zeroAxiomPins": 679,
-    "zeroChoicePins": 1245,
+    "challengeTheoremsPinned": 1530,
+    "zeroAxiomPins": 737,
+    "zeroChoicePins": 1322,
     "kernels": [
       "lean-kernel-challenge",
       "leanchecker-paranoid",
@@ -3937,7 +3937,7 @@
     {
       "repo": "constellation-core",
       "registryId": "constellation-core",
-      "title": "ConstellationCore: Pure-Init Lean 4.37.0 12-Pillar Shared Proof Canon, ByteSec, AbstractEqSat, MemLayout, Consensus, WireJson, PairwiseWitness, BugCert, Offline Amalgamation & Binder-Modulo Proof Hypergraph",
+      "title": "ConstellationCore: Pure-Init Lean 4.37.0 13-Pillar Shared Proof Canon, ByteSec, AbstractEqSat, MemLayout, Consensus, WireJson, PairwiseWitness, BugCert, RatInterval, Offline Amalgamation & Binder-Modulo Proof Hypergraph",
       "pillar": "formal",
       "subtrack": "egraphs-data-prob-tools",
       "flagship": true,
@@ -3948,17 +3948,17 @@
         "EXACT_INTEGER",
         "EMPIRICAL_BENCH"
       ],
-      "version": "v1.6.0",
+      "version": "v1.7.0",
       "date": "2026-12-25",
-      "tagline": "12-pillar Pure-Init Lean 4.37 shared proof canon (incl. BugCert 35/35 & WireJson.sha256Hex, 296 thms, 0 Choice), amalgamation & 83-repo hypergraph",
-      "headlineMetric": "296 Canon Lean (12 Pillars, 0 Choice, 5/5) · 368 Palomar · 0 Taint",
+      "tagline": "13-pillar Pure-Init Lean 4.37 shared proof canon (incl. RatInterval & BugCert 38/38, 344 thms, 0 Choice), amalgamation & 87-repo hypergraph",
+      "headlineMetric": "344 Canon Lean (13 Pillars, 0 Choice, 5/5) · 422 Palomar · 0 Taint",
       "licenses": [
         "MIT"
       ],
       "repoUrl": "https://github.com/inSeas0n/constellation-core",
-      "releaseUrl": "https://github.com/inSeas0n/constellation-core/releases/tag/v1.6.0",
+      "releaseUrl": "https://github.com/inSeas0n/constellation-core/releases/tag/v1.7.0",
       "homepageUrl": "https://jordanendres.com/systems#constellation-core",
-      "versionDoi": "10.5281/zenodo.25638756",
+      "versionDoi": "10.5281/zenodo.25640207",
       "conceptDoi": "10.5281/zenodo.25448872",
       "preprint": null,
       "hfUrl": null,
@@ -3967,7 +3967,7 @@
       "leanToolchain": "leanprover/lean4:v4.37.0",
       "palomar": {
         "palomarReady": true,
-        "comparatorHash": "0b395a3ebc65653431e53ba81aeaa105abe48cef936ac93e3a967aca27db5eee",
+        "comparatorHash": "63de0e7f6ccbcdd077846cfaa45db3c70d216269459308ce6fa681f4552eb95d",
         "kernelCount": 5,
         "kernelsPassed": [
           "con-leche",
@@ -3980,9 +3980,9 @@
         "challengeUrl": "https://github.com/inSeas0n/constellation-core/blob/main/lean/Challenge.lean",
         "comparatorUrl": "https://github.com/inSeas0n/constellation-core/blob/main/comparator.json",
         "formalizationUrl": "https://github.com/inSeas0n/constellation-core/blob/main/formalization.yaml",
-        "challengeTheoremCount": 72,
+        "challengeTheoremCount": 78,
         "zeroAxiomCount": 39,
-        "zeroChoiceCount": 72,
+        "zeroChoiceCount": 78,
         "leanTier": "Init",
         "formalizationSchema": "v0.4"
       },
@@ -6359,6 +6359,83 @@
       "keyPaths": [
         "lean/Challenge.lean",
         "lean/QuicheCodeCert.lean",
+        "scripts/verify_all.py",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "postgres-codecert",
+      "registryId": "postgres-codecert",
+      "title": "PostgresCodeCert: Pure-Init Lean 4.37.0 & C11 ASan/UBSan Real-Code Formal Verification Suite for postgres/postgres (REL_19_0)",
+      "pillar": "formal",
+      "subtrack": "systems-hardware-verifiers",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-25",
+      "tagline": "C11 ASan/UBSan & Pure-Init Lean 4.37 formal verification (0 Choice) & 10/10 CVE BugInjection suite for postgres/postgres REL_19_0 (5/5 Palomar)",
+      "headlineMetric": "91 Public Lean (0 Choice, 5/5) · 10/10 C11 BugInjection · 0.38% TCB",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/postgres-codecert",
+      "releaseUrl": "https://github.com/inSeas0n/postgres-codecert/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#postgres-codecert",
+      "versionDoi": "10.5281/zenodo.25640240",
+      "conceptDoi": "10.5281/zenodo.25640239",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 python scripts/verify_all.py --strict",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "8b44cebfbd25b9433c12db89138e027c1b619ad02cee876c65545275e38f4f22",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "lean/Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/postgres-codecert/blob/main/lean/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/postgres-codecert/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/postgres-codecert/blob/main/formalization.yaml",
+        "challengeTheoremCount": 71,
+        "zeroAxiomCount": 58,
+        "zeroChoiceCount": 71,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
+      "relatedRepos": [
+        "constellation-core",
+        "sqlite-codecert",
+        "valkey-codecert",
+        "openssl-codecert",
+        "curl-codecert"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "postgresql",
+        "libpq",
+        "c11",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/PostgresCodeCert.lean",
         "scripts/verify_all.py",
         "SHA256SUMS.txt"
       ]
