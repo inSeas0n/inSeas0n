@@ -1,4 +1,4 @@
-# @inSeas0n Full Research Catalog (78 Repositories · 73 Zenodo DOIs)
+# @inSeas0n Full Research Catalog (79 Repositories · 79 Zenodo DOIs)
 
 Offloaded L2 reference companion to [`../README.md`](../README.md). Machine-readable index: [`../llms.txt`](../llms.txt) · [`../llms-full.txt`](../llms-full.txt) · [`../catalog.json`](../catalog.json).
 
@@ -1543,7 +1543,7 @@ Real-code Pure-Init Lean 4.37.0 formal verification and BugInjection non-vacuity
 
 ### [constellation-core](https://github.com/inSeas0n/constellation-core) (`v1.5.0` · `2026-12-23` · `egraphs-data-prob-tools` · Flagship)
 
-**Version DOI (prior v1.3.0):** [`10.5281/zenodo.25552927`](https://doi.org/10.5281/zenodo.25552927) · **Concept DOI:** [`10.5281/zenodo.25448872`](https://doi.org/10.5281/zenodo.25448872) · **Licenses:** `MIT` · **Showcase:** [/systems#constellation-core](https://jordanendres.com/systems#constellation-core)
+**Version DOI (v1.5.0):** [`10.5281/zenodo.25631974`](https://doi.org/10.5281/zenodo.25631974) · **Concept DOI:** [`10.5281/zenodo.25448872`](https://doi.org/10.5281/zenodo.25448872) · **Licenses:** `MIT` · **Showcase:** [/systems#constellation-core](https://jordanendres.com/systems#constellation-core)
 
 11-pillar Pure-Init Lean 4.37.0 shared proof canon unifying RatQ, LinAlg, CertComb, Protocol, CryptoPrim, ByteSec, AbstractEqSat, MemLayout, Consensus (30/30 zero-axiom Raft/MVCC/Lease/RBAC), WireJson (BE16/32/64, hex & JSON escaping), and PairwiseWitness (upper-triangular pairwise & shifted-dot certificates) across 254 audited public theorems with strictly zero Classical.choice and zero Mathlib (66 Challenge.lean pins + 254 standalone theorems passing 5/5 Palomar kernels). Ships deterministic 11-module amalgamation (88.90% ReplayBench LOC cut across 11 consumer proofs), 59 golden parity vectors, 20/20 failing Lean negative controls, and a 73-repo binder-modulo proof hypergraph (178,685 declarations, 0 taint leaks).
 
@@ -1563,8 +1563,8 @@ Real-code Pure-Init Lean 4.37.0 formal verification and BugInjection non-vacuity
   month        = dec,
   version      = {1.5.0},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.25552927},
-  url          = {https://doi.org/10.5281/zenodo.25552927}
+  doi          = {10.5281/zenodo.25631974},
+  url          = {https://doi.org/10.5281/zenodo.25631974}
 }
 ```
 
@@ -2132,7 +2132,7 @@ C11 ASan+UBSan Pure-Init Lean 4.37.0 (0 Choice, ConstellationCore v1.3.0 Pillar 
 
 ### [etcd-codecert](https://github.com/inSeas0n/etcd-codecert) (`v1.0.0` · `2026-12-23` · `systems-hardware-verifiers`)
 
-**Release:** [`v1.0.0`](https://github.com/inSeas0n/etcd-codecert/releases/tag/v1.0.0) · **Licenses:** `MIT` · **Showcase:** [/systems#etcd-codecert](https://jordanendres.com/systems#etcd-codecert)
+**Version DOI:** [`10.5281/zenodo.25631977`](https://doi.org/10.5281/zenodo.25631977) · **Concept DOI:** [`10.5281/zenodo.25631976`](https://doi.org/10.5281/zenodo.25631976) · **Licenses:** `MIT` · **Showcase:** [/systems#etcd-codecert](https://jordanendres.com/systems#etcd-codecert)
 
 Go-native Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound) real-code formal verification and 12/12 advisory/mutant BugInjection suite targeting CNCF Graduated etcd-io/etcd v3.7.5 & go.etcd.io/raft/v3 v3.7.0 (CGO_ENABLED=0). Consumes ConstellationCore v1.4.0 Pillar 9 Consensus across 87 owned / 324 repo-wide public theorems (5/5 Palomar kernels), paired with 12/12 isolated TempDir Go CVE-reintroduction catches, 156/156 live Pure-Go golden vectors (r = 1.0), 10/10 failing neg controls, and a 0.6832% project-owned Tier-1 TCB (0 unpatched defects).
 
@@ -2150,8 +2150,9 @@ Go-native Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound) real-code for
   year         = {2026},
   month        = dec,
   version      = {1.0.0},
-  publisher    = {GitHub},
-  url          = {https://github.com/inSeas0n/etcd-codecert}
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25631977},
+  url          = {https://doi.org/10.5281/zenodo.25631977}
 }
 ```
 
@@ -2159,7 +2160,7 @@ Go-native Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound) real-code for
 
 ### [openssh-codecert](https://github.com/inSeas0n/openssh-codecert) (`v1.0.0` · `2026-12-23` · `systems-hardware-verifiers`)
 
-**Release:** [`v1.0.0`](https://github.com/inSeas0n/openssh-codecert/releases/tag/v1.0.0) · **Licenses:** `MIT` · **Showcase:** [/systems#openssh-codecert](https://jordanendres.com/systems#openssh-codecert)
+**Version DOI:** [`10.5281/zenodo.25631989`](https://doi.org/10.5281/zenodo.25631989) · **Concept DOI:** [`10.5281/zenodo.25631988`](https://doi.org/10.5281/zenodo.25631988) · **Licenses:** `MIT` · **Showcase:** [/systems#openssh-codecert](https://jordanendres.com/systems#openssh-codecert)
 
 C11 Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound) real-code formal verification and 12/12 CVE BugInjection suite targeting openssh/openssh-portable V_10_6_P2 (libssh.a under clang-18 ASan+UBSan). Consumes ConstellationCore v1.4.0 across 136 owned / 329 public theorems (5/5 Palomar kernels), paired with 12/12 isolated TempDir C11 CVE-reintroduction catches, 110/110 live libssh.a golden vectors (r = 1.0), 12/12 failing neg controls, and a 1.6099% project-owned Tier-1 TCB (0 unpatched defects).
 
@@ -2177,8 +2178,9 @@ C11 Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound) real-code formal ve
   year         = {2026},
   month        = dec,
   version      = {1.0.0},
-  publisher    = {GitHub},
-  url          = {https://github.com/inSeas0n/openssh-codecert}
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25631989},
+  url          = {https://doi.org/10.5281/zenodo.25631989}
 }
 ```
 
@@ -2186,7 +2188,7 @@ C11 Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound) real-code formal ve
 
 ### [containerd-codecert](https://github.com/inSeas0n/containerd-codecert) (`v1.0.0` · `2026-12-23` · `systems-hardware-verifiers`)
 
-**Release:** [`v1.0.0`](https://github.com/inSeas0n/containerd-codecert/releases/tag/v1.0.0) · **Licenses:** `MIT` · **Showcase:** [/systems#containerd-codecert](https://jordanendres.com/systems#containerd-codecert)
+**Version DOI:** [`10.5281/zenodo.25631987`](https://doi.org/10.5281/zenodo.25631987) · **Concept DOI:** [`10.5281/zenodo.25631986`](https://doi.org/10.5281/zenodo.25631986) · **Licenses:** `MIT` · **Showcase:** [/systems#containerd-codecert](https://jordanendres.com/systems#containerd-codecert)
 
 Go-native Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound) real-code formal verification and 13/13 OCI runtime CVE/mutant BugInjection suite targeting CNCF Graduated containerd/containerd v2.4.4 (CGO_ENABLED=0). Consumes ConstellationCore v1.4.0 across 113 owned / 352 repo-wide public theorems (5/5 Palomar kernels), paired with 13/13 isolated TempDir Go CVE-reintroduction catches, 176/176 live Pure-Go golden vectors (r = 1.0), 10/10 failing neg controls, and a 0.7171% project-owned Tier-1 TCB (0 unpatched defects).
 
@@ -2204,14 +2206,15 @@ Go-native Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound) real-code for
   year         = {2026},
   month        = dec,
   version      = {1.0.0},
-  publisher    = {GitHub},
-  url          = {https://github.com/inSeas0n/containerd-codecert}
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25631987},
+  url          = {https://doi.org/10.5281/zenodo.25631987}
 }
 ```
 
 </details>
 
-### [russh-codecert](https://github.com/inSeas0n/russh-codecert) (`v1.0.0` · MIT · GitHub Release)
+### [russh-codecert](https://github.com/inSeas0n/russh-codecert) (`v1.0.0` · MIT · [doi:10.5281/zenodo.25631993](https://doi.org/10.5281/zenodo.25631993))
 
 - **Pillar / Sub-Track:** Formal Verification, Synthesis & Tooling / `Systems & Hardware Verifiers`
 - **Epistemic Tiers:** `LEAN_KERNEL`, `EXACT_INTEGER`, `EMPIRICAL_BENCH`
@@ -2228,14 +2231,15 @@ Go-native Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound) real-code for
   year         = {2026},
   month        = dec,
   version      = {1.0.0},
-  publisher    = {GitHub},
-  url          = {https://github.com/inSeas0n/russh-codecert}
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25631993},
+  url          = {https://doi.org/10.5281/zenodo.25631993}
 }
 ```
 
 </details>
 
-### [undici-codecert](https://github.com/inSeas0n/undici-codecert) (`v1.0.0` · MIT · GitHub Release)
+### [undici-codecert](https://github.com/inSeas0n/undici-codecert) (`v1.0.0` · MIT · [doi:10.5281/zenodo.25631995](https://doi.org/10.5281/zenodo.25631995))
 
 - **Pillar / Sub-Track:** Formal Verification, Synthesis & Tooling / `Systems & Hardware Verifiers`
 - **Epistemic Tiers:** `LEAN_KERNEL`, `EXACT_INTEGER`, `EMPIRICAL_BENCH`
@@ -2252,8 +2256,34 @@ Go-native Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound) real-code for
   year         = {2026},
   month        = dec,
   version      = {1.0.0},
-  publisher    = {GitHub},
-  url          = {https://github.com/inSeas0n/undici-codecert}
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25631995},
+  url          = {https://doi.org/10.5281/zenodo.25631995}
+}
+```
+
+</details>
+
+### [hazardcert-frontier](https://github.com/inSeas0n/hazardcert-frontier) (`v1.0.0` · MIT · [doi:10.5281/zenodo.25632000](https://doi.org/10.5281/zenodo.25632000))
+
+- **Pillar / Sub-Track:** Formal Verification, Synthesis & Tooling / `E-Graphs, Data, Prob & Tools`
+- **Epistemic Tiers:** `LEAN_KERNEL`, `EXACT_RATIONAL`, `EMPIRICAL_BENCH`
+- **Headline:** 148 Owned / 402 Lean (0 Choice, 5/5) · 104 Exact-ℚ Vec · 0.82% TCB
+- **Verify:** `CUDA_VISIBLE_DEVICES=-1 python scripts/verify_all.py --strict`
+
+<details>
+<summary>BibTeX (hazardcert-frontier v1.0.0)</summary>
+
+```bibtex
+@software{endres2026hazardcert,
+  author       = {Jordan D. Endres},
+  title        = {HazardCert: Pure-Init Lean 4.37.0 Certification \& Repeated-Run Confounder Diagnostics for Within-Task AI Agent Hazards (arXiv:2611.32415)},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25632000},
+  url          = {https://doi.org/10.5281/zenodo.25632000}
 }
 ```
 

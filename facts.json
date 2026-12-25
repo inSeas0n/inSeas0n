@@ -6564,7 +6564,7 @@
       "external_status": "102 audited / 216 public Pure-Init Lean 4.37.0 thms (6 pillars incl. ByteSec, 0 Choice, 36 Palomar pins 5/5 kernels) · 88.6% LOC cut · 4-split proof hypergraph",
       "repo_url": "https://github.com/inSeas0n/constellation-core",
       "homepage_url": "https://jordanendres.com/systems#constellation-core",
-      "version_doi": "10.5281/zenodo.25552927",
+      "version_doi": "10.5281/zenodo.25631974",
       "concept_doi": "10.5281/zenodo.25448872",
       "licenses": [
         "MIT"
@@ -7673,8 +7673,8 @@
       "repo_url": "https://github.com/inSeas0n/etcd-codecert",
       "release_url": "https://github.com/inSeas0n/etcd-codecert/releases/tag/v1.0.0",
       "homepage_url": "https://jordanendres.com/systems#etcd-codecert",
-      "version_doi": null,
-      "concept_doi": null,
+      "version_doi": "10.5281/zenodo.25631977",
+      "concept_doi": "10.5281/zenodo.25631976",
       "licenses": [
         "MIT"
       ],
@@ -7730,8 +7730,8 @@
       "repo_url": "https://github.com/inSeas0n/openssh-codecert",
       "release_url": "https://github.com/inSeas0n/openssh-codecert/releases/tag/v1.0.0",
       "homepage_url": "https://jordanendres.com/systems#openssh-codecert",
-      "version_doi": null,
-      "concept_doi": null,
+      "version_doi": "10.5281/zenodo.25631989",
+      "concept_doi": "10.5281/zenodo.25631988",
       "licenses": [
         "MIT"
       ],
@@ -7787,8 +7787,8 @@
       "repo_url": "https://github.com/inSeas0n/containerd-codecert",
       "release_url": "https://github.com/inSeas0n/containerd-codecert/releases/tag/v1.0.0",
       "homepage_url": "https://jordanendres.com/systems#containerd-codecert",
-      "version_doi": null,
-      "concept_doi": null,
+      "version_doi": "10.5281/zenodo.25631987",
+      "concept_doi": "10.5281/zenodo.25631986",
       "licenses": [
         "MIT"
       ],
@@ -8165,8 +8165,8 @@
       "tagline": "Safe Rust Pure-Init Lean 4.37 formal verification (0 Choice, WireJson) & 12/12 SSH-2/ML-KEM CVE disproof suite for Eugeny/russh v0.67.1 (5/5 Palomar)",
       "headline_metric": "153 Owned / 407 Lean (0 Choice, 5/5) · 12/12 Rust BugInjection · 1.39% TCB",
       "summary": "Pure-Rust (#![forbid(unsafe_code)]) & Pure-Init Lean 4.37.0 (0 Choice, ConstellationCore v1.5.0 across 7 pillars incl. WireJson) real-code verification of Eugeny/russh v0.67.1: 153 owned / 407 public Lean thms (49 Palomar 5/5 pins), 12/12 TempDir CVE-reintro catches, 112/112 live russh vectors (r=1.0), and 1.39% Tier-1 TCB.",
-      "version_doi": null,
-      "concept_doi": null,
+      "version_doi": "10.5281/zenodo.25631993",
+      "concept_doi": "10.5281/zenodo.25631992",
       "repo_url": "https://github.com/inSeas0n/russh-codecert",
       "release_url": "https://github.com/inSeas0n/russh-codecert/releases/tag/v1.0.0",
       "homepage_url": "https://jordanendres.com/systems#russh-codecert",
@@ -8189,11 +8189,35 @@
       "tagline": "Zero-dep Node.js Pure-Init Lean 4.37 formal verification (0 Choice, WireJson) & 12/12 HTTP/2/cache CVE disproof suite for nodejs/undici v8.14.1 (5/5 Palomar)",
       "headline_metric": "145 Owned / 399 Lean (0 Choice, 5/5) · 12/12 Node BugInjection · 1.64% TCB",
       "summary": "Zero-dependency Node.js (0 node_modules) & Pure-Init Lean 4.37.0 (0 Choice, ConstellationCore v1.5.0 across 6 pillars incl. WireJson & PairwiseWitness) real-code verification of nodejs/undici v8.14.1: 145 owned / 399 public Lean thms (49 Palomar 5/5 pins), 12/12 TempDir CVE-reintro catches, 144/144 live undici vectors (r=1.0), and 1.64% Tier-1 TCB.",
-      "version_doi": null,
-      "concept_doi": null,
+      "version_doi": "10.5281/zenodo.25631995",
+      "concept_doi": "10.5281/zenodo.25631994",
       "repo_url": "https://github.com/inSeas0n/undici-codecert",
       "release_url": "https://github.com/inSeas0n/undici-codecert/releases/tag/v1.0.0",
       "homepage_url": "https://jordanendres.com/systems#undici-codecert",
+      "verify_cmd": "CUDA_VISIBLE_DEVICES=-1 python scripts/verify_all.py --strict",
+      "lean_toolchain": "leanprover/lean4:v4.37.0"
+    },
+    {
+      "repo": "hazardcert-frontier",
+      "pillar": "formal",
+      "subtrack": "egraphs-data-prob-tools",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemic_tiers": [
+        "LEAN_KERNEL",
+        "EXACT_RATIONAL",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-24",
+      "tagline": "Pure-Init Lean 4.37 5-pillar within-task AI agent hazard identifiability & repeated-run confounder certifier (arXiv:2611.32415, 5/5 Palomar)",
+      "headline_metric": "148 Owned / 402 Lean (0 Choice, 5/5) · 104 Exact-ℚ Vec · 0.82% TCB",
+      "summary": "Pure-Init Lean 4.37.0 (0 Choice, ConstellationCore v1.5.0 RatQ/LinAlg/CertComb/WireJson) 5-pillar within-task AI agent hazard identifiability and confounder certifier (arXiv:2611.32415): 148 owned / 402 public Lean thms (48 Palomar 5/5 pins), 104/104 exact Fraction golden vectors (r=1.0, 0.0 drift), IRLS + Appendix B Status Gate diagnostics, and 0.82% Tier-1 TCB.",
+      "version_doi": "10.5281/zenodo.25632000",
+      "concept_doi": "10.5281/zenodo.25631999",
+      "repo_url": "https://github.com/inSeas0n/hazardcert-frontier",
+      "release_url": "https://github.com/inSeas0n/hazardcert-frontier/releases/tag/v1.0.0",
+      "homepage_url": "https://jordanendres.com/systems#hazardcert-frontier",
       "verify_cmd": "CUDA_VISIBLE_DEVICES=-1 python scripts/verify_all.py --strict",
       "lean_toolchain": "leanprover/lean4:v4.37.0"
     }
