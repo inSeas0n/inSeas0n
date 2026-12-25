@@ -1,8 +1,8 @@
-# @inSeas0n Full Research Catalog (83 Archived Repositories)
+# @inSeas0n Full Research Catalog (86 Archived Repositories)
 
 Offloaded L2 reference companion to [`../README.md`](../README.md). Machine-readable index: [`../llms.txt`](../llms.txt) · [`../llms-full.txt`](../llms-full.txt) · [`../catalog.json`](../catalog.json).
 
-> **Palomar Multi-Kernel Audit Rollup:** **34/81** Lean repos (`33 × 5/5` paranoid kernels + `1` Mathlib4 challenge) · **1,262** axiom-pinned `Challenge.lean` theorems (`581` zero-axiom, `1,054` zero-choice).
+> **Palomar Multi-Kernel Audit Rollup:** **37/84** Lean repos (`36 × 5/5` paranoid kernels + `1` Mathlib4 challenge) · **1,417** axiom-pinned `Challenge.lean` theorems (`649` zero-axiom, `1,209` zero-choice).
 
 ## Cross-Repo Lineage
 
@@ -1576,7 +1576,7 @@ Real-code Pure-Init Lean 4.37.0 formal verification and BugInjection non-vacuity
 11-pillar Pure-Init Lean 4.37.0 shared proof canon unifying RatQ, LinAlg, CertComb, Protocol, CryptoPrim, ByteSec, AbstractEqSat, MemLayout, Consensus (30/30 zero-axiom Raft/MVCC/Lease/RBAC), WireJson (big-endian BE16/32/64, hex & JSON escaping), and PairwiseWitness (upper-triangular pairwise & shifted-dot certificates) across 254 audited public theorems with strictly zero Classical.choice and zero Mathlib (66 Challenge.lean pins + 254 standalone theorems passing 5/5 Palomar kernels). Ships deterministic zero-network 11-module amalgamation (88.90% ReplayBench LOC cut across 11 consumer proofs), 59 golden parity vectors, 20/20 failing Lean negative controls, and a 73-repo binder-modulo proof hypergraph (178,685 declarations, 0 taint leaks).
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_RATIONAL, EXACT_INTEGER, EMPIRICAL_BENCH`
-- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `66` axiom-pinned theorems (`66` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/constellation-core/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/constellation-core/blob/main/comparator.json)
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `72` axiom-pinned theorems (`72` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/constellation-core/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/constellation-core/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run python -m pytest tests/test_constellation_core.py -v`
 - **Related:** [`proofindexcert-frontier`](https://github.com/inSeas0n/proofindexcert-frontier), [`libcrux-codecert`](https://github.com/inSeas0n/libcrux-codecert), [`wasmtime-codecert`](https://github.com/inSeas0n/wasmtime-codecert), [`MathAbstract`](https://github.com/inSeas0n/MathAbstract)
 
@@ -2308,19 +2308,19 @@ Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound) 5-pillar formal identif
 
 </details>
 
-### [actioncert-frontier](https://github.com/inSeas0n/actioncert-frontier) (`v1.0.0` · `2026-12-25` · `egraphs-data-prob-tools`)
+### [actioncert-frontier](https://github.com/inSeas0n/actioncert-frontier) (`v1.0.1` · `2026-12-25` · `egraphs-data-prob-tools`)
 
-**Version DOI:** [`10.5281/zenodo.25635930`](https://doi.org/10.5281/zenodo.25635930) · **Concept DOI:** [`10.5281/zenodo.25635929`](https://doi.org/10.5281/zenodo.25635929) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#actioncert-frontier](https://jordanendres.com/systems#actioncert-frontier)
+**Version DOI:** [`10.5281/zenodo.25638097`](https://doi.org/10.5281/zenodo.25638097) · **Concept DOI:** [`10.5281/zenodo.25635929`](https://doi.org/10.5281/zenodo.25635929) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#actioncert-frontier](https://jordanendres.com/systems#actioncert-frontier)
 
 Pure-Init Lean 4.37.0 (0 Mathlib, 0 Classical.choice, 0 Quot.sound) verification tower and zero-dependency Python reference evaluator for Reconfigurable Action Theories (arXiv:2611.12300), consuming ConstellationCore v1.5.0 across 4 pillars (CertComb, PairwiseWitness, Protocol, WireJson) with 127 public theorems, 37 Palomar 5/5 Challenge pins, 128/128 golden parity vectors (r = 1.0, 0.0 drift), 12/12 failing neg controls, and a 0.3847% project-owned Tier-1 Dual-TCB.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, EMPIRICAL_BENCH`
-- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `37` axiom-pinned theorems (`37` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/actioncert-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/actioncert-frontier/blob/main/comparator.json)
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `39` axiom-pinned theorems (`39` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/actioncert-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/actioncert-frontier/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 python scripts/verify_all.py --strict`
 - **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`hazardcert-frontier`](https://github.com/inSeas0n/hazardcert-frontier), [`probcert-frontier`](https://github.com/inSeas0n/probcert-frontier)
 
 <details>
-<summary>BibTeX (actioncert-frontier v1.0.0)</summary>
+<summary>BibTeX (actioncert-frontier v1.0.1)</summary>
 
 ```bibtex
 @software{endres2026actioncert,
@@ -2328,18 +2328,18 @@ Pure-Init Lean 4.37.0 (0 Mathlib, 0 Classical.choice, 0 Quot.sound) verification
   title        = {ActionCert: Pure-Init Lean 4.37.0 Verification of Reconfigurable Action Theories for Dynamically Composable Agent Harnesses (arXiv:2611.12300)},
   year         = {2026},
   month        = dec,
-  version      = {1.0.0},
+  version      = {1.0.1},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.25635930},
-  url          = {https://doi.org/10.5281/zenodo.25635930}
+  doi          = {10.5281/zenodo.25638097},
+  url          = {https://doi.org/10.5281/zenodo.25638097}
 }
 ```
 
 </details>
 
-### [grpc-go-codecert](https://github.com/inSeas0n/grpc-go-codecert) (`v1.0.0` · `2026-12-25` · `systems-hardware-verifiers`)
+### [grpc-go-codecert](https://github.com/inSeas0n/grpc-go-codecert) (`v1.0.1` · `2026-12-25` · `systems-hardware-verifiers`)
 
-**Version DOI:** [`10.5281/zenodo.25635936`](https://doi.org/10.5281/zenodo.25635936) · **Concept DOI:** [`10.5281/zenodo.25635935`](https://doi.org/10.5281/zenodo.25635935) · **Licenses:** `MIT` · **Showcase:** [/systems#grpc-go-codecert](https://jordanendres.com/systems#grpc-go-codecert)
+**Version DOI:** [`10.5281/zenodo.25638100`](https://doi.org/10.5281/zenodo.25638100) · **Concept DOI:** [`10.5281/zenodo.25635935`](https://doi.org/10.5281/zenodo.25635935) · **Licenses:** `MIT` · **Showcase:** [/systems#grpc-go-codecert](https://jordanendres.com/systems#grpc-go-codecert)
 
 Go-native Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound) real-code formal verification and 8/8 BugInjection suite targeting grpc/grpc-go v1.86.0 across 6 historical CVEs/GHSAs (H01-H06) and 2 message/metadata boundary mutants (M01-M02). Consumes ConstellationCore v1.5.0 with 74 audited public theorems (71 zero-axiom + 3 propext-only; 43 Palomar 5/5 Challenge pins), 112/112 live Pure-Go (CGO_ENABLED=0) parity vectors (r = 1.0), 8/8 isolated TempDir CVE-reintroduction catches, 10/10 failing neg controls, and a 0.5533% project-owned Tier-1 Dual-TCB (CLEAR_PUBLIC_PATCHED_UPSTREAM).
 
@@ -2349,7 +2349,7 @@ Go-native Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound) real-code for
 - **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`etcd-codecert`](https://github.com/inSeas0n/etcd-codecert), [`containerd-codecert`](https://github.com/inSeas0n/containerd-codecert), [`traefik-codecert`](https://github.com/inSeas0n/traefik-codecert)
 
 <details>
-<summary>BibTeX (grpc-go-codecert v1.0.0)</summary>
+<summary>BibTeX (grpc-go-codecert v1.0.1)</summary>
 
 ```bibtex
 @software{endres2026grpcgocodecert,
@@ -2357,10 +2357,10 @@ Go-native Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound) real-code for
   title        = {GrpcGoCodeCert: Pure-Init Lean 4.37.0 Real-Code Formal Verification of grpc-go v1.86.0},
   year         = {2026},
   month        = dec,
-  version      = {1.0.0},
+  version      = {1.0.1},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.25635936},
-  url          = {https://doi.org/10.5281/zenodo.25635936}
+  doi          = {10.5281/zenodo.25638100},
+  url          = {https://doi.org/10.5281/zenodo.25638100}
 }
 ```
 
@@ -2419,6 +2419,93 @@ Pure-Init Lean 4.37.0 (0 Mathlib, 0 Classical.choice, 0 Quot.sound) 5-pillar cer
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.25635942},
   url          = {https://doi.org/10.5281/zenodo.25635942}
+}
+```
+
+</details>
+
+### [latecert-frontier](https://github.com/inSeas0n/latecert-frontier) (`v1.0.0` · `2026-12-25` · `egraphs-data-prob-tools`)
+
+**Version DOI:** [`10.5281/zenodo.25638110`](https://doi.org/10.5281/zenodo.25638110) · **Concept DOI:** [`10.5281/zenodo.25638109`](https://doi.org/10.5281/zenodo.25638109) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#latecert-frontier](https://jordanendres.com/systems#latecert-frontier)
+
+Pure-Init Lean 4.37.0 (0 Mathlib, 0 Classical.choice, 0 Quot.sound) 5-pillar Kitagawa polyhedron, weak-IV linear null, bilinear Schur sufficient statistic, constrained LR/CI certification tower, and stdlib zero-Monte-Carlo 4-QP CLR inference engine for D'Haultfoeuille, Hazard & Ketz (arXiv:2611.21496v1). Consumes ConstellationCore v1.5.0 across 4 pillars (RatQ, LinAlg, CertComb, WireJson) with 108 project public theorems (54 Palomar 5/5 Challenge pins), 144/144 exact Fraction golden vectors (744 checks, r = 1.0, 0.0 drift), 8/8 failing neg controls, and a 0.8024% project-owned Tier-1 Dual-TCB.
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_RATIONAL, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `54` axiom-pinned theorems (`54` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/latecert-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/latecert-frontier/blob/main/comparator.json)
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 python scripts/verify_all.py --strict`
+- **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`causalsynthcert-frontier`](https://github.com/inSeas0n/causalsynthcert-frontier), [`hazardcert-frontier`](https://github.com/inSeas0n/hazardcert-frontier), [`statcert-frontier`](https://github.com/inSeas0n/statcert-frontier)
+
+<details>
+<summary>BibTeX (latecert-frontier v1.0.0)</summary>
+
+```bibtex
+@software{endres2026latecert,
+  author       = {Jordan D. Endres},
+  title        = {LateCert: Pure-Init Lean 4.37.0 Polyhedral LATE Restrictions \\& Weak-IV-Safe Zero-MC CLR Inference (arXiv:2611.21496)},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25638110},
+  url          = {https://doi.org/10.5281/zenodo.25638110}
+}
+```
+
+</details>
+
+### [cbffiltercert-frontier](https://github.com/inSeas0n/cbffiltercert-frontier) (`v1.0.0` · `2026-12-25` · `systems-hardware-verifiers`)
+
+**Version DOI:** [`10.5281/zenodo.25638119`](https://doi.org/10.5281/zenodo.25638119) · **Concept DOI:** [`10.5281/zenodo.25638118`](https://doi.org/10.5281/zenodo.25638118) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#cbffiltercert-frontier](https://jordanendres.com/systems#cbffiltercert-frontier)
+
+Pure-Init Lean 4.37.0 (0 Mathlib, 0 Classical.choice, 0 Quot.sound) 5-pillar certification tower and zero-dependency Python exact-rational / outward-interval reference engine for finite-step input-constrained Control Barrier Function safety filters (arXiv:2611.21075v1). Consumes ConstellationCore v1.5.0 (RatQ, LinAlg, WireJson) across 166 project public theorems (36 Palomar 5/5 Challenge pins), 128/128 exact rational golden vectors (r = 1.0, 0.0 drift), 4/4 red-team classes, 8/8 failing neg controls, and a 0.4781% project-owned Tier-1 Dual-TCB.
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_RATIONAL, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `36` axiom-pinned theorems (`36` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/cbffiltercert-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/cbffiltercert-frontier/blob/main/comparator.json)
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 python scripts/verify_all.py --strict`
+- **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`safebarrier-av`](https://github.com/inSeas0n/safebarrier-av), [`reltaylor-fp`](https://github.com/inSeas0n/reltaylor-fp), [`certflow-frontier`](https://github.com/inSeas0n/certflow-frontier)
+
+<details>
+<summary>BibTeX (cbffiltercert-frontier v1.0.0)</summary>
+
+```bibtex
+@software{endres2026cbffiltercert,
+  author       = {Jordan D. Endres},
+  title        = {CbfFilterCert: Pure-Init Lean 4.37.0 Verification of Finite-Step Input-Constrained CBF Safety Filters (arXiv:2611.21075v1)},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25638119},
+  url          = {https://doi.org/10.5281/zenodo.25638119}
+}
+```
+
+</details>
+
+### [hyper-codecert](https://github.com/inSeas0n/hyper-codecert) (`v1.0.0` · `2026-12-25` · `systems-hardware-verifiers`)
+
+**Version DOI:** [`10.5281/zenodo.25638132`](https://doi.org/10.5281/zenodo.25638132) · **Concept DOI:** [`10.5281/zenodo.25638131`](https://doi.org/10.5281/zenodo.25638131) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#hyper-codecert](https://jordanendres.com/systems#hyper-codecert)
+
+Safe Rust (#![forbid(unsafe_code)]) & Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound) real-code formal verification and 12/12 historical CVE/GHSA BugInjection suite targeting hyperium/hyper v1.13.1, hyperium/h2 v0.4.21, and hyperium/http v1.6.0. Consumes ConstellationCore v1.5.0 across 6 pillars with 136 audited project public theorems (114 zero-axiom + 22 propext-only; 57 Palomar 5/5 Challenge pins), 156/156 live safe Rust parity vectors (r = 1.0), 12/12 isolated TempDir CVE-reintroduction catches, 12/12 failing neg controls, and a 1.2969% project-owned Tier-1 Dual-TCB (CLEAR_PUBLIC_PATCHED_UPSTREAM).
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `57` axiom-pinned theorems (`57` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/hyper-codecert/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/hyper-codecert/blob/main/comparator.json)
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 python scripts/verify_all.py --strict`
+- **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`pingora-codecert`](https://github.com/inSeas0n/pingora-codecert), [`rustls-codecert`](https://github.com/inSeas0n/rustls-codecert), [`undici-codecert`](https://github.com/inSeas0n/undici-codecert), [`russh-codecert`](https://github.com/inSeas0n/russh-codecert)
+
+<details>
+<summary>BibTeX (hyper-codecert v1.0.0)</summary>
+
+```bibtex
+@software{endres2026hypercodecert,
+  author       = {Jordan D. Endres},
+  title        = {HyperCodeCert: Pure-Init Lean 4.37.0 \\& Safe Rust Real-Code Formal Verification Suite for hyperium/hyper (v1.13.1), h2 (v0.4.21), and http (v1.6.0)},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25638132},
+  url          = {https://doi.org/10.5281/zenodo.25638132}
 }
 ```
 

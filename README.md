@@ -2,7 +2,7 @@
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
 <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-<img alt="Jordan D. Endres (@inSeas0n) — 83 Repos" src="assets/hero-light.svg" width="100%">
+<img alt="Jordan D. Endres (@inSeas0n) — 86 Repos" src="assets/hero-light.svg" width="100%">
 </picture>
 </p>
 
@@ -15,23 +15,23 @@
 <a href="llms.txt"><img src="https://img.shields.io/badge/Agents-llms.txt-7472fe?style=flat-square" alt="Agent Index"></a>
 </p>
 
-**Independent Researcher & Systems Engineer** (`Madison, WI`) — Certified discrete geometry, AVX-512/`sm_89` CUDA codecs & LLMs, and Pure-`Init` Lean 4/Z3 verification (**83 Zenodo repos**, `0 sorryAx`).
+**Independent Researcher & Systems Engineer** (`Madison, WI`) — Certified discrete geometry, AVX-512/`sm_89` CUDA codecs & LLMs, and Pure-`Init` Lean 4/Z3 verification (**86 Zenodo repos**, `0 sorryAx`).
 
-> **Explorer & Full Index:** [Constellation (83 Repos)](https://jordanendres.com/constellation) · [Full Catalog](docs/CATALOG.md) · [SKILL.md](SKILL.md) · [inseason_atlas.py](atlas/inseason_atlas.py) · [llms.txt](llms.txt) · [llms-full.txt](llms-full.txt) · [catalog.json](catalog.json) · [facts.json](facts.json) · [theorems.json](theorems.json)
+> **Explorer & Full Index:** [Constellation (86 Repos)](https://jordanendres.com/constellation) · [Full Catalog](docs/CATALOG.md) · [SKILL.md](SKILL.md) · [inseason_atlas.py](atlas/inseason_atlas.py) · [llms.txt](llms.txt) · [llms-full.txt](llms-full.txt) · [catalog.json](catalog.json) · [facts.json](facts.json) · [theorems.json](theorems.json)
 
-> **Palomar Multi-Kernel Audit:** **34/81** Lean repos · **33 × 5/5** kernels (`lean`, `leanchecker`, `nanoda`, `con-leche`, `con-ron`) · **1,262** axiom-pinned `Challenge.lean` theorems (`1,054` zero-choice).
+> **Palomar Multi-Kernel Audit:** **37/84** Lean repos · **36 × 5/5** kernels (`lean`, `leanchecker`, `nanoda`, `con-leche`, `con-ron`) · **1,417** axiom-pinned `Challenge.lean` theorems (`1,209` zero-choice).
 
 <p align="center">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/research-map-dark.svg">
 <source media="(prefers-color-scheme: light)" srcset="assets/research-map-light.svg">
-<img alt="Research Lineage Map (83 Repos)" src="assets/research-map-light.svg" width="100%">
+<img alt="Research Lineage Map (86 Repos)" src="assets/research-map-light.svg" width="100%">
 </picture>
 </p>
 
-## Flagship Showcase (19 Flagships · 83/83 Zenodo DOIs · 8 Sub-Tracks)
+## Flagship Showcase (19 Flagships · 86/86 Zenodo DOIs · 8 Sub-Tracks)
 
-Browse all **83** repositories, DOIs, verification commands, and BibTeX in [docs/CATALOG.md](docs/CATALOG.md), [llms-full.txt](llms-full.txt), or the interactive [Constellation Explorer](https://jordanendres.com/constellation).
+Browse all **86** repositories, DOIs, verification commands, and BibTeX in [docs/CATALOG.md](docs/CATALOG.md), [llms-full.txt](llms-full.txt), or the interactive [Constellation Explorer](https://jordanendres.com/constellation).
 
 ### Pillar I — [Discrete Geometry & Algebraic Frontiers](https://jordanendres.com/records) (12 Repos · 2 Sub-Tracks)
 
@@ -58,9 +58,9 @@ Browse all **83** repositories, DOIs, verification commands, and BibTeX in [docs
 | [ez-lattice](https://github.com/inSeas0n/ez-lattice) [v2.0.0](https://doi.org/10.5281/zenodo.25325788) | 3,081 QPS · 8.00× sm_89 KV · 43 Lean 4.37 |
 | [grassmann-lora](https://github.com/inSeas0n/grassmann-lora) [v1.0.0](https://doi.org/10.5281/zenodo.25275842) | 112 Lean 4.37 (0 choice) · -68.7%..-87.1% LoRA interf · 2.000 bpd SafeKV (+36.1 dB) |
 
-### Pillar III — [Formal Verification, Synthesis & Tooling](https://jordanendres.com/systems#math-abstract) (56 Repos · 3 Sub-Tracks)
+### Pillar III — [Formal Verification, Synthesis & Tooling](https://jordanendres.com/systems#math-abstract) (59 Repos · 3 Sub-Tracks)
 
-**Sub-Tracks:** `Systems & Hardware Verifiers` (33) · `Math, Crypto & Numeric` (9) · `E-Graphs, Data, Prob & Tools` (14) — [All 56 in CATALOG](docs/CATALOG.md)
+**Sub-Tracks:** `Systems & Hardware Verifiers` (35) · `Math, Crypto & Numeric` (9) · `E-Graphs, Data, Prob & Tools` (15) — [All 59 in CATALOG](docs/CATALOG.md)
 
 | Flagship Repo | Verified Result |
 |---|---|
