@@ -1,8 +1,8 @@
-# @inSeas0n Full Research Catalog (88 Archived Repositories)
+# @inSeas0n Full Research Catalog (91 Archived Repositories)
 
 Offloaded L2 reference companion to [`../README.md`](../README.md). Machine-readable index: [`../llms.txt`](../llms.txt) · [`../llms-full.txt`](../llms-full.txt) · [`../catalog.json`](../catalog.json).
 
-> **Palomar Multi-Kernel Audit Rollup:** **39/86** Lean repos (`38 × 5/5` paranoid kernels + `1` Mathlib4 challenge) · **1,530** axiom-pinned `Challenge.lean` theorems (`737` zero-axiom, `1,322` zero-choice).
+> **Palomar Multi-Kernel Audit Rollup:** **42/89** Lean repos (`41 × 5/5` paranoid kernels + `1` Mathlib4 challenge) · **1,667** axiom-pinned `Challenge.lean` theorems (`792` zero-axiom, `1,459` zero-choice).
 
 ## Cross-Repo Lineage
 
@@ -2564,6 +2564,93 @@ C11 ASan+UBSan & Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound) real-c
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.25640240},
   url          = {https://doi.org/10.5281/zenodo.25640240}
+}
+```
+
+</details>
+
+### [django-codecert](https://github.com/inSeas0n/django-codecert) (`v1.0.0` · `2026-12-25` · `systems-hardware-verifiers`)
+
+**Version DOI:** [`10.5281/zenodo.25641137`](https://doi.org/10.5281/zenodo.25641137) · **Concept DOI:** [`10.5281/zenodo.25641136`](https://doi.org/10.5281/zenodo.25641136) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#django-codecert](https://jordanendres.com/systems#django-codecert)
+
+CPython 3.14 & Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound) real-code formal verification and 10/10 historical CVE/mutant BugInjection suite targeting django/django@6.1.4 across ORM SQL injection guards, HTTP dot-segment cache poisoning, ModelFormSet editable-PK IDOR, HTML boundary XSS, quadratic header-parameter DoS, multipart base64 memory bounds, and mod_wsgi constant-work auth. Consumes ConstellationCore v1.6.0 across 7 pillars with 95 audited project public theorems (93 zero-axiom + 2 propext-only; 41 Palomar 5/5 Challenge pins), 160/160 live CPython 3.14 + Django 6.1.4 parity vectors (r = 1.0), 10/10 isolated TempDir CVE-reintroduction catches, 10/10 failing neg controls, and a 0.6775% project-owned Tier-1 Dual-TCB (CLEAR_PUBLIC_PATCHED_UPSTREAM).
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `41` axiom-pinned theorems (`41` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/django-codecert/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/django-codecert/blob/main/comparator.json)
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 python scripts/verify_all.py --strict --no-write`
+- **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`aiohttp-codecert`](https://github.com/inSeas0n/aiohttp-codecert), [`urllib3-codecert`](https://github.com/inSeas0n/urllib3-codecert), [`pyca-crypto-codecert`](https://github.com/inSeas0n/pyca-crypto-codecert), [`postgres-codecert`](https://github.com/inSeas0n/postgres-codecert)
+
+<details>
+<summary>BibTeX (django-codecert v1.0.0)</summary>
+
+```bibtex
+@software{endres2026djangocodecert,
+  author       = {Jordan D. Endres},
+  title        = {DjangoCodeCert: Pure-Init Lean 4.37.0 \\& CPython 3.14 Real-Code Formal Verification Suite for django/django v6.1.4},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25641137},
+  url          = {https://doi.org/10.5281/zenodo.25641137}
+}
+```
+
+</details>
+
+### [eclosurecert-frontier](https://github.com/inSeas0n/eclosurecert-frontier) (`v1.0.0` · `2026-12-25` · `egraphs-data-prob-tools`)
+
+**Version DOI:** [`10.5281/zenodo.25641149`](https://doi.org/10.5281/zenodo.25641149) · **Concept DOI:** [`10.5281/zenodo.25641148`](https://doi.org/10.5281/zenodo.25641148) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#eclosurecert-frontier](https://jordanendres.com/systems#eclosurecert-frontier)
+
+Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound) formal verification and stdlib-only Python exact-rational / outward-interval engine for Tian Bai and Aaditya Ramdas (arXiv:2610.35821), unifying generalized e-closure, leave-one-out recertified Conformal Risk Control (convex n/(n+1) contraction and nonconvex sweep), and closed-form randomized e-BH (RU-eBH and O(K) convex-minorant RC-eBH with LP-duality optimality). Consumes ConstellationCore v1.6.0 across 6 pillars with 198 audited project public theorems (42 Palomar 5/5 Challenge pins), 128/128 golden parity vectors (r = 1.0, 0.0 LP gap), 8/8 BugCert assumption-violation disproofs, 8/8 failing neg controls, 4/4 red-team suites (10k paired trials), dual read-only Channel-1 Connectome audits, and a 0.5412% project-owned Tier-1 Dual-TCB.
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_RATIONAL, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `42` axiom-pinned theorems (`42` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/eclosurecert-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/eclosurecert-frontier/blob/main/comparator.json)
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 python scripts/verify_all.py --strict --skip-lean-build`
+- **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`conformalpidcert-frontier`](https://github.com/inSeas0n/conformalpidcert-frontier), [`latecert-frontier`](https://github.com/inSeas0n/latecert-frontier), [`causalsynthcert-frontier`](https://github.com/inSeas0n/causalsynthcert-frontier), [`hazardcert-frontier`](https://github.com/inSeas0n/hazardcert-frontier)
+
+<details>
+<summary>BibTeX (eclosurecert-frontier v1.0.0)</summary>
+
+```bibtex
+@software{endres2026eclosurecert,
+  author       = {Jordan D. Endres},
+  title        = {EClosureCert: Pure-Init Lean 4.37.0 Verification of Generalized e-Closure, Recertified Conformal Risk Control \\& Randomized e-BH (arXiv:2610.35821)},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25641149},
+  url          = {https://doi.org/10.5281/zenodo.25641149}
+}
+```
+
+</details>
+
+### [conformalpidcert-frontier](https://github.com/inSeas0n/conformalpidcert-frontier) (`v1.0.0` · `2026-12-25` · `egraphs-data-prob-tools`)
+
+**Version DOI:** [`10.5281/zenodo.25641189`](https://doi.org/10.5281/zenodo.25641189) · **Concept DOI:** [`10.5281/zenodo.25641188`](https://doi.org/10.5281/zenodo.25641188) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#conformalpidcert-frontier](https://jordanendres.com/systems#conformalpidcert-frontier)
+
+Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound) formal verification and zero-dependency Python exact-rational / outward-interval reference engine for Anastasios N. Angelopoulos, Emmanuel J. Candes, and Ryan J. Tibshirani (NeurIPS 2023, arXiv:2307.16895), certifying Propositions 1-3, Theorem 1 scorecaster shift-invariance, constructive o(1) long-run coverage sublinearity, Gibbs-Candes ACI isomorphism, zero-float rational-pole saturating integrators, and online Conformal Risk Control. Consumes ConstellationCore v1.6.0 across 6 pillars with 170 audited project public theorems (54 Palomar 5/5 Challenge pins), 128/128 golden parity vectors (r = 1.0), 8/8 BugCert failure disproofs, 9/9 failing neg controls, 4/4 adversarial red-team classes, a read-only Channel-1 Connectome wave-drift audit, and a 0.5950% project-owned Tier-1 Dual-TCB.
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_RATIONAL, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `54` axiom-pinned theorems (`54` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/conformalpidcert-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/conformalpidcert-frontier/blob/main/comparator.json)
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 python scripts/verify_all.py --strict --skip-lean-build`
+- **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`eclosurecert-frontier`](https://github.com/inSeas0n/eclosurecert-frontier), [`cbffiltercert-frontier`](https://github.com/inSeas0n/cbffiltercert-frontier), [`latecert-frontier`](https://github.com/inSeas0n/latecert-frontier), [`hazardcert-frontier`](https://github.com/inSeas0n/hazardcert-frontier)
+
+<details>
+<summary>BibTeX (conformalpidcert-frontier v1.0.0)</summary>
+
+```bibtex
+@software{endres2026conformalpidcert,
+  author       = {Jordan D. Endres},
+  title        = {ConformalPidCert: Pure-Init Lean 4.37.0 Verification of Conformal PID Control for Time Series Prediction (arXiv:2307.16895)},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25641189},
+  url          = {https://doi.org/10.5281/zenodo.25641189}
 }
 ```
 

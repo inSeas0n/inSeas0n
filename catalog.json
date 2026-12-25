@@ -27,14 +27,14 @@
     "profile_llms_txt_max_bytes": 8192
   },
   "palomarSummary": {
-    "palomarReadyRepos": 39,
-    "leanRepos": 86,
-    "totalRepos": 88,
-    "fiveKernelRepos": 38,
+    "palomarReadyRepos": 42,
+    "leanRepos": 89,
+    "totalRepos": 91,
+    "fiveKernelRepos": 41,
     "mathlibChallengeRepos": 1,
-    "challengeTheoremsPinned": 1530,
-    "zeroAxiomPins": 737,
-    "zeroChoicePins": 1322,
+    "challengeTheoremsPinned": 1667,
+    "zeroAxiomPins": 792,
+    "zeroChoicePins": 1459,
     "kernels": [
       "lean-kernel-challenge",
       "leanchecker-paranoid",
@@ -6436,6 +6436,234 @@
       "keyPaths": [
         "lean/Challenge.lean",
         "lean/PostgresCodeCert.lean",
+        "scripts/verify_all.py",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "django-codecert",
+      "registryId": "django-codecert",
+      "title": "DjangoCodeCert: Pure-Init Lean 4.37.0 & CPython 3.14 Real-Code Formal Verification Suite for django/django v6.1.4",
+      "pillar": "formal",
+      "subtrack": "systems-hardware-verifiers",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-25",
+      "tagline": "CPython 3.14 & Pure-Init Lean 4.37 formal verification (0 Choice) & 10/10 CVE BugInjection suite for django/django 6.1.4 (5/5 Palomar)",
+      "headlineMetric": "95 Public Lean (0 Choice, 5/5) · 10/10 Python BugInjection · 0.68% TCB",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/django-codecert",
+      "releaseUrl": "https://github.com/inSeas0n/django-codecert/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#django-codecert",
+      "versionDoi": "10.5281/zenodo.25641137",
+      "conceptDoi": "10.5281/zenodo.25641136",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 python scripts/verify_all.py --strict --no-write",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "63cda4e042b9aaafde454ce00bda776fe95b72fd0dbeaceade1828d4dd17cc4e",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "lean/Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/django-codecert/blob/main/lean/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/django-codecert/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/django-codecert/blob/main/formalization.yaml",
+        "challengeTheoremCount": 41,
+        "zeroAxiomCount": 39,
+        "zeroChoiceCount": 41,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
+      "relatedRepos": [
+        "constellation-core",
+        "aiohttp-codecert",
+        "urllib3-codecert",
+        "pyca-crypto-codecert",
+        "postgres-codecert"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "django",
+        "python",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/DjangoCodeCert.lean",
+        "scripts/verify_all.py",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "eclosurecert-frontier",
+      "registryId": "eclosurecert-frontier",
+      "title": "EClosureCert: Pure-Init Lean 4.37.0 Verification of Generalized e-Closure, Recertified Conformal Risk Control & Randomized e-BH (arXiv:2610.35821)",
+      "pillar": "formal",
+      "subtrack": "egraphs-data-prob-tools",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_RATIONAL",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-25",
+      "tagline": "Pure-Init Lean 4.37 formal verification (0 Choice) of generalized e-closure, recertified CRC & randomized e-BH (arXiv:2610.35821, 5/5 Palomar)",
+      "headlineMetric": "198 Public Lean (0 Choice, 5/5) · 128 Golden (0 LP Gap) · 0.54% TCB",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/eclosurecert-frontier",
+      "releaseUrl": "https://github.com/inSeas0n/eclosurecert-frontier/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#eclosurecert-frontier",
+      "versionDoi": "10.5281/zenodo.25641149",
+      "conceptDoi": "10.5281/zenodo.25641148",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 python scripts/verify_all.py --strict --skip-lean-build",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "ad49713308b7ad2e8b60a9d5927cd4bdff86544251543b688317b37d38eb8b00",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "lean/Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/eclosurecert-frontier/blob/main/lean/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/eclosurecert-frontier/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/eclosurecert-frontier/blob/main/formalization.yaml",
+        "challengeTheoremCount": 42,
+        "zeroAxiomCount": 6,
+        "zeroChoiceCount": 42,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
+      "relatedRepos": [
+        "constellation-core",
+        "conformalpidcert-frontier",
+        "latecert-frontier",
+        "causalsynthcert-frontier",
+        "hazardcert-frontier"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "conformal-prediction",
+        "e-values",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/EClosureCert.lean",
+        "scripts/verify_all.py",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "conformalpidcert-frontier",
+      "registryId": "conformalpidcert-frontier",
+      "title": "ConformalPidCert: Pure-Init Lean 4.37.0 Verification of Conformal PID Control for Time Series Prediction (arXiv:2307.16895)",
+      "pillar": "formal",
+      "subtrack": "egraphs-data-prob-tools",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_RATIONAL",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-25",
+      "tagline": "Pure-Init Lean 4.37 formal verification (0 Choice) of Conformal PID Control for Time Series Prediction (arXiv:2307.16895, 5/5 Palomar)",
+      "headlineMetric": "170 Public Lean (0 Choice, 5/5) · 128 Golden (r=1.0) · 0.60% TCB",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/conformalpidcert-frontier",
+      "releaseUrl": "https://github.com/inSeas0n/conformalpidcert-frontier/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#conformalpidcert-frontier",
+      "versionDoi": "10.5281/zenodo.25641189",
+      "conceptDoi": "10.5281/zenodo.25641188",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 python scripts/verify_all.py --strict --skip-lean-build",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "1210173319a0be312c92a260d14e689bd8a20772c7ccee1ae95bc1b04728dfc3",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "lean/Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/conformalpidcert-frontier/blob/main/lean/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/conformalpidcert-frontier/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/conformalpidcert-frontier/blob/main/formalization.yaml",
+        "challengeTheoremCount": 54,
+        "zeroAxiomCount": 10,
+        "zeroChoiceCount": 54,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
+      "relatedRepos": [
+        "constellation-core",
+        "eclosurecert-frontier",
+        "cbffiltercert-frontier",
+        "latecert-frontier",
+        "hazardcert-frontier"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "conformal-prediction",
+        "time-series",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/ConformalPidCert.lean",
         "scripts/verify_all.py",
         "SHA256SUMS.txt"
       ]
