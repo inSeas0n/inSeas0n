@@ -1,4 +1,4 @@
-# @inSeas0n Full Research Catalog (76 Repositories · 73 Zenodo DOIs)
+# @inSeas0n Full Research Catalog (78 Repositories · 73 Zenodo DOIs)
 
 Offloaded L2 reference companion to [`../README.md`](../README.md). Machine-readable index: [`../llms.txt`](../llms.txt) · [`../llms-full.txt`](../llms-full.txt) · [`../catalog.json`](../catalog.json).
 
@@ -1962,7 +1962,7 @@ Async Python T2 Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound, axioms 
 
 </details>
 
-### [NeuralDecompile](https://github.com/inSeas0n/NeuralDecompile) (`v1.0.0` · `2026-12-21` · `neural-tensor-compilers`)
+### [neural-decompile](https://github.com/inSeas0n/neural-decompile) (`v1.0.0` · `2026-12-21` · `neural-tensor-compilers`)
 
 **Version DOI:** [`10.5281/zenodo.25552907`](https://doi.org/10.5281/zenodo.25552907) · **Concept DOI:** [`10.5281/zenodo.25552906`](https://doi.org/10.5281/zenodo.25552906) · **Licenses:** `MIT` · **Showcase:** [/systems#neural-decompile](https://jordanendres.com/systems#neural-decompile)
 
@@ -2206,6 +2206,54 @@ Go-native Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound) real-code for
   version      = {1.0.0},
   publisher    = {GitHub},
   url          = {https://github.com/inSeas0n/containerd-codecert}
+}
+```
+
+</details>
+
+### [russh-codecert](https://github.com/inSeas0n/russh-codecert) (`v1.0.0` · MIT · GitHub Release)
+
+- **Pillar / Sub-Track:** Formal Verification, Synthesis & Tooling / `Systems & Hardware Verifiers`
+- **Epistemic Tiers:** `LEAN_KERNEL`, `EXACT_INTEGER`, `EMPIRICAL_BENCH`
+- **Headline:** 153 Owned / 407 Lean (0 Choice, 5/5) · 12/12 Rust BugInjection · 1.39% TCB
+- **Verify:** `CUDA_VISIBLE_DEVICES=-1 python scripts/verify_all.py --strict`
+
+<details>
+<summary>BibTeX (russh-codecert v1.0.0)</summary>
+
+```bibtex
+@software{endres2026russhcodecert,
+  author       = {Jordan D. Endres},
+  title        = {RusshCodeCert: Pure-Init Lean 4.37.0 \& Safe Rust Real-Code Formal Verification Suite for Eugeny/russh (v0.67.1)},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {GitHub},
+  url          = {https://github.com/inSeas0n/russh-codecert}
+}
+```
+
+</details>
+
+### [undici-codecert](https://github.com/inSeas0n/undici-codecert) (`v1.0.0` · MIT · GitHub Release)
+
+- **Pillar / Sub-Track:** Formal Verification, Synthesis & Tooling / `Systems & Hardware Verifiers`
+- **Epistemic Tiers:** `LEAN_KERNEL`, `EXACT_INTEGER`, `EMPIRICAL_BENCH`
+- **Headline:** 145 Owned / 399 Lean (0 Choice, 5/5) · 12/12 Node BugInjection · 1.64% TCB
+- **Verify:** `CUDA_VISIBLE_DEVICES=-1 python scripts/verify_all.py --strict`
+
+<details>
+<summary>BibTeX (undici-codecert v1.0.0)</summary>
+
+```bibtex
+@software{endres2026undicicodecert,
+  author       = {Jordan D. Endres},
+  title        = {UndiciCodeCert: Pure-Init Lean 4.37.0 \& Zero-Dependency Node.js Real-Code Formal Verification Suite for nodejs/undici (v8.14.1)},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {GitHub},
+  url          = {https://github.com/inSeas0n/undici-codecert}
 }
 ```
 

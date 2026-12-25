@@ -5057,7 +5057,7 @@
       ]
     },
     {
-      "repo": "NeuralDecompile",
+      "repo": "neural-decompile",
       "registryId": "neural-decompile",
       "title": "NeuralDecompile: Witness-First Neural-to-Lean-4 Decompilation, Preorder E-Graphs & Dual-Lane Pure-Init Lean 4.37.0 Palomar 5/5 Certificates",
       "pillar": "silicon",
@@ -5077,8 +5077,8 @@
       "licenses": [
         "MIT"
       ],
-      "repoUrl": "https://github.com/inSeas0n/NeuralDecompile",
-      "releaseUrl": "https://github.com/inSeas0n/NeuralDecompile/releases/tag/v1.0.0",
+      "repoUrl": "https://github.com/inSeas0n/neural-decompile",
+      "releaseUrl": "https://github.com/inSeas0n/neural-decompile/releases/tag/v1.0.0",
       "homepageUrl": "https://jordanendres.com/systems#neural-decompile",
       "versionDoi": "10.5281/zenodo.25552907",
       "conceptDoi": "10.5281/zenodo.25552906",
@@ -5384,6 +5384,121 @@
       "keyPaths": [
         "lean/Challenge.lean",
         "lean/SQLiteCodeCert/BugInjection/",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "russh-codecert",
+      "registryId": "russh-codecert",
+      "title": "RusshCodeCert: Pure-Init Lean 4.37.0 & Safe Rust Real-Code Formal Verification Suite for Eugeny/russh (v0.67.1)",
+      "pillar": "formal",
+      "subtrack": "systems-hardware-verifiers",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-23",
+      "tagline": "Safe Rust Pure-Init Lean 4.37 formal verification (0 Choice, WireJson) & 12/12 SSH-2/ML-KEM CVE disproof suite for Eugeny/russh v0.67.1 (5/5 Palomar)",
+      "headlineMetric": "153 Owned / 407 Lean (0 Choice, 5/5) · 12/12 Rust BugInjection · 1.39% TCB",
+      "licenses": [
+        "MIT"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/russh-codecert",
+      "releaseUrl": "https://github.com/inSeas0n/russh-codecert/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#russh-codecert",
+      "versionDoi": null,
+      "conceptDoi": null,
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 python scripts/verify_all.py --strict",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": null,
+      "relatedRepos": [
+        "constellation-core",
+        "openssh-codecert",
+        "rustls-codecert",
+        "iroh-codecert"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "russh",
+        "ssh",
+        "rust",
+        "ml-kem",
+        "bug-injection",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/RusshCodeCert/BugInjection/",
+        "harness/",
+        "scripts/verify_all.py",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "undici-codecert",
+      "registryId": "undici-codecert",
+      "title": "UndiciCodeCert: Pure-Init Lean 4.37.0 & Zero-Dependency Node.js Real-Code Formal Verification Suite for nodejs/undici (v8.14.1)",
+      "pillar": "formal",
+      "subtrack": "systems-hardware-verifiers",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-24",
+      "tagline": "Zero-dep Node.js Pure-Init Lean 4.37 formal verification (0 Choice, WireJson) & 12/12 HTTP/2/cache CVE disproof suite for nodejs/undici v8.14.1 (5/5 Palomar)",
+      "headlineMetric": "145 Owned / 399 Lean (0 Choice, 5/5) · 12/12 Node BugInjection · 1.64% TCB",
+      "licenses": [
+        "MIT"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/undici-codecert",
+      "releaseUrl": "https://github.com/inSeas0n/undici-codecert/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#undici-codecert",
+      "versionDoi": null,
+      "conceptDoi": null,
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 python scripts/verify_all.py --strict",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": null,
+      "relatedRepos": [
+        "constellation-core",
+        "urllib3-codecert",
+        "curl-codecert",
+        "vite-codecert"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "undici",
+        "nodejs",
+        "http2",
+        "bug-injection",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/UndiciCodeCert/BugInjection/",
+        "harness/",
+        "scripts/verify_all.py",
         "SHA256SUMS.txt"
       ]
     }

@@ -10,7 +10,7 @@
 # AI Disclosure: Research tooling, formalization scripts, and manuscript drafts are developed with AI assistance (Gemini 4 Neon xHigh); all mathematical statements, Lean 4 / Z3 proofs, and empirical benchmarks are independently machine-verified and human-reviewed.
 # Affiliation Disclaimer: This work is independent research by Jordan D. Endres and is not affiliated with, endorsed by, sponsored by, or officially connected to Google LLC, Google DeepMind, Alphabet Inc., or Springer Nature / Nature Portfolio. Preprints are self-published independent technical reports; any references to Gemini or Google products denote third-party tools used or evaluated, and all trademarks belong to their respective owners.
 
-## All Repositories (76 Repos · 73 Zenodo-Archived; format: repo | ver | pillar/subtrack | flagship | tiers | DOI | headline)
+## All Repositories (78 Repos · 73 Zenodo-Archived; format: repo | ver | pillar/subtrack | flagship | tiers | DOI | headline)
 - grassmannian-records | v3.1.0 | geometry/packing-codes | flagship | [LEAN_KERNEL,EXACT_RATIONAL] | doi:10.5281/zenodo.25559176 | 124 MIT [22] + 10 P64 · Gr(4,11) N=56 WR · 272 Lean + 46 Palomar
 - spherical-codes-records | v1.2.0 | geometry/packing-codes | flagship | [LEAN_KERNEL,EXACT_RATIONAL] | doi:10.5281/zenodo.25193555 | 105 KKT codes (17 dims) · 210 Lean proofs
 - lattice-covering-records | v1.0.0 | geometry/coverings-quantizers | flagship | [LEAN_KERNEL,MATHLIB4,EXACT_RATIONAL] | doi:10.5281/zenodo.25109001 | 8 open Θ/γ records · 168 Init + 47 Mathlib4
@@ -78,7 +78,7 @@
 - polar-nest-quant | v1.0.0 | geometry/coverings-quantizers | track | [LEAN_KERNEL,EXACT_RATIONAL,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25500836 | 186 Pure-Init Lean 4.37 (20 Palomar, 5/5 kernels) · 2E_8 NestQuant & Polar N=8..256
 - coredns-codecert | v1.0.0 | formal/systems-hardware-verifiers | track | [LEAN_KERNEL,EXACT_INTEGER,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25501891 | 177 Pure-Init Lean 4.37 (40 Palomar, 0 Choice, 5/5 kernels) · 12/12 Go BugInjection
 - aiohttp-codecert | v1.0.0 | formal/systems-hardware-verifiers | track | [LEAN_KERNEL,EXACT_INTEGER,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25501956 | 139 Pure-Init Lean 4.37 (25 Palomar, 0 Choice, 5/5 kernels) · 12/12 Python BugInjection
-- NeuralDecompile | v1.0.0 | silicon/neural-tensor-compilers | track | [LEAN_KERNEL,MATHLIB4,EXACT_RATIONAL,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25552907 | 121 Init Lean (0 Choice, 5/5) + 36 Mathlib4 · 20/20 Rust E-Graph
+- neural-decompile | v1.0.0 | silicon/neural-tensor-compilers | track | [LEAN_KERNEL,MATHLIB4,EXACT_RATIONAL,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25552907 | 121 Init Lean (0 Choice, 5/5) + 36 Mathlib4 · 20/20 Rust E-Graph
 - vite-codecert | v1.0.0 | formal/systems-hardware-verifiers | track | [LEAN_KERNEL,EXACT_INTEGER,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25552910 | 195 Lean (25 0-Axiom Palomar, 5/5) · 12/12 TS · 144 Node Vec
 - curl-codecert | v1.0.0 | formal/systems-hardware-verifiers | track | [LEAN_KERNEL,EXACT_INTEGER,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25552916 | 211 Lean (36 Palomar, 5/5) · 12/12 C11 ASan/UBSan · 144 Vec
 - llama-cpp-codecert | v1.0.0 | formal/systems-hardware-verifiers | track | [LEAN_KERNEL,EXACT_INTEGER,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25552920 | 219 Lean (39 Palomar, 5/5) · 12/12 C++20 ASan/UBSan · 144 Vec
@@ -87,6 +87,8 @@
 - etcd-codecert | v1.0.0 | formal/systems-hardware-verifiers | track | [LEAN_KERNEL,EXACT_INTEGER,EMPIRICAL_BENCH] | github:inSeas0n/etcd-codecert | 87 Owned / 324 Lean (0 Choice, 5/5) · 12/12 Go BugInjection · 0.68% TCB
 - openssh-codecert | v1.0.0 | formal/systems-hardware-verifiers | track | [LEAN_KERNEL,EXACT_INTEGER,EMPIRICAL_BENCH] | github:inSeas0n/openssh-codecert | 136 Owned / 329 Lean (0 Choice, 5/5) · 12/12 C11 ASan+UBSan · 1.61% TCB
 - containerd-codecert | v1.0.0 | formal/systems-hardware-verifiers | track | [LEAN_KERNEL,EXACT_INTEGER,EMPIRICAL_BENCH] | github:inSeas0n/containerd-codecert | 113 Owned / 352 Lean (0 Choice, 5/5) · 13/13 Go BugInjection · 0.72% TCB
+- russh-codecert | v1.0.0 | formal/systems-hardware-verifiers | [LEAN_KERNEL,EXACT_INTEGER,EMPIRICAL_BENCH] | GitHub v1.0.0 | 153 Owned / 407 Lean (0 Choice, 5/5) · 12/12 Rust BugInjection · 1.39% TCB | https://github.com/inSeas0n/russh-codecert | verify: `CUDA_VISIBLE_DEVICES=-1 python scripts/verify_all.py --strict`
+- undici-codecert | v1.0.0 | formal/systems-hardware-verifiers | [LEAN_KERNEL,EXACT_INTEGER,EMPIRICAL_BENCH] | GitHub v1.0.0 | 145 Owned / 399 Lean (0 Choice, 5/5) · 12/12 Node BugInjection · 1.64% TCB | https://github.com/inSeas0n/undici-codecert | verify: `CUDA_VISIBLE_DEVICES=-1 python scripts/verify_all.py --strict`
 
 ## Cross-Repo Lineage
 - spherical-codes-records -> lattice-quantizer-records: packing geometry -> Voronoi quantizers
