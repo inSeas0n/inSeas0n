@@ -1,6 +1,6 @@
 {
   "schema": "inseason-github-constellation-v1",
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "owner": "inSeas0n",
   "author": {
     "name": "Jordan D. Endres",
@@ -27,14 +27,14 @@
     "profile_llms_txt_max_bytes": 8192
   },
   "palomarSummary": {
-    "palomarReadyRepos": 47,
-    "leanRepos": 94,
-    "totalRepos": 96,
-    "fiveKernelRepos": 46,
+    "palomarReadyRepos": 62,
+    "leanRepos": 109,
+    "totalRepos": 111,
+    "fiveKernelRepos": 61,
     "mathlibChallengeRepos": 1,
-    "challengeTheoremsPinned": 1915,
-    "zeroAxiomPins": 923,
-    "zeroChoicePins": 1707,
+    "challengeTheoremsPinned": 2839,
+    "zeroAxiomPins": 1452,
+    "zeroChoicePins": 2631,
     "kernels": [
       "lean-kernel-challenge",
       "leanchecker-paranoid",
@@ -3937,7 +3937,7 @@
     {
       "repo": "constellation-core",
       "registryId": "constellation-core",
-      "title": "ConstellationCore: Pure-Init Lean 4.37.0 13-Pillar Shared Proof Canon, ByteSec, AbstractEqSat, MemLayout, Consensus, WireJson, PairwiseWitness, BugCert, RatInterval, Offline Amalgamation & Binder-Modulo Proof Hypergraph",
+      "title": "ConstellationCore: Pure-Init Lean 4.37.0 14-Pillar Shared Proof Canon, FinSum, ByteSec, AbstractEqSat, MemLayout, Consensus, WireJson, PairwiseWitness, BugCert, RatInterval, Offline Amalgamation & Binder-Modulo Proof Hypergraph",
       "pillar": "formal",
       "subtrack": "egraphs-data-prob-tools",
       "flagship": true,
@@ -3948,17 +3948,17 @@
         "EXACT_INTEGER",
         "EMPIRICAL_BENCH"
       ],
-      "version": "v1.8.0",
-      "date": "2026-12-25",
-      "tagline": "13-pillar Pure-Init Lean 4.37 shared proof canon (RatQ isqrtNat/SublinearGrowth, RatInterval & BugCert, 368 thms, 0 Choice) & 91-repo hypergraph",
-      "headlineMetric": "368 Canon Lean (13 Pillars, 0 Choice, 5/5) · 457 Palomar · 0 Taint",
+      "version": "v2.0.0",
+      "date": "2026-12-26",
+      "tagline": "14-pillar Pure-Init Lean 4.37 shared proof canon (RatQ ring-hom/isqrtNat, FinSum, RatInterval & BugCert, 438 thms, 0 Choice) & 96-repo hypergraph",
+      "headlineMetric": "438 Canon Lean (14 Pillars, 0 Choice, 5/5) · 546 Palomar · 0 Taint",
       "licenses": [
         "MIT"
       ],
       "repoUrl": "https://github.com/inSeas0n/constellation-core",
-      "releaseUrl": "https://github.com/inSeas0n/constellation-core/releases/tag/v1.8.0",
+      "releaseUrl": "https://github.com/inSeas0n/constellation-core/releases/tag/v2.0.0",
       "homepageUrl": "https://jordanendres.com/systems#constellation-core",
-      "versionDoi": "10.5281/zenodo.25642332",
+      "versionDoi": "10.5281/zenodo.25647524",
       "conceptDoi": "10.5281/zenodo.25448872",
       "preprint": null,
       "hfUrl": null,
@@ -3967,7 +3967,7 @@
       "leanToolchain": "leanprover/lean4:v4.37.0",
       "palomar": {
         "palomarReady": true,
-        "comparatorHash": "4918ff1bbe28f5fcdec1c152eb99851df875bce506faec5d1ffc4595fad9e0da",
+        "comparatorHash": "acf305c5312ad516f669f54f798abbe398e4787a58a52ef228b6afb9d0f46cca",
         "kernelCount": 5,
         "kernelsPassed": [
           "con-leche",
@@ -3980,9 +3980,9 @@
         "challengeUrl": "https://github.com/inSeas0n/constellation-core/blob/main/lean/Challenge.lean",
         "comparatorUrl": "https://github.com/inSeas0n/constellation-core/blob/main/comparator.json",
         "formalizationUrl": "https://github.com/inSeas0n/constellation-core/blob/main/formalization.yaml",
-        "challengeTheoremCount": 89,
-        "zeroAxiomCount": 45,
-        "zeroChoiceCount": 89,
+        "challengeTheoremCount": 108,
+        "zeroAxiomCount": 49,
+        "zeroChoiceCount": 108,
         "leanTier": "Init",
         "formalizationSchema": "v0.4"
       },
@@ -5533,17 +5533,17 @@
         "EXACT_INTEGER",
         "EMPIRICAL_BENCH"
       ],
-      "version": "v1.0.0",
-      "date": "2026-12-23",
+      "version": "v1.0.1",
+      "date": "2026-12-26",
       "tagline": "Safe Rust Pure-Init Lean 4.37 formal verification (0 Choice, WireJson) & 12/12 SSH-2/ML-KEM CVE disproof suite for Eugeny/russh v0.67.1 (5/5 Palomar)",
-      "headlineMetric": "153 Owned / 407 Lean (0 Choice, 5/5) · 12/12 Rust BugInjection · 1.39% TCB",
+      "headlineMetric": "153 Owned / 407 Lean (0 Choice, 5/5) · 12/12 Rust BugInjection · 1.36% TCB",
       "licenses": [
         "MIT"
       ],
       "repoUrl": "https://github.com/inSeas0n/russh-codecert",
-      "releaseUrl": "https://github.com/inSeas0n/russh-codecert/releases/tag/v1.0.0",
+      "releaseUrl": "https://github.com/inSeas0n/russh-codecert/releases/tag/v1.0.1",
       "homepageUrl": "https://jordanendres.com/systems#russh-codecert",
-      "versionDoi": "10.5281/zenodo.25631993",
+      "versionDoi": "10.5281/zenodo.25647563",
       "conceptDoi": "10.5281/zenodo.25631992",
       "preprint": null,
       "hfUrl": null,
@@ -5914,18 +5914,18 @@
         "EXACT_INTEGER",
         "EMPIRICAL_BENCH"
       ],
-      "version": "v1.0.0",
-      "date": "2026-12-25",
+      "version": "v1.0.1",
+      "date": "2026-12-26",
       "tagline": "Rust+Python & Pure-Init Lean 4.37 formal verification (0 Choice) & 8/8 X.509/PKCS#7/ECC BugInjection suite for pyca/cryptography 51.0.1 (5/5 Palomar)",
-      "headlineMetric": "73 Audited Lean (0 Choice, 5/5) · 8/8 Rust+Py BugInjection · 1.07% TCB",
+      "headlineMetric": "73 Audited Lean (0 Choice, 5/5) · 8/8 Rust+Py BugInjection · 1.04% TCB",
       "licenses": [
         "MIT",
         "CC0-1.0"
       ],
       "repoUrl": "https://github.com/inSeas0n/pyca-crypto-codecert",
-      "releaseUrl": "https://github.com/inSeas0n/pyca-crypto-codecert/releases/tag/v1.0.0",
+      "releaseUrl": "https://github.com/inSeas0n/pyca-crypto-codecert/releases/tag/v1.0.1",
       "homepageUrl": "https://jordanendres.com/systems#pyca-crypto-codecert",
-      "versionDoi": "10.5281/zenodo.25635940",
+      "versionDoi": "10.5281/zenodo.25647551",
       "conceptDoi": "10.5281/zenodo.25635939",
       "preprint": null,
       "hfUrl": null,
@@ -7044,6 +7044,1150 @@
       "keyPaths": [
         "lean/Challenge.lean",
         "lean/BloomOverlapCert.lean",
+        "scripts/verify_all.py",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "helm-codecert",
+      "registryId": "helm-codecert",
+      "title": "HelmCodeCert: Pure-Init Lean 4.37.0 & Pure-Go Real-Code Formal Verification Suite for helm/helm (v4.3.3)",
+      "pillar": "formal",
+      "subtrack": "systems-hardware-verifiers",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-26",
+      "tagline": "Pure-Go & Pure-Init Lean 4.37 formal verification (0 Choice) & 10/10 CVE BugInjection suite for helm/helm v4.3.3 (5/5 Palomar)",
+      "headlineMetric": "114 Public Lean (0 Choice, 5/5) · 10/10 Go BugInjection · 0.66% TCB",
+      "licenses": [
+        "MIT"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/helm-codecert",
+      "releaseUrl": "https://github.com/inSeas0n/helm-codecert/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#helm-codecert",
+      "versionDoi": "10.5281/zenodo.25647582",
+      "conceptDoi": "10.5281/zenodo.25647581",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 python scripts/verify_all.py --strict --pretty",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "9a46236b8349ef9e140a29a45c3adf1f197a26792ebd5b066983d2ca239e0ba4",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "lean/Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/helm-codecert/blob/main/lean/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/helm-codecert/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/helm-codecert/blob/main/formalization.yaml",
+        "challengeTheoremCount": 61,
+        "zeroAxiomCount": 60,
+        "zeroChoiceCount": 61,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
+      "relatedRepos": [
+        "constellation-core",
+        "argocd-codecert",
+        "containerd-codecert",
+        "etcd-codecert",
+        "coredns-codecert"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "helm",
+        "kubernetes",
+        "go",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/HelmCodeCert.lean",
+        "scripts/verify_all.py",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "ratchetcert-frontier",
+      "registryId": "ratchetcert-frontier",
+      "title": "RatchetCert-Frontier: Pure-Init Lean 4.37.0 Verification of Signal PQXDH, Double Ratchet & Machine-Code Key Erasure (arXiv:2612.26424)",
+      "pillar": "formal",
+      "subtrack": "math-crypto-numeric",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-26",
+      "tagline": "Pure-Init Lean 4.37 & C11 ASan/UBSan verification of Signal PQXDH, Double Ratchet & Machine-Code Key Erasure (arXiv:2612.26424, 5/5)",
+      "headlineMetric": "66 Public Lean (0 Choice, 5/5) · 160 3-Way C11/Py Vectors · 0.64% TCB",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/ratchetcert-frontier",
+      "releaseUrl": "https://github.com/inSeas0n/ratchetcert-frontier/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#ratchetcert-frontier",
+      "versionDoi": "10.5281/zenodo.25647603",
+      "conceptDoi": "10.5281/zenodo.25647602",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 python scripts/verify_all.py --strict --skip-lean-build --require-c11",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "3cf40139d7a8b8e85b2e509c2770139803885a5c433727cb7e227f8b414d0ce5",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "lean/Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/ratchetcert-frontier/blob/main/lean/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/ratchetcert-frontier/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/ratchetcert-frontier/blob/main/formalization.yaml",
+        "challengeTheoremCount": 42,
+        "zeroAxiomCount": 18,
+        "zeroChoiceCount": 42,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
+      "relatedRepos": [
+        "constellation-core",
+        "libcrux-codecert",
+        "russh-codecert",
+        "openssh-codecert",
+        "pyca-crypto-codecert"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "signal",
+        "pqxdh",
+        "double-ratchet",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/RatchetCert.lean",
+        "scripts/verify_all.py",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "fastify-codecert",
+      "registryId": "fastify-codecert",
+      "title": "FastifyCodeCert: Pure-Init Lean 4.37.0 & Native Node.js Real-Code Formal Verification Suite for fastify/fastify (v5.12.10)",
+      "pillar": "formal",
+      "subtrack": "systems-hardware-verifiers",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-26",
+      "tagline": "Native Node.js & Pure-Init Lean 4.37 formal verification (0 Choice) & 10/10 CVE BugInjection suite for fastify/fastify v5.12.10 (5/5)",
+      "headlineMetric": "120 Public Lean (0 Choice, 5/5) · 10/10 Node BugInjection · 0.82% TCB",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/fastify-codecert",
+      "releaseUrl": "https://github.com/inSeas0n/fastify-codecert/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#fastify-codecert",
+      "versionDoi": "10.5281/zenodo.25647627",
+      "conceptDoi": "10.5281/zenodo.25647626",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 python scripts/verify_all.py --strict --skip-lean-build --pretty",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "66ace1e4206c029da5fe6cfc8358ea645566e88cef08383195d7536250f43753",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "lean/Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/fastify-codecert/blob/main/lean/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/fastify-codecert/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/fastify-codecert/blob/main/formalization.yaml",
+        "challengeTheoremCount": 66,
+        "zeroAxiomCount": 65,
+        "zeroChoiceCount": 66,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
+      "relatedRepos": [
+        "constellation-core",
+        "hono-codecert",
+        "undici-codecert",
+        "vite-codecert",
+        "hyper-codecert"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "fastify",
+        "nodejs",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/FastifyCodeCert.lean",
+        "scripts/verify_all.py",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "lttriskcert-frontier",
+      "registryId": "lttriskcert-frontier",
+      "title": "LttRiskCert: Pure-Init Lean 4.37.0 Verification of Learn then Test Risk Control (arXiv:2110.01052)",
+      "pillar": "formal",
+      "subtrack": "egraphs-data-prob-tools",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_RATIONAL",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-26",
+      "tagline": "Pure-Init Lean 4.37 formal verification of Learn then Test risk control & Bretz SGT reachability (arXiv:2110.01052, 5/5 Palomar)",
+      "headlineMetric": "129 Public Lean (0 Choice, 5/5) · 144 Golden (306 Scalars) · 0.70% TCB",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/lttriskcert-frontier",
+      "releaseUrl": "https://github.com/inSeas0n/lttriskcert-frontier/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#lttriskcert-frontier",
+      "versionDoi": "10.5281/zenodo.25647648",
+      "conceptDoi": "10.5281/zenodo.25647647",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 python scripts/verify_all.py --strict --skip-lean-build",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "4070be9102d46a167268be535f0c4864221a12a3e7ff3cc2028447718b5ce22e",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "lean/Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/lttriskcert-frontier/blob/main/lean/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/lttriskcert-frontier/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/lttriskcert-frontier/blob/main/formalization.yaml",
+        "challengeTheoremCount": 60,
+        "zeroAxiomCount": 11,
+        "zeroChoiceCount": 60,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
+      "relatedRepos": [
+        "constellation-core",
+        "eclosurecert-frontier",
+        "conformalpidcert-frontier",
+        "fdrcert-frontier",
+        "hardconformalcert-frontier"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "learn-then-test",
+        "risk-control",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/LttRiskCert.lean",
+        "scripts/verify_all.py",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "capnproto-codecert",
+      "registryId": "capnproto-codecert",
+      "title": "CapnProtoCodeCert: Pure-Init Lean 4.37.0 & C++17 ASan+UBSan Real-Code Formal Verification Suite for capnproto/capnproto (v1.6.1)",
+      "pillar": "formal",
+      "subtrack": "systems-hardware-verifiers",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-26",
+      "tagline": "C++17 ASan+UBSan & Pure-Init Lean 4.37 formal verification (0 Choice) & 10/10 BugInjection suite for capnproto/capnproto v1.6.1 (5/5)",
+      "headlineMetric": "120 Public Lean (0 Choice, 5/5) · 10/10 C++17 BugInjection · 2.06% TCB",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/capnproto-codecert",
+      "releaseUrl": "https://github.com/inSeas0n/capnproto-codecert/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#capnproto-codecert",
+      "versionDoi": "10.5281/zenodo.25647688",
+      "conceptDoi": "10.5281/zenodo.25647687",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 python scripts/verify_all.py --strict",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "de6b75abba2c305c69383e145daae21ebd3ddcb13c7868fc6cfef054c5423cfc",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "lean/Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/capnproto-codecert/blob/main/lean/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/capnproto-codecert/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/capnproto-codecert/blob/main/formalization.yaml",
+        "challengeTheoremCount": 56,
+        "zeroAxiomCount": 41,
+        "zeroChoiceCount": 56,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
+      "relatedRepos": [
+        "constellation-core",
+        "flatbuffers-codecert",
+        "llama-cpp-codecert",
+        "nghttp2-codecert",
+        "postgres-codecert"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "capnproto",
+        "cpp17",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/CapnProtoCodeCert.lean",
+        "scripts/verify_all.py",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "pydantic-codecert",
+      "registryId": "pydantic-codecert",
+      "title": "PydanticCodeCert: Pure-Init Lean 4.37.0 & Native CPython Real-Code Formal Verification Suite for pydantic/pydantic (v2.14.4)",
+      "pillar": "formal",
+      "subtrack": "systems-hardware-verifiers",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-26",
+      "tagline": "Native CPython & Pure-Init Lean 4.37 formal verification (0 Choice) & 10/10 CVE BugInjection suite for pydantic/pydantic v2.14.4 (5/5)",
+      "headlineMetric": "144 Public Lean (0 Choice, 5/5) · 10/10 CPython BugInjection · 1.37% TCB",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/pydantic-codecert",
+      "releaseUrl": "https://github.com/inSeas0n/pydantic-codecert/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#pydantic-codecert",
+      "versionDoi": "10.5281/zenodo.25647698",
+      "conceptDoi": "10.5281/zenodo.25647697",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 python scripts/verify_all.py --strict --skip-lean-build --pretty",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "37b4e4e8db58f9d27eca99d4c8b8c528d75552b683f7bd80698de1d3828699c3",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "lean/Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/pydantic-codecert/blob/main/lean/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/pydantic-codecert/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/pydantic-codecert/blob/main/formalization.yaml",
+        "challengeTheoremCount": 94,
+        "zeroAxiomCount": 83,
+        "zeroChoiceCount": 94,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
+      "relatedRepos": [
+        "constellation-core",
+        "starlette-codecert",
+        "django-codecert",
+        "aiohttp-codecert",
+        "urllib3-codecert"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "pydantic",
+        "python",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/PydanticCodeCert.lean",
+        "scripts/verify_all.py",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "starlette-codecert",
+      "registryId": "starlette-codecert",
+      "title": "StarletteCodeCert: Pure-Init Lean 4.37.0 & CPython 3.14 Real-Code Formal Verification Suite for Kludex/starlette (v1.11.2)",
+      "pillar": "formal",
+      "subtrack": "systems-hardware-verifiers",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-26",
+      "tagline": "CPython 3.14 & Pure-Init Lean 4.37 formal verification (0 Choice) & 10/10 CVE BugInjection suite for Kludex/starlette v1.11.2 (5/5)",
+      "headlineMetric": "66 Public Lean (0 Choice, 5/5) · 10/10 CPython BugInjection · 0.70% TCB",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/starlette-codecert",
+      "releaseUrl": "https://github.com/inSeas0n/starlette-codecert/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#starlette-codecert",
+      "versionDoi": "10.5281/zenodo.25647706",
+      "conceptDoi": "10.5281/zenodo.25647705",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 python scripts/verify_all.py --strict --skip-lean-build --pretty",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "767d0c37e1d27b6a6e659f0559ea312f5f32cd90c0baeb123e901bf9431d8caf",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "lean/Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/starlette-codecert/blob/main/lean/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/starlette-codecert/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/starlette-codecert/blob/main/formalization.yaml",
+        "challengeTheoremCount": 48,
+        "zeroAxiomCount": 31,
+        "zeroChoiceCount": 48,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
+      "relatedRepos": [
+        "constellation-core",
+        "pydantic-codecert",
+        "django-codecert",
+        "aiohttp-codecert",
+        "urllib3-codecert"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "starlette",
+        "asgi",
+        "python",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/StarletteCodeCert.lean",
+        "scripts/verify_all.py",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "dispersedbftcert-frontier",
+      "registryId": "dispersedbftcert-frontier",
+      "title": "DispersedBftCert: Pure-Init Lean 4.37.0 Verification of DispersedBFT Primary-Backup Consensus (arXiv:2611.24833)",
+      "pillar": "formal",
+      "subtrack": "systems-hardware-verifiers",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_RATIONAL",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-26",
+      "tagline": "Pure-Init Lean 4.37 formal verification of DispersedBFT primary-backup consensus & Reed-Solomon dispersal (arXiv:2611.24833, 5/5)",
+      "headlineMetric": "125 Public Lean (0 Choice, 5/5) · 128 Golden (816 Checks) · 1.04% TCB",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/dispersedbftcert-frontier",
+      "releaseUrl": "https://github.com/inSeas0n/dispersedbftcert-frontier/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#dispersedbftcert-frontier",
+      "versionDoi": "10.5281/zenodo.25647730",
+      "conceptDoi": "10.5281/zenodo.25647729",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 python scripts/verify_all.py --strict --skip-lean-build",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "5e712c8d054b435bc6f2aa5492a0dc4bd839b318c5e7b6f4be63c185619e7826",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "lean/Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/dispersedbftcert-frontier/blob/main/lean/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/dispersedbftcert-frontier/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/dispersedbftcert-frontier/blob/main/formalization.yaml",
+        "challengeTheoremCount": 48,
+        "zeroAxiomCount": 18,
+        "zeroChoiceCount": 48,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
+      "relatedRepos": [
+        "constellation-core",
+        "etcd-codecert",
+        "timevaultcert-frontier",
+        "chopcert-frontier",
+        "weakmemcert-frontier"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "bft",
+        "consensus",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/DispersedBftCert.lean",
+        "scripts/verify_all.py",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "drootcert-frontier",
+      "registryId": "drootcert-frontier",
+      "title": "DroOtCert: Pure-Init Lean 4.37.0 Verification of Oracle-Based Optimal Transport DRO, Fractional-Knapsack Compression & Wasserstein Mean-CVaR (arXiv:2608.03075 + arXiv:1505.05116)",
+      "pillar": "formal",
+      "subtrack": "math-crypto-numeric",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_RATIONAL",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-26",
+      "tagline": "Pure-Init Lean 4.37 formal verification of Oracle OT-DRO, Fractional-Knapsack Compression & Wasserstein Mean-CVaR (5/5 Palomar)",
+      "headlineMetric": "135 Public Lean (0 Choice, 5/5) · 144 Golden (531 Scalars) · 1.19% TCB",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/drootcert-frontier",
+      "releaseUrl": "https://github.com/inSeas0n/drootcert-frontier/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#drootcert-frontier",
+      "versionDoi": "10.5281/zenodo.25647767",
+      "conceptDoi": "10.5281/zenodo.25647766",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 python scripts/verify_all.py --strict --skip-lean-build",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "5c638aa146d5f39f165e2849056c9194808fd68e758c0c7c41ea81cf7a40d024",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "lean/Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/drootcert-frontier/blob/main/lean/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/drootcert-frontier/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/drootcert-frontier/blob/main/formalization.yaml",
+        "challengeTheoremCount": 54,
+        "zeroAxiomCount": 22,
+        "zeroChoiceCount": 54,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
+      "relatedRepos": [
+        "constellation-core",
+        "fdrcert-frontier",
+        "statcert-frontier",
+        "costcert-frontier",
+        "lttriskcert-frontier"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "optimal-transport",
+        "dro",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/DroOtCert.lean",
+        "scripts/verify_all.py",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "skillcert-frontier",
+      "registryId": "skillcert-frontier",
+      "title": "SkillCert-Frontier: Pure-Init Lean 4.37.0 Anytime-Valid, Resubmission-Proof and Verifiable Admission for Skill Registries (arXiv:2611.40028)",
+      "pillar": "formal",
+      "subtrack": "egraphs-data-prob-tools",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_RATIONAL",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-26",
+      "tagline": "Pure-Init Lean 4.37 anytime-valid, resubmission-proof & SHA-256 commit-reveal admission for skill registries (arXiv:2611.40028, 5/5)",
+      "headlineMetric": "170 Public Lean (0 Choice, 5/5) · 111 Palomar Pins · 0.57% TCB",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/skillcert-frontier",
+      "releaseUrl": "https://github.com/inSeas0n/skillcert-frontier/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#skillcert-frontier",
+      "versionDoi": "10.5281/zenodo.25647805",
+      "conceptDoi": "10.5281/zenodo.25647804",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 python scripts/verify_all.py --strict",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "d5bb25c2d9a14a8aaa72d8de82280df44b3d0aa17a4a9603b7e01240c4c02060",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "lean/Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/skillcert-frontier/blob/main/lean/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/skillcert-frontier/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/skillcert-frontier/blob/main/formalization.yaml",
+        "challengeTheoremCount": 111,
+        "zeroAxiomCount": 33,
+        "zeroChoiceCount": 111,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
+      "relatedRepos": [
+        "constellation-core",
+        "eclosurecert-frontier",
+        "statcert-frontier",
+        "fdrcert-frontier",
+        "camelcert-frontier"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "e-values",
+        "elond",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/SkillCert.lean",
+        "scripts/verify_all.py",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "timevaultcert-frontier",
+      "registryId": "timevaultcert-frontier",
+      "title": "TimevaultCert: Pure-Init Lean 4.37.0 Verification of Timevault B+-Tree and Multi-Version RCU (arXiv:2611.41404)",
+      "pillar": "formal",
+      "subtrack": "egraphs-data-prob-tools",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_RATIONAL",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-26",
+      "tagline": "Pure-Init Lean 4.37 formal verification of Timevault B+-Tree, Multi-Version RCU & speculative traversal locking (arXiv:2611.41404, 5/5)",
+      "headlineMetric": "156 Public Lean (0 Choice, 5/5) · 128 Golden (868 Checks) · 0.76% TCB",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/timevaultcert-frontier",
+      "releaseUrl": "https://github.com/inSeas0n/timevaultcert-frontier/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#timevaultcert-frontier",
+      "versionDoi": "10.5281/zenodo.25647813",
+      "conceptDoi": "10.5281/zenodo.25647812",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 python scripts/verify_all.py --strict --skip-lean-build",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "26af2105b0e5e1836492fc072f909c71cd52a504dcf51c081e97d24f93048e84",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "lean/Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/timevaultcert-frontier/blob/main/lean/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/timevaultcert-frontier/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/timevaultcert-frontier/blob/main/formalization.yaml",
+        "challengeTheoremCount": 45,
+        "zeroAxiomCount": 25,
+        "zeroChoiceCount": 45,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
+      "relatedRepos": [
+        "constellation-core",
+        "postgres-codecert",
+        "sqlite-codecert",
+        "chopcert-frontier",
+        "weakmemcert-frontier"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "btree",
+        "rcu",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/TimevaultCert.lean",
+        "scripts/verify_all.py",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "hardconformalcert-frontier",
+      "registryId": "hardconformalcert-frontier",
+      "title": "HardConformalCert: Pure-Init Lean 4.37.0 Verification of the Minimax Price of Hard Coverage Constraints in Online Conformal Prediction (arXiv:2611.22646)",
+      "pillar": "formal",
+      "subtrack": "egraphs-data-prob-tools",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_RATIONAL",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-26",
+      "tagline": "Pure-Init Lean 4.37 verification of the minimax price of hard coverage constraints in online conformal prediction (arXiv:2611.22646, 5/5)",
+      "headlineMetric": "74 Public Lean (0 Choice, 5/5) · 128 Golden Vectors · 0.83% TCB",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/hardconformalcert-frontier",
+      "releaseUrl": "https://github.com/inSeas0n/hardconformalcert-frontier/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#hardconformalcert-frontier",
+      "versionDoi": "10.5281/zenodo.25647821",
+      "conceptDoi": "10.5281/zenodo.25647820",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 python scripts/verify_all.py --strict --skip-lean-build --no-write",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "0827b9221eda91c8950b00380cb79424c4122517750c2f1ec980aa04a30f852f",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "lean/Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/hardconformalcert-frontier/blob/main/lean/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/hardconformalcert-frontier/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/hardconformalcert-frontier/blob/main/formalization.yaml",
+        "challengeTheoremCount": 37,
+        "zeroAxiomCount": 4,
+        "zeroChoiceCount": 37,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
+      "relatedRepos": [
+        "constellation-core",
+        "conformalpidcert-frontier",
+        "cbffiltercert-frontier",
+        "lttriskcert-frontier",
+        "eclosurecert-frontier"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "conformal-prediction",
+        "minimax",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/HardConformalCert.lean",
+        "scripts/verify_all.py",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "nghttp2-codecert",
+      "registryId": "nghttp2-codecert",
+      "title": "Nghttp2CodeCert: Pure-Init Lean 4.37.0 & C11 ASan/UBSan Real-Code Formal Verification Suite for nghttp2/nghttp2 (v1.72.0)",
+      "pillar": "formal",
+      "subtrack": "systems-hardware-verifiers",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-26",
+      "tagline": "C11 ASan+UBSan & Pure-Init Lean 4.37 formal verification (0 Choice) & 8/8 CVE BugInjection suite for nghttp2/nghttp2 v1.72.0 (5/5)",
+      "headlineMetric": "73 Public Lean (0 Choice, 5/5) · 8/8 C11 BugInjection · 0.61% TCB",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/nghttp2-codecert",
+      "releaseUrl": "https://github.com/inSeas0n/nghttp2-codecert/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#nghttp2-codecert",
+      "versionDoi": "10.5281/zenodo.25647830",
+      "conceptDoi": "10.5281/zenodo.25647829",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 python scripts/verify_all.py --strict --no-write",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "10f1f8291229d2ba2768b5bede93385c148b69c55b45061edfa6b77c87c43b7b",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "lean/Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/nghttp2-codecert/blob/main/lean/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/nghttp2-codecert/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/nghttp2-codecert/blob/main/formalization.yaml",
+        "challengeTheoremCount": 73,
+        "zeroAxiomCount": 60,
+        "zeroChoiceCount": 73,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
+      "relatedRepos": [
+        "constellation-core",
+        "hyper-codecert",
+        "quiche-codecert",
+        "curl-codecert",
+        "pingora-codecert"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "nghttp2",
+        "http2",
+        "c11",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/Nghttp2CodeCert.lean",
+        "scripts/verify_all.py",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "camelcert-frontier",
+      "registryId": "camelcert-frontier",
+      "title": "CaMeLCert: Pure-Init Lean 4.37.0 Verification of Dual-LLM Capability Noninterference, Strict pc Side-Channel Elimination, Hash-Pinned MCP Dispatch & Covert-Sabotage Impossibility",
+      "pillar": "formal",
+      "subtrack": "systems-hardware-verifiers",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-26",
+      "tagline": "Pure-Init Lean 4.37 verification of CaMeL+ capability noninterference, strict pc cure, SHA-256 MCP pinning & covert sabotage (5/5)",
+      "headlineMetric": "81 Public Lean (0 Choice, 5/5) · 144 Golden (612 Checks) · 2.64% TCB",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/camelcert-frontier",
+      "releaseUrl": "https://github.com/inSeas0n/camelcert-frontier/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#camelcert-frontier",
+      "versionDoi": "10.5281/zenodo.25647833",
+      "conceptDoi": "10.5281/zenodo.25647832",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 python scripts/verify_all.py --strict --skip-lean-build",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "f52ab05bde318ffd4b57252e8927679c98e8fe26016af62e618eaf9cea3b8056",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "lean/Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/camelcert-frontier/blob/main/lean/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/camelcert-frontier/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/camelcert-frontier/blob/main/formalization.yaml",
+        "challengeTheoremCount": 59,
+        "zeroAxiomCount": 46,
+        "zeroChoiceCount": 59,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
+      "relatedRepos": [
+        "constellation-core",
+        "infoflowcert-frontier",
+        "typeconfguard-frontier",
+        "actioncert-frontier",
+        "purplecontrolcert-frontier"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "camel",
+        "mcp",
+        "ai-control",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/CaMeLCert.lean",
+        "scripts/verify_all.py",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "purplecontrolcert-frontier",
+      "registryId": "purplecontrolcert-frontier",
+      "title": "PurpleControlCert: Pure-Init Lean 4.37.0 Certification of Stackelberg Adaptive Purple Games, Anytime Calibration, 24-Threat CTCM-v2 Galois Coverage, Immune Equilibrium, and RSI Sabotage Decorrelation",
+      "pillar": "formal",
+      "subtrack": "egraphs-data-prob-tools",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_RATIONAL",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-26",
+      "tagline": "Pure-Init Lean 4.37 certification of Stackelberg adaptive purple games, 24-threat CTCM-v2 Galois coverage & RSI decorrelation (5/5)",
+      "headlineMetric": "113 Public Lean (0 Choice, 5/5) · 160 Golden · 5/5 Mutants · 1.65% TCB",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/purplecontrolcert-frontier",
+      "releaseUrl": "https://github.com/inSeas0n/purplecontrolcert-frontier/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#purplecontrolcert-frontier",
+      "versionDoi": "10.5281/zenodo.25647839",
+      "conceptDoi": "10.5281/zenodo.25647838",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 python scripts/verify_all.py --strict --skip-lean-build --no-write",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "45cc9653862535fedb683810a9a166549914b2a4e15222629ad91f3a1238f7ea",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "lean/Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/purplecontrolcert-frontier/blob/main/lean/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/purplecontrolcert-frontier/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/purplecontrolcert-frontier/blob/main/formalization.yaml",
+        "challengeTheoremCount": 51,
+        "zeroAxiomCount": 8,
+        "zeroChoiceCount": 51,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
+      "relatedRepos": [
+        "constellation-core",
+        "camelcert-frontier",
+        "skillcert-frontier",
+        "statcert-frontier",
+        "hardconformalcert-frontier"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "ai-control",
+        "purple-team",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/PurpleControlCert.lean",
         "scripts/verify_all.py",
         "SHA256SUMS.txt"
       ]

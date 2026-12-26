@@ -1,7 +1,7 @@
 ---
 name: inseason-constellation
 description: >-
-  Query, cite, and verify Jordan D. Endres's (@inSeas0n) 96 Zenodo-archived
+  Query, cite, and verify Jordan D. Endres's (@inSeas0n) 111 Zenodo-archived
   research repositories, certified discrete geometry records, SIMD/CUDA systems,
   and Lean 4 theorem permalinks via the zero-dep inseason-atlas CLI or MCP server.
   Don't use for editing repositories, local Hippo RAG (hippo), or general math proofs
@@ -11,11 +11,11 @@ description: >-
 
 # @inSeas0n Research Constellation (`inseason-atlas`)
 
-Read-only zero-dependency interface to **96 Zenodo-archived repositories**, **47 open-access preprints**, and **47/94 Palomar multi-kernel Lean suites** (46×5/5 kernels, 1,915 `Challenge.lean` axiom pins) spanning Discrete Geometry, Bare-Metal SIMD/CUDA & LLM Runtimes, and Formal Synthesis (`0 sorryAx`, `0 native_decide`).
+Read-only zero-dependency interface to **111 Zenodo-archived repositories**, **47 open-access preprints**, and **62/109 Palomar multi-kernel Lean suites** (61×5/5 kernels, 2,839 `Challenge.lean` axiom pins) spanning Discrete Geometry, Bare-Metal SIMD/CUDA & LLM Runtimes, and Formal Synthesis (`0 sorryAx`, `0 native_decide`).
 
 ## Decision Tree
 
-1. **Orient across the 96 repos (L0 router):** Fetch `llms.txt` (`<= 8 KB` Tier-0 router) or `llms-full.txt` (full N/N card), or run `search` / `atlas_search` (loads Tier-1 `catalog.json` + `facts.json` eagerly, `< 50 ms`).
+1. **Orient across the 111 repos (L0 router):** Fetch `llms.txt` (`<= 8 KB` Tier-0 router) or `llms-full.txt` (full N/N card), or run `search` / `atlas_search` (loads Tier-1 `catalog.json` + `facts.json` eagerly, `< 50 ms`).
 2. **Inspect a specific repo, DOI, Palomar multi-kernel receipt, epistemic tiers, or key paths:** Run `repo <name>` / `atlas_get_repo` or `verify-cmd <name>`.
 3. **Trace cross-repo lineage (Geometry -> Silicon -> Formal):** Run `lineage [repo]` / `atlas_lineage`.
 4. **Look up exact Lean 4 `theorem`/`lemma` GitHub permalinks:** Run `theorems <query>` / `atlas_search_theorems` (loads Tier-2 `theorems.json` **lazily** only on theorem queries; excludes negative control files).
