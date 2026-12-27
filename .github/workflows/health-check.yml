@@ -26,6 +26,7 @@ jobs:
         run: |
           python3 atlas/inseason_atlas.py self-test
           python3 -m unittest discover -s atlas -p "test_*.py" -v
+          python3 -m unittest discover -s tests -p "test_*.py" -v
 
       - name: Validate compiled Constellation artifacts & UX budgets
         run: |
@@ -53,6 +54,7 @@ jobs:
               "docs/CATALOG.md",
               "atlas/inseason_atlas.py",
               "atlas/test_inseason_atlas.py",
+              "tests/test_catalog_hygiene.py",
           ]
           for rel in text_targets:
               p = root / rel

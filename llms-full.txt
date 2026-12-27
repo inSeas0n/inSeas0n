@@ -6,7 +6,7 @@
 # Agent Skill & Zero-Dep CLI/MCP: https://raw.githubusercontent.com/inSeas0n/inSeas0n/main/SKILL.md | atlas/inseason_atlas.py
 # Site Registry JSON: https://jordanendres.com/registry.json
 # Licenses: CC0-1.0 (data/witnesses), MIT / Apache-2.0 (code), CC-BY-4.0 (preprints)
-# Palomar Audits: 62/109 Lean repos (61x 5/5 kernels, 2,839 Challenge.lean pins, 2,631 zero-choice)
+# Palomar Audits: 109/109 Lean repos (108x 5/5 kernels, 4,392 Challenge.lean pins, 3,952 zero-choice)
 # AI Disclosure: Research tooling, formalization scripts, and manuscript drafts are developed with AI assistance (Gemini 4 Neon xHigh); all mathematical statements, Lean 4 / Z3 proofs, and empirical benchmarks are independently machine-verified and human-reviewed.
 # Affiliation Disclaimer: This work is independent research by Jordan D. Endres and is not affiliated with, endorsed by, sponsored by, or officially connected to Google LLC, Google DeepMind, Alphabet Inc., or Springer Nature / Nature Portfolio. Preprints are self-published independent technical reports; any references to Gemini or Google products denote third-party tools used or evaluated, and all trademarks belong to their respective owners.
 
@@ -57,7 +57,7 @@
 - safefficert-frontier | v1.0.0 | formal/systems-hardware-verifiers | track | [LEAN_KERNEL,EXACT_INTEGER,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25326697 | 78 pub Lean 4.37 · 2,323M/s SF1 · 11.64× SF3 · 13/13 repos
 - infoflowcert-frontier | v1.0.0 | formal/systems-hardware-verifiers | track | [LEAN_KERNEL,EXACT_INTEGER,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25327594 | 52 pub Lean 4.37 (0 Choice) · 7.90 B/s · 100% I-DSA FAR · 40/40 parity
 - flagspeccert-frontier | v1.0.0 | geometry/packing-codes | flagship | [LEAN_KERNEL,EXACT_RATIONAL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25338354 | 188 Lean 4.37 (0 Choice) · 6.7× Exact-ℚ LDLᵀ · 46/46 3-way parity · 40/40 Z3
-- fdrcert-frontier | v1.0.0 | formal/egraphs-data-prob-tools | track | [LEAN_KERNEL,EXACT_RATIONAL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25407629 | 199 Lean 4.37 (191 pub, 0 Choice) · 11.37× AVX-512F · 50/50 4-way · 30/30 Z3
+- fdrcert-frontier | v1.1.0 | formal/egraphs-data-prob-tools | track | [LEAN_KERNEL,EXACT_RATIONAL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25552937 | 254 Lean (0 Choice) · 11.62× AVX-512F · 80/80 4-Way Parity · 48/48 Z3 · FD1–FD8
 - entanglecert-frontier | v1.0.0 | formal/math-crypto-numeric | track | [LEAN_KERNEL,EXACT_RATIONAL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25338157 | 187 Lean 4.37 (87 audited, 0 Choice) · 44/44 3-way · 96/96 GKSL · 37/37 Z3
 - finiteinfocert-frontier | v1.0.0 | geometry/packing-codes | track | [LEAN_KERNEL,EXACT_RATIONAL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25445362 | 162 Lean 4.37 (0 Choice) · 4.21× AVX-512F · 69/69 4-way · 34/34 Z3
 - libcrux-codecert | v1.0.0 | formal/math-crypto-numeric | flagship | [LEAN_KERNEL,EXACT_INTEGER,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25445364 | 60 Lean 4.37 (36 Palomar, 5/5 kernels) · 9/9 BugInjection · 3.42% TCB

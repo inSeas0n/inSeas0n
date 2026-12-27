@@ -1,6 +1,6 @@
 {
   "schema": "inseason-github-constellation-v1",
-  "generated": "2026-12-26",
+  "generated": "2026-12-27",
   "owner": "inSeas0n",
   "author": {
     "name": "Jordan D. Endres",
@@ -27,14 +27,14 @@
     "profile_llms_txt_max_bytes": 8192
   },
   "palomarSummary": {
-    "palomarReadyRepos": 62,
+    "palomarReadyRepos": 109,
     "leanRepos": 109,
     "totalRepos": 111,
-    "fiveKernelRepos": 61,
+    "fiveKernelRepos": 108,
     "mathlibChallengeRepos": 1,
-    "challengeTheoremsPinned": 2839,
-    "zeroAxiomPins": 1452,
-    "zeroChoicePins": 2631,
+    "challengeTheoremsPinned": 4392,
+    "zeroAxiomPins": 2167,
+    "zeroChoicePins": 3952,
     "kernels": [
       "lean-kernel-challenge",
       "leanchecker-paranoid",
@@ -3625,7 +3625,7 @@
     {
       "repo": "fdrcert-frontier",
       "registryId": "fdrcert",
-      "title": "FDRCert: Proof-Carrying Weighted Benjamini–Hochberg, Compound Local FDR, Ordered Fallback, P-Carving Selection, and TV-Ball RIPr Certification",
+      "title": "FDRCert: Proof-Carrying Weighted Benjamini–Hochberg, Compound Local FDR, Ordered Fallback, P-Carving Selection, TV-Ball RIPr, Shortlist ETD@K, Prior-Odds Transport & Benjamini–Bogomolov FDR Certifier",
       "pillar": "formal",
       "subtrack": "egraphs-data-prob-tools",
       "flagship": false,
@@ -3636,19 +3636,19 @@
         "Z3_SMT",
         "EMPIRICAL_BENCH"
       ],
-      "version": "v1.0.0",
-      "date": "2026-12-19",
-      "tagline": "Proof-carrying weighted BH, compound Su-Liang, ordered fallback, conditional p-carving & TV-ball RIPr e-value certifier",
-      "headlineMetric": "199 Lean 4.37 (191 pub, 0 Choice) · 11.37× AVX-512F · 50/50 4-way · 30/30 Z3",
+      "version": "v1.1.0",
+      "date": "2026-12-22",
+      "tagline": "Proof-carrying weighted BH, compound Su-Liang, ordered fallback, conditional p-carving, TV-ball RIPr, Shortlist ETD@K, prior-odds transport & Benjamini-Bogomolov FDR certifier",
+      "headlineMetric": "254 Lean (0 Choice) · 11.62× AVX-512F · 80/80 4-Way Parity · 48/48 Z3 · FD1–FD8",
       "licenses": [
         "MIT",
         "CC0-1.0",
         "CC-BY-4.0"
       ],
       "repoUrl": "https://github.com/inSeas0n/fdrcert-frontier",
-      "releaseUrl": "https://github.com/inSeas0n/fdrcert-frontier/releases/tag/v1.0.0",
+      "releaseUrl": "https://github.com/inSeas0n/fdrcert-frontier/releases/tag/v1.1.0",
       "homepageUrl": "https://jordanendres.com/systems#fdrcert",
-      "versionDoi": "10.5281/zenodo.25407629",
+      "versionDoi": "10.5281/zenodo.25552937",
       "conceptDoi": "10.5281/zenodo.25407628",
       "preprint": {
         "slug": "fdrcert-frontier",

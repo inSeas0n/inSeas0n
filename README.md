@@ -19,7 +19,7 @@
 
 > **Explorer & Full Index:** [Constellation (111 Repos)](https://jordanendres.com/constellation) · [Full Catalog](docs/CATALOG.md) · [SKILL.md](SKILL.md) · [inseason_atlas.py](atlas/inseason_atlas.py) · [llms.txt](llms.txt) · [llms-full.txt](llms-full.txt) · [catalog.json](catalog.json) · [facts.json](facts.json) · [theorems.json](theorems.json)
 
-> **Palomar Multi-Kernel Audit:** **62/109** Lean repos · **61 × 5/5** kernels (`lean`, `leanchecker`, `nanoda`, `con-leche`, `con-ron`) · **2,839** axiom-pinned `Challenge.lean` theorems (`2,631` zero-choice).
+> **Palomar Multi-Kernel Audit:** **109/109** Lean repos · **108 × 5/5** kernels (`lean`, `leanchecker`, `nanoda`, `con-leche`, `con-ron`) · **4,392** axiom-pinned `Challenge.lean` theorems (`3,952` zero-choice).
 
 <p align="center">
 <picture>

@@ -2,7 +2,7 @@
 
 Offloaded L2 reference companion to [`../README.md`](../README.md). Machine-readable index: [`../llms.txt`](../llms.txt) · [`../llms-full.txt`](../llms-full.txt) · [`../catalog.json`](../catalog.json).
 
-> **Palomar Multi-Kernel Audit Rollup:** **62/109** Lean repos (`61 × 5/5` paranoid kernels + `1` Mathlib4 challenge) · **2,839** axiom-pinned `Challenge.lean` theorems (`1,452` zero-axiom, `2,631` zero-choice).
+> **Palomar Multi-Kernel Audit Rollup:** **109/109** Lean repos (`108 × 5/5` paranoid kernels + `1` Mathlib4 challenge) · **4,392** axiom-pinned `Challenge.lean` theorems (`2,167` zero-axiom, `3,952` zero-choice).
 
 ## Cross-Repo Lineage
 
@@ -1457,29 +1457,29 @@ Strictly 0 B GPU proof-carrying information-flow certifier uniting five formal l
 
 </details>
 
-### [fdrcert-frontier](https://github.com/inSeas0n/fdrcert-frontier) (`v1.0.0` · `2026-12-19` · `egraphs-data-prob-tools`)
+### [fdrcert-frontier](https://github.com/inSeas0n/fdrcert-frontier) (`v1.1.0` · `2026-12-22` · `egraphs-data-prob-tools`)
 
-**Version DOI:** [`10.5281/zenodo.25407629`](https://doi.org/10.5281/zenodo.25407629) · **Concept DOI:** [`10.5281/zenodo.25407628`](https://doi.org/10.5281/zenodo.25407628) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#fdrcert](https://jordanendres.com/systems#fdrcert) · **Preprint:** [6 pp PDF](https://jordanendres.com/papers/fdrcert-frontier.pdf)
+**Version DOI:** [`10.5281/zenodo.25552937`](https://doi.org/10.5281/zenodo.25552937) · **Concept DOI:** [`10.5281/zenodo.25407628`](https://doi.org/10.5281/zenodo.25407628) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#fdrcert](https://jordanendres.com/systems#fdrcert) · **Preprint:** [6 pp PDF](https://jordanendres.com/papers/fdrcert-frontier.pdf)
 
-Strictly 0 B GPU, zero-float-TCB proof-carrying multiple-testing certifier unifying five finite-rational laws inside a seven-module Pure-Init Lean 4.37.0 constructive tower: two-branch weighted Benjamini–Hochberg and weight-budget checks (FD1), compound Su–Liang e-budget and peeled Bayesian local FDR bounds (FD2), ordered rejection-count monotonicity and arbitrary-dependence harmonic fallback penalties (FD3), randomized conditional p-carving post-selection thresholding (FD4), and total-variation ball reverse information projection (RIPr) KKT optimality and composite e-value normalization (FD5). Verified across 199 positive / 191 public theorems (71 VerifyAxioms, 31 Challenge.lean pins, 0 Classical.choice, 5/5 Palomar + paranoid kernels, 10/10 failing neg controls), 30/30 Z3 QF_LRA/QF_NRA checks (0 unknown), 50/50 bit-exact 4-way golden parity, a zero-FMA C11/AVX-512F engine delivering 11.37× (FD3), 4.57× (FD1), 3.16× (FD2), and 2.07× (FD5) speedups at 0.0-ULP parity (p < 0.0002), strictly read-only Channel-1 audits yielding a 5.26× file-drawer threshold tightening (ξ = 19/2000 vs. 0.05), and 16/16 fail-closed red-team blocks.
+Strictly 0 B GPU, zero-float-TCB proof-carrying multiple-testing certifier unifying eight finite-rational laws inside a ten-module Pure-Init Lean 4.37.0 constructive tower: two-branch weighted Benjamini–Hochberg calibration (FD1), compound Su–Liang e-budget and subset-peeled Bayesian local FDR bounds (FD2), ordered rejection-count monotonicity and arbitrary-dependence harmonic fallback penalties (FD3), randomized conditional p-carving post-selection thresholding (FD4), clipped total-variation ball reverse information projection (TV-ball RIPr) composite-null e-variables (FD5), label-free shortlist ETD@K/Shortlist-FDR duality and 2D Singleton-Rescue Pareto gating (FD6), exact Bayes prior-odds probability transport, binomial panel-thinning expected rank shrinkage, and bounded soft additive logit reranking (FD7), and 2-stage Benjamini–Bogomolov hierarchical selective FDR control (FD8). Verified across 254 positive / 245 public theorems (105 VerifyAxioms, 49 Challenge.lean pins, 0 Classical.choice, 5/5 Palomar + paranoid kernels, 16/16 failing neg controls), 48/48 Z3 QF_LRA/QF_NRA checks (0 unknown), 80/80 bit-exact 4-way cryptographic golden vectors, a zero-FMA C11/AVX-512F engine across 7 batched kernels delivering up to 11.62× speedups (FD3 11.62×, FD1 4.52×, FD8 4.02×, FD2 3.12×, FD7 2.46×, FD5 2.45×, FD6 2.00×) at 0.0-ULP parity (p < 0.0002), strictly read-only Channel-1 audits yielding a 5.26× file-drawer threshold tightening (ξ = 19/2000 vs. 0.05), and 22/22 fail-closed red-team probes (14 primary + 8 seam, 48/48 benign).
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_RATIONAL, Z3_SMT, EMPIRICAL_BENCH`
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v`
 - **Related:** [`statcert-frontier`](https://github.com/inSeas0n/statcert-frontier), [`probcert-frontier`](https://github.com/inSeas0n/probcert-frontier), [`sqlcert-frontier`](https://github.com/inSeas0n/sqlcert-frontier), [`typeconfguard-frontier`](https://github.com/inSeas0n/typeconfguard-frontier)
 
 <details>
-<summary>BibTeX (fdrcert-frontier v1.0.0)</summary>
+<summary>BibTeX (fdrcert-frontier v1.1.0)</summary>
 
 ```bibtex
 @software{endres2026fdrcert,
   author       = {Jordan D. Endres},
-  title        = {FDRCert: Proof-Carrying Weighted Benjamini--Hochberg, Compound Local FDR, Ordered Fallback, P-Carving Selection, and TV-Ball RIPr Certification},
+  title        = {FDRCert: Proof-Carrying Weighted Benjamini--Hochberg, Compound Local FDR, Ordered Fallback, P-Carving Selection, TV-Ball RIPr, Shortlist ETD@K, Prior-Odds Transport \& Benjamini--Bogomolov FDR Certifier},
   year         = {2026},
   month        = dec,
-  version      = {1.0.0},
+  version      = {1.1.0},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.25407629},
-  url          = {https://doi.org/10.5281/zenodo.25407629}
+  doi          = {10.5281/zenodo.25552937},
+  url          = {https://doi.org/10.5281/zenodo.25552937}
 }
 ```
 

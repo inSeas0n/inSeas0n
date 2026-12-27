@@ -4,14 +4,14 @@ description: >-
   Query, cite, and verify Jordan D. Endres's (@inSeas0n) 111 Zenodo-archived
   research repositories, certified discrete geometry records, SIMD/CUDA systems,
   and Lean 4 theorem permalinks via the zero-dep inseason-atlas CLI or MCP server.
-  Don't use for editing repositories, local Hippo RAG (hippo), or general math proofs
+  Don't use for editing repositories, local RAG indexes, or general math proofs
   (math-verification).
 ---
 <!-- governance: audience=agent authority=normative lifecycle=current mutation=human-approved -->
 
 # @inSeas0n Research Constellation (`inseason-atlas`)
 
-Read-only zero-dependency interface to **111 Zenodo-archived repositories**, **47 open-access preprints**, and **62/109 Palomar multi-kernel Lean suites** (61×5/5 kernels, 2,839 `Challenge.lean` axiom pins) spanning Discrete Geometry, Bare-Metal SIMD/CUDA & LLM Runtimes, and Formal Synthesis (`0 sorryAx`, `0 native_decide`).
+Read-only zero-dependency interface to **111 Zenodo-archived repositories**, **47 open-access preprints**, and **109/109 Palomar multi-kernel Lean suites** (108×5/5 kernels, 4,392 `Challenge.lean` axiom pins) spanning Discrete Geometry, Bare-Metal SIMD/CUDA & LLM Runtimes, and Formal Synthesis (`0 sorryAx`, `0 native_decide`).
 
 ## Decision Tree
 
@@ -59,4 +59,5 @@ python3 atlas/inseason_atlas.py mcp
 ```bash
 python3 atlas/inseason_atlas.py self-test
 python3 -m unittest discover -s atlas -p "test_*.py" -v
+python3 -m unittest discover -s tests -p "test_*.py" -v
 ```
