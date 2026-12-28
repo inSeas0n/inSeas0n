@@ -259,11 +259,21 @@ class TestCatalogHygiene(unittest.TestCase):
             self.assertEqual(doi, cat_by_repo[slug]["versionDoi"], slug)
 
         pal = self.catalog["palomarSummary"]
+        fpal = self.facts["palomar_summary"]
         self.assertEqual(pal["totalRepos"], EXPECTED_SHIPPED_REPOS)
         self.assertEqual(pal["palomarReadyRepos"], 109)
         self.assertEqual(pal["leanRepos"], 109)
         self.assertEqual(pal["fiveKernelRepos"], 108)
         self.assertEqual(pal["challengeTheoremsPinned"], 4392)
+        self.assertEqual(fpal["total_repos"], pal["totalRepos"])
+        self.assertEqual(fpal["palomar_ready_repos"], pal["palomarReadyRepos"])
+        self.assertEqual(fpal["lean_repos"], pal["leanRepos"])
+        self.assertEqual(fpal["five_kernel_repos"], pal["fiveKernelRepos"])
+        self.assertEqual(fpal["mathlib_challenge_repos"], pal["mathlibChallengeRepos"])
+        self.assertEqual(fpal["challenge_theorems_pinned"], pal["challengeTheoremsPinned"])
+        self.assertEqual(fpal["zero_axiom_pins"], pal["zeroAxiomPins"])
+        self.assertEqual(fpal["zero_choice_pins"], pal["zeroChoicePins"])
+        self.assertEqual(fpal["kernels"], pal["kernels"])
         self.assertIn("109/109", self.readme_text)
         self.assertIn("4,392", self.readme_text)
         self.assertIn("109/109", self.catalog_md_text)
