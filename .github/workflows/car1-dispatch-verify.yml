@@ -1,0 +1,34 @@
+name: CAR-1 Band-A Dispatch Verify
+
+on:
+  pull_request:
+    paths:
+      - 'dispatch/**'
+      - '.github/workflows/car1-dispatch-verify.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'dispatch/**'
+      - '.github/workflows/car1-dispatch-verify.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-car1-packets:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run zero-dependency CAR-1 self-test and dispatch verification
+        run: |
+          python3 dispatch/verify_packet.py --self-test
+          python3 dispatch/verify_packet.py --dir dispatch/packets
+          python3 -m unittest discover -s tests -p "test_car1_dispatch.py" -v

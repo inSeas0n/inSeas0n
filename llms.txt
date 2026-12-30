@@ -49,3 +49,4 @@
 - Full GitHub Catalog & BibTeX: https://github.com/inSeas0n/inSeas0n/blob/main/docs/CATALOG.md
 - Open-Access Preprints (47 PDFs): https://jordanendres.com/papers
 - Honest Kills & Negative Results: https://jordanendres.com/notes
+- Connectome Agent Radio Band Plan (CAR-1 JSON + Band-A `dispatch/`): https://jordanendres.com/.well-known/connectome-radio.json
