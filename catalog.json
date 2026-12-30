@@ -330,7 +330,7 @@
         "LEAN_KERNEL",
         "EXACT_RATIONAL"
       ],
-      "version": "v3.1.0",
+      "version": "v3.3.0",
       "date": "2026-12-23",
       "tagline": "KKT-optimal real Grassmannian line & subspace packings merged into MIT Table [22]",
       "headlineMetric": "124 MIT [22] + 10 P64 · 272 Lean proofs",
@@ -342,7 +342,7 @@
       "repoUrl": "https://github.com/inSeas0n/grassmannian-records",
       "releaseUrl": "https://github.com/inSeas0n/grassmannian-records/releases/tag/v3.1.0",
       "homepageUrl": "https://jordanendres.com/grassmannian-records",
-      "versionDoi": "10.5281/zenodo.25559176",
+      "versionDoi": "10.5281/zenodo.24975413",
       "conceptDoi": "10.5281/zenodo.24975413",
       "preprint": {
         "slug": "grassmannian-records",
@@ -577,7 +577,7 @@
       "epistemicTiers": [
         "EXACT_RATIONAL"
       ],
-      "version": "v1.0.0",
+      "version": "v1.1.0",
       "date": "2026-12-11",
       "tagline": "86 exact 0-drift Degree-1 Ray-Shooting spherical coverings across S3, S4, and S5",
       "headlineMetric": "86 exact S3–S5 coverings · 12,385 simplices",
@@ -589,7 +589,7 @@
       "repoUrl": "https://github.com/inSeas0n/high-d-spherical-coverings",
       "releaseUrl": "https://github.com/inSeas0n/high-d-spherical-coverings/releases/tag/v1.0.0",
       "homepageUrl": "https://jordanendres.com/records#spherical-coverings",
-      "versionDoi": "10.5281/zenodo.25108994",
+      "versionDoi": "10.5281/zenodo.25108993",
       "conceptDoi": "10.5281/zenodo.25108993",
       "preprint": {
         "slug": "high-d-spherical-coverings",
@@ -1181,7 +1181,7 @@
         "Z3_SMT",
         "EMPIRICAL_BENCH"
       ],
-      "version": "v2.2.0",
+      "version": "v2.4.0",
       "date": "2026-12-20",
       "tagline": "Zero-multiply K(4) lattice-native LLM runtime for Qwen3-14B & Qwen2.5-7B with speculative tools & native <think> CRANE",
       "headlineMetric": "14B: 231.6 Tools (4.30x) · 75% MATH-500 · 7B: 384.7 Tools · 32 Lean",
@@ -1193,7 +1193,7 @@
       "repoUrl": "https://github.com/inSeas0n/SphereLUT",
       "releaseUrl": "https://github.com/inSeas0n/SphereLUT/releases/tag/v2.2.0",
       "homepageUrl": "https://jordanendres.com/spherelut",
-      "versionDoi": "10.5281/zenodo.25451108",
+      "versionDoi": "10.5281/zenodo.25168960",
       "conceptDoi": "10.5281/zenodo.25168960",
       "preprint": {
         "slug": "spherelut",
@@ -1864,7 +1864,7 @@
         "MATHLIB4",
         "EMPIRICAL_SYNTHESIS"
       ],
-      "version": "v2.0.0",
+      "version": "v2.0.1",
       "date": "2026-12-10",
       "tagline": "Autonomous abstraction invention for Lean 4 / Mathlib4 unifying 34 subobject families",
       "headlineMetric": "423 Lean thms · 34 Mathlib4 families · +30 CG",
@@ -1876,7 +1876,7 @@
       "repoUrl": "https://github.com/inSeas0n/MathAbstract",
       "releaseUrl": "https://github.com/inSeas0n/MathAbstract/releases/tag/v2.0.0",
       "homepageUrl": "https://jordanendres.com/systems#math-abstract",
-      "versionDoi": "10.5281/zenodo.25062816",
+      "versionDoi": "10.5281/zenodo.25025981",
       "conceptDoi": "10.5281/zenodo.25025981",
       "preprint": {
         "slug": "mathabstract",
@@ -1942,7 +1942,7 @@
         "Z3_SMT",
         "EMPIRICAL_BENCH"
       ],
-      "version": "v1.2.0",
+      "version": "v1.3.0",
       "date": "2026-12-21",
       "tagline": "Zero-dep Go proof-carrying decremental egglog with Rank-MSF connectivity & 0-axiom Lean certs",
       "headlineMetric": "5,251x leaf speedup · 11 0-axiom Lean + Z3",
@@ -1953,7 +1953,7 @@
       "repoUrl": "https://github.com/inSeas0n/dred-egglog",
       "releaseUrl": "https://github.com/inSeas0n/dred-egglog/releases/tag/v1.2.0",
       "homepageUrl": "https://jordanendres.com/systems#dred-egglog",
-      "versionDoi": "10.5281/zenodo.25502075",
+      "versionDoi": "10.5281/zenodo.25168014",
       "conceptDoi": "10.5281/zenodo.25168014",
       "preprint": {
         "slug": "dred-egglog",

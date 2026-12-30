@@ -39,7 +39,7 @@ Browse all **111** repositories, DOIs, verification commands, and BibTeX in [doc
 
 | Flagship Repo | Verified Result |
 |---|---|
-| [grassmannian-records](https://github.com/inSeas0n/grassmannian-records) [v3.1.0](https://doi.org/10.5281/zenodo.25559176) | 124 MIT [22] + 10 P64 · 272 Lean proofs |
+| [grassmannian-records](https://github.com/inSeas0n/grassmannian-records) [v3.3.0](https://doi.org/10.5281/zenodo.24975413) | 124 MIT [22] + 10 P64 · 272 Lean proofs |
 | [spherical-codes-records](https://github.com/inSeas0n/spherical-codes-records) [v1.2.0](https://doi.org/10.5281/zenodo.25193555) | 105 KKT codes (17 dims) · 210 Lean proofs |
 | [lattice-covering-records](https://github.com/inSeas0n/lattice-covering-records) [v1.0.0](https://doi.org/10.5281/zenodo.25109001) | 8 open Θ/γ records · 168 Init + 47 Mathlib4 |
 | [lattice-quantizer-records](https://github.com/inSeas0n/lattice-quantizer-records) [v1.3.0](https://doi.org/10.5281/zenodo.25552938) | 17 quantizer SOTA (MC) + 0-MC NR16 & D7+ proofs |
@@ -53,7 +53,7 @@ Browse all **111** repositories, DOIs, verification commands, and BibTeX in [doc
 | Flagship Repo | Verified Result |
 |---|---|
 | [Cone-RaBitQ](https://github.com/inSeas0n/Cone-RaBitQ) [v3.0.0](https://doi.org/10.5281/zenodo.25184750) | 1,887 QPS GIST-1M · 8.49 Bv/s · 61 Lean |
-| [SphereLUT](https://github.com/inSeas0n/SphereLUT) [v2.2.0](https://doi.org/10.5281/zenodo.25451108) · [HF](https://huggingface.co/jdendres93/SphereLUT-Qwen3) | 14B: 231.6 Tools (4.30x) · 75% MATH-500 · 7B: 384.7 Tools · 32 Lean |
+| [SphereLUT](https://github.com/inSeas0n/SphereLUT) [v2.4.0](https://doi.org/10.5281/zenodo.25168960) · [HF](https://huggingface.co/jdendres93/SphereLUT-Qwen3) | 14B: 231.6 Tools (4.30x) · 75% MATH-500 · 7B: 384.7 Tools · 32 Lean |
 | [relu-cone-packing](https://github.com/inSeas0n/relu-cone-packing) [v1.0.0](https://doi.org/10.5281/zenodo.25262447) | 36 Lean 4.37 · 4.79x AVX-512 · 16x SAE stab |
 | [ez-lattice](https://github.com/inSeas0n/ez-lattice) [v2.0.0](https://doi.org/10.5281/zenodo.25325788) | 3,081 QPS · 8.00× sm_89 KV · 43 Lean 4.37 |
 | [grassmann-lora](https://github.com/inSeas0n/grassmann-lora) [v1.0.0](https://doi.org/10.5281/zenodo.25275842) | 112 Lean 4.37 (0 choice) · -68.7%..-87.1% LoRA interf · 2.000 bpd SafeKV (+36.1 dB) |
@@ -64,8 +64,8 @@ Browse all **111** repositories, DOIs, verification commands, and BibTeX in [doc
 
 | Flagship Repo | Verified Result |
 |---|---|
-| [MathAbstract](https://github.com/inSeas0n/MathAbstract) [v2.0.0](https://doi.org/10.5281/zenodo.25062816) | 423 Lean thms · 34 Mathlib4 families · +30 CG |
-| [dred-egglog](https://github.com/inSeas0n/dred-egglog) [v1.2.0](https://doi.org/10.5281/zenodo.25502075) | 5,251x leaf speedup · 11 0-axiom Lean + Z3 |
+| [MathAbstract](https://github.com/inSeas0n/MathAbstract) [v2.0.1](https://doi.org/10.5281/zenodo.25025981) | 423 Lean thms · 34 Mathlib4 families · +30 CG |
+| [dred-egglog](https://github.com/inSeas0n/dred-egglog) [v1.3.0](https://doi.org/10.5281/zenodo.25168014) | 5,251x leaf speedup · 11 0-axiom Lean + Z3 |
 | [kernelguard-frontier](https://github.com/inSeas0n/kernelguard-frontier) [v1.1.0](https://doi.org/10.5281/zenodo.25316898) | 32 Lean + 42 0-axiom certs · 32.8x DRed-HB · 0 FN |
 | [bpfcert-frontier](https://github.com/inSeas0n/bpfcert-frontier) [v1.1.0](https://doi.org/10.5281/zenodo.25316889) | 46 Lean · 8/8 CVEs cured · 30.43x AVX-512 |
 | [ckks-slot-compiler](https://github.com/inSeas0n/ckks-slot-compiler) [v1.1.0](https://doi.org/10.5281/zenodo.25316901) | 51 Lean 4.37 + 7 neg · DRed-CC v2 + HiGHS==CP-SAT · 21 sm_89 |
