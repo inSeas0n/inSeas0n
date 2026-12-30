@@ -53,7 +53,7 @@ Browse all **117** repositories, DOIs, verification commands, and BibTeX in [doc
 | Flagship Repo | Verified Result |
 |---|---|
 | [Cone-RaBitQ](https://github.com/inSeas0n/Cone-RaBitQ) [v3.1.0](https://doi.org/10.5281/zenodo.25787540) | 5.97x fewer reranks · 4.07 Bv/s sm_89 · 112 Lean |
-| [SphereLUT](https://github.com/inSeas0n/SphereLUT) [v2.5.0](https://doi.org/10.5281/zenodo.25168960) · [HF](https://huggingface.co/jdendres93/SphereLUT-Qwen3) | 14B 468.7 pp · 8x EZ-KV · 4x-ILP skip · 60 Lean |
+| [SphereLUT](https://github.com/inSeas0n/SphereLUT) [v2.5.0](https://doi.org/10.5281/zenodo.25789009) · [HF](https://huggingface.co/jdendres93/SphereLUT-Qwen3) | 14B 468.7 pp · 8x EZ-KV · 4x-ILP skip · 60 Lean |
 | [relu-cone-packing](https://github.com/inSeas0n/relu-cone-packing) [v1.0.0](https://doi.org/10.5281/zenodo.25262447) | 36 Lean 4.37 · 4.79x AVX-512 · 16x SAE stab |
 | [ez-lattice](https://github.com/inSeas0n/ez-lattice) [v2.3.0](https://doi.org/10.5281/zenodo.25270857) | 3,081 QPS · 2.41x T7 sm_89 KV · 61 Lean 4.37 |
 | [grassmann-lora](https://github.com/inSeas0n/grassmann-lora) [v1.0.0](https://doi.org/10.5281/zenodo.25275842) | 112 Lean 4.37 (0 choice) · -68.7%..-87.1% LoRA interf · 2.000 bpd SafeKV (+36.1 dB) |
@@ -64,8 +64,8 @@ Browse all **117** repositories, DOIs, verification commands, and BibTeX in [doc
 
 | Flagship Repo | Verified Result |
 |---|---|
-| [MathAbstract](https://github.com/inSeas0n/MathAbstract) [v2.0.1](https://doi.org/10.5281/zenodo.25025981) | 423 Lean thms · 34 Mathlib4 families · +30 CG |
-| [dred-egglog](https://github.com/inSeas0n/dred-egglog) [v1.4.0](https://doi.org/10.5281/zenodo.25168014) | 5,251x leaf speedup · 11 0-axiom Lean + Z3 |
+| [MathAbstract](https://github.com/inSeas0n/MathAbstract) [v2.0.0](https://doi.org/10.5281/zenodo.25062816) | 423 Lean thms · 34 Mathlib4 families · +30 CG |
+| [dred-egglog](https://github.com/inSeas0n/dred-egglog) [v1.4.0](https://doi.org/10.5281/zenodo.25785472) | 5,251x leaf speedup · 11 0-axiom Lean + Z3 |
 | [kernelguard-frontier](https://github.com/inSeas0n/kernelguard-frontier) [v1.1.0](https://doi.org/10.5281/zenodo.25316898) | 32 Lean + 42 0-axiom certs · 32.8x DRed-HB · 0 FN |
 | [bpfcert-frontier](https://github.com/inSeas0n/bpfcert-frontier) [v1.1.0](https://doi.org/10.5281/zenodo.25316889) | 46 Lean · 8/8 CVEs cured · 30.43x AVX-512 |
 | [ckks-slot-compiler](https://github.com/inSeas0n/ckks-slot-compiler) [v1.1.0](https://doi.org/10.5281/zenodo.25316901) | 51 Lean 4.37 + 7 neg · DRed-CC v2 + HiGHS==CP-SAT · 21 sm_89 |

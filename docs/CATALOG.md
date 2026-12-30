@@ -141,9 +141,9 @@ Eight machine-checked open world records for lattice covering thickness (Θ₁�
 
 </details>
 
-### [high-d-spherical-coverings](https://github.com/inSeas0n/high-d-spherical-coverings) (`v1.1.0` · `2026-12-27` · `coverings-quantizers`)
+### [high-d-spherical-coverings](https://github.com/inSeas0n/high-d-spherical-coverings) (`v1.0.0` · `2026-12-12` · `coverings-quantizers`)
 
-**Version DOI:** [`10.5281/zenodo.25108993`](https://doi.org/10.5281/zenodo.25108993) · **Concept DOI:** [`10.5281/zenodo.25108993`](https://doi.org/10.5281/zenodo.25108993) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/records#spherical-coverings](https://jordanendres.com/records#spherical-coverings) · **Preprint:** [7 pp PDF](https://jordanendres.com/papers/high-d-spherical-coverings.pdf)
+**Version DOI:** [`10.5281/zenodo.25108994`](https://doi.org/10.5281/zenodo.25108994) · **Concept DOI:** [`10.5281/zenodo.25108993`](https://doi.org/10.5281/zenodo.25108993) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/records#spherical-coverings](https://jordanendres.com/records#spherical-coverings) · **Preprint:** [7 pp PDF](https://jordanendres.com/papers/high-d-spherical-coverings.pdf)
 
 86 exact 0-drift Degree-1 Ray-Shooting certified higher-dimensional spherical coverings spanning 12,385 oriented simplices across S³ (39), S⁴ (28), and S⁵ (19), verified by a zero-dependency bare-stdlib Python 3 exact rational Bareiss/polar-polytope checker with 14 built-in negative tamper controls (including 2-sheet and 4-sheet branched covers).
 
@@ -153,7 +153,7 @@ Eight machine-checked open world records for lattice covering thickness (Θ₁�
 - **Related:** [`lattice-covering-records`](https://github.com/inSeas0n/lattice-covering-records), [`spherical-codes-records`](https://github.com/inSeas0n/spherical-codes-records), [`grassmannian-records`](https://github.com/inSeas0n/grassmannian-records)
 
 <details>
-<summary>BibTeX (high-d-spherical-coverings v1.1.0)</summary>
+<summary>BibTeX (high-d-spherical-coverings v1.0.0)</summary>
 
 ```bibtex
 @dataset{endres2026highdsphericalcoverings,
@@ -161,10 +161,10 @@ Eight machine-checked open world records for lattice covering thickness (Θ₁�
   title        = {Eighty-Six Exact-Verified Spherical Coverings of S^3, S^4, and S^5 with Degree-1 Ray-Shooting Rational Certificates},
   year         = {2026},
   month        = dec,
-  version      = {1.1.0},
+  version      = {1.0.0},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.25108993},
-  url          = {https://doi.org/10.5281/zenodo.25108993}
+  doi          = {10.5281/zenodo.25108994},
+  url          = {https://doi.org/10.5281/zenodo.25108994}
 }
 ```
 
@@ -468,7 +468,7 @@ Unified norm-2 Gaussian similarity S_d for exact-integer Nested Voronoi quantiza
 
 ### [SphereLUT](https://github.com/inSeas0n/SphereLUT) (`v2.5.0` · `2026-12-30` · `llm-runtime-inference` · Flagship)
 
-**Version DOI:** [`10.5281/zenodo.25168960`](https://doi.org/10.5281/zenodo.25168960) · **Concept DOI:** [`10.5281/zenodo.25168960`](https://doi.org/10.5281/zenodo.25168960) · **Licenses:** `MIT OR Apache-2.0` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/spherelut](https://jordanendres.com/spherelut) · **Preprint:** [10 pp PDF](https://jordanendres.com/papers/spherelut.pdf) · **HuggingFace:** [Checkpoints](https://huggingface.co/jdendres93/SphereLUT-Qwen3)
+**Version DOI:** [`10.5281/zenodo.25789009`](https://doi.org/10.5281/zenodo.25789009) · **Concept DOI:** [`10.5281/zenodo.25168960`](https://doi.org/10.5281/zenodo.25168960) · **Licenses:** `MIT OR Apache-2.0` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/spherelut](https://jordanendres.com/spherelut) · **Preprint:** [10 pp PDF](https://jordanendres.com/papers/spherelut.pdf) · **HuggingFace:** [Checkpoints](https://huggingface.co/jdendres93/SphereLUT-Qwen3)
 
 Dequantization-free lattice-native LLM architecture, LDLQ-anchored Sparse-Logit Group STE QAT, and standalone zero-Python, zero-dependency C++20 runtime (dynamic NVRTC sm_89 CUDA LUT decode + query-tiled BQ=16 0-bank-conflict EZ-Lattice FlashPrefill + 8.000x EZ-Lattice KV-cache fitting 128K Qwen3-14B in 8.07 GiB + certified Split-K 4x-ILP sparse-value --kv-skip-tau decode + certified KeyWi/ZipBack/LITHE AVX-512 PCLMUL/GQA KV reads + built-in Qwen3/Qwen2.5 BPE/ChatML/OpenAI HTTP server). v2.5.0 adds certified Split-K Sink+Recency-seeded 4x-ILP sparse-value sm_89 EZ-KV decode (0% dense penalty, 0/64 30K Qwen2.5-7B NIAH greedy mismatches at tau>=12.0, honest kills of M2-ZeroByte and M2-PageBall) atop v2.4.0's 2.05x–2.19x FlashPrefill (468.7 tok/s @32K, 0 B spills) and 73.7% certified AVX-512 KV skip (0/71,680 violations, 104x PCLMUL CRC32), backed by 60 audited pure-Init Lean 4.36.0 theorems (146 positive) + 21 failing negative controls (8-kernel Palomar C3/A verified).
 
@@ -488,8 +488,8 @@ Dequantization-free lattice-native LLM architecture, LDLQ-anchored Sparse-Logit 
   month        = dec,
   version      = {2.5.0},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.25168960},
-  url          = {https://doi.org/10.5281/zenodo.25168960}
+  doi          = {10.5281/zenodo.25789009},
+  url          = {https://doi.org/10.5281/zenodo.25789009}
 }
 ```
 
@@ -848,9 +848,9 @@ Witness-first neural-to-Lean-4 decompilation engine pairing FP64 differentiable 
 
 Pure-Init Lean 4.37.0 proof-carrying verifiers (GPU kernels, Linux eBPF, hybrid CBF shields, PQ zkML, IEEE-754 Taylor repair, qLDPC), Mathlib4 abstraction synthesis, decremental e-graphs, and local-first MCP tools.
 
-### [MathAbstract](https://github.com/inSeas0n/MathAbstract) (`v2.0.1` · `2026-12-27` · `math-crypto-numeric` · Flagship)
+### [MathAbstract](https://github.com/inSeas0n/MathAbstract) (`v2.0.0` · `2026-12-10` · `math-crypto-numeric` · Flagship)
 
-**Version DOI:** [`10.5281/zenodo.25025981`](https://doi.org/10.5281/zenodo.25025981) · **Concept DOI:** [`10.5281/zenodo.25025981`](https://doi.org/10.5281/zenodo.25025981) · **Licenses:** `Apache-2.0` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#math-abstract](https://jordanendres.com/systems#math-abstract) · **Preprint:** [7 pp PDF](https://jordanendres.com/papers/mathabstract.pdf)
+**Version DOI:** [`10.5281/zenodo.25062816`](https://doi.org/10.5281/zenodo.25062816) · **Concept DOI:** [`10.5281/zenodo.25025981`](https://doi.org/10.5281/zenodo.25025981) · **Licenses:** `Apache-2.0` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#math-abstract](https://jordanendres.com/systems#math-abstract) · **Preprint:** [7 pp PDF](https://jordanendres.com/papers/mathabstract.pdf)
 
 Track-1 Formal Concept Analysis over 13,242 live Mathlib4 v4.36.0 declarations producing an 11-module Mathlib4 PR-ready DirectedSupClosed stack (34 families across 9 domains, 30 new IsCompactlyGenerated instances, 323 theorems, +0 transitive imports, v4.37 master packager, -69 LOC in-place diff demo) plus 3 SetLikeNext modules (InfClosed + Moore Closure Theorem, zero-typeclass MapComap, GI-free Birkhoff-Frink, Universal Noetherian/ACC, 2x2 sharpness; 100 theorems, 0 Batteries #lint), paired with an honest Phase-1 HARD_KILL on Heyting.Hom.
 
@@ -860,7 +860,7 @@ Track-1 Formal Concept Analysis over 13,242 live Mathlib4 v4.36.0 declarations p
 - **Related:** [`dred-egglog`](https://github.com/inSeas0n/dred-egglog), [`Engram`](https://github.com/inSeas0n/Engram), [`lattice-covering-records`](https://github.com/inSeas0n/lattice-covering-records)
 
 <details>
-<summary>BibTeX (MathAbstract v2.0.1)</summary>
+<summary>BibTeX (MathAbstract v2.0.0)</summary>
 
 ```bibtex
 @software{endres2026mathabstract,
@@ -868,20 +868,20 @@ Track-1 Formal Concept Analysis over 13,242 live Mathlib4 v4.36.0 declarations p
   title        = {MathAbstract: Autonomous Dual-Track Mathematical Abstraction Invention Engine for Lean 4.36.0 and Mathlib4},
   year         = {2026},
   month        = dec,
-  version      = {2.0.1},
+  version      = {2.0.0},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.25025981},
-  url          = {https://doi.org/10.5281/zenodo.25025981}
+  doi          = {10.5281/zenodo.25062816},
+  url          = {https://doi.org/10.5281/zenodo.25062816}
 }
 ```
 
 </details>
 
-### [dred-egglog](https://github.com/inSeas0n/dred-egglog) (`v1.4.0` · `2026-12-29` · `egraphs-data-prob-tools` · Flagship)
+### [dred-egglog](https://github.com/inSeas0n/dred-egglog) (`v1.4.0` · `2026-12-30` · `egraphs-data-prob-tools` · Flagship)
 
-**Version DOI:** [`10.5281/zenodo.25168014`](https://doi.org/10.5281/zenodo.25168014) · **Concept DOI:** [`10.5281/zenodo.25168014`](https://doi.org/10.5281/zenodo.25168014) · **Licenses:** `MIT` / `CC-BY-4.0` · **Showcase:** [/systems#dred-egglog](https://jordanendres.com/systems#dred-egglog) · **Preprint:** [6 pp PDF](https://jordanendres.com/papers/dred-egglog.pdf)
+**Version DOI:** [`10.5281/zenodo.25785472`](https://doi.org/10.5281/zenodo.25785472) · **Concept DOI:** [`10.5281/zenodo.25168014`](https://doi.org/10.5281/zenodo.25168014) · **Licenses:** `MIT` / `CC-BY-4.0` · **Showcase:** [/systems#dred-egglog](https://jordanendres.com/systems#dred-egglog) · **Preprint:** [6 pp PDF](https://jordanendres.com/papers/dred-egglog.pdf)
 
-Zero-dependency Go implementation and dual-CLI suite (cmd/dred-proof-cli, cmd/dred-tms) for Proof-Carrying Decremental Egglog (DRed-CC v2), uniting two-tier Rank-MSF connectivity, incremental proof-carrying cost extraction (DRed-Extract, 57.3× speedup), 2-pass stratified truth maintenance (DRed-TMS), zero-ghost ProofDAG emission, and PureInit437 Lean 4.37.0 certificate emission. v1.3.0 adds the 0-axiom Lean 4.37.0 + pure-Go Eclear B-hypergraph removable-cycle extractor (arXiv:2612.04180) with Diffo C3/A parity atop 5/5 Palomar kernels and 15/15 Z3 checks.
+Zero-dependency Go implementation and dual-CLI suite (cmd/dred-proof-cli, cmd/dred-tms) for Proof-Carrying Decremental Egglog (DRed-CC v2), uniting two-tier Rank-MSF connectivity, incremental proof-carrying cost extraction (DRed-Extract, 57.3× speedup), 2-pass stratified truth maintenance (DRed-TMS), zero-ghost ProofDAG emission, and PureInit437 Lean 4.37.0 certificate emission. v1.4.0 seals the 0-axiom Lean 4.37.0 + pure-Go Eclear B-hypergraph removable-cycle extractor (arXiv:2612.04180) with Diffo C3/A parity atop 5/5 Palomar kernels and 15/15 Z3 checks.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, Z3_SMT, EMPIRICAL_BENCH`
 - **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `49` axiom-pinned theorems (`49` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/dred-egglog/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/dred-egglog/blob/main/comparator.json)
@@ -899,8 +899,8 @@ Zero-dependency Go implementation and dual-CLI suite (cmd/dred-proof-cli, cmd/dr
   month        = dec,
   version      = {1.4.0},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.25168014},
-  url          = {https://doi.org/10.5281/zenodo.25168014}
+  doi          = {10.5281/zenodo.25785472},
+  url          = {https://doi.org/10.5281/zenodo.25785472}
 }
 ```
 
@@ -1949,11 +1949,11 @@ Go-native Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound, axioms <= {pr
 
 </details>
 
-### [CounterexampleEngine](https://github.com/inSeas0n/CounterexampleEngine) (`v1.0.0` · `2026-12-21` · `egraphs-data-prob-tools`)
+### [CounterexampleEngine](https://github.com/inSeas0n/CounterexampleEngine) (`v2.0.0` · `2026-12-30` · `egraphs-data-prob-tools`)
 
-**Version DOI:** [`10.5281/zenodo.25492833`](https://doi.org/10.5281/zenodo.25492833) · **Concept DOI:** [`10.5281/zenodo.25492832`](https://doi.org/10.5281/zenodo.25492832) · **Licenses:** `MIT` · **Showcase:** [/systems#counterexample-engine](https://jordanendres.com/systems#counterexample-engine)
+**Version DOI:** [`10.5281/zenodo.25492832`](https://doi.org/10.5281/zenodo.25492832) · **Concept DOI:** [`10.5281/zenodo.25492832`](https://doi.org/10.5281/zenodo.25492832) · **Licenses:** `MIT` · **Showcase:** [/systems#counterexample-engine](https://jordanendres.com/systems#counterexample-engine)
 
-Silicon-accelerated counterexample discovery and Pure-Init Lean 4.37.0 disproof certification engine pairing Ada sm_89 NVRTC Tier-0 search (8/10 certified, 5/5 decoys quarantined, 0 phantoms) and AVX-512 bit-exact parity with 80 public Lean 4.37.0 theorems (50 SpectralCertLib + 15 zero-Choice E8MotifBridge + 15 zero-Choice SnapGateSoundness), 20 Palomar Challenge.lean pins across 5/5 independent kernels, 10 failing negative controls, 20 Lean-to-Python/Flint/Z3 golden vectors, and 188 CPU + 13 GPU tests.
+Silicon-accelerated counterexample discovery and Pure-Init Lean 4.37.0 disproof certification engine. v2.0.0 seals three machine-certified Grothendieck constant world records (QIT-04: K_G(3) >= 1.437226923371 / v_W^(3) <= 0.695784350, K_G(4) >= 1.486089529687, and K_G(6..9) >= 1.501075710016 > 3/2 / v_W^(6) <= 0.666188916 < 2/3) via dual int16/int32 AVX-512 + 140/55-digit Decimal witnesses and 194 core (201 total) Pure-Init Lean 4.37.0 theorems with 37 Palomar 5/5 Challenge pins, 14 failing negative controls, and 20 golden vectors, atop v1.0.0 Ada sm_89 NVRTC Tier-0 falsification (0 phantoms).
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER`
 - **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `37` axiom-pinned theorems (`25` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/CounterexampleEngine/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/CounterexampleEngine/blob/main/comparator.json)
@@ -1961,7 +1961,7 @@ Silicon-accelerated counterexample discovery and Pure-Init Lean 4.37.0 disproof 
 - **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`dred-egglog`](https://github.com/inSeas0n/dred-egglog)
 
 <details>
-<summary>BibTeX (CounterexampleEngine v1.0.0)</summary>
+<summary>BibTeX (CounterexampleEngine v2.0.0)</summary>
 
 ```bibtex
 @software{endres2026counterexampleengine,
@@ -1969,10 +1969,10 @@ Silicon-accelerated counterexample discovery and Pure-Init Lean 4.37.0 disproof 
   title        = {CounterexampleEngine: Silicon-Accelerated Counterexample Discovery and Pure-Init Lean 4.37.0 Disproof Certification},
   year         = {2026},
   month        = dec,
-  version      = {1.0.0},
+  version      = {2.0.0},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.25492833},
-  url          = {https://doi.org/10.5281/zenodo.25492833}
+  doi          = {10.5281/zenodo.25492832},
+  url          = {https://doi.org/10.5281/zenodo.25492832}
 }
 ```
 
