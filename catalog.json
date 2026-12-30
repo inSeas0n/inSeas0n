@@ -1181,17 +1181,17 @@
         "Z3_SMT",
         "EMPIRICAL_BENCH"
       ],
-      "version": "v2.4.0",
-      "date": "2026-12-20",
-      "tagline": "Zero-multiply K(4) lattice-native LLM runtime for Qwen3-14B & Qwen2.5-7B with speculative tools & native <think> CRANE",
-      "headlineMetric": "14B: 231.6 Tools (4.30x) · 75% MATH-500 · 7B: 384.7 Tools · 32 Lean",
+      "version": "v2.5.0",
+      "date": "2026-12-30",
+      "tagline": "Zero-multiply K(4) lattice-native LLM runtime for Qwen3-14B & Qwen2.5-7B with 8x EZ-KV FlashPrefill, --kv-skip-tau 4x-ILP & KeyWi/ZipBack/LITHE",
+      "headlineMetric": "14B: 468.7 pp @32K · 8× EZ-KV + --kv-skip-tau · 60 Lean",
       "licenses": [
         "MIT OR Apache-2.0",
         "CC0-1.0",
         "CC-BY-4.0"
       ],
       "repoUrl": "https://github.com/inSeas0n/SphereLUT",
-      "releaseUrl": "https://github.com/inSeas0n/SphereLUT/releases/tag/v2.2.0",
+      "releaseUrl": "https://github.com/inSeas0n/SphereLUT/releases/tag/v2.5.0",
       "homepageUrl": "https://jordanendres.com/spherelut",
       "versionDoi": "10.5281/zenodo.25168960",
       "conceptDoi": "10.5281/zenodo.25168960",
@@ -1339,7 +1339,7 @@
     {
       "repo": "ez-lattice",
       "registryId": "ez-lattice",
-      "title": "EZ-Lattice v2.0.0: Anisotropic Spectral Decomposition, Metadata-Exact Mixed-Lattice Bin-Packing & Native sm_89 Paged KV Compression",
+      "title": "EZ-Lattice v2.3.0: Anisotropic Spectral Decomposition, Certified Sparse-Page sm_89 KV Decode (T7), MaxSim+LITHE+KeyWi & 4-Language .ezkv v1",
       "pillar": "silicon",
       "subtrack": "simd-cuda-search",
       "flagship": true,
@@ -1349,19 +1349,19 @@
         "Z3_SMT",
         "EMPIRICAL_BENCH"
       ],
-      "version": "v2.0.0",
-      "date": "2026-12-17",
-      "tagline": "Anisotropic SVD + metadata-exact mixed-lattice quantization & native zero-spill sm_89 paged KV compression",
-      "headlineMetric": "3,081 QPS · 8.00× sm_89 KV · 43 Lean 4.37",
+      "version": "v2.3.0",
+      "date": "2026-12-30",
+      "tagline": "Anisotropic SVD + mixed-lattice quantization, certified Split-K sparse-page sm_89 KV (T7, 2.41x), MaxSim+LITHE C-API & 4-language .ezkv v1",
+      "headlineMetric": "Sparse sm_89 KV 2.41× · MaxSim 98.9% · 3,081 QPS · 61 Lean",
       "licenses": [
         "MIT",
         "CC0-1.0",
         "CC-BY-4.0"
       ],
       "repoUrl": "https://github.com/inSeas0n/ez-lattice",
-      "releaseUrl": "https://github.com/inSeas0n/ez-lattice/releases/tag/v2.0.0",
+      "releaseUrl": "https://github.com/inSeas0n/ez-lattice/releases/tag/v2.3.0",
       "homepageUrl": "https://jordanendres.com/ez-lattice",
-      "versionDoi": "10.5281/zenodo.25325788",
+      "versionDoi": "10.5281/zenodo.25270857",
       "conceptDoi": "10.5281/zenodo.25270857",
       "preprint": {
         "slug": "ez-lattice",
@@ -1942,8 +1942,8 @@
         "Z3_SMT",
         "EMPIRICAL_BENCH"
       ],
-      "version": "v1.3.0",
-      "date": "2026-12-21",
+      "version": "v1.4.0",
+      "date": "2026-12-29",
       "tagline": "Zero-dep Go proof-carrying decremental egglog with Rank-MSF connectivity & 0-axiom Lean certs",
       "headlineMetric": "5,251x leaf speedup · 11 0-axiom Lean + Z3",
       "licenses": [
@@ -1951,7 +1951,7 @@
         "CC-BY-4.0"
       ],
       "repoUrl": "https://github.com/inSeas0n/dred-egglog",
-      "releaseUrl": "https://github.com/inSeas0n/dred-egglog/releases/tag/v1.2.0",
+      "releaseUrl": "https://github.com/inSeas0n/dred-egglog/releases/tag/v1.4.0",
       "homepageUrl": "https://jordanendres.com/systems#dred-egglog",
       "versionDoi": "10.5281/zenodo.25168014",
       "conceptDoi": "10.5281/zenodo.25168014",
@@ -3937,7 +3937,7 @@
     {
       "repo": "constellation-core",
       "registryId": "constellation-core",
-      "title": "ConstellationCore: Pure-Init Lean 4.37.0 14-Pillar Shared Proof Canon, FinSum, ByteSec, AbstractEqSat, MemLayout, Consensus, WireJson, PairwiseWitness, BugCert, RatInterval, Offline Amalgamation & Binder-Modulo Proof Hypergraph",
+      "title": "ConstellationCore: Pure-Init Lean 4.37.0 55-Pillar Single-Canon Convergence Shared Proof Canon (RatQ..CertifiedSparseKvSkip), Offline Amalgamation & Binder-Modulo Proof Hypergraph",
       "pillar": "formal",
       "subtrack": "egraphs-data-prob-tools",
       "flagship": true,
@@ -3948,17 +3948,17 @@
         "EXACT_INTEGER",
         "EMPIRICAL_BENCH"
       ],
-      "version": "v2.0.0",
-      "date": "2026-12-26",
-      "tagline": "14-pillar Pure-Init Lean 4.37 shared proof canon (RatQ ring-hom/isqrtNat, FinSum, RatInterval & BugCert, 438 thms, 0 Choice) & 96-repo hypergraph",
-      "headlineMetric": "438 Canon Lean (14 Pillars, 0 Choice, 5/5) · 546 Palomar · 0 Taint",
+      "version": "v4.3.0",
+      "date": "2026-12-30",
+      "tagline": "55-pillar Pure-Init Lean 4.37 Single-Canon shared proof library (RatQ..CertifiedSparseKvSkip, 1,924 thms, 0 Choice, 469 Diffo C3/A) & hypergraph",
+      "headlineMetric": "1,924 Canon Lean (55 Pillars, 0 Choice, 8/8) · 489 Pins",
       "licenses": [
         "MIT"
       ],
       "repoUrl": "https://github.com/inSeas0n/constellation-core",
-      "releaseUrl": "https://github.com/inSeas0n/constellation-core/releases/tag/v2.0.0",
+      "releaseUrl": "https://github.com/inSeas0n/constellation-core/releases/tag/v4.3.0",
       "homepageUrl": "https://jordanendres.com/systems#constellation-core",
-      "versionDoi": "10.5281/zenodo.25647524",
+      "versionDoi": "10.5281/zenodo.25448872",
       "conceptDoi": "10.5281/zenodo.25448872",
       "preprint": null,
       "hfUrl": null,

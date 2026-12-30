@@ -461,19 +461,19 @@ Unified norm-2 Gaussian similarity S_d for exact-integer Nested Voronoi quantiza
 
 </details>
 
-### [SphereLUT](https://github.com/inSeas0n/SphereLUT) (`v2.4.0` · `2026-12-20` · `llm-runtime-inference` · Flagship)
+### [SphereLUT](https://github.com/inSeas0n/SphereLUT) (`v2.5.0` · `2026-12-30` · `llm-runtime-inference` · Flagship)
 
 **Version DOI:** [`10.5281/zenodo.25168960`](https://doi.org/10.5281/zenodo.25168960) · **Concept DOI:** [`10.5281/zenodo.25168960`](https://doi.org/10.5281/zenodo.25168960) · **Licenses:** `MIT OR Apache-2.0` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/spherelut](https://jordanendres.com/spherelut) · **Preprint:** [10 pp PDF](https://jordanendres.com/papers/spherelut.pdf) · **HuggingFace:** [Checkpoints](https://huggingface.co/jdendres93/SphereLUT-Qwen3)
 
-Dequantization-free lattice-native LLM architecture, LDLQ-anchored Sparse-Logit Group STE QAT, and standalone zero-Python, zero-dependency C++20 runtime (dynamic NVRTC sm_89 CUDA LUT decode + fused WMMA prefill + 16-split kvhist20 FlashDecoding + Zen 5 AVX-512 + built-in Qwen3/Qwen2.5 BPE/ChatML/OpenAI HTTP server + x86 SHA-NI). Extending v2.0.0 base SpecGrammarLUT (260.83 tok/s JSON) and v2.1.0 Qwen2.5-7B-Instruct (384.71 tok/s tool-calling, 28.78x TTFT, 93.75% exact tools), v2.2.0 adds full Qwen3 Dense support (fused per-head QK-RMSNorm + RoPE, decoupled q_dim != H, tied embeddings, native <think>/</think> CRANE Jump-Forward, OpenAI reasoning_content), anchored by Qwen3-14B 5x K(4) (2.5625 bpd body, 5.39 GiB GPU weights, 6.26 GiB standalone / 7.30 GiB paired active VRAM at 4K FP16-KV, 6.84 GiB disk) + Qwen3-0.6B 8x K(4) PTQ draft (0.81 GiB, mips10, K=2): 231.60 tok/s 14B tool-calling (alpha=100%, 2.68x–4.30x llama.cpp), 149.89 tok/s JSON+CRANE, 123.48 tok/s free ChatML (0/96 mismatches), 28.95x 4-turn --prefix-cache TTFT reduction, 100% tool schema / 93.75% exact tools (beating BF16 92.19%), 91.21% GSM8K (+1.36 pp vs IQ2_XS), 81.89% IFEval, 78.12% CRANE-64, 75.00% MATH-500 under deterministic max_think_tokens=3072 Jump-Forward (96.72% non-truncated, +13.00 pp vs BF16 on paired N=100, p=0.00235), MicroOre v2 Z3 --serve, and 32 audited pure Init/Std Lean 4.36.0 theorems (68 positive) + 7 failing negative controls (5-kernel Palomar verified).
+Dequantization-free lattice-native LLM architecture, LDLQ-anchored Sparse-Logit Group STE QAT, and standalone zero-Python, zero-dependency C++20 runtime (dynamic NVRTC sm_89 CUDA LUT decode + query-tiled BQ=16 EZ-Lattice FlashPrefill + 8.000x EZ-Lattice KV-cache fitting 128K Qwen3-14B in 8.07 GiB + certified Split-K 4x-ILP sparse-value --kv-skip-tau decode + KeyWi/ZipBack/LITHE AVX-512 PCLMUL/GQA KV reads + built-in Qwen3/Qwen2.5 BPE/ChatML/OpenAI HTTP server). v2.5.0 ships certified Split-K Sink+Recency-seeded 4x-ILP sparse-value sm_89 EZ-KV decode (0% dense penalty, 0/64 30K Qwen2.5-7B NIAH greedy mismatches at tau>=12.0, honest kills of M2-ZeroByte and M2-PageBall) atop v2.4.0's 2.05x–2.19x FlashPrefill (468.7 tok/s @32K) and 73.7% certified AVX-512 KV skip (0/71,680 violations, 104x CRC32), backed by 60 audited pure-Init Lean 4.36.0 theorems (146 positive) + 21 failing negative controls (8-kernel Palomar C3/A verified).
 
 - **Epistemic Tiers:** `LEAN_KERNEL, Z3_SMT, EMPIRICAL_BENCH`
-- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `32` axiom-pinned theorems (`14` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/SphereLUT/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/SphereLUT/blob/main/comparator.json)
+- **Palomar Audit:** `8/8` kernels (`Init`, `formalization.yaml` `v0.4`) · `60` axiom-pinned theorems (`6` zero-axiom) · [Challenge.lean](https://github.com/inSeas0n/SphereLUT/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/SphereLUT/blob/main/comparator.json)
 - **Primary Verification:** `cmake -S . -B build -DCMAKE_BUILD_TYPE=Release && cmake --build build --config Release -j && pytest tests/ -q`
 - **Related:** [`lattice-simd`](https://github.com/inSeas0n/lattice-simd), [`Cone-RaBitQ`](https://github.com/inSeas0n/Cone-RaBitQ), [`relu-cone-packing`](https://github.com/inSeas0n/relu-cone-packing)
 
 <details>
-<summary>BibTeX (SphereLUT v2.4.0)</summary>
+<summary>BibTeX (SphereLUT v2.5.0)</summary>
 
 ```bibtex
 @software{endres2026spherelut,
@@ -481,7 +481,7 @@ Dequantization-free lattice-native LLM architecture, LDLQ-anchored Sparse-Logit 
   title        = {SphereLUT and SpecGrammarLUT: Zero-Mul K(4) Lattice-Native LLM Runtime for Qwen3 & Qwen2.5, Speculative Tool-Calling, Native Thinking CRANE, and Lean 4.36.0 Proofs},
   year         = {2026},
   month        = dec,
-  version      = {2.4.0},
+  version      = {2.5.0},
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.25168960},
   url          = {https://doi.org/10.5281/zenodo.25168960}
@@ -519,30 +519,30 @@ Closes the gap between symmetric Welch/Gerzon line packing and asymmetric one-si
 
 </details>
 
-### [ez-lattice](https://github.com/inSeas0n/ez-lattice) (`v2.0.0` · `2026-12-17` · `simd-cuda-search` · Flagship)
+### [ez-lattice](https://github.com/inSeas0n/ez-lattice) (`v2.3.0` · `2026-12-30` · `simd-cuda-search` · Flagship)
 
-**Version DOI:** [`10.5281/zenodo.25325788`](https://doi.org/10.5281/zenodo.25325788) · **Concept DOI:** [`10.5281/zenodo.25270857`](https://doi.org/10.5281/zenodo.25270857) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/ez-lattice](https://jordanendres.com/ez-lattice) · **Preprint:** [15 pp PDF](https://jordanendres.com/papers/ez-lattice.pdf)
+**Version DOI:** [`10.5281/zenodo.25270857`](https://doi.org/10.5281/zenodo.25270857) · **Concept DOI:** [`10.5281/zenodo.25270857`](https://doi.org/10.5281/zenodo.25270857) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/ez-lattice](https://jordanendres.com/ez-lattice) · **Preprint:** [15 pp PDF](https://jordanendres.com/papers/ez-lattice.pdf)
 
-Preserves spectral anisotropy in neural embeddings and LLM KV caches with 0 B learned codebook RAM and zero model weight mutation: (1) 43 pure Init-only Lean 4.37.0 theorems + 16/16 failing negative controls (rc=1) and Z3 QF_NRA/SymPy certificates; (2) Ledoit-Wolf SVD + metadata-exact Extended-Zador (EZ) mixed-lattice DP (E₈/BW₁₆/NR₁₆/𝒢₂₄/Λ₂₄) with zero-padding band equalizers (+4.84 to +32.97 dB SQNR on blind holdouts, <=0.0047 dB drift on N(0,I)); (3) bare-metal C++20 AVX-512+GFNI+VBMI Split-Slab scanner, SiftMax, and CapCover (0/100,003 cross-ISA mismatches; 3,081.5 QPS GIST-1M 2.95×, 99.93% S1 prune, 40× OpenAI SW FPR cut) + 16 zero-spill zero-#include CUDA sm_89 NVRTC kernels with pre-bound zero-copy host launchers (1.46×–4.00× Cold-L2 vs BF16 SDPA, 6/6 live eager wins 1.01×–1.19×, 509–837 tok/s where BF16 OOMs, <=4.77e-7 E2E parity); (4) v2.0.0 Honest-Kill Value ablation pairing exact R_m·μ_k-separated whole-pair RoPE Keys with on-chip FWHT + bijective NV-E8 + UE5M3 Values (64.0 B = 8.000× on Qwen2.5-7B-Instruct: 7.067 WT2-8K, 61.7% GSM8K-128, 86.5% ARC-200, 100% 32K NIAH/VT; 34.0 B = 7.53× on SmolLM2-1.7B: beats both centered baselines 5/5 s0 PPLs, 0/256 T3b violations).
+Preserves spectral anisotropy in neural embeddings and LLM KV caches with 0 B learned codebook RAM and zero model weight mutation: (1) 61 audited pure Init-only Lean 4.37.0 theorems (46 in Challenge.lean, 121 positive) + 24/24 failing negative controls (rc=1, 8-kernel Palomar C3/A verified) and Z3 QF_NRA/SymPy certificates; (2) Ledoit-Wolf SVD + metadata-exact Extended-Zador (EZ) mixed-lattice DP (E₈/BW₁₆/NR₁₆/𝒢₂₄/Λ₂₄, +4.84 to +32.97 dB SQNR on blind holdouts, <=0.0047 dB drift on N(0,I)); (3) certified MaxSim+LITHE+KeyWi 8-query AVX-512 C-API (98.94% skip, 0.0 float64 diff, 2.76×–4.63×) + Split-Slab ANNS (3,081.5 QPS GIST-1M 2.95×, 99.93% S1 prune); (4) 4-language .ezkv v1 standard + 16 zero-spill sm_89 kernels + v2.3.0 certified Split-K 4×-ILP sparse-value KV decode (1.83×–2.41× Cold-L2 on Qwen-7B B=32 S=32K, 0.0% dense fallback penalty, real-weight Qwen2.5-7B-Instruct .ezkv audit across 224 heads with worst_cos=1.000000 at tau=14.0 & 0.999981 at tau=12.0, plus live T7a negative control and honest kills of M2-ZeroByte/M2-PageBall).
 
 - **Epistemic Tiers:** `LEAN_KERNEL, Z3_SMT, EMPIRICAL_BENCH`
-- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `28` axiom-pinned theorems (`5` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/ez-lattice/blob/main/proofs/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/ez-lattice/blob/main/comparator.json)
+- **Palomar Audit:** `8/8` kernels (`Init`, `formalization.yaml` `v0.4`) · `46` axiom-pinned theorems (`3` zero-axiom) · [Challenge.lean](https://github.com/inSeas0n/ez-lattice/blob/main/proofs/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/ez-lattice/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python scripts/verify_all.py --check-clean-git`
 - **Related:** [`Cone-RaBitQ`](https://github.com/inSeas0n/Cone-RaBitQ), [`lattice-simd`](https://github.com/inSeas0n/lattice-simd), [`SphereLUT`](https://github.com/inSeas0n/SphereLUT)
 
 <details>
-<summary>BibTeX (ez-lattice v2.0.0)</summary>
+<summary>BibTeX (ez-lattice v2.3.0)</summary>
 
 ```bibtex
 @software{endres2026ezlattice,
   author       = {Jordan D. Endres},
-  title        = {EZ-Lattice v2.0.0: Anisotropic Spectral Decomposition, Metadata-Exact Mixed-Lattice Bin-Packing & Native sm_89 Paged KV Compression},
+  title        = {EZ-Lattice v2.3.0: Anisotropic Spectral Decomposition, Certified Sparse-Page sm_89 KV Decode (T7), MaxSim+LITHE+KeyWi & 4-Language .ezkv v1},
   year         = {2026},
   month        = dec,
-  version      = {2.0.0},
+  version      = {2.3.0},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.25325788},
-  url          = {https://doi.org/10.5281/zenodo.25325788}
+  doi          = {10.5281/zenodo.25270857},
+  url          = {https://doi.org/10.5281/zenodo.25270857}
 }
 ```
 
@@ -865,7 +865,7 @@ Track-1 Formal Concept Analysis over 13,242 live Mathlib4 v4.36.0 declarations p
 
 </details>
 
-### [dred-egglog](https://github.com/inSeas0n/dred-egglog) (`v1.3.0` · `2026-12-21` · `egraphs-data-prob-tools` · Flagship)
+### [dred-egglog](https://github.com/inSeas0n/dred-egglog) (`v1.4.0` · `2026-12-29` · `egraphs-data-prob-tools` · Flagship)
 
 **Version DOI:** [`10.5281/zenodo.25168014`](https://doi.org/10.5281/zenodo.25168014) · **Concept DOI:** [`10.5281/zenodo.25168014`](https://doi.org/10.5281/zenodo.25168014) · **Licenses:** `MIT` / `CC-BY-4.0` · **Showcase:** [/systems#dred-egglog](https://jordanendres.com/systems#dred-egglog) · **Preprint:** [6 pp PDF](https://jordanendres.com/papers/dred-egglog.pdf)
 
@@ -877,7 +877,7 @@ Zero-dependency Go implementation and dual-CLI suite (cmd/dred-proof-cli, cmd/dr
 - **Related:** [`MathAbstract`](https://github.com/inSeas0n/MathAbstract), [`kernelguard-frontier`](https://github.com/inSeas0n/kernelguard-frontier), [`bpfcert-frontier`](https://github.com/inSeas0n/bpfcert-frontier)
 
 <details>
-<summary>BibTeX (dred-egglog v1.3.0)</summary>
+<summary>BibTeX (dred-egglog v1.4.0)</summary>
 
 ```bibtex
 @software{endres2026dredegglog,
@@ -885,7 +885,7 @@ Zero-dependency Go implementation and dual-CLI suite (cmd/dred-proof-cli, cmd/dr
   title        = {Proof-Carrying Decremental Egglog (DRed-CC v2): Well-Founded Rank-MSF Connectivity, Zero-Ghost Proof Extraction, and Pure Init-Only Lean 4 Certificate Emission},
   year         = {2026},
   month        = dec,
-  version      = {1.3.0},
+  version      = {1.4.0},
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.25168014},
   url          = {https://doi.org/10.5281/zenodo.25168014}
@@ -1569,30 +1569,30 @@ Real-code Pure-Init Lean 4.37.0 formal verification and BugInjection non-vacuity
 
 </details>
 
-### [constellation-core](https://github.com/inSeas0n/constellation-core) (`v2.0.0` · `2026-12-26` · `egraphs-data-prob-tools` · Flagship)
+### [constellation-core](https://github.com/inSeas0n/constellation-core) (`v4.3.0` · `2026-12-30` · `egraphs-data-prob-tools` · Flagship)
 
-**Version DOI:** [`10.5281/zenodo.25647524`](https://doi.org/10.5281/zenodo.25647524) · **Concept DOI:** [`10.5281/zenodo.25448872`](https://doi.org/10.5281/zenodo.25448872) · **Licenses:** `MIT` · **Showcase:** [/systems#constellation-core](https://jordanendres.com/systems#constellation-core)
+**Version DOI:** [`10.5281/zenodo.25448872`](https://doi.org/10.5281/zenodo.25448872) · **Concept DOI:** [`10.5281/zenodo.25448872`](https://doi.org/10.5281/zenodo.25448872) · **Licenses:** `MIT` · **Showcase:** [/systems#constellation-core](https://jordanendres.com/systems#constellation-core)
 
-14-pillar Pure-Init Lean 4.37.0 shared proof canon unifying RatQ (ring-hom/equiv/mul_pos/sq_nonneg/isqrtNat/SublinearGrowth & mkNorm), LinAlg, FinSum (23 thms), CertComb, Protocol, CryptoPrim (incl. padSha256), ByteSec, AbstractEqSat, MemLayout, Consensus (30/30 zero-axiom Raft/MVCC/Lease/RBAC), WireJson (incl. Golden & sha256Hex NIST bridge), PairwiseWitness (incl. ShiftedProj/mkVec & E8 bridges), BugCert (38/38 zero-axiom), and RatInterval across 438 audited public theorems with strictly zero Classical.choice and zero Mathlib (108 Challenge.lean pins + 438 standalone theorems = 546 checks passing 5/5 Palomar kernels). Ships deterministic zero-network 14-module amalgamation (318,445 B, 88.16% ReplayBench LOC cut across 15 tasks), 87 golden parity vectors, 33/33 failing Lean negative controls, and a 96-repo binder-modulo proof hypergraph (197,225 declarations, 1,081 equivalence classes, 763 canon maps, 0 taint leaks).
+55-pillar Pure-Init Lean 4.37.0 Single-Canon Convergence shared proof library unifying RatQ..ProofChainRSI (28 core pillars), Wave87Canon..GrandUnification (18 Wave 87–91 pillars), and Pillars 47–55 (incl. Pillar 55 CertifiedSparseKvSkip) across 1,924 audited public theorems (1,140 zero-axiom, 784 [propext], strictly zero Classical.choice, zero Quot.sound, zero Mathlib, zero sorryAx) with 489 Challenge.lean flagship pins passing 8/8 Palomar verification. Ships deterministic 55-module amalgamation (2,010,438 B, 87.99% ReplayBench LOC cut across 18 tasks), 469 C3/A Diffo golden parity vectors (r = 1.0), 158/158 failing kernel negative controls, and a binder-modulo proof hypergraph (0 taint leaks).
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_RATIONAL, EXACT_INTEGER, EMPIRICAL_BENCH`
-- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `108` axiom-pinned theorems (`108` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/constellation-core/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/constellation-core/blob/main/comparator.json)
+- **Palomar Audit:** `8/8` kernels (`Init`, `formalization.yaml` `v0.4`) · `489` axiom-pinned theorems (`489` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/constellation-core/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/constellation-core/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run python -m pytest tests/test_constellation_core.py -v`
 - **Related:** [`proofindexcert-frontier`](https://github.com/inSeas0n/proofindexcert-frontier), [`libcrux-codecert`](https://github.com/inSeas0n/libcrux-codecert), [`wasmtime-codecert`](https://github.com/inSeas0n/wasmtime-codecert), [`MathAbstract`](https://github.com/inSeas0n/MathAbstract)
 
 <details>
-<summary>BibTeX (constellation-core v2.0.0)</summary>
+<summary>BibTeX (constellation-core v4.3.0)</summary>
 
 ```bibtex
 @software{endres2026constellationcore,
   author       = {Jordan D. Endres},
-  title        = {ConstellationCore: Pure-Init Lean 4.37.0 14-Pillar Shared Proof Canon, FinSum, ByteSec, AbstractEqSat, MemLayout, Consensus, WireJson, PairwiseWitness, BugCert, RatInterval, Offline Amalgamation \& Binder-Modulo Proof Hypergraph},
+  title        = {ConstellationCore: Pure-Init Lean 4.37.0 55-Pillar Single-Canon Convergence Shared Proof Canon (RatQ..CertifiedSparseKvSkip), Offline Amalgamation & Binder-Modulo Proof Hypergraph},
   year         = {2026},
   month        = dec,
-  version      = {2.0.0},
+  version      = {4.3.0},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.25647524},
-  url          = {https://doi.org/10.5281/zenodo.25647524}
+  doi          = {10.5281/zenodo.25448872},
+  url          = {https://doi.org/10.5281/zenodo.25448872}
 }
 ```
 
