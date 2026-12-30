@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Stdlib-only hygiene and 111-repo SSOT invariants test suite for @inSeas0n."""
+"""Stdlib-only hygiene and 117-repo SSOT invariants test suite for @inSeas0n."""
 
 from __future__ import annotations
 
@@ -10,8 +10,8 @@ from pathlib import Path
 from typing import Any
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-EXPECTED_SHIPPED_REPOS = 111
-EXPECTED_PILLAR_COUNTS = {"geometry": 12, "silicon": 15, "formal": 84}
+EXPECTED_SHIPPED_REPOS = 117
+EXPECTED_PILLAR_COUNTS = {"geometry": 12, "silicon": 15, "formal": 90}
 
 SKIP_DIRS = {".git", ".pytest_cache", "__pycache__"}
 TEXT_SUFFIXES = {".md", ".txt", ".json", ".py", ".yml", ".yaml", ".svg"}
@@ -144,7 +144,7 @@ class TestCatalogHygiene(unittest.TestCase):
                     leaks.append(f"{rel}:{label}")
         self.assertEqual(leaks, [], f"Host-path leaks detected: {leaks}")
 
-    def test_exact_111_shipped_zenodo_doi_parity(self) -> None:
+    def test_exact_117_shipped_zenodo_doi_parity(self) -> None:
         cat_by_repo = {r["repo"]: r for r in self.catalog["repos"]}
         facts_by_repo = {r["repo"]: r for r in self.facts["repos"]}
         md_by_repo = _parse_catalog_md(self.catalog_md_text)
@@ -261,10 +261,10 @@ class TestCatalogHygiene(unittest.TestCase):
         pal = self.catalog["palomarSummary"]
         fpal = self.facts["palomar_summary"]
         self.assertEqual(pal["totalRepos"], EXPECTED_SHIPPED_REPOS)
-        self.assertEqual(pal["palomarReadyRepos"], 109)
-        self.assertEqual(pal["leanRepos"], 109)
-        self.assertEqual(pal["fiveKernelRepos"], 108)
-        self.assertEqual(pal["challengeTheoremsPinned"], 4392)
+        self.assertEqual(pal["palomarReadyRepos"], 115)
+        self.assertEqual(pal["leanRepos"], 115)
+        self.assertEqual(pal["fiveKernelRepos"], 115)
+        self.assertEqual(pal["challengeTheoremsPinned"], 5592)
         self.assertEqual(fpal["total_repos"], pal["totalRepos"])
         self.assertEqual(fpal["palomar_ready_repos"], pal["palomarReadyRepos"])
         self.assertEqual(fpal["lean_repos"], pal["leanRepos"])
@@ -274,13 +274,13 @@ class TestCatalogHygiene(unittest.TestCase):
         self.assertEqual(fpal["zero_axiom_pins"], pal["zeroAxiomPins"])
         self.assertEqual(fpal["zero_choice_pins"], pal["zeroChoicePins"])
         self.assertEqual(fpal["kernels"], pal["kernels"])
-        self.assertIn("109/109", self.readme_text)
-        self.assertIn("4,392", self.readme_text)
-        self.assertIn("109/109", self.catalog_md_text)
-        self.assertIn("4,392", self.catalog_md_text)
-        self.assertIn("109/109", self.llms_text)
-        self.assertIn("109/109", self.llms_full_text)
-        self.assertIn("109/109", self.skill_text)
+        self.assertIn("115/115", self.readme_text)
+        self.assertIn("5,592", self.readme_text)
+        self.assertIn("115/115", self.catalog_md_text)
+        self.assertIn("5,592", self.catalog_md_text)
+        self.assertIn("115/115", self.llms_text)
+        self.assertIn("115/115", self.llms_full_text)
+        self.assertIn("115/115", self.skill_text)
 
     def test_public_identity_and_non_affiliation_invariants(self) -> None:
         for label, text in (

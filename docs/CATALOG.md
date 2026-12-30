@@ -1,8 +1,8 @@
-# @inSeas0n Full Research Catalog (111 Archived Repositories)
+# @inSeas0n Full Research Catalog (117 Archived Repositories)
 
 Offloaded L2 reference companion to [`../README.md`](../README.md). Machine-readable index: [`../llms.txt`](../llms.txt) · [`../llms-full.txt`](../llms-full.txt) · [`../catalog.json`](../catalog.json).
 
-> **Palomar Multi-Kernel Audit Rollup:** **109/109** Lean repos (`108 × 5/5` paranoid kernels + `1` Mathlib4 challenge) · **4,392** axiom-pinned `Challenge.lean` theorems (`2,167` zero-axiom, `3,952` zero-choice).
+> **Palomar Multi-Kernel Audit Rollup:** **115/115** Lean repos (`115 × 5/5` paranoid kernels + `0` Mathlib4 challenge) · **5,592** axiom-pinned `Challenge.lean` theorems (`2,745` zero-axiom, `5,021` zero-choice).
 
 ## Cross-Repo Lineage
 
@@ -54,11 +54,11 @@ Offloaded L2 reference companion to [`../README.md`](../README.md). Machine-read
 
 Certified packings, coverings, vector quantizers, and combinatorial sequences backed by exact arithmetic and pure Init-only Lean 4 proofs.
 
-### [grassmannian-records](https://github.com/inSeas0n/grassmannian-records) (`v3.3.0` · `2026-12-23` · `packing-codes` · Flagship)
+### [grassmannian-records](https://github.com/inSeas0n/grassmannian-records) (`v3.3.0` · `2026-12-30` · `packing-codes` · Flagship)
 
-**Version DOI:** [`10.5281/zenodo.24975413`](https://doi.org/10.5281/zenodo.24975413) · **Concept DOI:** [`10.5281/zenodo.24975413`](https://doi.org/10.5281/zenodo.24975413) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/grassmannian-records](https://jordanendres.com/grassmannian-records) · **Preprint:** [8 pp PDF](https://jordanendres.com/papers/grassmannian-records.pdf)
+**Version DOI:** [`10.5281/zenodo.25786859`](https://doi.org/10.5281/zenodo.25786859) · **Concept DOI:** [`10.5281/zenodo.24975413`](https://doi.org/10.5281/zenodo.24975413) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/grassmannian-records](https://jordanendres.com/grassmannian-records) · **Preprint:** [8 pp PDF](https://jordanendres.com/papers/grassmannian-records.pdf)
 
-KKT-optimal real Grassmannian line packings across 9 dimensions plus 13 pure-Nat Lean-certified higher-rank subspace packings (124 merged live into Henry Cohn's MIT table as ref [22]: 121 Gr(1,m) + Gr(4,8) N=34, 73 & Gr(4,11) N=56) and 10 accepted MinMax Arena P64 Gr(2,d) records; v3.1.0 reclaims the Gr(4,11) N=56 world record at exact rational d_c^2 = 2.591475391287 (+2.64e-7 over B. Meadows' 2.5914751274, 1,513/1,513 KKT-stressed contacts, 0 rattlers) backed by 272 standalone Init-only Lean 4.36.0 proofs and 46 Palomar-verified 5-kernel Challenge theorems.
+KKT-optimal real Grassmannian line packings across 9 dimensions plus 13 pure-Nat Lean-certified higher-rank subspace packings (124 merged live into Henry Cohn's MIT table as ref [22]: 121 Gr(1,m) + Gr(4,8) N=34, 73 & Gr(4,11) N=56) and 10 accepted MinMax Arena P64 Gr(2,d) records; v3.3.0 adds live MIT world records Gr(1,8) N=50 and Gr(1,9) N=56 with Pure-Init Lean 4.36.0 certs and 7-kernel Palomar seal atop v3.1.0's Gr(4,11) N=56 world record (d_c^2 = 2.591475391287).
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_RATIONAL`
 - **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `46` axiom-pinned theorems (`46` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/grassmannian-records/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/grassmannian-records/blob/main/comparator.json)
@@ -71,42 +71,42 @@ KKT-optimal real Grassmannian line packings across 9 dimensions plus 13 pure-Nat
 ```bibtex
 @dataset{endres2026grassmannian,
   author       = {Jordan D. Endres},
-  title        = {Real Grassmannian Line & Subspace Packing Records (121 Gr(1, m) + 13 Lean-Certified Gr(n >= 2, m) + 10 P64 Records) with 272 Lean 4.36.0 Kernel Certificates},
+  title        = {Real Grassmannian Line & Subspace Packing Records (122 Gr(1, m) + 13 Lean-Certified Gr(n >= 2, m) + 10 P64 Records) with 274 Lean 4.36.0 Kernel Certificates},
   year         = {2026},
   month        = dec,
   version      = {3.3.0},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.24975413},
-  url          = {https://doi.org/10.5281/zenodo.24975413}
+  doi          = {10.5281/zenodo.25786859},
+  url          = {https://doi.org/10.5281/zenodo.25786859}
 }
 ```
 
 </details>
 
-### [spherical-codes-records](https://github.com/inSeas0n/spherical-codes-records) (`v1.2.0` · `2026-12-14` · `packing-codes` · Flagship)
+### [spherical-codes-records](https://github.com/inSeas0n/spherical-codes-records) (`v1.3.0` · `2026-12-30` · `packing-codes` · Flagship)
 
-**Version DOI:** [`10.5281/zenodo.25193555`](https://doi.org/10.5281/zenodo.25193555) · **Concept DOI:** [`10.5281/zenodo.25025971`](https://doi.org/10.5281/zenodo.25025971) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/records#spherical-codes](https://jordanendres.com/records#spherical-codes) · **Preprint:** [7 pp PDF](https://jordanendres.com/papers/spherical-codes-records.pdf)
+**Version DOI:** [`10.5281/zenodo.25784361`](https://doi.org/10.5281/zenodo.25784361) · **Concept DOI:** [`10.5281/zenodo.25025971`](https://doi.org/10.5281/zenodo.25025971) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/records#spherical-codes](https://jordanendres.com/records#spherical-codes) · **Preprint:** [7 pp PDF](https://jordanendres.com/papers/spherical-codes-records.pdf)
 
-105 KKT-locked (kkt_res <= 7.66e-8; all 13 new v1.2.0 live Dec 14 records kkt_res <= 1.03e-11, comp_slack <= 5.80e-15, including four generalized kissing number K(d, p/q) breakthroughs and exact 3/7 at (14, 606)), strictly non-redundant spherical codes across 17 dimensions D = 7, 8, 10, 11, 12, 13, 14, 15, 16, 17, 18, 20, 21, 24, 25, 26, 31 beating pinned spherical-codes.org baselines, each backed by standalone Init-only Pure-Nat Lean 4.36.0 positive and 1-ULP tight negative certificates.
+Two v1.3.0 GEO-06 certified world records — (11, 302) (0.455292152500) and K(14, 3/10) >= 192 (0.299477022614) — plus Pure-Init Lean 4.36.0 Fibered LP duality (arXiv:2607.25254, 20 theorems, 64 golden vectors) paired with 105 KKT-optimal spherical codes across 17 dimensions (+ 63 tier-2 codes) beating pinned spherical-codes.org baselines across 222 Lean 4.36.0 files (112 pos + 110 neg, 38 Palomar 5-kernel theorems, 0 Classical.choice).
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_RATIONAL`
-- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `12` axiom-pinned theorems (`12` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/spherical-codes-records/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/spherical-codes-records/blob/main/comparator.json)
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `38` axiom-pinned theorems (`38` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/spherical-codes-records/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/spherical-codes-records/blob/main/comparator.json)
 - **Primary Verification:** `python3 scripts/verify_codes.py --check-sha256`
 - **Related:** [`grassmannian-records`](https://github.com/inSeas0n/grassmannian-records), [`lattice-quantizer-records`](https://github.com/inSeas0n/lattice-quantizer-records), [`relu-cone-packing`](https://github.com/inSeas0n/relu-cone-packing)
 
 <details>
-<summary>BibTeX (spherical-codes-records v1.2.0)</summary>
+<summary>BibTeX (spherical-codes-records v1.3.0)</summary>
 
 ```bibtex
 @dataset{endres2026sphericalcodes,
   author       = {Jordan D. Endres},
-  title        = {One Hundred Five KKT-Optimal Improved Spherical Codes Across 17 Dimensions with 210 Lean 4.36.0 Kernel Certificates},
+  title        = {Improved Spherical Codes Across 17 Dimensions: 105 KKT Records, GEO-06 World Records, and Pure-Init Lean 4.36.0 Fibered LP Duality},
   year         = {2026},
   month        = dec,
-  version      = {1.2.0},
+  version      = {1.3.0},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.25193555},
-  url          = {https://doi.org/10.5281/zenodo.25193555}
+  doi          = {10.5281/zenodo.25784361},
+  url          = {https://doi.org/10.5281/zenodo.25784361}
 }
 ```
 
@@ -141,13 +141,14 @@ Eight machine-checked open world records for lattice covering thickness (Θ₁�
 
 </details>
 
-### [high-d-spherical-coverings](https://github.com/inSeas0n/high-d-spherical-coverings) (`v1.1.0` · `2026-12-11` · `coverings-quantizers`)
+### [high-d-spherical-coverings](https://github.com/inSeas0n/high-d-spherical-coverings) (`v1.1.0` · `2026-12-27` · `coverings-quantizers`)
 
 **Version DOI:** [`10.5281/zenodo.25108993`](https://doi.org/10.5281/zenodo.25108993) · **Concept DOI:** [`10.5281/zenodo.25108993`](https://doi.org/10.5281/zenodo.25108993) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/records#spherical-coverings](https://jordanendres.com/records#spherical-coverings) · **Preprint:** [7 pp PDF](https://jordanendres.com/papers/high-d-spherical-coverings.pdf)
 
 86 exact 0-drift Degree-1 Ray-Shooting certified higher-dimensional spherical coverings spanning 12,385 oriented simplices across S³ (39), S⁴ (28), and S⁵ (19), verified by a zero-dependency bare-stdlib Python 3 exact rational Bareiss/polar-polytope checker with 14 built-in negative tamper controls (including 2-sheet and 4-sheet branched covers).
 
 - **Epistemic Tiers:** `EXACT_RATIONAL`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `27` axiom-pinned theorems (`27` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/high-d-spherical-coverings/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/high-d-spherical-coverings/blob/main/comparator.json)
 - **Primary Verification:** `python3 verify_coverings.py --check-sha256`
 - **Related:** [`lattice-covering-records`](https://github.com/inSeas0n/lattice-covering-records), [`spherical-codes-records`](https://github.com/inSeas0n/spherical-codes-records), [`grassmannian-records`](https://github.com/inSeas0n/grassmannian-records)
 
@@ -176,7 +177,7 @@ Eight machine-checked open world records for lattice covering thickness (Θ₁�
 Three-pillar release with strict epistemic separation between zero-Monte-Carlo mathematical proofs and unbiased FP64 Monte Carlo records: (1) Single-lattice n = 17..23 frontier (Steiner S(5,8,24) parametric Λ₁₇*..Λ₁₉* sharpened via 6.44B/4.29B/10.87B zero-tree-search Rao-Blackwell benchmarks, Λ₁₉*(1.017814) = 0.067588466 ± 6.84e-8, exact Λ₁₇*(s) Voronoi phase-stability bracket √(7/6) < s*₁₇ < √(6/5), plus rigid duals Λ₂₀*..Λ₂₃*); (2) Track 1A Lean 4.36.0 + 400-bit/160-bit Arb Multi-Shell Deeb strict local-optimality proofs for Λ₂₂ (>=+3.14%), Λ₂₃* (>=+1.54%), and Λ₂₂* (>=+0.73%) plus documented Stab(z)-anisotropy obstruction on Λ₂₁*/Λ₂₀*; (3) Track 1B multi-coset periodic non-lattice quantizers beating single-lattice SOTA in n = 7, 9..17 (67.1M-pair NR₁₇ showdown, zero-MC proof G(NR₁₆) <= 0.068106535 < 0.068124209 <= G(BW₁₆), exact Θ(NR₁₆) = 2π⁸/315, pure-Lean G(D₇⁺) < G(E₇*)), plus new 32D/64D two-level Construction-C quantizers decoded via exact warp-shuffle RM(3,5)/RM(4,6) Viterbi DP (<= 7.1e-15 parity): 32D Schur d_H=12 ceiling proof, index-2 lattice BW32_idx2_d12 (0.0655205, +25.8σ < BW₃₂), strict non-lattices BCH32_K32 (0.0653361, +82.9σ < Torquato UB) and NR32_C_K8 (0.0653426, +42σ < identical-weight-enumerator BCH32_K8), and 64D Schur-closed RM(2,6) lattices reaching 0.0627132.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, ARB_RIGOROUS, FP64_MC_FRONTIER`
-- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `3` axiom-pinned theorems (`0` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/lattice-quantizer-records/blob/main/multishell_deeb/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/lattice-quantizer-records/blob/main/comparator.json)
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `12` axiom-pinned theorems (`1` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/lattice-quantizer-records/blob/main/multishell_deeb/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/lattice-quantizer-records/blob/main/comparator.json)
 - **Primary Verification:** `python3 verify_quantizers.py --samples 32 --periodic-samples 4 --check-sha256 && pytest tests/ -q`
 - **Related:** [`lattice-simd`](https://github.com/inSeas0n/lattice-simd), [`spherical-codes-records`](https://github.com/inSeas0n/spherical-codes-records), [`lattice-covering-records`](https://github.com/inSeas0n/lattice-covering-records)
 
@@ -205,6 +206,7 @@ Three-pillar release with strict epistemic separation between zero-Monte-Carlo m
 Formal, analytic, and computational foundation for minimax single- and multi-deletion Low-Autocorrelation Binary Sequences (Deletion-LABS, MinMax Arena P102): (1) 26 zero-sorry Init-only Lean 4.36.0 theorems + 3 failing negative controls certifying Z₂×Z₂ symmetry collapse, 2- and 3-block Cross-Cut Decompositions, Universal Cross-Cut Parseval, t-deletion mod-4 parity, Mertens pruning, GPU Gray updates, and exact integer/Z[√71] Legendre ceiling certificates; (2) Mixed Weil–Perel'muter cross-shift lemma and exact fixed-t Rotated Legendre ceilings 12/7 (t=1) and globally Bernstein-certified (326328−852√71)/244349 ≈ 1.3061 across 13 chambers (t=2), plus unimodular and M-harmonic Fresnel chirp universal ζ(5) floor (2.9411) and Diophantine (1,-3;3,3) resonance verified through n=262,144; (3) Zero-spill sm_89 SWAR+dp4a exact certification of n=40..47 (1,192/1,192 audited SHA-256 shards, 4.19M CPU leaf replays, 190.25 Gseq/s) and blind L₄-Tabu discovery breaking F_del = 3.0188 at n = 200.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_EXHAUSTIVE, GPU_DISCOVERY`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `26` axiom-pinned theorems (`26` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/deletion-labs-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/deletion-labs-frontier/blob/main/comparator.json)
 - **Primary Verification:** `python3 verify_all.py`
 - **Related:** [`probe-codebook-frontier`](https://github.com/inSeas0n/probe-codebook-frontier), [`erasure-frames-frontier`](https://github.com/inSeas0n/erasure-frames-frontier), [`complex-projective-frontier`](https://github.com/inSeas0n/complex-projective-frontier)
 
@@ -233,6 +235,7 @@ Formal, analytic, and computational foundation for minimax single- and multi-del
 Formal, analytic, algebraic, and empirical study of extremal volume-robust measurement frames V_min(d,n) (MinMax Arena P65): (1) Grassmannian/Parseval Volume-Ratio Monotonicity Tower (crediting Ethan Hendren's prior Parseval duality, link/deletion monotonicity, exact rank-2/(d,d+2)/(3,6)/(3,7)/(3,8) optima & unit-vector transfer in 10.5281/zenodo.24698146 and 10.5281/zenodo.24987005, propagating his (3,7)/(3,8) optima to sharpen 9 ceilings and prove strict Parseval-vs.-unit-norm separation), John/Forster weighted-tightness KKT and weighted Naimark self-duality criterion, bi-Lipschitz Heilbronn (d-1)-simplex equivalence, and the Petersen (5,10) ETF catastrophe (90/252 zero 5-minors); (2) 29 zero-sorry Init-only Lean 4.36.0 theorems + 6 failing negative controls including all 70 minors of the (4,8) Clifford FUNTF and exact certificates for (5,12) and (4,14); (3) Brand-new closed-form algebraic constructions for open (5,12) and (4,14), 240-digit continuous (3,8), a +1.602% live MinMax Arena P65 world record on (5,14) (588,357,657,666,677 via [4,4,4,1,1] projective C4 + 2 poles), a 20-instance sm_89 CUDA + Clarabel SQP tightness-breaking map (14/20 non-tight, up to +24.56%), and a real 768-dim embeddinggemma-2 LS/MMSE quantized erasure phase diagram.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_ALGEBRAIC, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `29` axiom-pinned theorems (`29` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/erasure-frames-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/erasure-frames-frontier/blob/main/comparator.json)
 - **Primary Verification:** `uv run --no-sync pytest -v tests/test_erasure_frames.py`
 - **Related:** [`grassmannian-records`](https://github.com/inSeas0n/grassmannian-records), [`complex-projective-frontier`](https://github.com/inSeas0n/complex-projective-frontier), [`probe-codebook-frontier`](https://github.com/inSeas0n/probe-codebook-frontier)
 
@@ -319,6 +322,7 @@ Formally audited algebraic, computational, and physical-benchmark study of four-
 Strictly 0 B GPU, zero-float-TCB proof-carrying certifier unifying five extremal and spectral graph pillars over one shared exact-rational LDLᵀ PSD kernel: Razborov flag algebras (Mantel 1/2, K₄-free Turán 2/3, Erdős pentagon 24/625, FS1), degree-normalized Clebsch local flag density (Fin-16 Cl P(Cl)=192 and parametric k-blowup 12/625 ≤ 1/40 invariance, FS2), Clarabel-to-exact-ℚ Lovász-Theta dual SDPs (8/8 graphs up to G(32,1/2) on attempt 1, 6.7× faster exact check at 201.9 ms vs 1,361 ms, FS3), Bilu–Linial H₂ Ramanujan 2-lift towers, switching-gauge canonicalization, Hilbert-modular mod-2ⁿ checks, and Garland links (FS4), and second-gap τ-Cheeger bounds with C₄ sharpness = 1 and compositional verifyFlagSpecPipeline (FS5). Backed by 188 positive / 157 public Pure-Init Lean 4.37.0 theorems (91 VerifyAxioms, 29 Challenge.lean pins, 0 Classical.choice, 5/5 Palomar + paranoid kernels, 10/10 failing neg controls), 40/40 exact-rational Z3 checks, 46/46 3-way golden parity, strictly read-only Channel-1 audits of qldpc-frontier (BB72/BB144), dred-egglog, and spherical-codes-records, and 12/12 fail-closed red-team blocks.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_RATIONAL, Z3_SMT, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `29` axiom-pinned theorems (`29` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/flagspeccert-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/flagspeccert-frontier/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v`
 - **Related:** [`spherical-codes-records`](https://github.com/inSeas0n/spherical-codes-records), [`qldpc-frontier`](https://github.com/inSeas0n/qldpc-frontier), [`dred-egglog`](https://github.com/inSeas0n/dred-egglog), [`safebarrier-av`](https://github.com/inSeas0n/safebarrier-av)
 
@@ -347,6 +351,7 @@ Strictly 0 B GPU, zero-float-TCB proof-carrying certifier unifying five extremal
 Strictly 0 B GPU, zero-float-TCB exact-ℚ coding and information-theory certifier unifying five finite-blocklength laws in Pure-Init Lean 4.37.0, zero-dependency C++20/AVX-512F (portable scalar fallback), Z3, and Python: meta-converse LP weak duality & BEC VLF stopping (FI1), ORBGRAND finite-n U-statistic decoding & expectation barrier (FI2), q-deformed Edgeworth skewness absorption (FI3), VURC concentric multi-shell Gaussian-MAC sphere-packing & SIC SINR (FI4), and blocked/tensor Reed-Muller capacity & adversarial decoding radius (FI5). Verified across 162 positive theorems (75 VerifyAxioms, 28 Challenge.lean pins, 0 Classical.choice, 5/5 Palomar kernels, 10/10 failing neg controls), 34/34 Z3 checks, 69/69 4-way bit-exact parity, up to 4.21× AVX-512F speedups, and 12/12 red-team blocks.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_RATIONAL, Z3_SMT, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `28` axiom-pinned theorems (`28` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/finiteinfocert-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/finiteinfocert-frontier/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v`
 - **Related:** [`spherical-codes-records`](https://github.com/inSeas0n/spherical-codes-records), [`lattice-quantizer-records`](https://github.com/inSeas0n/lattice-quantizer-records), [`probe-codebook-frontier`](https://github.com/inSeas0n/probe-codebook-frontier), [`fdrcert-frontier`](https://github.com/inSeas0n/fdrcert-frontier)
 
@@ -375,7 +380,7 @@ Strictly 0 B GPU, zero-float-TCB exact-ℚ coding and information-theory certifi
 Pure-Init Lean 4.37.0 formalization and dual-rail native silicon engine (C++20 AVX-512 and bounded CUDA sm_89 NVRTC with 0-ULP bit-exact cross-ISA parity across 31 Lean golden vectors) unifying Polar Lattice Quantization Goodness (arXiv:2405.04051) and NestQuant 2E₈ Voronoi Modulo Codes, Lemma 4.2 QA-LDLQ, and Appendix F Multi-Scale Beta-DP (arXiv:2502.09720). Ships 186 public theorems (84 owned + 102 vendored ConstellationCore v1.1.0, 0 Classical.choice, 20 Palomar 5/5 pins, 10 failing neg controls), fused GEMV speedups up to 155.7× on sm_89 (24.82 Gwt/s) and 6.60× AVX-512 SoA, Polar Construction-D NSM down to 0.06374 (< 1/12), and 15/15 QA-LDLQ LLM matrix-product wins.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_RATIONAL, EMPIRICAL_BENCH`
-- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `20` axiom-pinned theorems (`20` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/polar-nest-quant/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/polar-nest-quant/blob/main/comparator.json)
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `21` axiom-pinned theorems (`21` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/polar-nest-quant/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/polar-nest-quant/blob/main/comparator.json)
 - **Primary Verification:** `pytest -q`
 - **Related:** [`lattice-quantizer-records`](https://github.com/inSeas0n/lattice-quantizer-records), [`SphereLUT`](https://github.com/inSeas0n/SphereLUT), [`lattice-simd`](https://github.com/inSeas0n/lattice-simd), [`constellation-core`](https://github.com/inSeas0n/constellation-core)
 
@@ -403,30 +408,30 @@ Pure-Init Lean 4.37.0 formalization and dual-rail native silicon engine (C++20 A
 
 Algebraic geometry compiled into AVX-512+GFNI and sm_89 CUDA kernels for vector search, dequantization-free LLMs, sparse neural dictionaries, and Grassmannian multi-LoRA / SafeKV protection.
 
-### [Cone-RaBitQ](https://github.com/inSeas0n/Cone-RaBitQ) (`v3.0.0` · `2026-12-14` · `simd-cuda-search` · Flagship)
+### [Cone-RaBitQ](https://github.com/inSeas0n/Cone-RaBitQ) (`v3.1.0` · `2026-12-30` · `simd-cuda-search` · Flagship)
 
-**Version DOI:** [`10.5281/zenodo.25184750`](https://doi.org/10.5281/zenodo.25184750) · **Concept DOI:** [`10.5281/zenodo.24975817`](https://doi.org/10.5281/zenodo.24975817) · **Licenses:** `MIT` / `CC-BY-4.0` · **Showcase:** [/cone-rabitq](https://jordanendres.com/cone-rabitq) · **Preprint:** [14 pp PDF](https://jordanendres.com/papers/cone-rabitq.pdf)
+**Version DOI:** [`10.5281/zenodo.25787540`](https://doi.org/10.5281/zenodo.25787540) · **Concept DOI:** [`10.5281/zenodo.24975817`](https://doi.org/10.5281/zenodo.24975817) · **Licenses:** `MIT` / `CC-BY-4.0` · **Showcase:** [/cone-rabitq](https://jordanendres.com/cone-rabitq) · **Preprint:** [14 pp PDF](https://jordanendres.com/papers/cone-rabitq.pdf)
 
-Header-only C++20 AVX-512+GFNI+VBMI / AVX2 / Python nanobind / WASM SIMD128 / zero-SDK sm_89 CUDA lop3.b32 quantization library with 61 machine-checked Lean 4.36.0 kernel proofs (+ 3 failing negative gates), factored Z3 QF_NRA certificates, codebook-free algebraic 24D GFNI-Golay/Leech & Progressive Split-Slab 2xGolay codecs, SphereScan-0.5b, and zero-padding Kronecker–Hadamard rotators.
+Header-only C++20 AVX-512+GFNI+VBMI / AVX2 / Python nanobind / WASM SIMD128 / zero-SDK sm_89 CUDA library for codebook-free vector quantization and exact Spherical–Wilson pruning. v3.1.0 adds GFNI-3xGolay (1.5 bpd, 4:3:2), GFNI-4xGolay (2.0 bpd, 8:6:4:3), and Progressive Split-Slab 0.5b->1.5b/2.0b sharing one 8 KiB vpermb LUT (0 query CVP): 5.97× fewer reranks and 2.24× QPS vs ExRaBitQ-2b on GIST-1M @99.56% R@10, 4.07 Bv/s Cold-L2 sm_89 (+87.6% vs ExRaBitQ-2b, +10.0% vs E8Q-FS, 0 B spills, 0.0f parity, 0.0000 LBviol), backed by 112 Pure-Init Lean 4.36.0 proofs (5-kernel Palomar C3/A, 6/6 failing negative gates, Z3 QF_NRA) and an honest >=4.0 bpd kill boundary.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, Z3_SMT, EMPIRICAL_BENCH`
-- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `28` axiom-pinned theorems (`8` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/Cone-RaBitQ/blob/main/proofs/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/Cone-RaBitQ/blob/main/comparator.json)
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `112` axiom-pinned theorems (`46` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/Cone-RaBitQ/blob/main/proofs/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/Cone-RaBitQ/blob/main/comparator.json)
 - **Primary Verification:** `uv run pytest proofs/ tests/ -q`
 - **Related:** [`lattice-simd`](https://github.com/inSeas0n/lattice-simd), [`SphereLUT`](https://github.com/inSeas0n/SphereLUT), [`relu-cone-packing`](https://github.com/inSeas0n/relu-cone-packing)
 
 <details>
-<summary>BibTeX (Cone-RaBitQ v3.0.0)</summary>
+<summary>BibTeX (Cone-RaBitQ v3.1.0)</summary>
 
 ```bibtex
 @software{endres2026conerabitq,
   author       = {Jordan D. Endres},
-  title        = {Cone-RaBitQ v3.0.0: Cone-Axis $\\alpha^*$ Projection, Exact Spherical--Wilson Bounds, Algebraic 24D GFNI-Golay/Leech \\& Progressive 2xGolay Codecs, and 61 Lean 4.36.0 Proofs},
+  title        = {Cone-RaBitQ v3.1.0: Multi-Layer Algebraic 24D GFNI-Golay (1.5/2.0 bpd), Progressive Split-Slab 0.5b->2.0b SIMD/CUDA Codecs, Exact Spherical--Wilson Bounds, and 112 Lean 4.36.0 Proofs},
   year         = {2026},
   month        = dec,
-  version      = {3.0.0},
+  version      = {3.1.0},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.25184750},
-  url          = {https://doi.org/10.5281/zenodo.25184750}
+  doi          = {10.5281/zenodo.25787540},
+  url          = {https://doi.org/10.5281/zenodo.25787540}
 }
 ```
 
@@ -465,10 +470,10 @@ Unified norm-2 Gaussian similarity S_d for exact-integer Nested Voronoi quantiza
 
 **Version DOI:** [`10.5281/zenodo.25168960`](https://doi.org/10.5281/zenodo.25168960) · **Concept DOI:** [`10.5281/zenodo.25168960`](https://doi.org/10.5281/zenodo.25168960) · **Licenses:** `MIT OR Apache-2.0` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/spherelut](https://jordanendres.com/spherelut) · **Preprint:** [10 pp PDF](https://jordanendres.com/papers/spherelut.pdf) · **HuggingFace:** [Checkpoints](https://huggingface.co/jdendres93/SphereLUT-Qwen3)
 
-Dequantization-free lattice-native LLM architecture, LDLQ-anchored Sparse-Logit Group STE QAT, and standalone zero-Python, zero-dependency C++20 runtime (dynamic NVRTC sm_89 CUDA LUT decode + query-tiled BQ=16 EZ-Lattice FlashPrefill + 8.000x EZ-Lattice KV-cache fitting 128K Qwen3-14B in 8.07 GiB + certified Split-K 4x-ILP sparse-value --kv-skip-tau decode + KeyWi/ZipBack/LITHE AVX-512 PCLMUL/GQA KV reads + built-in Qwen3/Qwen2.5 BPE/ChatML/OpenAI HTTP server). v2.5.0 ships certified Split-K Sink+Recency-seeded 4x-ILP sparse-value sm_89 EZ-KV decode (0% dense penalty, 0/64 30K Qwen2.5-7B NIAH greedy mismatches at tau>=12.0, honest kills of M2-ZeroByte and M2-PageBall) atop v2.4.0's 2.05x–2.19x FlashPrefill (468.7 tok/s @32K) and 73.7% certified AVX-512 KV skip (0/71,680 violations, 104x CRC32), backed by 60 audited pure-Init Lean 4.36.0 theorems (146 positive) + 21 failing negative controls (8-kernel Palomar C3/A verified).
+Dequantization-free lattice-native LLM architecture, LDLQ-anchored Sparse-Logit Group STE QAT, and standalone zero-Python, zero-dependency C++20 runtime (dynamic NVRTC sm_89 CUDA LUT decode + query-tiled BQ=16 0-bank-conflict EZ-Lattice FlashPrefill + 8.000x EZ-Lattice KV-cache fitting 128K Qwen3-14B in 8.07 GiB + certified Split-K 4x-ILP sparse-value --kv-skip-tau decode + certified KeyWi/ZipBack/LITHE AVX-512 PCLMUL/GQA KV reads + built-in Qwen3/Qwen2.5 BPE/ChatML/OpenAI HTTP server). v2.5.0 adds certified Split-K Sink+Recency-seeded 4x-ILP sparse-value sm_89 EZ-KV decode (0% dense penalty, 0/64 30K Qwen2.5-7B NIAH greedy mismatches at tau>=12.0, honest kills of M2-ZeroByte and M2-PageBall) atop v2.4.0's 2.05x–2.19x FlashPrefill (468.7 tok/s @32K, 0 B spills) and 73.7% certified AVX-512 KV skip (0/71,680 violations, 104x PCLMUL CRC32), backed by 60 audited pure-Init Lean 4.36.0 theorems (146 positive) + 21 failing negative controls (8-kernel Palomar C3/A verified).
 
 - **Epistemic Tiers:** `LEAN_KERNEL, Z3_SMT, EMPIRICAL_BENCH`
-- **Palomar Audit:** `8/8` kernels (`Init`, `formalization.yaml` `v0.4`) · `60` axiom-pinned theorems (`6` zero-axiom) · [Challenge.lean](https://github.com/inSeas0n/SphereLUT/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/SphereLUT/blob/main/comparator.json)
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `60` axiom-pinned theorems (`34` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/SphereLUT/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/SphereLUT/blob/main/comparator.json)
 - **Primary Verification:** `cmake -S . -B build -DCMAKE_BUILD_TYPE=Release && cmake --build build --config Release -j && pytest tests/ -q`
 - **Related:** [`lattice-simd`](https://github.com/inSeas0n/lattice-simd), [`Cone-RaBitQ`](https://github.com/inSeas0n/Cone-RaBitQ), [`relu-cone-packing`](https://github.com/inSeas0n/relu-cone-packing)
 
@@ -478,7 +483,7 @@ Dequantization-free lattice-native LLM architecture, LDLQ-anchored Sparse-Logit 
 ```bibtex
 @software{endres2026spherelut,
   author       = {Jordan D. Endres},
-  title        = {SphereLUT and SpecGrammarLUT: Zero-Mul K(4) Lattice-Native LLM Runtime for Qwen3 & Qwen2.5, Speculative Tool-Calling, Native Thinking CRANE, and Lean 4.36.0 Proofs},
+  title        = {SphereLUT and SpecGrammarLUT: Zero-Mul K(4) Lattice-Native LLM Runtime, 8x EZ-Lattice KV-Cache, Speculative Tool-Calling, Native Thinking CRANE & Lean 4.36.0 Proofs},
   year         = {2026},
   month        = dec,
   version      = {2.5.0},
@@ -523,10 +528,10 @@ Closes the gap between symmetric Welch/Gerzon line packing and asymmetric one-si
 
 **Version DOI:** [`10.5281/zenodo.25270857`](https://doi.org/10.5281/zenodo.25270857) · **Concept DOI:** [`10.5281/zenodo.25270857`](https://doi.org/10.5281/zenodo.25270857) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/ez-lattice](https://jordanendres.com/ez-lattice) · **Preprint:** [15 pp PDF](https://jordanendres.com/papers/ez-lattice.pdf)
 
-Preserves spectral anisotropy in neural embeddings and LLM KV caches with 0 B learned codebook RAM and zero model weight mutation: (1) 61 audited pure Init-only Lean 4.37.0 theorems (46 in Challenge.lean, 121 positive) + 24/24 failing negative controls (rc=1, 8-kernel Palomar C3/A verified) and Z3 QF_NRA/SymPy certificates; (2) Ledoit-Wolf SVD + metadata-exact Extended-Zador (EZ) mixed-lattice DP (E₈/BW₁₆/NR₁₆/𝒢₂₄/Λ₂₄, +4.84 to +32.97 dB SQNR on blind holdouts, <=0.0047 dB drift on N(0,I)); (3) certified MaxSim+LITHE+KeyWi 8-query AVX-512 C-API (98.94% skip, 0.0 float64 diff, 2.76×–4.63×) + Split-Slab ANNS (3,081.5 QPS GIST-1M 2.95×, 99.93% S1 prune); (4) 4-language .ezkv v1 standard + 16 zero-spill sm_89 kernels + v2.3.0 certified Split-K 4×-ILP sparse-value KV decode (1.83×–2.41× Cold-L2 on Qwen-7B B=32 S=32K, 0.0% dense fallback penalty, real-weight Qwen2.5-7B-Instruct .ezkv audit across 224 heads with worst_cos=1.000000 at tau=14.0 & 0.999981 at tau=12.0, plus live T7a negative control and honest kills of M2-ZeroByte/M2-PageBall).
+Preserves spectral anisotropy in neural embeddings and LLM KV caches with 0 B learned codebook RAM and zero model weight mutation: (1) 61 audited pure Init-only Lean 4.37.0 theorems (46 in Challenge.lean, 121 positive) + 24/24 failing negative controls (rc=1, 8-kernel Palomar C3/A verified) and Z3 QF_NRA/SymPy certificates; (2) Ledoit-Wolf SVD + metadata-exact Extended-Zador (EZ) mixed-lattice DP (E₈/BW₁₆/NR₁₆/𝒢₂₄/Λ₂₄, +4.84 to +32.97 dB SQNR on blind holdouts, <=0.0047 dB drift on N(0,I)); (3) certified MaxSim+LITHE+KeyWi 8-query register-tiled AVX-512 C-API (98.94% skip, 0.0 float64 diff, 2.76×–4.63× speedup, 22/22 ABI probes) + Split-Slab ANNS (3,081.5 QPS GIST-1M 2.95×, 99.93% S1 prune); (4) 4-language .ezkv v1 standard (Python, zero-dep C++20 ezkv_v1.hpp, CUDA sm_89 NVRTC, Lean T5) + 16 zero-spill sm_89 kernels + v2.3.0 certified Split-K 4×-ILP sparse-value KV decode (1.83×–2.41× Cold-L2 on Qwen-7B B=32 S=32K, 0.0% dense fallback penalty, real-weight Qwen2.5-7B-Instruct .ezkv audit across 224 heads with worst_cos=1.000000 at tau=14.0 and 0.999981 at tau=12.0, plus live T7a negative control and honest kills of M2-ZeroByte/M2-PageBall).
 
 - **Epistemic Tiers:** `LEAN_KERNEL, Z3_SMT, EMPIRICAL_BENCH`
-- **Palomar Audit:** `8/8` kernels (`Init`, `formalization.yaml` `v0.4`) · `46` axiom-pinned theorems (`3` zero-axiom) · [Challenge.lean](https://github.com/inSeas0n/ez-lattice/blob/main/proofs/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/ez-lattice/blob/main/comparator.json)
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `46` axiom-pinned theorems (`14` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/ez-lattice/blob/main/proofs/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/ez-lattice/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python scripts/verify_all.py --check-clean-git`
 - **Related:** [`Cone-RaBitQ`](https://github.com/inSeas0n/Cone-RaBitQ), [`lattice-simd`](https://github.com/inSeas0n/lattice-simd), [`SphereLUT`](https://github.com/inSeas0n/SphereLUT)
 
@@ -581,10 +586,10 @@ Overcomplete Grassmannian subspace packing framework for multi-LoRA continual le
 
 **Version DOI:** [`10.5281/zenodo.25280144`](https://doi.org/10.5281/zenodo.25280144) · **Concept DOI:** [`10.5281/zenodo.25280143`](https://doi.org/10.5281/zenodo.25280143) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#cover-ttc](https://jordanendres.com/systems#cover-ttc) · **Preprint:** [8 pp PDF](https://jordanendres.com/papers/cover-ttc.pdf)
 
-Quality-weighted sequential covering-radius packing framework (Q-Cover-TTC) resolving mode collapse in Best-of-N / Top-PRM selection and outlier waste in unweighted farthest-point sampling (strictly 0 B GPU): (1) 21 Pure-Init Lean 4.37.0 theorems (T1–T4; 0 Mathlib, 0 sorryAx, 0 native_decide, 0 Classical.choice) + 7/7 failing negative controls (rc=1) + 5/5 Z3/SymPy proofs + 10 vendored CC0-1.0 certified S³/S⁴/S⁵ spherical templates attributed to inSeas0n/high-d-spherical-coverings (DOI 10.5281/zenodo.25108993); (2) zero-dependency header-only C++20 AVX-512/POSIX engine with ctypes bridge (0/100,000 index mismatches vs scalar, 49.43× CELF speedup vs naive C++ = 55.1 ms vs 2,722.5 ms) plus fail-closed Python shim & cover-ttc CLI; (3) sealed 0 B-GPU holdouts (n_boot=5,000) achieving 100.0% Suite A Pass@k (+58.0 pp vs iid_bon, 0.0% trash), 4.00/4 unique evo basins + 100% certified PACE top-1, 35.1°/44.8° stereological Voronoi blind-spot discovery (p<=0.0004), and real Qwen2.5-0.5B-Instruct CPU 48-token prefix pruning on GSM8K (+17.2 pp at k=2, 67.3% tokens saved, p=0.0072) alongside an honest IFEval raw-logprob boundary.
+Quality-weighted sequential covering-radius packing framework (Q-Cover-TTC) resolving mode collapse in Best-of-N / Top-PRM selection and outlier waste in unweighted farthest-point sampling (strictly 0 B GPU): (1) 21 Pure-Init Lean 4.37.0 theorems (T1–T4; 0 Mathlib, 0 sorryAx, 0 native_decide, 0 Classical.choice) + 7/7 failing negative controls (rc=1) + 5/5 Z3/SymPy proofs + 10 vendored CC0-1.0 certified S³/S⁴/S⁵ spherical templates attributed to inSeas0n/high-d-spherical-coverings (DOI 10.5281/zenodo.25108994); (2) zero-dependency header-only C++20 AVX-512/POSIX engine with ctypes bridge (0/100,000 index mismatches vs scalar, 49.43× CELF speedup vs naive C++ = 55.1 ms vs 2,722.5 ms) plus fail-closed Python shim & cover-ttc CLI; (3) sealed 0 B-GPU holdouts (n_boot=5,000) achieving 100.0% Suite A Pass@k (+58.0 pp vs iid_bon, 0.0% trash), 4.00/4 unique evo basins + 100% certified PACE top-1, 35.1°/44.8° stereological Voronoi blind-spot discovery (p<=0.0004), and real Qwen2.5-0.5B-Instruct CPU 48-token prefix pruning on GSM8K (+17.2 pp at k=2, 67.3% tokens saved, p=0.0072) alongside an honest IFEval raw-logprob boundary.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, Z3_SMT, EMPIRICAL_BENCH`
-- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `21` axiom-pinned theorems (`21` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/cover-ttc/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/cover-ttc/blob/main/comparator.json)
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `23` axiom-pinned theorems (`23` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/cover-ttc/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/cover-ttc/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python -m pytest -v`
 - **Related:** [`high-d-spherical-coverings`](https://github.com/inSeas0n/high-d-spherical-coverings), [`relu-cone-packing`](https://github.com/inSeas0n/relu-cone-packing), [`grassmann-lora`](https://github.com/inSeas0n/grassmann-lora), [`SphereLUT`](https://github.com/inSeas0n/SphereLUT)
 
@@ -613,6 +618,7 @@ Quality-weighted sequential covering-radius packing framework (Q-Cover-TTC) reso
 Proof-carrying composable quantization codec compiler unifying incumbent GGML scalar formats (Q4_0, Q4_K_M, Q8_0) and Constellation geometric/lattice formats (EZ_LATTICE_E8, SPHERELUT_K4, FIBER_SAFEKV_CONE) across all 36 fused weight-activation pairs. Backed by 78 Pure-Init Lean 4.37.0 theorems (+8 failing negative controls), 10/10 Z3 QF_BV/QF_NRA checks, 72/72 cross-language pair parity, 15.68× LLM decode GEMV (3.13× median / 12.28× peak AVX-512F/VNNI), static KernelGuard WF1–WF5 sm_89 CUDA schedules, and 12/12 fail-closed red-team defenses strictly at 0 B GPU.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, Z3_SMT, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `28` axiom-pinned theorems (`6` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/codeccert-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/codeccert-frontier/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v`
 - **Related:** [`SphereLUT`](https://github.com/inSeas0n/SphereLUT), [`ez-lattice`](https://github.com/inSeas0n/ez-lattice), [`grassmann-lora`](https://github.com/inSeas0n/grassmann-lora), [`einsumcert-frontier`](https://github.com/inSeas0n/einsumcert-frontier)
 
@@ -641,6 +647,7 @@ Proof-carrying composable quantization codec compiler unifying incumbent GGML sc
 Proof-carrying e-graph einsum and tiled/XOR-swizzled tensor-layout compiler combining 86 Pure-Init Lean 4.37.0 theorems (55 audited, 10 failing negative controls), 11/11 Z3 FP32 reassociation checks, RelTaylor-FP outward rational rounding envelopes, zero-FMA AVX-512F masked-tail kernels reaching 69.03 GFLOP/s (8.23× scalar C11, 7.05× opt_einsum), 12/12 golden 0-ULP parity, 2/2 static sm_89 KernelGuard barrier certificates, and 12/12 red-team defenses strictly at 0 B GPU.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_RATIONAL, Z3_SMT, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `28` axiom-pinned theorems (`28` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/einsumcert-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/einsumcert-frontier/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v`
 - **Related:** [`dred-egglog`](https://github.com/inSeas0n/dred-egglog), [`reltaylor-fp`](https://github.com/inSeas0n/reltaylor-fp), [`kernelguard-frontier`](https://github.com/inSeas0n/kernelguard-frontier), [`codeccert-frontier`](https://github.com/inSeas0n/codeccert-frontier)
 
@@ -669,6 +676,7 @@ Proof-carrying e-graph einsum and tiled/XOR-swizzled tensor-layout compiler comb
 Proof-carrying outward-rounded and quantized deep neural network certifier compiler featuring 133 Pure-Init Lean 4.37.0 theorems (62 audited, 10 failing negative controls), 12/12 Z3 IEEE-754 FP(8,24) directed-rounding checks, 143/143 sound enclosures across 10 benchmark networks, AVX-512F EVEX embedded-rounding kernels delivering 68.85× FP32 and 411.63× quantized speedups over fesetround baselines, and 12/12 fail-closed red-team checks strictly at 0 B GPU.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_RATIONAL, Z3_SMT, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `28` axiom-pinned theorems (`28` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/certflow-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/certflow-frontier/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v`
 - **Related:** [`reltaylor-fp`](https://github.com/inSeas0n/reltaylor-fp), [`codeccert-frontier`](https://github.com/inSeas0n/codeccert-frontier), [`einsumcert-frontier`](https://github.com/inSeas0n/einsumcert-frontier), [`relu-cone-packing`](https://github.com/inSeas0n/relu-cone-packing)
 
@@ -697,6 +705,7 @@ Proof-carrying outward-rounded and quantized deep neural network certifier compi
 Proof-carrying BPE tokenization and grammar-aligned constrained-decoding certifier proving exact left-ripple lookbehind radii and safe streaming cut-splicing invariants in 67 Pure-Init Lean 4.37.0 theorems (+10 failing negative controls) and 18/18 Z3 checks, paired with a zero-dependency C++20 AVX-512F engine hitting 106.1× DAG, 88.1× grammar mask, and 118.3× DRed(128) speedups, 24/24 suite parity, 0 RAG chunking desyncs, and 12/12 red-team blocks strictly at 0 B GPU.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, Z3_SMT, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `28` axiom-pinned theorems (`28` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/tokencert-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/tokencert-frontier/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v`
 - **Related:** [`SphereLUT`](https://github.com/inSeas0n/SphereLUT), [`cover-ttc`](https://github.com/inSeas0n/cover-ttc), [`dred-egglog`](https://github.com/inSeas0n/dred-egglog), [`codeccert-frontier`](https://github.com/inSeas0n/codeccert-frontier)
 
@@ -725,6 +734,7 @@ Proof-carrying BPE tokenization and grammar-aligned constrained-decoding certifi
 Proof-carrying verifiable Random Projection Forest (RPF) ANN index synthesis with folded-PCA adjoints, KoalaBear prime-field multiset record conservation, certified top-k candidate dominance, and 40-byte overflow-safe online max-shifted softmax semantic-facet RAG aggregation backed by 86 Pure-Init Lean 4.37.0 theorems (0 Classical.choice, 10 failing negative controls) and 15/15 Z3 checks. Delivers 24/24 4-way parity, 24/24 (100%) Hippo facet recall at 0.0 max error (vs. 9/24 global top-k), 2,144.5× AVX-512F L2 top-k / 1,628.0× RPF / 1,301.0× O(1) facet maintenance, and 12/12 red-team defenses strictly at 0 B GPU.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, Z3_SMT, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `28` axiom-pinned theorems (`28` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/vistacert-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/vistacert-frontier/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v`
 - **Related:** [`Cone-RaBitQ`](https://github.com/inSeas0n/Cone-RaBitQ), [`ez-lattice`](https://github.com/inSeas0n/ez-lattice), [`lattice-simd`](https://github.com/inSeas0n/lattice-simd), [`simdcert-frontier`](https://github.com/inSeas0n/simdcert-frontier)
 
@@ -753,6 +763,7 @@ Proof-carrying verifiable Random Projection Forest (RPF) ANN index synthesis wit
 Proof-carrying cross-ISA SIMD translation, Zen 5 GFNI / Fixsliced AES-128 cryptographic MIR, and MLIR CPU nano-kernel certifier backed by 78 Pure-Init Lean 4.37.0 theorems (0 Classical.choice, 10 failing negative controls) and 23/23 Z3 QF_BV/QF_FP/QF_LIA checks. Delivers 26/26 4-way parity, 38.61 GiB/s GFNI affine throughput, 2.75 GiB/s constant-time ZMM GFNI AES-128 passing 2/2 FIPS-197 KATs, 33.39 GFLOPS zero-FMA GEMM, read-only audits of 2,613 lattice-simd intrinsics and hippo_premise_simd.wasm, and 12/12 red-team blocks strictly at 0 B GPU.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, Z3_SMT, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `28` axiom-pinned theorems (`28` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/simdcert-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/simdcert-frontier/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v`
 - **Related:** [`lattice-simd`](https://github.com/inSeas0n/lattice-simd), [`kernelguard-frontier`](https://github.com/inSeas0n/kernelguard-frontier), [`codeccert-frontier`](https://github.com/inSeas0n/codeccert-frontier), [`vistacert-frontier`](https://github.com/inSeas0n/vistacert-frontier)
 
@@ -781,6 +792,7 @@ Proof-carrying cross-ISA SIMD translation, Zen 5 GFNI / Fixsliced AES-128 crypto
 Strictly 0 B GPU proof-carrying certifier uniting four compiler and runtime soundness walls inside typed FuseIR: exact product-automaton stateful traversal fusion with sharp 3-state vs 4-state thresholds and exponential 2^t shortest counterexamples (FC1), relational invariant certificates for retractable streaming folds (FC2), composable disjoint ADT64 bitfield layout bijections (FC3), and global read-write record-quotient & geometric exploration-floor certification (FC4). Backed by 106 Pure-Init Lean 4.37.0 declarations (88 audited public, 32 Challenge.lean, 5/5 paranoid + Palomar kernels, 10/10 neg controls), 11/11 Z3 5.5.0 checks, 21/21 0-drift 3-way parity, 156/256 refuted Gibbons-Oliveira stages, 14/14 Flink folds, Zen 5 AVX-512F speedups up to 17.32× vs scalar (897.8× vs Python), read-only Channel-1 audits of dred-egglog (6/6 keys, 3/3 folds) and MathAbstract (106 arms), and 12/12 red-team blocks.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, Z3_SMT, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `32` axiom-pinned theorems (`17` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/fusecert-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/fusecert-frontier/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v`
 - **Related:** [`dred-egglog`](https://github.com/inSeas0n/dred-egglog), [`MathAbstract`](https://github.com/inSeas0n/MathAbstract), [`einsumcert-frontier`](https://github.com/inSeas0n/einsumcert-frontier), [`simdcert-frontier`](https://github.com/inSeas0n/simdcert-frontier)
 
@@ -836,14 +848,14 @@ Witness-first neural-to-Lean-4 decompilation engine pairing FP64 differentiable 
 
 Pure-Init Lean 4.37.0 proof-carrying verifiers (GPU kernels, Linux eBPF, hybrid CBF shields, PQ zkML, IEEE-754 Taylor repair, qLDPC), Mathlib4 abstraction synthesis, decremental e-graphs, and local-first MCP tools.
 
-### [MathAbstract](https://github.com/inSeas0n/MathAbstract) (`v2.0.1` · `2026-12-10` · `math-crypto-numeric` · Flagship)
+### [MathAbstract](https://github.com/inSeas0n/MathAbstract) (`v2.0.1` · `2026-12-27` · `math-crypto-numeric` · Flagship)
 
 **Version DOI:** [`10.5281/zenodo.25025981`](https://doi.org/10.5281/zenodo.25025981) · **Concept DOI:** [`10.5281/zenodo.25025981`](https://doi.org/10.5281/zenodo.25025981) · **Licenses:** `Apache-2.0` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/systems#math-abstract](https://jordanendres.com/systems#math-abstract) · **Preprint:** [7 pp PDF](https://jordanendres.com/papers/mathabstract.pdf)
 
 Track-1 Formal Concept Analysis over 13,242 live Mathlib4 v4.36.0 declarations producing an 11-module Mathlib4 PR-ready DirectedSupClosed stack (34 families across 9 domains, 30 new IsCompactlyGenerated instances, 323 theorems, +0 transitive imports, v4.37 master packager, -69 LOC in-place diff demo) plus 3 SetLikeNext modules (InfClosed + Moore Closure Theorem, zero-typeclass MapComap, GI-free Birkhoff-Frink, Universal Noetherian/ACC, 2x2 sharpness; 100 theorems, 0 Batteries #lint), paired with an honest Phase-1 HARD_KILL on Heyting.Hom.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, MATHLIB4, EMPIRICAL_SYNTHESIS`
-- **Palomar Audit:** `1/5` kernels (`Mathlib4`, `formalization.yaml` `v0.4`) · `26` axiom-pinned theorems (`3` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/MathAbstract/blob/main/lean_env/mathlib_scout/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/MathAbstract/blob/main/comparator.json)
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `39` axiom-pinned theorems (`4` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/MathAbstract/blob/main/lean_env/mathlib_scout/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/MathAbstract/blob/main/comparator.json)
 - **Primary Verification:** `cargo test --release && uv run pytest tests/ -q && uv run python -m mathabstract.pr_packager --audit`
 - **Related:** [`dred-egglog`](https://github.com/inSeas0n/dred-egglog), [`Engram`](https://github.com/inSeas0n/Engram), [`lattice-covering-records`](https://github.com/inSeas0n/lattice-covering-records)
 
@@ -869,10 +881,10 @@ Track-1 Formal Concept Analysis over 13,242 live Mathlib4 v4.36.0 declarations p
 
 **Version DOI:** [`10.5281/zenodo.25168014`](https://doi.org/10.5281/zenodo.25168014) · **Concept DOI:** [`10.5281/zenodo.25168014`](https://doi.org/10.5281/zenodo.25168014) · **Licenses:** `MIT` / `CC-BY-4.0` · **Showcase:** [/systems#dred-egglog](https://jordanendres.com/systems#dred-egglog) · **Preprint:** [6 pp PDF](https://jordanendres.com/papers/dred-egglog.pdf)
 
-Zero-dependency Go implementation and dual-CLI suite (cmd/dred-proof-cli, cmd/dred-tms) for Proof-Carrying Decremental Egglog (DRed-CC v2), uniting two-tier Rank-MSF connectivity, incremental proof-carrying cost extraction (DRed-Extract, 57.3× speedup), 2-pass stratified truth maintenance (DRed-TMS), zero-ghost ProofDAG emission, and PureInit437 Lean 4.37.0 certificate emission. v1.2.0 unifies 19 literally zero-axiom Pure-Init Lean 4.37.0 theorems (T1–T4, T6a–d, T7a–d; 110 public decls across lean/ & formal/) replayed across 5/5 Palomar kernels, 8+4 failing negative controls, 20 Go golden parity vectors (r = 1.0), and 15/15 Z3 checks (7 UNSAT + 8 SAT).
+Zero-dependency Go implementation and dual-CLI suite (cmd/dred-proof-cli, cmd/dred-tms) for Proof-Carrying Decremental Egglog (DRed-CC v2), uniting two-tier Rank-MSF connectivity, incremental proof-carrying cost extraction (DRed-Extract, 57.3× speedup), 2-pass stratified truth maintenance (DRed-TMS), zero-ghost ProofDAG emission, and PureInit437 Lean 4.37.0 certificate emission. v1.3.0 adds the 0-axiom Lean 4.37.0 + pure-Go Eclear B-hypergraph removable-cycle extractor (arXiv:2612.04180) with Diffo C3/A parity atop 5/5 Palomar kernels and 15/15 Z3 checks.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, Z3_SMT, EMPIRICAL_BENCH`
-- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `19` axiom-pinned theorems (`19` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/dred-egglog/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/dred-egglog/blob/main/comparator.json)
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `49` axiom-pinned theorems (`49` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/dred-egglog/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/dred-egglog/blob/main/comparator.json)
 - **Primary Verification:** `go test -race ./... && lean -D warningAsError=true -D warn.sorry=true formal/DecrementalEgglog.lean`
 - **Related:** [`MathAbstract`](https://github.com/inSeas0n/MathAbstract), [`kernelguard-frontier`](https://github.com/inSeas0n/kernelguard-frontier), [`bpfcert-frontier`](https://github.com/inSeas0n/bpfcert-frontier)
 
@@ -901,6 +913,7 @@ Zero-dependency Go implementation and dual-CLI suite (cmd/dred-proof-cli, cmd/dr
 3-Stage Proof-Carrying Warp-Specialized & Async GPU Kernel Verifier (strictly 0 B GPU) combining a zero-dependency Go (CGO_ENABLED=0) incremental DRed-HB happens-before engine (v1.1.0 flat noscan bitsets + opt-in AVX-512 SIMD hitting 70.0× 16-stage / 53.7× 24-stage at 0 B/op, 0 allocs/op, 0 ghost edges), parametric Z3 SMT oracle, standalone zero-axiom Pure-Init Lean 4.37.0 certificate emitter, and 1-line Python/NVRTC drop-in compile gate. Ships 32/32 audited T1–T4 Lean meta-theory theorems, 9/9 failing negative controls, and 42/42 zero-axiom per-kernel certificates across 23 real sm_89 kernels, 6 async templates, and 13 adversarial bug classes (100% catch rate, TP=14, FP=0, TN=28, FN=0).
 
 - **Epistemic Tiers:** `LEAN_KERNEL, Z3_SMT, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `32` axiom-pinned theorems (`16` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/kernelguard-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/kernelguard-frontier/blob/main/comparator.json)
 - **Primary Verification:** `CGO_ENABLED=0 go -C go test -v ./... && CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python -m pytest -v`
 - **Related:** [`dred-egglog`](https://github.com/inSeas0n/dred-egglog), [`bpfcert-frontier`](https://github.com/inSeas0n/bpfcert-frontier), [`SphereLUT`](https://github.com/inSeas0n/SphereLUT), [`Cone-RaBitQ`](https://github.com/inSeas0n/Cone-RaBitQ)
 
@@ -929,6 +942,7 @@ Zero-dependency Go implementation and dual-CLI suite (cmd/dred-proof-cli, cmd/dr
 3-Stage Proof-Carrying Linux eBPF Abstract Interpreter (strictly 0 B GPU) combining header-only C++20 AVX-512 ZMM16 16-lane tnum_step32 & exact 3-slab 5-domain emptiness kernels (30.43× p50 speedup, 0/120,015 cross-engine bit mismatches), zero-dep Go (CGO_ENABLED=0) CFG/EqSat-AI verifier (v1.1.0 persistent CoW noscan RelEGraph + slab statePool + opt-in AVX-512 SIMD hitting 5.58× on branch-heavy XDP with −99.5% allocs) and zero-axiom Pure-Init Lean 4.37.0 certificate emitter, and Z3 QF_BV(64) CVE oracle. Ships 46/46 audited T1–T4 meta-theory theorems (9 empty-axiom), 9/9 failing negative controls, 14/14 zero-axiom XDP/Cilium certs eliminating 8/8 false rejections, 8/8 historical Linux eBPF CVE proofs, and 16/16 adversarial attacks caught (0 FN).
 
 - **Epistemic Tiers:** `LEAN_KERNEL, Z3_SMT, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `28` axiom-pinned theorems (`4` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/bpfcert-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/bpfcert-frontier/blob/main/comparator.json)
 - **Primary Verification:** `CGO_ENABLED=0 go -C go test -v ./... && CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python -m pytest -v`
 - **Related:** [`kernelguard-frontier`](https://github.com/inSeas0n/kernelguard-frontier), [`dred-egglog`](https://github.com/inSeas0n/dred-egglog), [`lattice-simd`](https://github.com/inSeas0n/lattice-simd)
 
@@ -957,7 +971,7 @@ Zero-dependency Go implementation and dual-CLI suite (cmd/dred-proof-cli, cmd/dr
 Proof-Carrying Anytime-Valid Hybrid Control Barrier Shield (strictly 0 B GPU) fusing Pure-Init Lean 4.37.0 meta-theory (26/26 audited T1–T4 theorems, 4 empty-axiom, 8/8 failing negative controls), zero-trust Clarabel conic SDP to exact-rational LDL^T to standalone Lean 4.37.0 certificate emission (4/4 verified certs, 0 polynomial residual), Z3 parametric checks, and header-only C++20 AVX-512/AVX2/scalar Dual E-Process + Spectral-MCBF QP kernels. Achieves 0.525 μs p95 fused shield latency at 64×8 (819.0× faster than 0.43 ms), 0.00% valid-null Type-I error vs 29.33% CUSUM breach (99.2% shift detection), 46.8× Spectral-MCBF speedup over Clarabel SDP, 100.0% Index-1 Power DAE safety vs 4.0% naive ODE-CBF, 0.0% unsafe VLA exits (81.7% task completion), and 10/10 red-team attacks caught.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_RATIONAL, Z3_SMT, EMPIRICAL_BENCH`
-- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `26` axiom-pinned theorems (`4` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/safebarrier-av/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/safebarrier-av/blob/main/comparator.json)
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `36` axiom-pinned theorems (`9` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/safebarrier-av/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/safebarrier-av/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python -m pytest -v`
 - **Related:** [`reltaylor-fp`](https://github.com/inSeas0n/reltaylor-fp), [`kernelguard-frontier`](https://github.com/inSeas0n/kernelguard-frontier), [`bpfcert-frontier`](https://github.com/inSeas0n/bpfcert-frontier), [`dred-egglog`](https://github.com/inSeas0n/dred-egglog)
 
@@ -986,6 +1000,7 @@ Proof-Carrying Anytime-Valid Hybrid Control Barrier Shield (strictly 0 B GPU) fu
 Proof-Carrying Post-Quantum Lookup-Native zkML engine (strictly 0 B GPU) fusing Kerdock K(4) 8× sign-twisted FWHT16 lookup linear layers, stage-collapsed Weighted-Histogram LogUp-GKR, dual-mode (open_weight and zk_blinded) KoalaBear F_{p^4} Affine-Combiner BaseFold PCS (104.48-bit PQ soundness at ρ=1/2 q=162 with 30-bit PoW vs -57.52-bit broken scalar F_{p^4}), header-only C++20 AVX-512/AVX2/scalar kernels (0 mod-p drift, bit-exact BLAKE3), Z3/SymPy 9/9 checks, 10/10 cryptographic red-team rejections, ZK KS p=0.7246 audit, and Pure-Init Lean 4.37.0 verification (24/24 T1–T4 theorems, 8/8 neg controls, 3/3 Qwen2.5 layer certs). Reaches up to 3.92× speedup vs Sable-Fp8, 2.01× vs Sable-Fp4-Affine, 16× weight-commit reduction, proves a 4,902.7× GF(2^128) carry tax, and certifies Qwen2.5-0.5B (93.65% greedy match) and Qwen2.5-7B (0.998642 cosine).
 
 - **Epistemic Tiers:** `LEAN_KERNEL, Z3_SMT, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `24` axiom-pinned theorems (`9` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/zklut-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/zklut-frontier/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python -m pytest -v`
 - **Related:** [`SphereLUT`](https://github.com/inSeas0n/SphereLUT), [`kernelguard-frontier`](https://github.com/inSeas0n/kernelguard-frontier), [`bpfcert-frontier`](https://github.com/inSeas0n/bpfcert-frontier), [`safebarrier-av`](https://github.com/inSeas0n/safebarrier-av)
 
@@ -1014,7 +1029,7 @@ Proof-Carrying Post-Quantum Lookup-Native zkML engine (strictly 0 B GPU) fusing 
 Proof-carrying IEEE-754 floating-point roundoff verifier and automated numerical repair engine (strictly 0 B GPU) combining rounding-aware Taylor models, exact-rational HiGHS/Clarabel Farkas joint-LP conflict certificates (6/6 + 6/6 projected to exact ℚ), Z3 QF_FP/QF_NRA counterexamples, header-only C++20 AVX-512/AVX2/scalar outward-rounded SIMD branch-and-bound and Boldo-Muller guarded EFT kernels (7.61× FP64 and 6.93× FP32 geomean speedups, 0 raw IEEE-754 bit mismatches across 100k+ boxes, 0 enclosure breaches), and a Pure-Init Lean 4.37.0 tower (43/43 audited T1–T4 theorems, 9/9 failing neg controls, 44/44 standalone emitted certificates). Certifies 25/25 FPBench/FPTaylor/Real2Float benchmarks (3.52× vs Interval, 1.95× vs Affine), repairs 13/13 ML/scientific kernels (3 overflows eliminated, 2,237.0× geomean error drop), and catches 12/12 adversarial soundness attacks.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_RATIONAL, Z3_SMT, EMPIRICAL_BENCH`
-- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `60` axiom-pinned theorems (`10` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/reltaylor-fp/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/reltaylor-fp/blob/main/comparator.json)
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `219` axiom-pinned theorems (`113` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/reltaylor-fp/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/reltaylor-fp/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python -m pytest -v`
 - **Related:** [`safebarrier-av`](https://github.com/inSeas0n/safebarrier-av), [`kernelguard-frontier`](https://github.com/inSeas0n/kernelguard-frontier), [`bpfcert-frontier`](https://github.com/inSeas0n/bpfcert-frontier), [`zklut-frontier`](https://github.com/inSeas0n/zklut-frontier)
 
@@ -1043,6 +1058,7 @@ Proof-carrying IEEE-754 floating-point roundoff verifier and automated numerical
 Proof-carrying Quantum LDPC circuit-distance verifier, Proxima/Cutwidth syndrome-extraction-circuit (SEC) co-design compiler, and zero-dependency header-only C++20 AVX-512/AVX2/scalar ZMM16 Guided-Frontier & Sliding-Window decoder (strictly 0 B GPU). Combines a Pure-Init Lean 4.37.0 T1–T4 tower (17/17 audited theorems, 8/8 failing neg controls) with 14 standalone code/schedule certificates across BB72–BB288 and non-abelian Mitten [[300,60,14]] over C₁₀ × S₃; triple-solver exact distance parity (HiGHS, CP-SAT, Z3); Pauli-tableau Heisenberg SEC crosstalk verification catching 36/36 bad entanglements fail-closed; 4,284/4,284 exact Stim DEM mechanism parity; 100k-step bit-exact f32/f64 ZMM16 XOR-convolution parity (0.00e+00 drift); and sealed B=1 circuit-level LER benchmarks (0/160 Gross144 Y-bias fails vs 4/160 Relay-BP and 1/160 BP+OSD0) with transparent exact-DP vs heuristic latency trade-offs.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, Z3_SMT, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `33` axiom-pinned theorems (`33` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/qldpc-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/qldpc-frontier/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python -m pytest -v`
 - **Related:** [`kernelguard-frontier`](https://github.com/inSeas0n/kernelguard-frontier), [`bpfcert-frontier`](https://github.com/inSeas0n/bpfcert-frontier), [`safebarrier-av`](https://github.com/inSeas0n/safebarrier-av), [`zklut-frontier`](https://github.com/inSeas0n/zklut-frontier)
 
@@ -1071,7 +1087,7 @@ Proof-carrying Quantum LDPC circuit-distance verifier, Proxima/Cutwidth syndrome
 Proof-carrying four-layer cross-layer CKKS complex-slot compiler and real 128-bit RLWE execution engine (strictly 0 B GPU). Unifies complex-plaintext linear matrix fusion, zero-level cyclotomic phase monomial rewriting (M = X^(N/4)), exact 1-HMult dual-lane squaring (DSq) and CrossProd identities, and 2D/3D Triple-Hoisted BSGS schedules inside a zero-dependency Go DRed-CC v2 e-graph (v1.1.0 noscan arena/WCOJ/AVX-512 engine hitting 3.76× ComplexFusion, 3.70× CyclicRotationRing, and 3.03× SwiGLU48 with −96.5% allocs) with paired HiGHS and CP-SAT exact extraction (0.0 optimality gap parity), a Pure-Init Lean 4.37.0 proof tower (51 audited public theorems, 7/7 failing negative controls), a header-only C++20 50-bit AVX-512IFMA real RNS-CKKS engine (1.75× 1T INTT speedup, 0/10,000 scalar limb mismatches), and 21 zero-#include sm_89 CUDA NVRTC kernels.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, Z3_SMT, EMPIRICAL_BENCH`
-- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `28` axiom-pinned theorems (`28` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/ckks-slot-compiler/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/ckks-slot-compiler/blob/main/comparator.json)
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `51` axiom-pinned theorems (`51` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/ckks-slot-compiler/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/ckks-slot-compiler/blob/main/comparator.json)
 - **Primary Verification:** `CGO_ENABLED=0 go -C go test -v ./... && CUDA_VISIBLE_DEVICES=-1 uv run --no-sync python -m pytest -v`
 - **Related:** [`dred-egglog`](https://github.com/inSeas0n/dred-egglog), [`kernelguard-frontier`](https://github.com/inSeas0n/kernelguard-frontier), [`bpfcert-frontier`](https://github.com/inSeas0n/bpfcert-frontier), [`zklut-frontier`](https://github.com/inSeas0n/zklut-frontier)
 
@@ -1128,6 +1144,7 @@ Minimalist floating-rail scratchpad (368×640 px) with zero in-window LLM, priva
 Proof-carrying decremental Datalog (DRed) engine and fail-closed capability reference monitor for agentic data systems, verified by 62 Pure-Init Lean 4.37.0 theorems (44 zero-axiom, 10 failing negative controls) and 18/18 Z3 symbolic checks. Ships a zero-dependency C++20/AVX-512F core reaching 441.05× vs SQLite recursive CTEs (48.85× Python, 58.7 µs/retract), 12/12 3-way Lean/C++/Python golden parity, and 12/12 fail-closed red-team defenses strictly at 0 B GPU.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, Z3_SMT, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `28` axiom-pinned theorems (`28` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/datalog-guard-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/datalog-guard-frontier/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v`
 - **Related:** [`dred-egglog`](https://github.com/inSeas0n/dred-egglog), [`sqlcert-frontier`](https://github.com/inSeas0n/sqlcert-frontier), [`eqabscert-frontier`](https://github.com/inSeas0n/eqabscert-frontier), [`Engram`](https://github.com/inSeas0n/Engram)
 
@@ -1156,6 +1173,7 @@ Proof-carrying decremental Datalog (DRed) engine and fail-closed capability refe
 Proof-carrying U-expression bag/Kleene-3VL SQL equivalence verifier, grain-aware join fan-out guard, and verified rewrite compiler certified by 80 Pure-Init Lean 4.37.0 theorems (+10 failing negative controls) and 29/29 Z3 symbolic checks. Achieves 35/35 4-way Lean/C++/AVX-512F/Python golden parity, repairs 7/7 GrainTraps with 0.0% metric distortion, runs at 219.26× AVX-512F (1.94B rows/s), and blocks 12/12 red-team attacks strictly at 0 B GPU.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, Z3_SMT, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `28` axiom-pinned theorems (`28` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/sqlcert-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/sqlcert-frontier/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v`
 - **Related:** [`datalog-guard-frontier`](https://github.com/inSeas0n/datalog-guard-frontier), [`dred-egglog`](https://github.com/inSeas0n/dred-egglog), [`eqabscert-frontier`](https://github.com/inSeas0n/eqabscert-frontier), [`probcert-frontier`](https://github.com/inSeas0n/probcert-frontier)
 
@@ -1184,6 +1202,7 @@ Proof-carrying U-expression bag/Kleene-3VL SQL equivalence verifier, grain-aware
 Proof-carrying Kleene Algebra with Tests (KAT) weak-memory sequential-consistency robustness verifier, Coarser-DPOR stateless explorer, and minimal-fence synthesizer backed by 62 Pure-Init Lean 4.37.0 theorems (61 zero-axiom, 10 failing negative controls) and 21/21 Z3 checks. Delivers 418.47× AVX-512 transitive closure (327 ns/graph), 8.89× Coarser-DPOR exploration speedup, live C++20 <atomic> litmus validation eliminating 3,878/40k relaxed anomalies to 0/40k, and 12/12 red-team blocks strictly at 0 B GPU.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, Z3_SMT, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `28` axiom-pinned theorems (`28` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/weakmemcert-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/weakmemcert-frontier/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v`
 - **Related:** [`kernelguard-frontier`](https://github.com/inSeas0n/kernelguard-frontier), [`bpfcert-frontier`](https://github.com/inSeas0n/bpfcert-frontier), [`costcert-frontier`](https://github.com/inSeas0n/costcert-frontier), [`dred-egglog`](https://github.com/inSeas0n/dred-egglog)
 
@@ -1212,6 +1231,7 @@ Proof-carrying Kleene Algebra with Tests (KAT) weak-memory sequential-consistenc
 Proof-carrying worst-case execution time (WCET), overshoot-safe Farkas, degree-2, 2-phase, and halving ranking-function cost bound certifier and CoreFi real-time pipeline verifier backed by 89 Pure-Init Lean 4.37.0 theorems (100 audited, 10 failing negative controls) and 20/20 Z3 symbolic checks. Delivers 20/20 4-way bit-exact parity, 1,421.2× AVX-512F certificate checking (0.049 µs/cert), and 12/12 fail-closed red-team defenses strictly at 0 B GPU.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_RATIONAL, Z3_SMT, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `28` axiom-pinned theorems (`10` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/costcert-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/costcert-frontier/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v`
 - **Related:** [`safebarrier-av`](https://github.com/inSeas0n/safebarrier-av), [`weakmemcert-frontier`](https://github.com/inSeas0n/weakmemcert-frontier), [`bpfcert-frontier`](https://github.com/inSeas0n/bpfcert-frontier), [`probcert-frontier`](https://github.com/inSeas0n/probcert-frontier)
 
@@ -1240,6 +1260,7 @@ Proof-carrying worst-case execution time (WCET), overshoot-safe Farkas, degree-2
 Proof-carrying exact probabilistic loop kernel, signed l1 fixed-point inference, and arbitrary-degree dilated Schur-Cohn-Bezoutian closed-unit-disk zero-freeness certifier backed by 210 Pure-Init Lean 4.37.0 theorems (78 audited, 10 failing negative controls) and 17/17 Z3 symbolic checks. Delivers 20/20 4-way golden parity, 2,702× polynomial and 1,582× Bellman AVX-512F kernels, 75.7× DRed(64) incremental maintenance, and 12/12 red-team defenses strictly at 0 B GPU.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_RATIONAL, Z3_SMT, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `28` axiom-pinned theorems (`4` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/probcert-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/probcert-frontier/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v`
 - **Related:** [`safebarrier-av`](https://github.com/inSeas0n/safebarrier-av), [`costcert-frontier`](https://github.com/inSeas0n/costcert-frontier), [`eqabscert-frontier`](https://github.com/inSeas0n/eqabscert-frontier), [`dred-egglog`](https://github.com/inSeas0n/dred-egglog)
 
@@ -1268,6 +1289,7 @@ Proof-carrying exact probabilistic loop kernel, signed l1 fixed-point inference,
 Proof-carrying flow-sensitive abstract-interpretation equality saturation and lossless B-hyperpath e-graph cycle certifier verified by 89 Pure-Init Lean 4.37.0 theorems (64 audited, 10 failing negative controls) and 28/28 Z3 symbolic checks. Certifies 120 cyclic e-graphs with 0 lost DAGs and 0 cyclic leaks, achieves 38/38 4-way bit-exact parity, 3,275.9× AVX-512F bitset B-hypergraph throughput, 105.2× DRed retraction, and 12/12 red-team blocks strictly at 0 B GPU.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, Z3_SMT, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `28` axiom-pinned theorems (`28` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/eqabscert-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/eqabscert-frontier/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v`
 - **Related:** [`dred-egglog`](https://github.com/inSeas0n/dred-egglog), [`bpfcert-frontier`](https://github.com/inSeas0n/bpfcert-frontier), [`datalog-guard-frontier`](https://github.com/inSeas0n/datalog-guard-frontier), [`sqlcert-frontier`](https://github.com/inSeas0n/sqlcert-frontier)
 
@@ -1296,6 +1318,7 @@ Proof-carrying flow-sensitive abstract-interpretation equality saturation and lo
 Proof-carrying real-ideal type-confusion security verifier for MCP tool boundaries and smart contracts unified with flexibly graded effect trees over typed partially ordered monoids, backed by 78 Pure-Init Lean 4.37.0 theorems (0 Classical.choice, 10 failing negative controls) and 5/5 Z3 algebraic laws + 6/6 witnesses. Delivers 28/28 4-way bit-exact parity, read-only audit of 100/100 live MCP schemas, 991.47 Mchecks/s (128.14×) AVX-512F boundary checking, and 12/12 fail-closed red-team defenses strictly at 0 B GPU.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, Z3_SMT, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `28` axiom-pinned theorems (`28` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/typeconfguard-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/typeconfguard-frontier/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v`
 - **Related:** [`bpfcert-frontier`](https://github.com/inSeas0n/bpfcert-frontier), [`kernelguard-frontier`](https://github.com/inSeas0n/kernelguard-frontier), [`datalog-guard-frontier`](https://github.com/inSeas0n/datalog-guard-frontier), [`weakmemcert-frontier`](https://github.com/inSeas0n/weakmemcert-frontier)
 
@@ -1324,6 +1347,7 @@ Proof-carrying real-ideal type-confusion security verifier for MCP tool boundari
 Proof-carrying certifier for trigger-aware transaction chopping, selfish-model query containment under integrity constraints, and induction-reduction Lipton mover linearizability, backed by 79 Pure-Init Lean 4.37.0 theorems (0 Classical.choice, 10 failing negative controls) and 5/5 Z3 checks. Delivers 19/19 4-way bit-exact parity, 24/24 OLTP/IR workload certifications, read-only audit of 25/25 local SQLite databases, up to 111.04× AVX-512F bitmatrix SC-cycle speedup, and 12/12 fail-closed red-team defenses strictly at 0 B GPU.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, Z3_SMT, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `28` axiom-pinned theorems (`28` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/chopcert-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/chopcert-frontier/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v`
 - **Related:** [`sqlcert-frontier`](https://github.com/inSeas0n/sqlcert-frontier), [`datalog-guard-frontier`](https://github.com/inSeas0n/datalog-guard-frontier), [`weakmemcert-frontier`](https://github.com/inSeas0n/weakmemcert-frontier), [`eqabscert-frontier`](https://github.com/inSeas0n/eqabscert-frontier)
 
@@ -1352,6 +1376,7 @@ Proof-carrying certifier for trigger-aware transaction chopping, selfish-model q
 Strictly 0 B GPU proof-carrying statistical study-design and claim certifier uniting five formal laws (ST1–ST5): linear single-shot blind-holdout conservation and epistemic-tier monotonicity (ST1), finite-space Ville supermartingale optional stopping and exact rational Simon (1989) two-stage Type-I/power bounds (ST2), weighted e-LOND spending and constructive cluster-ID DEFF deduplication (ST3), matched-denominator subgroup non-regression with thin-support and NaN isolation (ST4), and datamarked source-exclusion provenance non-interference (ST5). Backed by 71 positive (60 audited public) Pure-Init Lean 4.37.0 theorems (0 Classical.choice, 5/5 paranoid + Palomar kernels, 10/10 neg controls), 17/17 Z3 + 10/10 SymPy Rational checks, 24/24 0.0-ULP 3-way parity, 0/20 SciFact verdict flips (vs 20/20 naive), 798.1× AVX-512F paired cluster-bootstrap (2.00 B draws/s at 50k), 395.5× (11.11× scalar) Ville/e-LOND, read-only Channel-1 audits (63 EV rows + 15/15 manifests), and 12/12 red-team blocks.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_RATIONAL, Z3_SMT, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `26` axiom-pinned theorems (`26` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/statcert-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/statcert-frontier/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v`
 - **Related:** [`probcert-frontier`](https://github.com/inSeas0n/probcert-frontier), [`sqlcert-frontier`](https://github.com/inSeas0n/sqlcert-frontier), [`typeconfguard-frontier`](https://github.com/inSeas0n/typeconfguard-frontier), [`costcert-frontier`](https://github.com/inSeas0n/costcert-frontier)
 
@@ -1380,6 +1405,7 @@ Strictly 0 B GPU proof-carrying statistical study-design and claim certifier uni
 Strictly 0 B GPU proof-carrying formal theorem indexing, rewrite-driven SMT-LIB compilation, and dependency-aware repository alignment certifier uniting four soundness laws (PI1–PI4): modulo-rewrite and dependent-safe (x not in FV(B)) binder-permutation theorem hashing (PI1), Smtlink-3 guarded Nat subtraction, UInt32 wraparound, and division-by-zero SMT-LIB lowering (PI2), FormalWeaver frozen-upstream DAG verification and canonical PI1 spec-hash semantic alignment (PI3), and mandatory SAT(H) anti-vacuity inhabitation (PI4). Backed by 83 positive (63 audited public, 26 Challenge.lean) Pure-Init Lean 4.37.0 theorems (5/5 paranoid + Palomar kernels, 10/10 failing neg controls), 16/16 fail-closed Z3 5.5.0 checks, 100% 3-way golden parity (15/15 pairs + 4/4 DAG nodes), Zen 5 AVX-512F 200k-theorem Merkle hashing at 57.97M thms/s (478.23M nodes/s, 1,110.93× vs Python, 1.894× vs scalar), strictly read-only Channel-1 audits of 12 Constellation repos (1,160 thms) and 72 mathlib4 files (1,892 thms), and 12/12 red-team blocks.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, Z3_SMT, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `26` axiom-pinned theorems (`23` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/proofindexcert-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/proofindexcert-frontier/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v`
 - **Related:** [`MathAbstract`](https://github.com/inSeas0n/MathAbstract), [`dred-egglog`](https://github.com/inSeas0n/dred-egglog), [`eqabscert-frontier`](https://github.com/inSeas0n/eqabscert-frontier), [`probcert-frontier`](https://github.com/inSeas0n/probcert-frontier)
 
@@ -1408,6 +1434,7 @@ Strictly 0 B GPU proof-carrying formal theorem indexing, rewrite-driven SMT-LIB 
 Strictly 0 B GPU proof-carrying cross-language FFI and ABI certification stack uniting four mechanized law families (SF1–SF4): C-ABI struct layout alignment, Rust bool niche validity, and disjoint/non-wrapping mutable slice boundaries (SF1), R2C2 C-to-Rust LLVM-IR BitVec refinement covering SignExt/ZeroExt and nsw/nuw/sdiv overflow guards (SF2), view-typed 64-bit partial-borrow disjointness and callee containment (SF3), and straight-line sail-x86 RFLAGS parity plus Win64/SysV callee-saved register preservation (SF4). Backed by 78 audited Pure-Init Lean 4.37.0 theorems (33 Challenge.lean pins, 5/5 paranoid + Palomar kernels, 10/10 failing neg controls), 24/24 separated QF_LIA/QF_BV Z3 5.5.0 checks (bv2int_used=false), 35/35 3-way golden parity, 24/24 structured suites (100% recall, 0 false accepts), strictly read-only Channel-1 audits of 13/13 Constellation FFI repos (17 structs, 169 functions, 0 drift) and 21 Rust files, Zen 5 AVX-512F throughput up to 2,322.9M rec/s (11.64× scalar, 249.68× Python on SF3), and 12/12 red-team blocks.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, Z3_SMT, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `33` axiom-pinned theorems (`19` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/safefficert-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/safefficert-frontier/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v`
 - **Related:** [`kernelguard-frontier`](https://github.com/inSeas0n/kernelguard-frontier), [`bpfcert-frontier`](https://github.com/inSeas0n/bpfcert-frontier), [`simdcert-frontier`](https://github.com/inSeas0n/simdcert-frontier), [`weakmemcert-frontier`](https://github.com/inSeas0n/weakmemcert-frontier)
 
@@ -1436,6 +1463,7 @@ Strictly 0 B GPU proof-carrying cross-language FFI and ABI certification stack u
 Strictly 0 B GPU proof-carrying information-flow certifier uniting five formal laws (IF1–IF5): imperative nontransitive noninterference with pc-stack confinement, audited declassifiers, and Engram Wall-5 two-way certification (IF1), I-DSA interval-field-sensitive heap taint overlap soundness/completeness eliminating 100.0% spurious scalar-header taint across 352/352 fields (IF2), exact integer-scaled Sightline attention noninterference and Lipschitz sensitivity certifying 80.0% pruning while blocking 20/20 faint/duplicate traps (IF3), 128-bit discrete split-conformal finite-sample calibration (IF4), and Nat-semiring additive multiplicity tracking coupled into @ntni_guard and PromptFlowFirewall (IF5). Backed by 53 positive / 52 public Pure-Init Lean 4.37.0 theorems (24/24 Challenge.lean pins, 0 Classical.choice, 0 Quot.sound, 5/5 paranoid + Palomar kernels, 10/10 failing neg controls), 10/10 Z3 laws + 8/8 BUG witnesses, 40/40 4-way golden parity and 24/24 Cohort A workloads (0 drift), Zen 5 AVX-512F rates of 2.99 B checks/s NTNI (363.7× Py), 3.52 B fields/s I-DSA (117.6× Py), and 7.90 B tok/s Sightline (104.9× Py, 4.34× scalar), read-only audits of Engram Wall-5 and 100 local MCP schemas (0 bypass), and 12/12 red-team blocks.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, Z3_SMT, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `24` axiom-pinned theorems (`24` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/infoflowcert-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/infoflowcert-frontier/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v`
 - **Related:** [`typeconfguard-frontier`](https://github.com/inSeas0n/typeconfguard-frontier), [`datalog-guard-frontier`](https://github.com/inSeas0n/datalog-guard-frontier), [`zklut-frontier`](https://github.com/inSeas0n/zklut-frontier), [`statcert-frontier`](https://github.com/inSeas0n/statcert-frontier)
 
@@ -1464,6 +1492,7 @@ Strictly 0 B GPU proof-carrying information-flow certifier uniting five formal l
 Strictly 0 B GPU, zero-float-TCB proof-carrying multiple-testing certifier unifying eight finite-rational laws inside a ten-module Pure-Init Lean 4.37.0 constructive tower: two-branch weighted Benjamini–Hochberg calibration (FD1), compound Su–Liang e-budget and subset-peeled Bayesian local FDR bounds (FD2), ordered rejection-count monotonicity and arbitrary-dependence harmonic fallback penalties (FD3), randomized conditional p-carving post-selection thresholding (FD4), clipped total-variation ball reverse information projection (TV-ball RIPr) composite-null e-variables (FD5), label-free shortlist ETD@K/Shortlist-FDR duality and 2D Singleton-Rescue Pareto gating (FD6), exact Bayes prior-odds probability transport, binomial panel-thinning expected rank shrinkage, and bounded soft additive logit reranking (FD7), and 2-stage Benjamini–Bogomolov hierarchical selective FDR control (FD8). Verified across 254 positive / 245 public theorems (105 VerifyAxioms, 49 Challenge.lean pins, 0 Classical.choice, 5/5 Palomar + paranoid kernels, 16/16 failing neg controls), 48/48 Z3 QF_LRA/QF_NRA checks (0 unknown), 80/80 bit-exact 4-way cryptographic golden vectors, a zero-FMA C11/AVX-512F engine across 7 batched kernels delivering up to 11.62× speedups (FD3 11.62×, FD1 4.52×, FD8 4.02×, FD2 3.12×, FD7 2.46×, FD5 2.45×, FD6 2.00×) at 0.0-ULP parity (p < 0.0002), strictly read-only Channel-1 audits yielding a 5.26× file-drawer threshold tightening (ξ = 19/2000 vs. 0.05), and 22/22 fail-closed red-team probes (14 primary + 8 seam, 48/48 benign).
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_RATIONAL, Z3_SMT, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `49` axiom-pinned theorems (`49` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/fdrcert-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/fdrcert-frontier/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v`
 - **Related:** [`statcert-frontier`](https://github.com/inSeas0n/statcert-frontier), [`probcert-frontier`](https://github.com/inSeas0n/probcert-frontier), [`sqlcert-frontier`](https://github.com/inSeas0n/sqlcert-frontier), [`typeconfguard-frontier`](https://github.com/inSeas0n/typeconfguard-frontier)
 
@@ -1473,7 +1502,7 @@ Strictly 0 B GPU, zero-float-TCB proof-carrying multiple-testing certifier unify
 ```bibtex
 @software{endres2026fdrcert,
   author       = {Jordan D. Endres},
-  title        = {FDRCert: Proof-Carrying Weighted Benjamini--Hochberg, Compound Local FDR, Ordered Fallback, P-Carving Selection, TV-Ball RIPr, Shortlist ETD@K, Prior-Odds Transport \& Benjamini--Bogomolov FDR Certifier},
+  title        = {FDRCert: Proof-Carrying Weighted Benjamini--Hochberg, Compound Local FDR, Ordered Fallback, P-Carving Selection, TV-Ball RIPr, Shortlist ETD@K, Prior-Odds Transport \\& Benjamini--Bogomolov FDR Certifier},
   year         = {2026},
   month        = dec,
   version      = {1.1.0},
@@ -1492,6 +1521,7 @@ Strictly 0 B GPU, zero-float-TCB proof-carrying multiple-testing certifier unify
 Strictly 0 B GPU, zero-float-TCB exact-ℚ/ℚ[i] quantum entanglement certifier unifying five laws inside an 11-file Pure-Init Lean 4.37.0 constructive tower: toroidal-core PPT-squared composition for DOC channels (EN1), NPT bound entanglement witnesses across every dimension d ≥ 3 (EN2), PPT entanglement-cost trace monotonicity and three-qubit 2-extendibility monogamy F ≤ 3/4 (EN3), pure-ℚ level-1 NPA Tsirelson SOS B² ≤ 8 and threshold-mixing equivalence (EN4), and non-Markovianity plus GKSL Kossakowski physicality repair (EN5). Backed by 187 positive / 87 audited theorems (25 Challenge.lean pins, 0 Classical.choice, 5/5 Palomar kernels, 10/10 failing neg controls), 37/37 Z3 checks, 44/44 3-way golden parity, 0.2335 ms exact-ℚ verification vs 0.4135 ms Clarabel discovery, 96/96 GKSL repairs, 2/2 −1e-10 boundary cliffs caught, and 12/12 red-team blocks.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_RATIONAL, Z3_SMT, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `25` axiom-pinned theorems (`25` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/entanglecert-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/entanglecert-frontier/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run --no-sync pytest -v`
 - **Related:** [`qldpc-frontier`](https://github.com/inSeas0n/qldpc-frontier), [`flagspeccert-frontier`](https://github.com/inSeas0n/flagspeccert-frontier), [`safebarrier-av`](https://github.com/inSeas0n/safebarrier-av), [`reltaylor-fp`](https://github.com/inSeas0n/reltaylor-fp)
 
@@ -1520,6 +1550,7 @@ Strictly 0 B GPU, zero-float-TCB exact-ℚ/ℚ[i] quantum entanglement certifier
 Real-code Pure-Init Lean 4.37.0 formal verification and BugInjection non-vacuity disproof suite targeting the deployed Rust post-quantum cryptography library cryspen/libcrux (libcrux-ml-kem v0.0.13, commit ba253df469, FIPS 203). Proves 38 positive soundness, bounds, and LWE noise-margin theorems (Barrett ±31625/±31626 overflow cliff, Montgomery exact identity, rational-sandwich constant-time Compress_d/Decompress_d, 128 ZETAS_TIMES_MONTGOMERY_R entries, 7-layer NTT bounds, 12-bit serialization bijection, FO constant-time selection, and incremental guards) alongside 9 BugInjection vulnerabilities with 13 machine-checked 0-sorry Lean disproofs (3 historical upstream reverts + 6 cryptographic/bounds mutants), 5 failing neg controls, 11/11 zero-unsafe Rust differential tests, 9/9 isolated TempDir CVE-reintroduction checks, 5/5 Palomar kernels across 36 Challenge.lean theorems, and a 3.42% Tier-1 human-audit trust boundary (0 unpatched live vulnerabilities).
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `36` axiom-pinned theorems (`2` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/libcrux-codecert/blob/main/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/libcrux-codecert/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 pytest tests/test_libcrux_codecert.py -v`
 - **Related:** [`zklut-frontier`](https://github.com/inSeas0n/zklut-frontier), [`bpfcert-frontier`](https://github.com/inSeas0n/bpfcert-frontier), [`ckks-slot-compiler`](https://github.com/inSeas0n/ckks-slot-compiler), [`simdcert-frontier`](https://github.com/inSeas0n/simdcert-frontier)
 
@@ -1548,6 +1579,7 @@ Real-code Pure-Init Lean 4.37.0 formal verification and BugInjection non-vacuity
 Real-code Pure-Init Lean 4.37.0 formal verification and BugInjection non-vacuity disproof suite targeting the deployed Rust Cranelift compiler sandbox core in bytecodealliance/wasmtime (cranelift-codegen + cranelift-entity, main@150776ea0b, post-v51.0.2 security baseline). Formalizes 5 Cranelift sandbox-isolation pillars across 46 positive Pure-Init Lean modules (46 audited public theorems, 37 curated Challenge.lean theorems passing 5/5 Palomar kernels), paired with 9/9 BugInjection disproofs (6 Historical CVEs H1–H6 + 3 Mutants M1–M3, 9/9 PASS_BUG_CAUGHT in isolated TempDir Rust runs), 57/57 zero-unsafe Rust golden-vector parity tests (17/17 pass), 10/10 failing neg controls, and a 1.38% Tier-1 human-audit trust boundary (0 unpatched exploitable live defects).
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `57` axiom-pinned theorems (`57` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/wasmtime-codecert/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/wasmtime-codecert/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 pytest tests/test_wasmtime_codecert.py -v`
 - **Related:** [`libcrux-codecert`](https://github.com/inSeas0n/libcrux-codecert), [`bpfcert-frontier`](https://github.com/inSeas0n/bpfcert-frontier), [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`safefficert-frontier`](https://github.com/inSeas0n/safefficert-frontier)
 
@@ -1573,10 +1605,10 @@ Real-code Pure-Init Lean 4.37.0 formal verification and BugInjection non-vacuity
 
 **Version DOI:** [`10.5281/zenodo.25448872`](https://doi.org/10.5281/zenodo.25448872) · **Concept DOI:** [`10.5281/zenodo.25448872`](https://doi.org/10.5281/zenodo.25448872) · **Licenses:** `MIT` · **Showcase:** [/systems#constellation-core](https://jordanendres.com/systems#constellation-core)
 
-55-pillar Pure-Init Lean 4.37.0 Single-Canon Convergence shared proof library unifying RatQ..ProofChainRSI (28 core pillars), Wave87Canon..GrandUnification (18 Wave 87–91 pillars), and Pillars 47–55 (incl. Pillar 55 CertifiedSparseKvSkip) across 1,924 audited public theorems (1,140 zero-axiom, 784 [propext], strictly zero Classical.choice, zero Quot.sound, zero Mathlib, zero sorryAx) with 489 Challenge.lean flagship pins passing 8/8 Palomar verification. Ships deterministic 55-module amalgamation (2,010,438 B, 87.99% ReplayBench LOC cut across 18 tasks), 469 C3/A Diffo golden parity vectors (r = 1.0), 158/158 failing kernel negative controls, and a binder-modulo proof hypergraph (0 taint leaks).
+55-pillar Pure-Init Lean 4.37.0 Single-Canon Convergence shared proof library unifying RatQ..ProofChainRSI (28 core pillars), Wave87Canon..GrandUnification (18 Wave 87–91 pillars), and Pillars 47–55 (VeriWorldControl, ByteProofVM, CertKernelMPC, CoopPoolReciprocity, UniversalSixPillarBridge, RealCodeCvePedagogy, ProofCarryingExecKernel, ProofCarryingPqcAttest, and CertifiedSparseKvSkip) across 1,924 audited public theorems (1,140 zero-axiom, 784 [propext], strictly zero Classical.choice, zero Quot.sound, zero Mathlib, zero sorryAx) with 489 Challenge.lean flagship pins (233 [], 256 [propext]) passing full Palomar 7/7 + 8/8 verification (K1–K5 + K6 #trusted_closure + K7 QED_LEAF + K8 Refuto). Ships deterministic zero-network 55-module amalgamation (dist/ConstellationCoreSingle.lean, 2,010,438 B, 87.99% ReplayBench LOC cut across 18 tasks), 469 C3/A Diffo golden parity vectors (r = 1.0, 0 mismatches), 158/158 failing kernel negative controls, and a binder-modulo proof hypergraph (0 taint leaks).
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_RATIONAL, EXACT_INTEGER, EMPIRICAL_BENCH`
-- **Palomar Audit:** `8/8` kernels (`Init`, `formalization.yaml` `v0.4`) · `489` axiom-pinned theorems (`489` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/constellation-core/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/constellation-core/blob/main/comparator.json)
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `489` axiom-pinned theorems (`489` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/constellation-core/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/constellation-core/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run python -m pytest tests/test_constellation_core.py -v`
 - **Related:** [`proofindexcert-frontier`](https://github.com/inSeas0n/proofindexcert-frontier), [`libcrux-codecert`](https://github.com/inSeas0n/libcrux-codecert), [`wasmtime-codecert`](https://github.com/inSeas0n/wasmtime-codecert), [`MathAbstract`](https://github.com/inSeas0n/MathAbstract)
 
@@ -1605,6 +1637,7 @@ Real-code Pure-Init Lean 4.37.0 formal verification and BugInjection non-vacuity
 Real-code Pure-Init Lean 4.37.0 formal verification and BugInjection non-vacuity disproof suite targeting deployed rustls/rustls (v/0.23.49, RFC 9846 TLS 1.3). First production consumer of bit-exact vendored ConstellationCoreSingle.lean, formalizing 5 RFC 9846 pillars (record epoch monotonicity, PQ hybrid kx_hint & ECH rejection isolation, pre-auth Brotli window cap & complete_io termination, session-secret Debug non-interference, and AEAD sequence pre-checks + post-HRR / 0-RTT guards) across 47 Pure-Init Lean modules (145 public / 166 positive theorems, 40 curated Challenge.lean pins passing 5/5 Palomar kernels), paired with 9/9 BugInjection disproofs (H1–H6 historical GHSAs + M1–M3 mutants, 9/9 PASS_BUG_CAUGHT in isolated TempDir Rust runs), 64/64 zero-unsafe Rust golden vectors, 10/10 failing neg controls, and a 0.6176% project-owned Tier-1 TCB (0 unpatched live defects).
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `40` axiom-pinned theorems (`38` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/rustls-codecert/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/rustls-codecert/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 pytest tests/test_rustls_codecert.py -v`
 - **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`libcrux-codecert`](https://github.com/inSeas0n/libcrux-codecert), [`wasmtime-codecert`](https://github.com/inSeas0n/wasmtime-codecert), [`hickory-codecert`](https://github.com/inSeas0n/hickory-codecert)
 
@@ -1633,6 +1666,7 @@ Real-code Pure-Init Lean 4.37.0 formal verification and BugInjection non-vacuity
 Constructive Pure-Init Lean 4.37.0 (0 Classical.choice) real-code formal verification and BugInjection non-vacuity disproof suite targeting deployed hickory-dns/hickory-dns (v0.26.4 across hickory-proto, hickory-net, and hickory-resolver). Vendors bit-exact ConstellationCoreSingle.lean to formalize 9 DNS/DNSSEC security invariants (RFC 1035/4035/6891/9460 compression-pointer termination, TSIG/SVCB bounds, bailiwick & cache poisoning guards, and DNSSEC validation cache) across 17 Pure-Init Lean modules (162 public / 188 positive theorems, 40 curated Challenge.lean pins strictly <= {propext} passing 5/5 Palomar kernels), paired with 9/9 BugInjection disproofs (H1–H6 2026 GHSAs + M1–M3 mutants, 9/9 PASS_BUG_CAUGHT in isolated TempDir Rust runs), 48/48 zero-unsafe Rust golden vectors, 10/10 failing neg controls, and a 3.8373% project-owned Tier-1 TCB (0 unpatched live defects).
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `40` axiom-pinned theorems (`40` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/hickory-codecert/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/hickory-codecert/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 pytest tests/test_hickory_codecert.py -v`
 - **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`rustls-codecert`](https://github.com/inSeas0n/rustls-codecert), [`wasmtime-codecert`](https://github.com/inSeas0n/wasmtime-codecert), [`libp2p-codecert`](https://github.com/inSeas0n/libp2p-codecert)
 
@@ -1661,6 +1695,7 @@ Constructive Pure-Init Lean 4.37.0 (0 Classical.choice) real-code formal verific
 Constructive Pure-Init Lean 4.37.0 (0 Classical.choice, axioms <= {propext}) real-code formal verification and BugInjection non-vacuity disproof suite targeting deployed libp2p/rust-libp2p (libp2p-gossipsub v0.51.0 + libp2p-rendezvous v0.19.0 + libp2p-quic v0.15.0 / libp2p-tls v0.8.0). Vendors bit-exact ConstellationCoreSingle.lean to formalize 9 P2P networking invariants across 22 positive Lean modules (186 public / 200 positive theorems, 56 curated Challenge.lean pins passing 5/5 Palomar kernels), paired with 9/9 BugInjection disproofs (L1–L7 2026 HIGH GHSAs + M1–M2 late-2026 fixes, 9/9 PASS_BUG_CAUGHT in isolated TempDir Rust runs), 105,000/105,000 zero-unsafe Rust-vs-Lean differential vectors (0 mismatches), 12/12 failing neg controls, and a 1.2241% project-owned Tier-1 TCB (0 unpatched live defects).
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `56` axiom-pinned theorems (`56` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/libp2p-codecert/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/libp2p-codecert/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 pytest tests/test_libp2p_codecert.py -v`
 - **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`rustls-codecert`](https://github.com/inSeas0n/rustls-codecert), [`hickory-codecert`](https://github.com/inSeas0n/hickory-codecert), [`wasmtime-codecert`](https://github.com/inSeas0n/wasmtime-codecert)
 
@@ -1689,6 +1724,7 @@ Constructive Pure-Init Lean 4.37.0 (0 Classical.choice, axioms <= {propext}) rea
 Constructive Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound, axioms <= {propext}) real-code formal verification and BugInjection non-vacuity disproof suite targeting deployed cloudflare/pingora (v0.9.1, HTTP/1.x and HTTP/2 edge reverse proxy). Vendors bit-exact ConstellationCoreSingle.lean to formalize 9 proxy security invariants across 189 public / 208 positive theorems (69 curated Challenge.lean pins passing 5/5 Palomar kernels), paired with 9/9 BugInjection disproofs (all 8 published NVD CVEs P1–P8 + RFC 9110 §8.6 Content-Length reconciliation M1, 9/9 PASS_BUG_CAUGHT in isolated TempDir Rust runs), 108,000/108,000 zero-unsafe Rust-vs-Lean differential vectors (0 mismatches), 12/12 failing neg controls, and a 1.6086% project-owned Tier-1 TCB (0 unpatched live vulnerabilities).
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `69` axiom-pinned theorems (`69` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/pingora-codecert/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/pingora-codecert/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 pytest tests/test_pingora.py -v`
 - **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`rustls-codecert`](https://github.com/inSeas0n/rustls-codecert), [`caddy-codecert`](https://github.com/inSeas0n/caddy-codecert), [`libp2p-codecert`](https://github.com/inSeas0n/libp2p-codecert)
 
@@ -1717,6 +1753,7 @@ Constructive Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound, axioms <= 
 Pure-Init Lean 4.37.0 real-code formal verification and 10/10 GHSA BugInjection disproof suite targeting deployed n0-computer/iroh (v1.7.0 across iroh-base, iroh-relay, and iroh). Vendors bit-exact ConstellationCoreSingle.lean to formalize 10 P2P QUIC relay security invariants across 201 public / 215 positive theorems (89 curated Challenge.lean pins passing 5/5 Palomar kernels), paired with 10/10 2026 GHSA BugInjection disproofs (H1–H10, 10/10 PASS_BUG_CAUGHT in isolated TempDir Rust runs), 133/133 zero-unsafe live Rust-vs-Lean golden vectors (tls-ring-ml-kem), 8/8 failing neg controls, and a 0.8920% project-owned Tier-1 TCB (0 unpatched live vulnerabilities).
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `89` axiom-pinned theorems (`69` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/iroh-codecert/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/iroh-codecert/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 pytest tests/test_iroh.py -v`
 - **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`libp2p-codecert`](https://github.com/inSeas0n/libp2p-codecert), [`pingora-codecert`](https://github.com/inSeas0n/pingora-codecert), [`rustls-codecert`](https://github.com/inSeas0n/rustls-codecert)
 
@@ -1745,6 +1782,7 @@ Pure-Init Lean 4.37.0 real-code formal verification and 10/10 GHSA BugInjection 
 First Go-native T2 Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound, axioms <= {propext}) real-code formal verification and BugInjection disproof suite targeting deployed caddyserver/caddy (v2.11.9, CGO_ENABLED=0). Vendors bit-exact ConstellationCoreSingle.lean to formalize 10 HTTP/FastCGI/mTLS security invariants across 221 public / 244 positive theorems (66 curated Challenge.lean pins passing 5/5 Palomar kernels), paired with 10/10 2026 advisory BugInjection disproofs (C1–C10: all 8 HIGH + 2 MEDIUM CVEs, 10/10 PASS_BUG_CAUGHT in isolated TempDir Go runs), 128/128 live pure-Go differential golden vectors (r = 1.0000), 9/9 failing neg controls, and a 0.9432% project-owned Tier-1 TCB (0 unpatched live vulnerabilities).
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `66` axiom-pinned theorems (`66` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/caddy-codecert/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/caddy-codecert/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 pytest tests/test_caddy_codecert.py -v`
 - **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`pingora-codecert`](https://github.com/inSeas0n/pingora-codecert), [`nats-codecert`](https://github.com/inSeas0n/nats-codecert), [`rustls-codecert`](https://github.com/inSeas0n/rustls-codecert)
 
@@ -1773,6 +1811,7 @@ First Go-native T2 Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound, axio
 Go-native Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound, axioms <= {propext}) real-code formal verification and 12/12 advisory BugInjection suite targeting deployed nats-io/nats-server (v2.15.4, CGO_ENABLED=0) across OCSP/TLS listener isolation, multi-tenant authorization callout, JetStream/Leafnode isolation, and non-pooled cluster routing. Vendors bit-exact ConstellationCoreSingle.lean across 170 public / 192 positive theorems (25 curated Challenge.lean pins passing 5/5 Palomar kernels), paired with 12/12 2026 advisory disproofs (N01–N12: 3/3 CVSS 9.1 CRITICAL + 9 HIGH, 12/12 PASS_BUG_CAUGHT in isolated TempDir Go runs), 144/144 live Go golden vectors (r = 1.0000), 12/12 failing neg controls, and a 0.9411% project-owned Tier-1 TCB (0 unpatched live vulnerabilities).
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `25` axiom-pinned theorems (`25` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/nats-codecert/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/nats-codecert/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 pytest tests/test_nats.py -v`
 - **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`caddy-codecert`](https://github.com/inSeas0n/caddy-codecert), [`iroh-codecert`](https://github.com/inSeas0n/iroh-codecert), [`pingora-codecert`](https://github.com/inSeas0n/pingora-codecert)
 
@@ -1801,6 +1840,7 @@ Go-native Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound, axioms <= {pr
 First C11 T2 Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound, axioms <= {propext}) real-code formal verification and 12/12 CVE BugInjection suite targeting deployed valkey-io/valkey (9.2.2, BSD-3-Clause) across memory-bounds, protocol-firewall, lifetime/UAF, and cluster-bus security invariants. Vendors bit-exact ConstellationCoreSingle.lean across 183 public theorems (61 curated Challenge.lean pins passing 5/5 Palomar kernels), paired with 12/12 2025–2026 CVE disproofs (V01–V12, 12/12 PASS_BUG_CAUGHT in isolated TempDir C11+ASan/UBSan runs), 144/144 live Valkey golden vectors (r = 1.0000), 12/12 failing neg controls, and a 1.0633% project-owned Tier-1 TCB (0 unpatched live defects).
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `61` axiom-pinned theorems (`61` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/valkey-codecert/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/valkey-codecert/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 pytest tests/test_valkey.py -v`
 - **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`caddy-codecert`](https://github.com/inSeas0n/caddy-codecert), [`nats-codecert`](https://github.com/inSeas0n/nats-codecert), [`traefik-codecert`](https://github.com/inSeas0n/traefik-codecert)
 
@@ -1829,6 +1869,7 @@ First C11 T2 Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound, axioms <= 
 Go-native Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound, axioms <= {propext}) real-code formal verification and 12/12 advisory BugInjection suite targeting deployed traefik/traefik (v3.8.3, CGO_ENABLED=0) across TLS/mTLS isolation, HTTP trailer and Ingress-NGINX header firewalls, NTLM/Negotiate connection-pool isolation, and Compress/WASM os.Root/Kubernetes bounds. Vendors bit-exact ConstellationCoreSingle.lean across 181 public theorems (25 curated Challenge.lean pins passing 5/5 Palomar kernels), paired with 12/12 2026 advisory disproofs (T01–T12: 11 HIGH + 1 MEDIUM, 12/12 PASS_BUG_CAUGHT in isolated TempDir Go runs), 144/144 live white-box + 72/72 black-box Go golden vectors (r = 1.0000), 12/12 failing neg controls, and a 0.9183% project-owned Tier-1 TCB (0 unpatched live defects).
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `25` axiom-pinned theorems (`25` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/traefik-codecert/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/traefik-codecert/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 pytest tests/test_traefik.py -v`
 - **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`caddy-codecert`](https://github.com/inSeas0n/caddy-codecert), [`nats-codecert`](https://github.com/inSeas0n/nats-codecert), [`pingora-codecert`](https://github.com/inSeas0n/pingora-codecert)
 
@@ -1857,6 +1898,7 @@ Go-native Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound, axioms <= {pr
 First Python T2 Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound, axioms <= {propext}) real-code formal verification and 12/12 CVE BugInjection suite targeting deployed urllib3/urllib3 (2.8.1, MIT) across redirect/proxy header isolation, decompression-bomb bounds, RFC 9112 chunked framing and encoding-chain termination, and HTTPS proxy TLS isolation. Vendors bit-exact ConstellationCoreSingle.lean across 136 public theorems (13 curated Challenge.lean pins passing 5/5 Palomar kernels), paired with 12/12 2025–2026 CVE disproofs (U01–U12: 10 HIGH + 2 MEDIUM, 12/12 PASS_BUG_CAUGHT in isolated TempDir CPython 3.14 runs), 144/144 offline CPython golden vectors (r = 1.0), 12/12 failing neg controls, and a 1.75% project-owned Tier-1 TCB (0 unpatched core defects).
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `13` axiom-pinned theorems (`13` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/urllib3-codecert/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/urllib3-codecert/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 pytest tests/test_urllib3_codecert.py -v`
 - **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`valkey-codecert`](https://github.com/inSeas0n/valkey-codecert), [`traefik-codecert`](https://github.com/inSeas0n/traefik-codecert), [`rustls-codecert`](https://github.com/inSeas0n/rustls-codecert)
 
@@ -1885,6 +1927,7 @@ First Python T2 Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound, axioms 
 Go-native Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound, axioms <= {propext}) real-code formal verification and 12/12 advisory BugInjection suite targeting deployed argoproj/argo-cd (v3.6.7, Apache-2.0, CGO_ENABLED=0) across Git/Jsonnet/SSH proxy confinement, tar/Helm release validation, multi-tenant AppProject/Repository/ApplicationSet RBAC, and extension headers, SVG badge escaping, and 256-stripe login rate limiting. First production consumer of ConstellationCoreSingle.lean v1.1.0 across 214 public theorems (112 project + 102 canon; 26 curated Challenge.lean pins passing 5/5 Palomar kernels), paired with 12/12 2026 advisory disproofs (A1–A12: 3 CRITICAL 9.9, 8 HIGH, 1 MEDIUM; 12/12 PASS_BUG_CAUGHT in isolated TempDir Go runs), 2,112/2,112 live white-box + 1,433/1,433 black-box Go golden vectors (r = 1.0), 12/12 failing neg controls, and a 0.6246% project-owned Tier-1 TCB (0 unpatched defects).
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `26` axiom-pinned theorems (`26` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/argocd-codecert/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/argocd-codecert/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 pytest tests/test_argocd.py -v`
 - **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`traefik-codecert`](https://github.com/inSeas0n/traefik-codecert), [`caddy-codecert`](https://github.com/inSeas0n/caddy-codecert), [`nats-codecert`](https://github.com/inSeas0n/nats-codecert)
 
@@ -1913,6 +1956,7 @@ Go-native Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound, axioms <= {pr
 Silicon-accelerated counterexample discovery and Pure-Init Lean 4.37.0 disproof certification engine pairing Ada sm_89 NVRTC Tier-0 search (8/10 certified, 5/5 decoys quarantined, 0 phantoms) and AVX-512 bit-exact parity with 80 public Lean 4.37.0 theorems (50 SpectralCertLib + 15 zero-Choice E8MotifBridge + 15 zero-Choice SnapGateSoundness), 20 Palomar Challenge.lean pins across 5/5 independent kernels, 10 failing negative controls, 20 Lean-to-Python/Flint/Z3 golden vectors, and 188 CPU + 13 GPU tests.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `37` axiom-pinned theorems (`25` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/CounterexampleEngine/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/CounterexampleEngine/blob/main/comparator.json)
 - **Primary Verification:** `pytest -q`
 - **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`dred-egglog`](https://github.com/inSeas0n/dred-egglog)
 
@@ -1941,6 +1985,7 @@ Silicon-accelerated counterexample discovery and Pure-Init Lean 4.37.0 disproof 
 Go-native Pure-Init Lean 4.37.0 real-code formal verification and 12/12 historical HIGH CVE BugInjection suite targeting deployed CNCF Graduated coredns/coredns v1.15.0 (CGO_ENABLED=0) across DNS transport/DoH/gRPC/DoQ framing, TSIG verification, transfer ACL/cache/etcd TTL guards, and proxyproto/QUIC DoS caps. Ships 177 public Lean 4.37.0 theorems (75 literally zero-axiom project theorems + 102 vendored ConstellationCore v1.1.0 canon; 40 zero-axiom Challenge.lean pins passing 5/5 Palomar kernels), 12/12 isolated TempDir Go CVE-reintroduction PASS_BUG_CAUGHT catches, 144/144 live Pure-Go golden vectors (r = 1.0), 10/10 failing neg controls, and a 0.57% project-owned Tier-1 TCB (0 unpatched defects).
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `40` axiom-pinned theorems (`40` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/coredns-codecert/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/coredns-codecert/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 pytest -q`
 - **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`hickory-codecert`](https://github.com/inSeas0n/hickory-codecert), [`argocd-codecert`](https://github.com/inSeas0n/argocd-codecert), [`traefik-codecert`](https://github.com/inSeas0n/traefik-codecert)
 
@@ -1969,6 +2014,7 @@ Go-native Pure-Init Lean 4.37.0 real-code formal verification and 12/12 historic
 Async Python T2 Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound, axioms <= {propext}) real-code formal verification and 12/12 CVE BugInjection suite targeting deployed pure-Python aio-libs/aiohttp v3.14.5 (AIOHTTP_NO_EXTENSIONS=1) across WebSocket queue overhead/oversize/RSV1 framing, HTTP/1 tail replay & pipelining backpressure, DeflateBuffer/base64/StreamReader bounds, and multipart max-size, python -O ValueError guards, and restricted CookieJar unpickling. Adopts ConstellationCore v1.1.0 across 139 public Lean theorems (37 project + 102 canon; 25 Palomar 5/5 pins), 12/12 isolated TempDir CPython 3.14 CVE-reintroduction checks, 144/144 offline golden vectors (r = 1.0), 12/12 failing neg controls, and a 1.98% project-owned Tier-1 TCB (0 unpatched core defects).
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `25` axiom-pinned theorems (`25` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/aiohttp-codecert/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/aiohttp-codecert/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 pytest -q`
 - **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`urllib3-codecert`](https://github.com/inSeas0n/urllib3-codecert), [`pingora-codecert`](https://github.com/inSeas0n/pingora-codecert), [`traefik-codecert`](https://github.com/inSeas0n/traefik-codecert)
 
@@ -2084,6 +2130,7 @@ Go-native Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound) real-code for
 First TypeScript T2 Pure-Init Lean 4.37.0 real-code formal verification and 12/12 CVE BugInjection suite targeting vitejs/vite v8.4.5 across dev-server filesystem confinement, WebSocket/HTTP origin firewalls, and raw-query bypass prevention. Ships 195 public Lean 4.37.0 theorems (25 zero-axiom Challenge.lean pins passing 5/5 Palomar kernels), 12/12 isolated TempDir CVE-reintroduction catches, and 144/144 live Node 26 + esbuild golden parity vectors (r = 1.0; CLEAR_PUBLIC_PATCHED_UPSTREAM).
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `25` axiom-pinned theorems (`25` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/vite-codecert/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/vite-codecert/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 pytest tests/ -v`
 - **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`urllib3-codecert`](https://github.com/inSeas0n/urllib3-codecert), [`aiohttp-codecert`](https://github.com/inSeas0n/aiohttp-codecert), [`traefik-codecert`](https://github.com/inSeas0n/traefik-codecert)
 
@@ -2634,7 +2681,7 @@ Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound) formal verification and
 Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound) formal verification and zero-dependency Python exact-rational / outward-interval reference engine for Anastasios N. Angelopoulos, Emmanuel J. Candes, and Ryan J. Tibshirani (NeurIPS 2023, arXiv:2307.16895), certifying Propositions 1-3, Theorem 1 scorecaster shift-invariance, constructive o(1) long-run coverage sublinearity, Gibbs-Candes ACI isomorphism, zero-float rational-pole saturating integrators, and online Conformal Risk Control. Consumes ConstellationCore v1.6.0 across 6 pillars with 170 audited project public theorems (54 Palomar 5/5 Challenge pins), 128/128 golden parity vectors (r = 1.0), 8/8 BugCert failure disproofs, 9/9 failing neg controls, 4/4 adversarial red-team classes, a read-only Channel-1 Connectome wave-drift audit, and a 0.5950% project-owned Tier-1 Dual-TCB.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_RATIONAL, EMPIRICAL_BENCH`
-- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `54` axiom-pinned theorems (`54` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/conformalpidcert-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/conformalpidcert-frontier/blob/main/comparator.json)
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `55` axiom-pinned theorems (`55` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/conformalpidcert-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/conformalpidcert-frontier/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 python scripts/verify_all.py --strict --skip-lean-build`
 - **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`eclosurecert-frontier`](https://github.com/inSeas0n/eclosurecert-frontier), [`cbffiltercert-frontier`](https://github.com/inSeas0n/cbffiltercert-frontier), [`latecert-frontier`](https://github.com/inSeas0n/latecert-frontier), [`hazardcert-frontier`](https://github.com/inSeas0n/hazardcert-frontier)
 
@@ -2750,7 +2797,7 @@ First Frontier flagship consuming ConstellationCore v1.7.0 Pillar 13 RatInterval
 Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound) formal verification and stdlib-only exact rational Python suite grounded in Singh, Ganguly, Chen, Goel, Zhang, Hariri et al. (arXiv:2612.00565), certifying multi-step decision-tree repair contracts and longitudinal g-formula causal risk (Theorem 1), arbitrary-dimension exact greedy-sorting LP over simplex-box RatInterval uncertainty sets, selection-valid interval-MDP bounds and exact edit-distance minimality (Theorem 2, Prop. 1), and ConstellationCore.Protocol.TransSys runtime enforcement with inherited risk budgets (Theorem 3). Proves 115 audited project public theorems (62 Palomar 5/5 Challenge pins), 8/8 BugCert disproofs, 8/8 failing neg controls, 144/144 golden parity vectors (600 scalar checks, r = 1.0), a read-only Channel-1 audit (5/5 scenarios), and a 0.4610% project-owned Tier-1 Dual-TCB.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_RATIONAL, EMPIRICAL_BENCH`
-- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `62` axiom-pinned theorems (`62` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/causalrepaircert-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/causalrepaircert-frontier/blob/main/comparator.json)
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `63` axiom-pinned theorems (`63` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/causalrepaircert-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/causalrepaircert-frontier/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 python scripts/verify_all.py --strict`
 - **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`ecoccert-frontier`](https://github.com/inSeas0n/ecoccert-frontier), [`causalsynthcert-frontier`](https://github.com/inSeas0n/causalsynthcert-frontier), [`conformalpidcert-frontier`](https://github.com/inSeas0n/conformalpidcert-frontier), [`eclosurecert-frontier`](https://github.com/inSeas0n/eclosurecert-frontier)
 
@@ -3040,7 +3087,7 @@ Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound) formal verification and
 Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound) formal verification and zero-dependency exact-rational Python engine unifying Chen, Fattahi & Shafiee (arXiv:2608.03075) with Mohajerin Esfahani & Kuhn (arXiv:1505.05116 / Math. Prog. 2018), certifying Oracle-based OT-DRO duality, corrected piecewise Theorem 6 bounds with printed-min counterexample, exact-rational Pythagorean n=2, N=3 (6 > 4 atoms) dual support tightness, fractional-knapsack compression, and Wasserstein Mean-CVaR. Consumes ConstellationCore v1.9.0 across 6/14 pillars with 135 audited public theorems (54 Palomar 5/5 pins), 144/144 balanced golden vectors (531 scalars, r = 1.0), 17/17 neg controls, and a 1.1912% transitive Tier-1 Dual-TCB.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_RATIONAL, EMPIRICAL_BENCH`
-- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `54` axiom-pinned theorems (`54` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/drootcert-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/drootcert-frontier/blob/main/comparator.json)
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `55` axiom-pinned theorems (`55` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/drootcert-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/drootcert-frontier/blob/main/comparator.json)
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 python scripts/verify_all.py --strict --skip-lean-build`
 - **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`fdrcert-frontier`](https://github.com/inSeas0n/fdrcert-frontier), [`statcert-frontier`](https://github.com/inSeas0n/statcert-frontier), [`costcert-frontier`](https://github.com/inSeas0n/costcert-frontier), [`lttriskcert-frontier`](https://github.com/inSeas0n/lttriskcert-frontier)
 
@@ -3231,6 +3278,180 @@ Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound) formal verification and
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.25647839},
   url          = {https://doi.org/10.5281/zenodo.25647839}
+}
+```
+
+</details>
+
+### [argon2-codecert](https://github.com/inSeas0n/argon2-codecert) (`v1.0.1` · `2026-12-30` · `math-crypto-numeric`)
+
+**Version DOI:** [`10.5281/zenodo.25784076`](https://doi.org/10.5281/zenodo.25784076) · **Concept DOI:** [`10.5281/zenodo.25783479`](https://doi.org/10.5281/zenodo.25783479) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#argon2-codecert](https://jordanendres.com/systems#argon2-codecert)
+
+Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound) formal verification, live #![forbid(unsafe_code)] RustCrypto argon2 (v0.6.0, RFC 9106) differential parity (160/160 balanced vectors, r = 1.0), and 4/4 isolated TemporaryDirectory mutant reintroduction suite (M01-M04). Consumes verbatim ConstellationCore v3.0.0 with 79 audited public theorems (46 zero-axiom + 33 propext; 79 Palomar 7/7 Challenge pins), 6/6 failing negative controls, and a 1.58% ex-vendor Tier-1 Dual-TCB.
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `79` axiom-pinned theorems (`79` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/argon2-codecert/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/argon2-codecert/blob/main/comparator.json)
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 python -B scripts/verify_all.py --strict`
+- **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`libcrux-codecert`](https://github.com/inSeas0n/libcrux-codecert), [`pyca-crypto-codecert`](https://github.com/inSeas0n/pyca-crypto-codecert), [`openssl-codecert`](https://github.com/inSeas0n/openssl-codecert), [`mbedtls-codecert`](https://github.com/inSeas0n/mbedtls-codecert)
+
+<details>
+<summary>BibTeX (argon2-codecert v1.0.1)</summary>
+
+```bibtex
+@software{endres2026argon2codecert,
+  author       = {Jordan D. Endres},
+  title        = {Argon2CodeCert: Pure-Init Lean 4.37.0 Formal Verification and Live Safe-Rust Parity for RustCrypto argon2 (RFC 9106)},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.1},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25784076},
+  url          = {https://doi.org/10.5281/zenodo.25784076}
+}
+```
+
+</details>
+
+### [gvisor-codecert](https://github.com/inSeas0n/gvisor-codecert) (`v1.0.0` · `2026-12-29` · `systems-hardware-verifiers`)
+
+**Version DOI:** [`10.5281/zenodo.25783361`](https://doi.org/10.5281/zenodo.25783361) · **Concept DOI:** [`10.5281/zenodo.25783360`](https://doi.org/10.5281/zenodo.25783360) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#gvisor-codecert](https://jordanendres.com/systems#gvisor-codecert)
+
+Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound) real-code formal verification of google/gvisor release-20261229.0 (Apache-2.0) across cBPF (pkg/bpf), Seccomp-BPF (pkg/seccomp), and VFS/Gofer confinement (CVE-2026-95702, CVE-2026-96812), consuming ConstellationCore v2.10.0. Delivers 70 audited public project theorems (49 zero-axiom + 21 propext; 46 Palomar Challenge pins, K6+K7 QED_LEAF clean), 160/160 live Go 1.27.4 -race parity vectors (r = 1.0, 0 data races), 8/8 isolated TempDir CVE/mutant catches, 8/8 neg controls, 12/12 Z3 pre-lock laws, and a 1.38% ex-vendor Tier-1 Dual-TCB.
+
+- **Epistemic Tiers:** `LEAN_KERNEL, Z3_SMT, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `46` axiom-pinned theorems (`46` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/gvisor-codecert/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/gvisor-codecert/blob/main/comparator.json)
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 python3 scripts/trust_audit.py --strict`
+- **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`bpfcert-frontier`](https://github.com/inSeas0n/bpfcert-frontier), [`containerd-codecert`](https://github.com/inSeas0n/containerd-codecert), [`wasmtime-codecert`](https://github.com/inSeas0n/wasmtime-codecert), [`etcd-codecert`](https://github.com/inSeas0n/etcd-codecert)
+
+<details>
+<summary>BibTeX (gvisor-codecert v1.0.0)</summary>
+
+```bibtex
+@software{endres2026gvisorcodecert,
+  author       = {Jordan D. Endres},
+  title        = {GvisorCodeCert: Pure-Init Lean 4.37.0 Real-Code Formal Verification of gVisor release-20261229.0},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25783361},
+  url          = {https://doi.org/10.5281/zenodo.25783361}
+}
+```
+
+</details>
+
+### [mbedtls-codecert](https://github.com/inSeas0n/mbedtls-codecert) (`v1.0.0` · `2026-12-25` · `math-crypto-numeric`)
+
+**Version DOI:** [`10.5281/zenodo.25783389`](https://doi.org/10.5281/zenodo.25783389) · **Concept DOI:** [`10.5281/zenodo.25783388`](https://doi.org/10.5281/zenodo.25783388) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#mbedtls-codecert](https://jordanendres.com/systems#mbedtls-codecert)
+
+C11 ASan+UBSan & Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound) real-code formal verification and 8/8 BugInjection suite targeting Mbed-TLS/mbedtls@mbedtls-3.6.7 across 6 historical CVEs (H01-H06) and 2 DER/TLS 1.3 mutants (M01-M02). Consumes verbatim ConstellationCore v2.0.0 across 7 pillars with 74 audited public project theorems (69 zero-axiom + 5 propext; 74 Palomar 7/7 Challenge pins), 160/160 live clang ASan+UBSan parity vectors (r = 1.0, 0 sanitizer errors), 8/8 isolated TempDir CVE-reintro catches, 8/8 neg controls, and a 0.57% ex-vendor Tier-1 Dual-TCB.
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `74` axiom-pinned theorems (`74` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/mbedtls-codecert/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/mbedtls-codecert/blob/main/comparator.json)
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 python -B scripts/verify_all.py --strict`
+- **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`openssl-codecert`](https://github.com/inSeas0n/openssl-codecert), [`rustls-codecert`](https://github.com/inSeas0n/rustls-codecert), [`libcrux-codecert`](https://github.com/inSeas0n/libcrux-codecert), [`argon2-codecert`](https://github.com/inSeas0n/argon2-codecert)
+
+<details>
+<summary>BibTeX (mbedtls-codecert v1.0.0)</summary>
+
+```bibtex
+@software{endres2026mbedtlscodecert,
+  author       = {Jordan D. Endres},
+  title        = {MbedTlsCodeCert: Pure-Init Lean 4.37.0 \\& C11 ASan/UBSan Real-Code Formal Verification Suite for Mbed-TLS/mbedtls (mbedtls-3.6.7)},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25783389},
+  url          = {https://doi.org/10.5281/zenodo.25783389}
+}
+```
+
+</details>
+
+### [safetensors-codecert](https://github.com/inSeas0n/safetensors-codecert) (`v1.0.0` · `2026-12-25` · `systems-hardware-verifiers`)
+
+**Version DOI:** [`10.5281/zenodo.25783440`](https://doi.org/10.5281/zenodo.25783440) · **Concept DOI:** [`10.5281/zenodo.25783439`](https://doi.org/10.5281/zenodo.25783439) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#safetensors-codecert](https://jordanendres.com/systems#safetensors-codecert)
+
+Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound) real-code formal verification and 5/5 BugInjection mutant campaign targeting huggingface/safetensors v0.8.0 (Apache-2.0), consuming verbatim ConstellationCore v2.0.0 across 6 pillars (MemLayout, ByteSec, FinSum, WireJson, CertComb, BugCert). Delivers 95 audited public project theorems (65 zero-axiom + 30 propext; 30 Palomar 7/7 Challenge pins), 144/144 live #![forbid(unsafe_code)] Rust parity vectors across all 22 dtypes (r = 1.0), 5/5 TempDir mutant catches, 10/10 neg controls, and a 1.01% ex-vendor Tier-1 Dual-TCB.
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `30` axiom-pinned theorems (`30` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/safetensors-codecert/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/safetensors-codecert/blob/main/comparator.json)
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 python -B scripts/verify_all.py --strict`
+- **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`flatbuffers-codecert`](https://github.com/inSeas0n/flatbuffers-codecert), [`capnproto-codecert`](https://github.com/inSeas0n/capnproto-codecert), [`llama-cpp-codecert`](https://github.com/inSeas0n/llama-cpp-codecert), [`pydantic-codecert`](https://github.com/inSeas0n/pydantic-codecert)
+
+<details>
+<summary>BibTeX (safetensors-codecert v1.0.0)</summary>
+
+```bibtex
+@software{endres2026safetensorscodecert,
+  author       = {Jordan D. Endres},
+  title        = {SafetensorsCodeCert: Pure-Init Lean 4.37.0 \\& Safe Rust Formal Verification Suite for huggingface/safetensors (v0.8.0)},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25783440},
+  url          = {https://doi.org/10.5281/zenodo.25783440}
+}
+```
+
+</details>
+
+### [ssz-codecert](https://github.com/inSeas0n/ssz-codecert) (`v1.0.0` · `2026-12-29` · `math-crypto-numeric`)
+
+**Version DOI:** [`10.5281/zenodo.25783505`](https://doi.org/10.5281/zenodo.25783505) · **Concept DOI:** [`10.5281/zenodo.25783504`](https://doi.org/10.5281/zenodo.25783504) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#ssz-codecert](https://jordanendres.com/systems#ssz-codecert)
+
+Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound) formal verification, live #![forbid(unsafe_code)] Rust differential parity (128/128 balanced vectors, r = 1.0), and 4/4 isolated TemporaryDirectory mutant reintroduction suite (M01-M04) for Sigma Prime's Ethereum SSZ & Merkleization stack (sigp/ethereum_ssz v0.10.4, tree_hash v0.12.1, ssz_types v0.14.1). Consumes verbatim ConstellationCore v3.0.0 with 93 audited public theorems (69 zero-axiom + 24 propext; 84 Palomar 7/7 Challenge pins), 6/6 failing negative controls, and a 1.63% ex-vendor Tier-1 Dual-TCB.
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `84` axiom-pinned theorems (`84` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/ssz-codecert/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/ssz-codecert/blob/main/comparator.json)
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 python -B scripts/verify_all.py --strict`
+- **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`flatbuffers-codecert`](https://github.com/inSeas0n/flatbuffers-codecert), [`capnproto-codecert`](https://github.com/inSeas0n/capnproto-codecert), [`argon2-codecert`](https://github.com/inSeas0n/argon2-codecert), [`dispersedbftcert-frontier`](https://github.com/inSeas0n/dispersedbftcert-frontier)
+
+<details>
+<summary>BibTeX (ssz-codecert v1.0.0)</summary>
+
+```bibtex
+@software{endres2026sszcodecert,
+  author       = {Jordan D. Endres},
+  title        = {SszMerkleCodeCert: Pure-Init Lean 4.37.0 Formal Verification and Live Safe-Rust Parity for Sigma Prime's Ethereum SSZ \\& Merkleization Stack},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25783505},
+  url          = {https://doi.org/10.5281/zenodo.25783505}
+}
+```
+
+</details>
+
+### [unisonbftcert-frontier](https://github.com/inSeas0n/unisonbftcert-frontier) (`v1.0.0` · `2026-12-25` · `egraphs-data-prob-tools`)
+
+**Version DOI:** [`10.5281/zenodo.25783522`](https://doi.org/10.5281/zenodo.25783522) · **Concept DOI:** [`10.5281/zenodo.25783521`](https://doi.org/10.5281/zenodo.25783521) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#unisonbftcert-frontier](https://jordanendres.com/systems#unisonbftcert-frontier)
+
+Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound) 5-pillar formal verification, separation witnesses (W1-W3), zero-dependency exact-integer Python verifier, and red-team suite (RT1-RT4) for Byzantine fault-tolerant canonical-integer LLM inference (arXiv:2612.08359), consuming verbatim ConstellationCore v2.0.0 across 7 pillars (49 canon refs, 0 duplicates). Delivers 61 project public theorems (20 zero-axiom + 41 propext; 60 Palomar 7/7 paranoid checks), 128/128 balanced golden vectors across 8 families (811 scalars + live SHA-256 digests, r = 1.0), 13 failing negative controls, and a 1.14% ex-vendor Tier-1 Dual-TCB.
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `60` axiom-pinned theorems (`60` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/unisonbftcert-frontier/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/unisonbftcert-frontier/blob/main/comparator.json)
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 python -B scripts/verify_all.py --strict`
+- **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`dispersedbftcert-frontier`](https://github.com/inSeas0n/dispersedbftcert-frontier), [`SphereLUT`](https://github.com/inSeas0n/SphereLUT), [`purplecontrolcert-frontier`](https://github.com/inSeas0n/purplecontrolcert-frontier), [`camelcert-frontier`](https://github.com/inSeas0n/camelcert-frontier)
+
+<details>
+<summary>BibTeX (unisonbftcert-frontier v1.0.0)</summary>
+
+```bibtex
+@software{endres2026unisonbftcert,
+  author       = {Jordan D. Endres},
+  title        = {UnisonBftCert: Pure-Init Lean 4.37.0 Verification of Byzantine Fault-Tolerant Canonical-Integer LLM Inference (arXiv:2612.08359)},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25783522},
+  url          = {https://doi.org/10.5281/zenodo.25783522}
 }
 ```
 
