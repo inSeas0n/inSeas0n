@@ -6,11 +6,11 @@
 # Agent Skill & Zero-Dep CLI/MCP: https://raw.githubusercontent.com/inSeas0n/inSeas0n/main/SKILL.md | atlas/inseason_atlas.py
 # Site Registry JSON: https://jordanendres.com/registry.json
 # Licenses: CC0-1.0 (data/witnesses), MIT / Apache-2.0 (code), CC-BY-4.0 (preprints)
-# Palomar Audits: 115/115 Lean repos (115x 5/5 kernels, 5,592 Challenge.lean pins, 5,021 zero-choice)
+# Palomar Audits: 115/116 Lean repos (115x 5/5 kernels, 5,606 Challenge.lean pins, 5,035 zero-choice)
 # AI Disclosure: Research tooling, formalization scripts, and manuscript drafts are developed with AI assistance (Gemini 4 Neon xHigh); all mathematical statements, Lean 4 / Z3 proofs, and empirical benchmarks are independently machine-verified and human-reviewed.
 # Affiliation Disclaimer: This work is independent research by Jordan D. Endres and is not affiliated with, endorsed by, sponsored by, or officially connected to Google LLC, Google DeepMind, Alphabet Inc., or Springer Nature / Nature Portfolio. Preprints are self-published independent technical reports; any references to Gemini or Google products denote third-party tools used or evaluated, and all trademarks belong to their respective owners.
 
-## All Repositories (117/117 Zenodo-Archived; format: repo | ver | pillar/subtrack | flagship | tiers | DOI | headline)
+## All Repositories (118/118 Zenodo-Archived; format: repo | ver | pillar/subtrack | flagship | tiers | DOI | headline)
 - grassmannian-records | v3.3.0 | geometry/packing-codes | flagship | [LEAN_KERNEL,EXACT_RATIONAL] | doi:10.5281/zenodo.25786859 | 124 MIT [22] + 10 P64 · 274 Lean
 - spherical-codes-records | v1.3.0 | geometry/packing-codes | flagship | [LEAN_KERNEL,EXACT_RATIONAL] | doi:10.5281/zenodo.25784361 | 105 KKT + 2 GEO-06 WRs · 222 Lean
 - lattice-covering-records | v1.0.0 | geometry/coverings-quantizers | flagship | [LEAN_KERNEL,MATHLIB4,EXACT_RATIONAL] | doi:10.5281/zenodo.25109001 | 8 open Θ/γ records · 168 Init + 47 Mathlib4
@@ -24,15 +24,15 @@
 - lattice-simd | v1.1.0 | silicon/simd-cuda-search | track | [LEAN_KERNEL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25322631 | 14.03 Bv/s sm_89 · 30.2x V4 Leech24 · 69 Lean
 - SphereLUT | v2.5.0 | silicon/llm-runtime-inference | flagship | [LEAN_KERNEL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25789009 | 14B 468.7 pp · 8x EZ-KV · 4x-ILP skip · 60 Lean
 - relu-cone-packing | v1.0.0 | silicon/neural-tensor-compilers | flagship | [LEAN_KERNEL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25262447 | 36 Lean 4.37 · 4.79x AVX-512 · 16x SAE stab
-- ez-lattice | v2.3.0 | silicon/simd-cuda-search | flagship | [LEAN_KERNEL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25270857 | 3,081 QPS · 2.41x T7 sm_89 KV · 61 Lean 4.37
-- grassmann-lora | v1.0.0 | silicon/llm-runtime-inference | flagship | [LEAN_KERNEL,EXACT_RATIONAL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25275842 | 112 Lean 4.37 (0 choice) · -68.7%..-87.1% LoRA interf · 2.000 bpd SafeKV (+36.1 dB)
+- ez-lattice | v2.3.0 | silicon/simd-cuda-search | flagship | [LEAN_KERNEL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25817804 | 3,081 QPS · 2.41x T7 sm_89 KV · 61 Lean 4.37
+- grassmann-lora | v1.0.0 | silicon/llm-runtime-inference | flagship | [LEAN_KERNEL,EXACT_RATIONAL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25275842 | 112 Lean 4.37 (0 Choice) · -87.1% LoRA · +36.1 dB SafeKV
 - cover-ttc | v1.0.0 | silicon/llm-runtime-inference | track | [LEAN_KERNEL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25280144 | 21 Lean 4.37 · 49.43x AVX-512 CELF · Qwen-0.5B GSM8K +17.2 pp
 - codeccert-frontier | v1.0.0 | silicon/neural-tensor-compilers | track | [LEAN_KERNEL,EXACT_INTEGER,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25314294 | 78 Lean 4.37 · 72/72 pair parity · 15.68× GEMV
 - einsumcert-frontier | v1.0.0 | silicon/neural-tensor-compilers | track | [LEAN_KERNEL,EXACT_RATIONAL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25314299 | 86 Lean 4.37 · 69.03 GFLOP/s · 12/12 0-ULP
 - certflow-frontier | v1.0.0 | silicon/neural-tensor-compilers | track | [LEAN_KERNEL,EXACT_RATIONAL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25314303 | 133 Lean 4.37 · 143/143 sound · 411.63× quant
 - tokencert-frontier | v1.0.0 | silicon/llm-runtime-inference | track | [LEAN_KERNEL,EXACT_INTEGER,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25314306 | 67 Lean 4.37 · 106.1× DAG · 0 RAG desyncs
 - MathAbstract | v2.0.0 | formal/math-crypto-numeric | flagship | [LEAN_KERNEL,MATHLIB4,EMPIRICAL_SYNTHESIS] | doi:10.5281/zenodo.25062816 | 423 Lean thms · 34 Mathlib4 families · +30 CG
-- dred-egglog | v1.4.0 | formal/egraphs-data-prob-tools | flagship | [LEAN_KERNEL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25785472 | 5,251x leaf speedup · 11 0-axiom Lean + Z3
+- dred-egglog | v1.5.0 | formal/egraphs-data-prob-tools | flagship | [LEAN_KERNEL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25817809 | 5,251× leaf · 2,149× Eclear · 63 0-ax Lean + Z3
 - kernelguard-frontier | v1.1.0 | formal/systems-hardware-verifiers | flagship | [LEAN_KERNEL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25316898 | 32 Lean + 42 0-axiom certs · 32.8x DRed-HB · 0 FN
 - bpfcert-frontier | v1.1.0 | formal/systems-hardware-verifiers | flagship | [LEAN_KERNEL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25316889 | 46 Lean · 8/8 CVEs cured · 30.43x AVX-512
 - safebarrier-av | v1.0.0 | formal/systems-hardware-verifiers | track | [LEAN_KERNEL,EXACT_RATIONAL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25273171 | 26 Lean + 4 certs · 0.525 us p95 (819x) · 100% DAE
@@ -56,13 +56,13 @@
 - proofindexcert-frontier | v1.0.0 | formal/math-crypto-numeric | track | [LEAN_KERNEL,EXACT_INTEGER,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25326209 | 63 pub Lean 4.37 · 57.97M thm/s (1,111×) · 12 repos
 - safefficert-frontier | v1.0.0 | formal/systems-hardware-verifiers | track | [LEAN_KERNEL,EXACT_INTEGER,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25326697 | 78 pub Lean 4.37 · 2,323M/s SF1 · 11.64× SF3 · 13/13 repos
 - infoflowcert-frontier | v1.0.0 | formal/systems-hardware-verifiers | track | [LEAN_KERNEL,EXACT_INTEGER,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25327594 | 52 pub Lean 4.37 (0 Choice) · 7.90 B/s · 100% I-DSA FAR · 40/40 parity
-- flagspeccert-frontier | v1.0.0 | geometry/packing-codes | flagship | [LEAN_KERNEL,EXACT_RATIONAL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25338354 | 188 Lean 4.37 (0 Choice) · 6.7× Exact-ℚ LDLᵀ · 46/46 3-way parity · 40/40 Z3
+- flagspeccert-frontier | v1.0.0 | geometry/packing-codes | flagship | [LEAN_KERNEL,EXACT_RATIONAL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25338354 | 188 Lean 4.37 (0 Choice) · 6.7× Exact-ℚ · 40/40 Z3
 - fdrcert-frontier | v1.1.0 | formal/egraphs-data-prob-tools | track | [LEAN_KERNEL,EXACT_RATIONAL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25552937 | 199 Lean 4.37 (191 pub, 0 Choice) · 11.37× AVX-512F · 50/50 4-way · 30/30 Z3
 - entanglecert-frontier | v1.0.0 | formal/math-crypto-numeric | track | [LEAN_KERNEL,EXACT_RATIONAL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25338157 | 187 Lean 4.37 (87 audited, 0 Choice) · 44/44 3-way · 96/96 GKSL · 37/37 Z3
 - finiteinfocert-frontier | v1.0.0 | geometry/packing-codes | track | [LEAN_KERNEL,EXACT_RATIONAL,Z3_SMT,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25445362 | 162 Lean 4.37 (0 Choice) · 4.21× AVX-512F · 69/69 4-way · 34/34 Z3
-- libcrux-codecert | v1.0.0 | formal/math-crypto-numeric | flagship | [LEAN_KERNEL,EXACT_INTEGER,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25445364 | 60 Lean 4.37 (36 Palomar, 5/5 kernels) · 9/9 BugInjection · 3.42% TCB
-- wasmtime-codecert | v1.0.0 | formal/systems-hardware-verifiers | flagship | [LEAN_KERNEL,EXACT_INTEGER,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25448868 | 46 Lean 4.37 (37 Palomar, 5/5 kernels) · 9/9 BugInjection · 1.38% TCB
-- constellation-core | v4.3.0 | formal/egraphs-data-prob-tools | flagship | [LEAN_KERNEL,EXACT_RATIONAL,EXACT_INTEGER,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25448872 | 1,924 Canon Lean (55p, 0 Choice, 8/8) · 489 Pins
+- libcrux-codecert | v1.0.0 | formal/math-crypto-numeric | flagship | [LEAN_KERNEL,EXACT_INTEGER,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25445364 | 60 Lean 4.37 (36 Palomar) · 9/9 Bugs · 3.42% TCB
+- wasmtime-codecert | v1.0.0 | formal/systems-hardware-verifiers | flagship | [LEAN_KERNEL,EXACT_INTEGER,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25448868 | 46 Lean 4.37 (37 Palomar) · 9/9 Bugs · 1.38% TCB
+- constellation-core | v4.3.0 | formal/egraphs-data-prob-tools | flagship | [LEAN_KERNEL,EXACT_RATIONAL,EXACT_INTEGER,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25817801 | 1,924 Canon Lean (55p, 0 Choice, 8/8) · 489 Pins
 - rustls-codecert | v1.0.0 | formal/systems-hardware-verifiers | track | [LEAN_KERNEL,EXACT_INTEGER,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25451905 | 145 public Lean 4.37 (40 Palomar, 5/5 kernels) · 9/9 BugInjection · 0.62% TCB
 - hickory-codecert | v1.0.0 | formal/systems-hardware-verifiers | track | [LEAN_KERNEL,EXACT_INTEGER,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25451907 | 162 public Lean 4.37 (40 Palomar, 0 Choice, 5/5 kernels) · 9/9 BugInjection · 3.84% TCB
 - libp2p-codecert | v1.0.0 | formal/systems-hardware-verifiers | track | [LEAN_KERNEL,EXACT_INTEGER,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25451911 | 186 public Lean 4.37 (56 Palomar, 0 Choice, 5/5 kernels) · 9/9 BugInjection · 1.22% TCB
@@ -128,6 +128,7 @@
 - safetensors-codecert | v1.0.0 | formal/systems-hardware-verifiers | track | [LEAN_KERNEL,EXACT_INTEGER,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25783440 | 95 Public Lean (0 Choice, 7/7) · 144 Rust Parity · 5/5 Mutants · 1.01% TCB
 - ssz-codecert | v1.0.0 | formal/math-crypto-numeric | track | [LEAN_KERNEL,EXACT_INTEGER,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25783505 | 93 Public Lean (0 Choice, 7/7) · 128 Rust Parity · 4/4 Mutants · 1.63% TCB
 - unisonbftcert-frontier | v1.0.0 | formal/egraphs-data-prob-tools | track | [LEAN_KERNEL,EXACT_INTEGER,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25783522 | 61 Public Lean (0 Choice, 7/7) · 128 Golden (811 Scalars) · 1.14% TCB
+- palomar-verify | v1.3.0 | formal/egraphs-data-prob-tools | flagship | [LEAN_KERNEL,Z3_SMT,EMPIRICAL_BENCH,SYSTEM_SOFTWARE] | doi:10.5281/zenodo.25817798 | 8 Palomar Kernels · ~70 MiB / 1.08 GB · 16/16 Escapes
 
 ## Cross-Repo Lineage
 - spherical-codes-records -> lattice-quantizer-records: packing geometry -> Voronoi quantizers

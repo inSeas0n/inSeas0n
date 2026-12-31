@@ -1,8 +1,8 @@
-# @inSeas0n Full Research Catalog (117 Archived Repositories)
+# @inSeas0n Full Research Catalog (118 Archived Repositories)
 
 Offloaded L2 reference companion to [`../README.md`](../README.md). Machine-readable index: [`../llms.txt`](../llms.txt) · [`../llms-full.txt`](../llms-full.txt) · [`../catalog.json`](../catalog.json).
 
-> **Palomar Multi-Kernel Audit Rollup:** **115/115** Lean repos (`115 × 5/5` paranoid kernels + `0` Mathlib4 challenge) · **5,592** axiom-pinned `Challenge.lean` theorems (`2,745` zero-axiom, `5,021` zero-choice).
+> **Palomar Multi-Kernel Audit Rollup:** **115/116** Lean repos (`115 × 5/5` paranoid kernels + `0` Mathlib4 challenge) · **5,606** axiom-pinned `Challenge.lean` theorems (`2,759` zero-axiom, `5,035` zero-choice).
 
 ## Cross-Repo Lineage
 
@@ -526,7 +526,7 @@ Closes the gap between symmetric Welch/Gerzon line packing and asymmetric one-si
 
 ### [ez-lattice](https://github.com/inSeas0n/ez-lattice) (`v2.3.0` · `2026-12-30` · `simd-cuda-search` · Flagship)
 
-**Version DOI:** [`10.5281/zenodo.25270857`](https://doi.org/10.5281/zenodo.25270857) · **Concept DOI:** [`10.5281/zenodo.25270857`](https://doi.org/10.5281/zenodo.25270857) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/ez-lattice](https://jordanendres.com/ez-lattice) · **Preprint:** [15 pp PDF](https://jordanendres.com/papers/ez-lattice.pdf)
+**Version DOI:** [`10.5281/zenodo.25817804`](https://doi.org/10.5281/zenodo.25817804) · **Concept DOI:** [`10.5281/zenodo.25270857`](https://doi.org/10.5281/zenodo.25270857) · **Licenses:** `MIT` / `CC0-1.0` / `CC-BY-4.0` · **Showcase:** [/ez-lattice](https://jordanendres.com/ez-lattice) · **Preprint:** [15 pp PDF](https://jordanendres.com/papers/ez-lattice.pdf)
 
 Preserves spectral anisotropy in neural embeddings and LLM KV caches with 0 B learned codebook RAM and zero model weight mutation: (1) 61 audited pure Init-only Lean 4.37.0 theorems (46 in Challenge.lean, 121 positive) + 24/24 failing negative controls (rc=1, 8-kernel Palomar C3/A verified) and Z3 QF_NRA/SymPy certificates; (2) Ledoit-Wolf SVD + metadata-exact Extended-Zador (EZ) mixed-lattice DP (E₈/BW₁₆/NR₁₆/𝒢₂₄/Λ₂₄, +4.84 to +32.97 dB SQNR on blind holdouts, <=0.0047 dB drift on N(0,I)); (3) certified MaxSim+LITHE+KeyWi 8-query register-tiled AVX-512 C-API (98.94% skip, 0.0 float64 diff, 2.76×–4.63× speedup, 22/22 ABI probes) + Split-Slab ANNS (3,081.5 QPS GIST-1M 2.95×, 99.93% S1 prune); (4) 4-language .ezkv v1 standard (Python, zero-dep C++20 ezkv_v1.hpp, CUDA sm_89 NVRTC, Lean T5) + 16 zero-spill sm_89 kernels + v2.3.0 certified Split-K 4×-ILP sparse-value KV decode (1.83×–2.41× Cold-L2 on Qwen-7B B=32 S=32K, 0.0% dense fallback penalty, real-weight Qwen2.5-7B-Instruct .ezkv audit across 224 heads with worst_cos=1.000000 at tau=14.0 and 0.999981 at tau=12.0, plus live T7a negative control and honest kills of M2-ZeroByte/M2-PageBall).
 
@@ -546,8 +546,8 @@ Preserves spectral anisotropy in neural embeddings and LLM KV caches with 0 B le
   month        = dec,
   version      = {2.3.0},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.25270857},
-  url          = {https://doi.org/10.5281/zenodo.25270857}
+  doi          = {10.5281/zenodo.25817804},
+  url          = {https://doi.org/10.5281/zenodo.25817804}
 }
 ```
 
@@ -877,19 +877,19 @@ Track-1 Formal Concept Analysis over 13,242 live Mathlib4 v4.36.0 declarations p
 
 </details>
 
-### [dred-egglog](https://github.com/inSeas0n/dred-egglog) (`v1.4.0` · `2026-12-30` · `egraphs-data-prob-tools` · Flagship)
+### [dred-egglog](https://github.com/inSeas0n/dred-egglog) (`v1.5.0` · `2026-12-30` · `egraphs-data-prob-tools` · Flagship)
 
-**Version DOI:** [`10.5281/zenodo.25785472`](https://doi.org/10.5281/zenodo.25785472) · **Concept DOI:** [`10.5281/zenodo.25168014`](https://doi.org/10.5281/zenodo.25168014) · **Licenses:** `MIT` / `CC-BY-4.0` · **Showcase:** [/systems#dred-egglog](https://jordanendres.com/systems#dred-egglog) · **Preprint:** [6 pp PDF](https://jordanendres.com/papers/dred-egglog.pdf)
+**Version DOI:** [`10.5281/zenodo.25817809`](https://doi.org/10.5281/zenodo.25817809) · **Concept DOI:** [`10.5281/zenodo.25168014`](https://doi.org/10.5281/zenodo.25168014) · **Licenses:** `MIT` / `CC-BY-4.0` · **Showcase:** [/systems#dred-egglog](https://jordanendres.com/systems#dred-egglog) · **Preprint:** [6 pp PDF](https://jordanendres.com/papers/dred-egglog.pdf)
 
-Zero-dependency Go implementation and dual-CLI suite (cmd/dred-proof-cli, cmd/dred-tms) for Proof-Carrying Decremental Egglog (DRed-CC v2), uniting two-tier Rank-MSF connectivity, incremental proof-carrying cost extraction (DRed-Extract, 57.3× speedup), 2-pass stratified truth maintenance (DRed-TMS), zero-ghost ProofDAG emission, and PureInit437 Lean 4.37.0 certificate emission. v1.4.0 seals the 0-axiom Lean 4.37.0 + pure-Go Eclear B-hypergraph removable-cycle extractor (arXiv:2612.04180) with Diffo C3/A parity atop 5/5 Palomar kernels and 15/15 Z3 checks.
+Zero-dependency Go implementation and dual-CLI suite (cmd/dred-proof-cli, cmd/dred-tms) for Proof-Carrying Decremental Egglog (DRed-CC v2), uniting two-tier Rank-MSF connectivity, incremental proof-carrying cost extraction (DRed-Extract, 57.3× speedup), 2-pass stratified truth maintenance (DRed-TMS), zero-ghost ProofDAG emission, and PureInit437 Lean 4.37.0 certificate emission. v1.5.0 adds Online Incremental & Decremental (DRed-Safe) Eclear-Fused Extraction (2,149.2× irrelevance skip, Layer-2 cycle/domination pruning, arXiv:2612.04180) atop Decremental Slotted α-Symmetry E-Graphs (62.5× delete speedup) across 63 literally zero-axiom flagship Lean 4.37.0 theorems, 17 failing negative controls, 212 Lean-to-Go golden vectors, 8/8 isolated TempDir Go mutants, Palomar 5/5 + K6/K7, and 15/15 Z3 checks.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, Z3_SMT, EMPIRICAL_BENCH`
-- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `49` axiom-pinned theorems (`49` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/dred-egglog/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/dred-egglog/blob/main/comparator.json)
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `63` axiom-pinned theorems (`63` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/dred-egglog/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/dred-egglog/blob/main/comparator.json)
 - **Primary Verification:** `go test -race ./... && lean -D warningAsError=true -D warn.sorry=true formal/DecrementalEgglog.lean`
 - **Related:** [`MathAbstract`](https://github.com/inSeas0n/MathAbstract), [`kernelguard-frontier`](https://github.com/inSeas0n/kernelguard-frontier), [`bpfcert-frontier`](https://github.com/inSeas0n/bpfcert-frontier)
 
 <details>
-<summary>BibTeX (dred-egglog v1.4.0)</summary>
+<summary>BibTeX (dred-egglog v1.5.0)</summary>
 
 ```bibtex
 @software{endres2026dredegglog,
@@ -897,10 +897,10 @@ Zero-dependency Go implementation and dual-CLI suite (cmd/dred-proof-cli, cmd/dr
   title        = {Proof-Carrying Decremental Egglog (DRed-CC v2): Well-Founded Rank-MSF Connectivity, Zero-Ghost Proof Extraction, and Pure Init-Only Lean 4 Certificate Emission},
   year         = {2026},
   month        = dec,
-  version      = {1.4.0},
+  version      = {1.5.0},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.25785472},
-  url          = {https://doi.org/10.5281/zenodo.25785472}
+  doi          = {10.5281/zenodo.25817809},
+  url          = {https://doi.org/10.5281/zenodo.25817809}
 }
 ```
 
@@ -1603,7 +1603,7 @@ Real-code Pure-Init Lean 4.37.0 formal verification and BugInjection non-vacuity
 
 ### [constellation-core](https://github.com/inSeas0n/constellation-core) (`v4.3.0` · `2026-12-30` · `egraphs-data-prob-tools` · Flagship)
 
-**Version DOI:** [`10.5281/zenodo.25448872`](https://doi.org/10.5281/zenodo.25448872) · **Concept DOI:** [`10.5281/zenodo.25448872`](https://doi.org/10.5281/zenodo.25448872) · **Licenses:** `MIT` · **Showcase:** [/systems#constellation-core](https://jordanendres.com/systems#constellation-core)
+**Version DOI:** [`10.5281/zenodo.25817801`](https://doi.org/10.5281/zenodo.25817801) · **Concept DOI:** [`10.5281/zenodo.25448872`](https://doi.org/10.5281/zenodo.25448872) · **Licenses:** `MIT` · **Showcase:** [/systems#constellation-core](https://jordanendres.com/systems#constellation-core)
 
 55-pillar Pure-Init Lean 4.37.0 Single-Canon Convergence shared proof library unifying RatQ..ProofChainRSI (28 core pillars), Wave87Canon..GrandUnification (18 Wave 87–91 pillars), and Pillars 47–55 (VeriWorldControl, ByteProofVM, CertKernelMPC, CoopPoolReciprocity, UniversalSixPillarBridge, RealCodeCvePedagogy, ProofCarryingExecKernel, ProofCarryingPqcAttest, and CertifiedSparseKvSkip) across 1,924 audited public theorems (1,140 zero-axiom, 784 [propext], strictly zero Classical.choice, zero Quot.sound, zero Mathlib, zero sorryAx) with 489 Challenge.lean flagship pins (233 [], 256 [propext]) passing full Palomar 7/7 + 8/8 verification (K1–K5 + K6 #trusted_closure + K7 QED_LEAF + K8 Refuto). Ships deterministic zero-network 55-module amalgamation (dist/ConstellationCoreSingle.lean, 2,010,438 B, 87.99% ReplayBench LOC cut across 18 tasks), 469 C3/A Diffo golden parity vectors (r = 1.0, 0 mismatches), 158/158 failing kernel negative controls, and a binder-modulo proof hypergraph (0 taint leaks).
 
@@ -1623,8 +1623,8 @@ Real-code Pure-Init Lean 4.37.0 formal verification and BugInjection non-vacuity
   month        = dec,
   version      = {4.3.0},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.25448872},
-  url          = {https://doi.org/10.5281/zenodo.25448872}
+  doi          = {10.5281/zenodo.25817801},
+  url          = {https://doi.org/10.5281/zenodo.25817801}
 }
 ```
 
@@ -3452,6 +3452,34 @@ Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound) 5-pillar formal verific
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.25783522},
   url          = {https://doi.org/10.5281/zenodo.25783522}
+}
+```
+
+</details>
+
+### [palomar-verify](https://github.com/inSeas0n/palomar-verify) (`v1.3.0` · `2026-12-30` · `egraphs-data-prob-tools` · Flagship)
+
+**Version DOI:** [`10.5281/zenodo.25817798`](https://doi.org/10.5281/zenodo.25817798) · **Concept DOI:** [`10.5281/zenodo.25817797`](https://doi.org/10.5281/zenodo.25817797) · **Licenses:** `MIT` · **Showcase:** [/systems#palomar-verify](https://jordanendres.com/systems#palomar-verify)
+
+Standalone, zero-dependency Go 1.24 CLI and reusable GitHub Action auditing Lean 4 repositories across all 8 Palomar verification kernels (K1–K5 multi-kernel replay with 5-state KernelVerdict attribution and MIMALLOC_GENERIC_COLLECT, K6 #trusted_closure, K7 QED_LEAF isolated multi-root main inspection, and compiled-.olean K8 Refuto with BigNat >= 2^64 and Z3 QF_LIA escalation). Ships a bounded-RAM 3-pass reverse-scan succinct rank1 NDJSON v3.1.0 dependency-cone slicer (~70 MiB peak RSS on MIT's 1.08 GB / 19.0M-expr Results-challenge.ndjson export), SpecConeAudit v2, and offline-verifiable in-toto v1 DSSE Ed25519 + RFC 6962 + 3f+1 BFT attestations self-certified by Pure-Init Lean 4.37.0 proofs (64 positive theorems, 8/8 negative controls, Diffo C3/A golden parity) and 16/16 live self-test escapes.
+
+- **Epistemic Tiers:** `LEAN_KERNEL, Z3_SMT, EMPIRICAL_BENCH, SYSTEM_SOFTWARE`
+- **Primary Verification:** `CGO_ENABLED=0 go test -count=1 ./...`
+- **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`dred-egglog`](https://github.com/inSeas0n/dred-egglog), [`proofindexcert-frontier`](https://github.com/inSeas0n/proofindexcert-frontier)
+
+<details>
+<summary>BibTeX (palomar-verify v1.3.0)</summary>
+
+```bibtex
+@software{endres2026palomarverify,
+  author       = {Jordan D. Endres},
+  title        = {palomar-verify: Standalone Zero-Dependency Go 8-Kernel Lean 4 Formal Verification Auditor, Megascale Streaming NDJSON Cone Slicer, Proof-Carrying Attestation Engine, and GitHub Action},
+  year         = {2026},
+  month        = dec,
+  version      = {1.3.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25817798},
+  url          = {https://doi.org/10.5281/zenodo.25817798}
 }
 ```
 
