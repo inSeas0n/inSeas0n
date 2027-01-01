@@ -1,6 +1,6 @@
 {
   "schema": "inseason-github-constellation-v1",
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "owner": "inSeas0n",
   "author": {
     "name": "Jordan D. Endres",
@@ -27,14 +27,14 @@
     "profile_llms_txt_max_bytes": 8192
   },
   "palomarSummary": {
-    "palomarReadyRepos": 115,
-    "leanRepos": 116,
-    "totalRepos": 118,
-    "fiveKernelRepos": 115,
+    "palomarReadyRepos": 116,
+    "leanRepos": 117,
+    "totalRepos": 119,
+    "fiveKernelRepos": 116,
     "mathlibChallengeRepos": 0,
-    "challengeTheoremsPinned": 5606,
+    "challengeTheoremsPinned": 5608,
     "zeroAxiomPins": 2759,
-    "zeroChoicePins": 5035,
+    "zeroChoicePins": 5037,
     "kernels": [
       "lean-kernel-challenge",
       "leanchecker-paranoid",
@@ -5519,7 +5519,7 @@
     {
       "repo": "CounterexampleEngine",
       "registryId": "counterexample-engine",
-      "title": "CounterexampleEngine v2.0.0: Triple Machine-Certified Grothendieck Constant World Records (QIT-04) & Silicon Disproof Certification",
+      "title": "CounterexampleEngine v2.1.0: Unbroken d = 3..9 Machine-Certified Grothendieck Constant World Records (QIT-04) & Silicon Disproof Certification",
       "pillar": "formal",
       "subtrack": "egraphs-data-prob-tools",
       "flagship": false,
@@ -5528,17 +5528,17 @@
         "LEAN_KERNEL",
         "EXACT_INTEGER"
       ],
-      "version": "v2.0.0",
-      "date": "2026-12-30",
+      "version": "v2.1.0",
+      "date": "2026-12-31",
       "tagline": "Deterministic formal disproof & conjecture refutation engine with 80 Pure-Init Lean 4.37 theorems & 5/5 Palomar certification",
       "headlineMetric": "80 Pure-Init Lean 4.37 (20 Palomar, 0 Choice, 5/5 kernels) · 10 negative controls",
       "licenses": [
         "MIT"
       ],
       "repoUrl": "https://github.com/inSeas0n/CounterexampleEngine",
-      "releaseUrl": "https://github.com/inSeas0n/CounterexampleEngine/releases/tag/v2.0.0",
+      "releaseUrl": "https://github.com/inSeas0n/CounterexampleEngine/releases/tag/v2.1.0",
       "homepageUrl": "https://jordanendres.com/systems#counterexample-engine",
-      "versionDoi": "10.5281/zenodo.25492832",
+      "versionDoi": "10.5281/zenodo.25824983",
       "conceptDoi": "10.5281/zenodo.25492832",
       "preprint": null,
       "hfUrl": null,
@@ -6036,7 +6036,7 @@
     {
       "repo": "neural-decompile",
       "registryId": "neural-decompile",
-      "title": "NeuralDecompile: Witness-First Neural-to-Lean-4 Decompilation, Preorder E-Graphs & Dual-Lane Pure-Init Lean 4.37.0 Palomar 5/5 Certificates",
+      "title": "NeuralDecompile v2.2.0: Witness-First Neural-to-Lean-4 Decompilation, Sparse Tropical Microscopes (4.4a–4.4h), 62 Exact PEP SOS Schedules & Dual-Lane Palomar 7/7 Certificates",
       "pillar": "silicon",
       "subtrack": "neural-tensor-compilers",
       "flagship": false,
@@ -6047,17 +6047,17 @@
         "EXACT_RATIONAL",
         "EMPIRICAL_BENCH"
       ],
-      "version": "v1.0.0",
-      "date": "2026-12-21",
+      "version": "v2.2.0",
+      "date": "2026-12-31",
       "tagline": "Witness-first neural-to-Lean-4 decompiler with Rust preorder e-graphs & dual-lane Lean 4.37 Palomar 5/5 + Mathlib4 certificates",
       "headlineMetric": "121 Init Lean (0 Choice, 5/5) + 36 Mathlib4 · 20/20 Rust E-Graph",
       "licenses": [
         "MIT"
       ],
       "repoUrl": "https://github.com/inSeas0n/neural-decompile",
-      "releaseUrl": "https://github.com/inSeas0n/neural-decompile/releases/tag/v1.0.0",
+      "releaseUrl": "https://github.com/inSeas0n/neural-decompile/releases/tag/v2.2.0",
       "homepageUrl": "https://jordanendres.com/systems#neural-decompile",
-      "versionDoi": "10.5281/zenodo.25552907",
+      "versionDoi": "10.5281/zenodo.25838810",
       "conceptDoi": "10.5281/zenodo.25552906",
       "preprint": null,
       "hfUrl": null,
@@ -9654,6 +9654,83 @@
         "testdata/megascale_spec/",
         "testdata/attest_spec/",
         "action.yml",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "repo": "opencollective-codecert",
+      "registryId": "opencollective-codecert",
+      "title": "OpenCollectiveCodeCert: Pure-Init Lean 4.37.0 & Origin-Locked TypeScript Real-Code Formal Verification Suite for opencollective/opencollective-api",
+      "pillar": "formal",
+      "subtrack": "systems-hardware-verifiers",
+      "flagship": false,
+      "tier": "SYSTEM / PREPRINT",
+      "epistemicTiers": [
+        "LEAN_KERNEL",
+        "EXACT_INTEGER",
+        "EMPIRICAL_BENCH"
+      ],
+      "version": "v1.0.0",
+      "date": "2026-12-31",
+      "tagline": "Origin-locked Node TypeScript & Pure-Init Lean 4.37 formal verification (0 Choice, 7/7 C3/A) & 10/10 BugInjection suite for opencollective-api",
+      "headlineMetric": "57 Public Lean (0 Choice, 7/7) · 10/10 TS BugInjection · 0.86% TCB",
+      "licenses": [
+        "MIT",
+        "CC0-1.0"
+      ],
+      "repoUrl": "https://github.com/inSeas0n/opencollective-codecert",
+      "releaseUrl": "https://github.com/inSeas0n/opencollective-codecert/releases/tag/v1.0.0",
+      "homepageUrl": "https://jordanendres.com/systems#opencollective-codecert",
+      "versionDoi": "10.5281/zenodo.25855163",
+      "conceptDoi": "10.5281/zenodo.25855162",
+      "preprint": null,
+      "hfUrl": null,
+      "ciWorkflow": "ci.yml",
+      "verifyCmd": "CUDA_VISIBLE_DEVICES=-1 python -B scripts/verify_all.py --strict --check-sha256",
+      "leanToolchain": "leanprover/lean4:v4.37.0",
+      "palomar": {
+        "palomarReady": true,
+        "comparatorHash": "3e1c1cdfbacf06a41c2d4302709060a628d027ba692fa21a22a74939e05659a1",
+        "kernelCount": 5,
+        "kernelsPassed": [
+          "con-leche",
+          "con-ron",
+          "lean-kernel-challenge",
+          "leanchecker-paranoid",
+          "nanoda_bin"
+        ],
+        "challengePath": "lean/Challenge.lean",
+        "challengeUrl": "https://github.com/inSeas0n/opencollective-codecert/blob/main/lean/Challenge.lean",
+        "comparatorUrl": "https://github.com/inSeas0n/opencollective-codecert/blob/main/comparator.json",
+        "formalizationUrl": "https://github.com/inSeas0n/opencollective-codecert/blob/main/formalization.yaml",
+        "challengeTheoremCount": 2,
+        "zeroAxiomCount": 0,
+        "zeroChoiceCount": 2,
+        "leanTier": "Init",
+        "formalizationSchema": "v0.4"
+      },
+      "relatedRepos": [
+        "constellation-core",
+        "hono-codecert",
+        "undici-codecert",
+        "vite-codecert",
+        "fastify-codecert"
+      ],
+      "topics": [
+        "inseason-constellation",
+        "pillar-formal",
+        "lean4-verified",
+        "formal-verification",
+        "opencollective",
+        "typescript",
+        "oauth2",
+        "palomar",
+        "lean4"
+      ],
+      "keyPaths": [
+        "lean/Challenge.lean",
+        "lean/OpenCollectiveCodeCert.lean",
+        "scripts/verify_all.py",
         "SHA256SUMS.txt"
       ]
     }

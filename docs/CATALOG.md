@@ -1,8 +1,8 @@
-# @inSeas0n Full Research Catalog (118 Archived Repositories)
+# @inSeas0n Full Research Catalog (119 Archived Repositories)
 
 Offloaded L2 reference companion to [`../README.md`](../README.md). Machine-readable index: [`../llms.txt`](../llms.txt) · [`../llms-full.txt`](../llms-full.txt) · [`../catalog.json`](../catalog.json).
 
-> **Palomar Multi-Kernel Audit Rollup:** **115/116** Lean repos (`115 × 5/5` paranoid kernels + `0` Mathlib4 challenge) · **5,606** axiom-pinned `Challenge.lean` theorems (`2,759` zero-axiom, `5,035` zero-choice).
+> **Palomar Multi-Kernel Audit Rollup:** **116/117** Lean repos (`116 × 5/5` paranoid kernels + `0` Mathlib4 challenge) · **5,608** axiom-pinned `Challenge.lean` theorems (`2,759` zero-axiom, `5,037` zero-choice).
 
 ## Cross-Repo Lineage
 
@@ -814,18 +814,18 @@ Strictly 0 B GPU proof-carrying certifier uniting four compiler and runtime soun
 
 </details>
 
-### [neural-decompile](https://github.com/inSeas0n/neural-decompile) (`v1.0.0` · `2026-12-21` · `neural-tensor-compilers`)
+### [neural-decompile](https://github.com/inSeas0n/neural-decompile) (`v2.2.0` · `2026-12-31` · `neural-tensor-compilers`)
 
-**Version DOI:** [`10.5281/zenodo.25552907`](https://doi.org/10.5281/zenodo.25552907) · **Concept DOI:** [`10.5281/zenodo.25552906`](https://doi.org/10.5281/zenodo.25552906) · **Licenses:** `MIT` · **Showcase:** [/systems#neural-decompile](https://jordanendres.com/systems#neural-decompile)
+**Version DOI:** [`10.5281/zenodo.25838810`](https://doi.org/10.5281/zenodo.25838810) · **Concept DOI:** [`10.5281/zenodo.25552906`](https://doi.org/10.5281/zenodo.25552906) · **Licenses:** `MIT` · **Showcase:** [/systems#neural-decompile](https://jordanendres.com/systems#neural-decompile)
 
-Witness-first neural-to-Lean-4 decompilation engine pairing FP64 differentiable PEP BMI / rational Lyapunov discovery, L-BFGS-B polishing, algebraic-number snapping, and Clarabel SDP checks with dual-lane Lean certification (121 Pure-Init Lean 4.37.0 zero-Choice theorems passing 5/5 Palomar kernels plus 36 Mathlib4 v4.36.0 theorems) and an offline Rust preorder e-graph verified across 20/20 golden vectors.
+Witness-first neural-to-Lean-4 decompilation engine pairing FP64 differentiable PEP BMI discovery, Sparse Tropical Microscopes Targets 4.4a–4.4h (monotone A^2 & Q towers, exact-rational step-1 Collatz-Wielandt sandwiches, fractional clique-deflated Laplacian bounds, and the universal constructive degree-weighted Hoffman independence/chromatic lower bound theorem for arbitrary regular and irregular graphs), and 62 exact integer PEP SOS schedules (Nonconvex T=2..6, Convex Momentum Anytime T=3..10 beating Silver T=3/7/15 at every horizon via split-SOS, and Strongly Convex F_{1/10,1} & F_{1/100,1}) with dual-lane Lean certification (1,024 Pure-Init Lean 4.37.0 zero-Choice theorems, 80 Challenge pins passing 7/7 Palomar kernels, 36/36 failing negative controls, plus 36 preserved Mathlib4 v4.36.0 theorems) and an offline Rust preorder e-graph verified across 20/20 golden vectors.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, MATHLIB4, EXACT_RATIONAL, EMPIRICAL_BENCH`
 - **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 uv run pytest -q`
 - **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`dred-egglog`](https://github.com/inSeas0n/dred-egglog), [`MathAbstract`](https://github.com/inSeas0n/MathAbstract), [`CounterexampleEngine`](https://github.com/inSeas0n/CounterexampleEngine)
 
 <details>
-<summary>BibTeX (neural-decompile v1.0.0)</summary>
+<summary>BibTeX (neural-decompile v2.2.0)</summary>
 
 ```bibtex
 @software{endres2026neuraldecompile,
@@ -833,10 +833,10 @@ Witness-first neural-to-Lean-4 decompilation engine pairing FP64 differentiable 
   title        = {NeuralDecompile: Witness-First Neural-to-Lean-4 Decompilation, Preorder E-Graphs \\& Dual-Lane Pure-Init Lean 4.37.0 Palomar 5/5 Certificates},
   year         = {2026},
   month        = dec,
-  version      = {1.0.0},
+  version      = {2.2.0},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.25552907},
-  url          = {https://doi.org/10.5281/zenodo.25552907}
+  doi          = {10.5281/zenodo.25838810},
+  url          = {https://doi.org/10.5281/zenodo.25838810}
 }
 ```
 
@@ -1949,11 +1949,11 @@ Go-native Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound, axioms <= {pr
 
 </details>
 
-### [CounterexampleEngine](https://github.com/inSeas0n/CounterexampleEngine) (`v2.0.0` · `2026-12-30` · `egraphs-data-prob-tools`)
+### [CounterexampleEngine](https://github.com/inSeas0n/CounterexampleEngine) (`v2.1.0` · `2026-12-31` · `egraphs-data-prob-tools`)
 
-**Version DOI:** [`10.5281/zenodo.25492832`](https://doi.org/10.5281/zenodo.25492832) · **Concept DOI:** [`10.5281/zenodo.25492832`](https://doi.org/10.5281/zenodo.25492832) · **Licenses:** `MIT` · **Showcase:** [/systems#counterexample-engine](https://jordanendres.com/systems#counterexample-engine)
+**Version DOI:** [`10.5281/zenodo.25824983`](https://doi.org/10.5281/zenodo.25824983) · **Concept DOI:** [`10.5281/zenodo.25492832`](https://doi.org/10.5281/zenodo.25492832) · **Licenses:** `MIT` · **Showcase:** [/systems#counterexample-engine](https://jordanendres.com/systems#counterexample-engine)
 
-Silicon-accelerated counterexample discovery and Pure-Init Lean 4.37.0 disproof certification engine. v2.0.0 seals three machine-certified Grothendieck constant world records (QIT-04: K_G(3) >= 1.437226923371 / v_W^(3) <= 0.695784350, K_G(4) >= 1.486089529687, and K_G(6..9) >= 1.501075710016 > 3/2 / v_W^(6) <= 0.666188916 < 2/3) via dual int16/int32 AVX-512 + 140/55-digit Decimal witnesses and 194 core (201 total) Pure-Init Lean 4.37.0 theorems with 37 Palomar 5/5 Challenge pins, 14 failing negative controls, and 20 golden vectors, atop v1.0.0 Ada sm_89 NVRTC Tier-0 falsification (0 phantoms).
+Silicon-accelerated counterexample discovery and Pure-Init Lean 4.37.0 disproof certification engine. v2.1.0 completes the unbroken d = 3..9 machine-certified Grothendieck constant record tower (QIT-04: K_G(3) >= 1.437226923371 / v_W^(3) <= 0.695784350, K_G(4) >= 1.486089529687, K_G(5) >= 1.497696750267 / v_W^(5) <= 0.667691908 with exact global beta_exact = 129,704 via dual int16/int32 RTX sm_89 NVRTC Shifted 2-Way Gray-Code Split BnB, and K_G(6..9) >= 1.501075710016 > 3/2 / v_W^(6) <= 0.666188916 < 2/3) backed by 140/55-digit outward Decimal witnesses and 238 core + 8 NonVacuity = 246 Pure-Init Lean 4.37.0 theorems across 7 modules with 41 Palomar 5/5 Challenge pins, 16/16 failing negative controls, and 20 golden vectors.
 
 - **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER`
 - **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `37` axiom-pinned theorems (`25` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/CounterexampleEngine/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/CounterexampleEngine/blob/main/comparator.json)
@@ -1961,7 +1961,7 @@ Silicon-accelerated counterexample discovery and Pure-Init Lean 4.37.0 disproof 
 - **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`dred-egglog`](https://github.com/inSeas0n/dred-egglog)
 
 <details>
-<summary>BibTeX (CounterexampleEngine v2.0.0)</summary>
+<summary>BibTeX (CounterexampleEngine v2.1.0)</summary>
 
 ```bibtex
 @software{endres2026counterexampleengine,
@@ -1969,10 +1969,10 @@ Silicon-accelerated counterexample discovery and Pure-Init Lean 4.37.0 disproof 
   title        = {CounterexampleEngine: Silicon-Accelerated Counterexample Discovery and Pure-Init Lean 4.37.0 Disproof Certification},
   year         = {2026},
   month        = dec,
-  version      = {2.0.0},
+  version      = {2.1.0},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.25492832},
-  url          = {https://doi.org/10.5281/zenodo.25492832}
+  doi          = {10.5281/zenodo.25824983},
+  url          = {https://doi.org/10.5281/zenodo.25824983}
 }
 ```
 
@@ -3480,6 +3480,35 @@ Standalone, zero-dependency Go 1.24 CLI and reusable GitHub Action auditing Lean
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.25817798},
   url          = {https://doi.org/10.5281/zenodo.25817798}
+}
+```
+
+</details>
+
+### [opencollective-codecert](https://github.com/inSeas0n/opencollective-codecert) (`v1.0.0` · `2026-12-31` · `systems-hardware-verifiers`)
+
+**Version DOI:** [`10.5281/zenodo.25855163`](https://doi.org/10.5281/zenodo.25855163) · **Concept DOI:** [`10.5281/zenodo.25855162`](https://doi.org/10.5281/zenodo.25855162) · **Licenses:** `MIT` / `CC0-1.0` · **Showcase:** [/systems#opencollective-codecert](https://jordanendres.com/systems#opencollective-codecert)
+
+Origin-locked native Node TypeScript & Pure-Init Lean 4.37.0 (0 Classical.choice, 0 Quot.sound) real-code formal verification and 10/10 BugInjection suite targeting opencollective/opencollective-api (main@6268b4e1, MIT, 0 third_party node_modules) across double-entry accounting & zero-decimal FX rounding, Stripe FX scaling, tax-refund polarity, balance-transfer serialization, OAuth 2.0 redirect/grant validation, and 2FA/scope lattice soundness. Consumes verbatim ConstellationCore v2.2.0 with 57 audited project public theorems (43 zero-axiom + 14 propext-only; 39 Palomar 7/7 C3/A Challenge pins), 140/140 live origin-locked TypeScript parity vectors across 30 verbatim upstream .ts files (r = 1.0, max_abs_drift = 0.0), 10/10 isolated TempDir CVE-reintroduction catches (H1–H8 2026 fixes + M1–M2 mutants), 10/10 failing neg controls, and a 0.8562% project-owned Tier-1 Dual-TCB (CLEAR_PUBLIC_PATCHED_UPSTREAM).
+
+- **Epistemic Tiers:** `LEAN_KERNEL, EXACT_INTEGER, EMPIRICAL_BENCH`
+- **Palomar Audit:** `5/5` kernels (`Init`, `formalization.yaml` `v0.4`) · `2` axiom-pinned theorems (`2` zero-choice) · [Challenge.lean](https://github.com/inSeas0n/opencollective-codecert/blob/main/lean/Challenge.lean) · [comparator.json](https://github.com/inSeas0n/opencollective-codecert/blob/main/comparator.json)
+- **Primary Verification:** `CUDA_VISIBLE_DEVICES=-1 python -B scripts/verify_all.py --strict --check-sha256`
+- **Related:** [`constellation-core`](https://github.com/inSeas0n/constellation-core), [`hono-codecert`](https://github.com/inSeas0n/hono-codecert), [`undici-codecert`](https://github.com/inSeas0n/undici-codecert), [`vite-codecert`](https://github.com/inSeas0n/vite-codecert), [`fastify-codecert`](https://github.com/inSeas0n/fastify-codecert)
+
+<details>
+<summary>BibTeX (opencollective-codecert v1.0.0)</summary>
+
+```bibtex
+@software{endres2026opencollectivecodecert,
+  author       = {Jordan D. Endres},
+  title        = {OpenCollectiveCodeCert: Pure-Init Lean 4.37.0 \\& Origin-Locked TypeScript Real-Code Formal Verification Suite for opencollective/opencollective-api},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25855163},
+  url          = {https://doi.org/10.5281/zenodo.25855163}
 }
 ```
 

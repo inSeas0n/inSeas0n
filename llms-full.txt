@@ -6,11 +6,11 @@
 # Agent Skill & Zero-Dep CLI/MCP: https://raw.githubusercontent.com/inSeas0n/inSeas0n/main/SKILL.md | atlas/inseason_atlas.py
 # Site Registry JSON: https://jordanendres.com/registry.json
 # Licenses: CC0-1.0 (data/witnesses), MIT / Apache-2.0 (code), CC-BY-4.0 (preprints)
-# Palomar Audits: 115/116 Lean repos (115x 5/5 kernels, 5,606 Challenge.lean pins, 5,035 zero-choice)
+# Palomar Audits: 116/117 Lean repos (116x 5/5 kernels, 5,608 Challenge.lean pins, 5,037 zero-choice)
 # AI Disclosure: Research tooling, formalization scripts, and manuscript drafts are developed with AI assistance (Gemini 4 Neon xHigh); all mathematical statements, Lean 4 / Z3 proofs, and empirical benchmarks are independently machine-verified and human-reviewed.
 # Affiliation Disclaimer: This work is independent research by Jordan D. Endres and is not affiliated with, endorsed by, sponsored by, or officially connected to Google LLC, Google DeepMind, Alphabet Inc., or Springer Nature / Nature Portfolio. Preprints are self-published independent technical reports; any references to Gemini or Google products denote third-party tools used or evaluated, and all trademarks belong to their respective owners.
 
-## All Repositories (118/118 Zenodo-Archived; format: repo | ver | pillar/subtrack | flagship | tiers | DOI | headline)
+## All Repositories (119/119 Zenodo-Archived; format: repo | ver | pillar/subtrack | flagship | tiers | DOI | headline)
 - grassmannian-records | v3.3.0 | geometry/packing-codes | flagship | [LEAN_KERNEL,EXACT_RATIONAL] | doi:10.5281/zenodo.25786859 | 124 MIT [22] + 10 P64 · 274 Lean
 - spherical-codes-records | v1.3.0 | geometry/packing-codes | flagship | [LEAN_KERNEL,EXACT_RATIONAL] | doi:10.5281/zenodo.25784361 | 105 KKT + 2 GEO-06 WRs · 222 Lean
 - lattice-covering-records | v1.0.0 | geometry/coverings-quantizers | flagship | [LEAN_KERNEL,MATHLIB4,EXACT_RATIONAL] | doi:10.5281/zenodo.25109001 | 8 open Θ/γ records · 168 Init + 47 Mathlib4
@@ -74,14 +74,14 @@
 - traefik-codecert | v1.0.0 | formal/systems-hardware-verifiers | track | [LEAN_KERNEL,EXACT_INTEGER,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25482585 | 181 public Lean 4.37 (25 Palomar, 0 Choice, 5/5 kernels) · 12/12 Go BugInjection · 0.92% TCB
 - urllib3-codecert | v1.0.0 | formal/systems-hardware-verifiers | track | [LEAN_KERNEL,EXACT_INTEGER,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25482278 | 136 public Lean 4.37 (13 Palomar, 0 Choice, 5/5 kernels) · 12/12 Python BugInjection · 1.75% TCB
 - argocd-codecert | v1.0.0 | formal/systems-hardware-verifiers | track | [LEAN_KERNEL,EXACT_INTEGER,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25489168 | 214 public Lean 4.37 (26 Palomar, 0 Choice, 5/5 kernels) · 12/12 Go BugInjection · 2,112 vecs · 0.62% TCB
-- CounterexampleEngine | v2.0.0 | formal/egraphs-data-prob-tools | track | [LEAN_KERNEL,EXACT_INTEGER] | doi:10.5281/zenodo.25492832 | 80 Pure-Init Lean 4.37 (20 Palomar, 0 Choice, 5/5 kernels) · 10 negative controls
+- CounterexampleEngine | v2.1.0 | formal/egraphs-data-prob-tools | track | [LEAN_KERNEL,EXACT_INTEGER] | doi:10.5281/zenodo.25824983 | 80 Pure-Init Lean 4.37 (20 Palomar, 0 Choice, 5/5 kernels) · 10 negative controls
 - polar-nest-quant | v1.0.0 | geometry/coverings-quantizers | track | [LEAN_KERNEL,EXACT_RATIONAL,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25500836 | 186 Pure-Init Lean 4.37 (20 Palomar, 5/5 kernels) · 2E_8 NestQuant & Polar N=8..256
 - coredns-codecert | v1.0.0 | formal/systems-hardware-verifiers | track | [LEAN_KERNEL,EXACT_INTEGER,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25501891 | 177 Pure-Init Lean 4.37 (40 Palomar, 0 Choice, 5/5 kernels) · 12/12 Go BugInjection
 - aiohttp-codecert | v1.0.0 | formal/systems-hardware-verifiers | track | [LEAN_KERNEL,EXACT_INTEGER,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25501956 | 139 Pure-Init Lean 4.37 (25 Palomar, 0 Choice, 5/5 kernels) · 12/12 Python BugInjection
 - etcd-codecert | v1.0.0 | formal/systems-hardware-verifiers | track | [LEAN_KERNEL,EXACT_INTEGER,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25631977 | 87 Owned / 324 Lean (0 Choice, 5/5) · 12/12 Go BugInjection · 0.68% TCB
 - openssh-codecert | v1.0.0 | formal/systems-hardware-verifiers | track | [LEAN_KERNEL,EXACT_INTEGER,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25631989 | 136 Owned / 329 Lean (0 Choice, 5/5) · 12/12 C11 ASan+UBSan · 1.61% TCB
 - containerd-codecert | v1.0.0 | formal/systems-hardware-verifiers | track | [LEAN_KERNEL,EXACT_INTEGER,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25631987 | 113 Owned / 352 Lean (0 Choice, 5/5) · 13/13 Go BugInjection · 0.72% TCB
-- neural-decompile | v1.0.0 | silicon/neural-tensor-compilers | track | [LEAN_KERNEL,MATHLIB4,EXACT_RATIONAL,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25552907 | 121 Init Lean (0 Choice, 5/5) + 36 Mathlib4 · 20/20 Rust E-Graph
+- neural-decompile | v2.2.0 | silicon/neural-tensor-compilers | track | [LEAN_KERNEL,MATHLIB4,EXACT_RATIONAL,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25838810 | 121 Init Lean (0 Choice, 5/5) + 36 Mathlib4 · 20/20 Rust E-Graph
 - vite-codecert | v1.0.0 | formal/systems-hardware-verifiers | track | [LEAN_KERNEL,EXACT_INTEGER,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25552910 | 195 Lean (25 0-Axiom Palomar, 5/5) · 12/12 TS · 144 Node Vec
 - curl-codecert | v1.0.0 | formal/systems-hardware-verifiers | track | [LEAN_KERNEL,EXACT_INTEGER,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25552916 | 211 Lean (36 Palomar, 5/5) · 12/12 C11 ASan/UBSan · 144 Vec
 - llama-cpp-codecert | v1.0.0 | formal/systems-hardware-verifiers | track | [LEAN_KERNEL,EXACT_INTEGER,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25552920 | 219 Lean (39 Palomar, 5/5) · 12/12 C++20 ASan/UBSan · 144 Vec
@@ -129,6 +129,7 @@
 - ssz-codecert | v1.0.0 | formal/math-crypto-numeric | track | [LEAN_KERNEL,EXACT_INTEGER,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25783505 | 93 Public Lean (0 Choice, 7/7) · 128 Rust Parity · 4/4 Mutants · 1.63% TCB
 - unisonbftcert-frontier | v1.0.0 | formal/egraphs-data-prob-tools | track | [LEAN_KERNEL,EXACT_INTEGER,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25783522 | 61 Public Lean (0 Choice, 7/7) · 128 Golden (811 Scalars) · 1.14% TCB
 - palomar-verify | v1.3.0 | formal/egraphs-data-prob-tools | flagship | [LEAN_KERNEL,Z3_SMT,EMPIRICAL_BENCH,SYSTEM_SOFTWARE] | doi:10.5281/zenodo.25817798 | 8 Palomar Kernels · ~70 MiB / 1.08 GB · 16/16 Escapes
+- opencollective-codecert | v1.0.0 | formal/systems-hardware-verifiers | track | [LEAN_KERNEL,EXACT_INTEGER,EMPIRICAL_BENCH] | doi:10.5281/zenodo.25855163 | 57 Public Lean (0 Choice, 7/7) · 10/10 TS BugInjection · 0.86% TCB
 
 ## Cross-Repo Lineage
 - spherical-codes-records -> lattice-quantizer-records: packing geometry -> Voronoi quantizers
